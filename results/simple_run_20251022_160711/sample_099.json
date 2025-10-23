@@ -1,0 +1,54 @@
+{
+  "example_id": 99,
+  "question": "Who is the present Food Minister in the state Kabbinale is located?",
+  "initial_decomposition": [
+    "Which state is Kabbinale located in?",
+    "Who is the present Food Minister in [the located state]?"
+  ],
+  "gold_answer": "Zameer Ahmed Khan",
+  "predicted_answer": "The present Food Minister in the state where Kabbinale is located is Zameer Ahmed Khan.",
+  "final_answer_reasoning": "The reasoning first identified the state where Kabbinale is located (Karnataka) by answering Q1. Then, it used this information to answer Q2, which asked for the present Food Minister in that identified state. The answer to Q2, Zameer Ahmed Khan, is therefore the direct answer to the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.844774961471558,
+  "reasoning_steps": [
+    {
+      "query": "Which state is Kabbinale located in?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Karnataka",
+      "reasoning": "Document Kabbinale explicitly states that Kabbinale is situated in the Udupi district of Karnataka state, India.",
+      "cited_from": [
+        "Kabbinale"
+      ],
+      "retrieved_doc_ids": [
+        "Kabbinale",
+        "Moumouni Fabr\u00e9",
+        "RJR Nabisco"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the present Food Minister in [the located state]?",
+      "resolved_query": "Who is the present Food Minister in Karnataka?",
+      "dependencies": {
+        "step_1": "Which state is Kabbinale located in?"
+      },
+      "answer": "Zameer Ahmed Khan",
+      "reasoning": "The 'Government of Karnataka' document lists the portfolios of various ministers. I found the entry for 'Food and Civil Supplies, Consumer Affairs, Haj Information and wakf' which is assigned to Zameer Ahmed Khan. This directly answers the question about who the present Food Minister in Karnataka is.",
+      "cited_from": [
+        "Government of Karnataka"
+      ],
+      "retrieved_doc_ids": [
+        "Ministry of Consumer Affairs, Food and Public Distribution",
+        "Government of Karnataka",
+        "Kabbinale"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

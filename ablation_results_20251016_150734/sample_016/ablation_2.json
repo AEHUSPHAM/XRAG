@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__7483_160863",
+  "question": "When was the territory covered by RIBA's Cambridge branch office created?",
+  "removed_document_id": "Royal Institute of British Architects",
+  "removed_document_title": "Royal Institute of British Architects",
+  "num_docs_in_ablation": 13,
+  "final_answer": "The provided reasoning indicates that the context does not contain information about the specific territory covered by RIBA's Cambridge branch office. Therefore, based on the given information, it is not possible to determine when that specific territory was created, even though the East of England region was created in 1994.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What specific geographical area or administrative region does RIBA's Cambridge branch office cover?",
+      "query": "What specific geographical area or administrative region does RIBA's Cambridge branch office cover?",
+      "query_for_relevance": "What specific geographical area or administrative region does RIBA's Cambridge branch office cover?",
+      "retrieved_docs": [
+        {
+          "id": "Women's Boat Race",
+          "text": "The course covers a 4.2 miles (6.8 km) stretch of the Thames in West London, from Putney to Mortlake. Members of both crews are traditionally known as blues and each boat as a ``Blue Boat '', with Cambridge in light blue and Oxford dark blue. As of 2018 Cambridge have won the race 43 times and Oxford 30 times. Cambridge has led Oxford in cumulative wins since 1966. The women's race has received television coverage and grown in popularity since 2015, attracting a television audience of 4.8 million viewers that year. The 2018 race was won by Cambridge by around seven lengths.",
+          "score": 0.4423828125
+        },
+        {
+          "id": "The Boat Race",
+          "text": "The course covers a 4.2 - mile (6.8 km) stretch of the Thames in West London, from Putney to Mortlake. Members of both teams are traditionally known as blues and each boat as a ``Blue Boat '', with Cambridge in light blue and Oxford dark blue. As of 2018, Cambridge has won the men's race 83 times and Oxford 80 times, with one dead heat. Cambridge has led Oxford in cumulative wins since 1930. In the women's race, Cambridge have won the race 43 times and Oxford 30 times. Cambridge has led Oxford in cumulative wins since 1966. A reserve boat race has been held since 1965 for the men and 1966 for the women.",
+          "score": 0.43603515625
+        },
+        {
+          "id": "Archdeacon of Cambridge",
+          "text": "The Archdeacon of Cambridge is a senior ecclesiastical officer in the Diocese of Ely. The archdeacon is responsible for some clergy discipline and pastoral care in the Archdeaconry of Cambridge.",
+          "score": 0.4052734375
+        }
+      ],
+      "answer": "The provided context does not contain information about RIBA's Cambridge branch office or the specific geographical area or administrative region it covers."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When was this identified geographical area or administrative region officially established or created?",
+      "query": "When was this identified geographical area or administrative region officially established or created?\n\nPrevious context:  The provided context does not contain information about RIBA's Cambridge branch office or the specific geographical area or administrative region it covers.",
+      "query_for_relevance": "When was this identified geographical area or administrative region officially established or created?",
+      "retrieved_docs": [
+        {
+          "id": "The Cambridge History of Iran",
+          "text": "The Cambridge History of Iran is a multi-volume survey of Iranian history published by Cambridge University Press. The seven volumes cover \"the history and historical geography of the land which is present-day Iran, as well as other territories inhabited by peoples of Iranian descent, from prehistoric times up to the present.",
+          "score": 0.458740234375
+        },
+        {
+          "id": "East of England",
+          "text": "The East of England is one of nine official regions of England at the first level of NUTS for statistical purposes. It was created in 1994 and was adopted for statistics from 1999. It includes the ceremonial counties of Bedfordshire, Cambridgeshire, Essex, Hertfordshire, Norfolk and Suffolk. Essex has the highest population in the region.",
+          "score": 0.444091796875
+        },
+        {
+          "id": "Modern Asian Studies",
+          "text": "Modern Asian Studies is a bimonthly peer-reviewed academic journal in the field of Asian studies, published by Cambridge University Press. The journal was established in 1967 by the Syndics of the University of Cambridge and the Committee of Directors at the Centre of South Asian Studies (CSAS), a joint initiative among SOAS University of London, University of Cambridge, University of Hull, University of Leeds, and University of Sheffield. The journal covers the history, sociology, economics, and culture of modern Asia.",
+          "score": 0.416015625
+        }
+      ],
+      "answer": "The East of England, an official region of England, was created in 1994."
+    }
+  ],
+  "gct_score": 0.04689308626737585,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.391129990418752,
+      "p_entail": 0.7467875480651855,
+      "faithfulness_impact": 0.0390625,
+      "link_score": 0.011409804942171066,
+      "query_used": "What specific geographical area or administrative region does RIBA's Cambridge branch office cover?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.3840785125891368,
+      "p_entail": 0.9977279305458069,
+      "faithfulness_impact": 0.5029296875,
+      "link_score": 0.19272560318293516,
+      "query_used": "When was this identified geographical area or administrative region officially established or created?"
+    }
+  ]
+}

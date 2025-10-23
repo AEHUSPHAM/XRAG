@@ -1,0 +1,70 @@
+{
+  "example_id": 56,
+  "question": "What nickname did the Count of Mortain's policy earn him?",
+  "initial_decomposition": [
+    "Who was the Count of Mortain?",
+    "What policy did [the Count of Mortain] implement?",
+    "What nickname was earned by [the Count of Mortain]'s policy?"
+  ],
+  "gold_answer": "John Softsword",
+  "predicted_answer": "The Count of Mortain's policy earned him the nickname \"John Softsword\" from some English chroniclers.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the provided sub-answers. Q1 identifies the Count of Mortain as John, King of England. Q2 describes his policy as abandoning a containment strategy against Philip II and accepting Philip's feudal overlordship of his French lands, with the aim of stabilizing his possessions and achieving peace. Q3 directly answers the original question by stating that this policy earned John the nickname \"John Softsword\" from some English chroniclers.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 6.9484779834747314,
+  "reasoning_steps": [
+    {
+      "query": "Who was the Count of Mortain?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "John, King of England, was the Count of Mortain.",
+      "reasoning": "The document 'John, King of England' states that Richard withdrew his ill-will towards John and restored him to the county of Gloucestershire and made him again the Count of Mortain. This directly identifies John as the Count of Mortain.",
+      "cited_from": [
+        "John, King of England"
+      ],
+      "retrieved_doc_ids": [
+        "John, King of England",
+        "The Count of Monte Cristo",
+        "John, King of England"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What policy did [the Count of Mortain] implement?",
+      "resolved_query": "What policy did John, King of England, implement?",
+      "dependencies": {},
+      "answer": "John, King of England, implemented a policy of abandoning Richard's strategy of containing Philip II through alliances with Flanders and Boulogne, and instead accepted Philip's feudal overlordship of his French lands. This policy was aimed at stabilizing his continental possessions and achieving lasting peace with Philip.",
+      "reasoning": "The first document explicitly details John's policy after the Treaty of Le Goulet. It states, \"John, in turn, abandoned Richard's former policy of containing Philip through alliances with Flanders and Boulogne, and accepted Philip's right as the legitimate feudal overlord of John's lands in France.\" The document also explains the motivation behind this policy: \"From John's perspective, what then followed represented an opportunity to stabilise control over his continental possessions and produce a lasting peace with Philip in Paris.\"",
+      "cited_from": [
+        "John, King of England"
+      ],
+      "retrieved_doc_ids": [
+        "John, King of England",
+        "John, King of England",
+        "Eliot Janeway"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What nickname was earned by [the Count of Mortain]'s policy?",
+      "resolved_query": "What nickname was earned by John, King of England's policy?",
+      "dependencies": {},
+      "answer": "John's policy earned him the disrespectful title of \"John Softsword\" from some English chroniclers.",
+      "reasoning": "The first document, 'John, King of England', explicitly states: 'John's policy earned him the disrespectful title of \"John Softsword\" from some English chroniclers, who contrasted his behaviour with his more aggressive brother, Richard.' This directly answers the question about the nickname earned by John's policy.",
+      "cited_from": [
+        "John, King of England"
+      ],
+      "retrieved_doc_ids": [
+        "John, King of England",
+        "John, King of England",
+        "Eliot Janeway"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

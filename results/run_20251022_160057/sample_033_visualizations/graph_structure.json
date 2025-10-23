@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "f841e211",
+      "query": "When did the performer of Out from Under release her first album?",
+      "original_query": "When did the performer of Out from Under release her first album?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "94b17818",
+        "2fbccc29"
+      ]
+    },
+    {
+      "id": "94b17818",
+      "query": "Who is the performer of the song 'Out from Under'?",
+      "original_query": "Who is the performer of the song 'Out from Under'?",
+      "parent_id": "f841e211",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The song 'Out from Under' is performed by American recording artist Britney Spears.",
+      "reasoning": "The document 'Out from Under' explicitly states that 'Out from Under' is a song by American recording artist Britney Spears. This directly answers the question about the performer of the song.",
+      "cited_from": "Out from Under",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Out from Under",
+        "Britney Spears",
+        "Look Around (Anthony Rapp album)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "2fbccc29",
+      "query": "When did Britney Spears release her first album?",
+      "original_query": "When did [the performer of 'Out from Under'] release her first album?",
+      "parent_id": "f841e211",
+      "depth": 1,
+      "dependencies": {
+        "[the performer of 'Out from Under']": "94b17818"
+      },
+      "depends_on": [
+        "94b17818"
+      ],
+      "answer": "Britney Spears' first studio album, \"...Baby One More Time\", was released in 1999.",
+      "reasoning": "I looked for information about Britney Spears' first album and its release date. The document 'Britney Spears' explicitly states that her first studio album, '...Baby One More Time', was released in 1999.",
+      "cited_from": "Britney Spears",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Britney Spears",
+        "Out from Under",
+        "Radio Nowhere"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "f841e211",
+      "to": "94b17818",
+      "type": "decomposition"
+    },
+    {
+      "from": "f841e211",
+      "to": "2fbccc29",
+      "type": "decomposition"
+    },
+    {
+      "from": "94b17818",
+      "to": "2fbccc29",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

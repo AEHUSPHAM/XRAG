@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the team that played the Red Sox in the 2004 World Series win their first World Series?
+
+├── ✓ Which team played the Red Sox in the 2004 World Series?
+│      → The St. Louis Cardinals played the Boston Red Sox in the 200...
+└── ✓ When did the St. Louis Cardinals win their first World Series?
+       → The St. Louis Cardinals won their first World Series in 1926...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

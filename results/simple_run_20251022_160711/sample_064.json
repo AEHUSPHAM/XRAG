@@ -1,0 +1,77 @@
+{
+  "example_id": 64,
+  "question": "What city was the creator of the paintings named after the country Al Ahmadi is located born in?",
+  "initial_decomposition": [
+    "What country is Al Ahmadi located in?",
+    "Who is the creator of paintings named after [the country Al Ahmadi is located in]?",
+    "What city was [the creator of paintings] born in?"
+  ],
+  "gold_answer": "Beirut",
+  "predicted_answer": "There is not enough information to determine the city where the creator of the paintings was born.",
+  "final_answer_reasoning": "The reasoning chain successfully identified that Al Ahmadi is located in Iraq (Q1). It then identified Nabil Kanso as the creator of paintings named after Iraq (Q2). However, when attempting to find the birthplace of Nabil Kanso (Q3), the provided information stated 'Not enough information'. Therefore, the final answer reflects this lack of conclusive data regarding the creator's birthplace.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 9.377758979797363,
+  "reasoning_steps": [
+    {
+      "query": "What country is Al Ahmadi located in?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Iraq",
+      "reasoning": "The document 'Hilal Al-Ahmadi' states that Hilal Al-Ahmadi was an Iraqi journalist who was assassinated in Mosul, Iraq. This directly indicates that Al Ahmadi is located in Iraq.",
+      "cited_from": [
+        "Hilal Al-Ahmadi"
+      ],
+      "retrieved_doc_ids": [
+        "Morteza Ahmadi",
+        "Aziz Mushabber Ahmadi",
+        "Hilal Al-Ahmadi"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the creator of paintings named after [the country Al Ahmadi is located in]?",
+      "resolved_query": "Who is the creator of paintings named after Iraq?",
+      "dependencies": {
+        "step_1": "What country is Al Ahmadi located in?"
+      },
+      "answer": "Nabil Kanso",
+      "reasoning": "The document 'Kuwait (Kanso series)' states that the 'Kuwait' series consists of approximately 40 paintings made by Nabil Kanso in 1990-91 on the Gulf War and Iraq\u2019s invasion of Kuwait. Since the series is named 'Kuwait' and is about Iraq's invasion of Kuwait, it is directly related to Iraq. Therefore, Nabil Kanso is the creator of paintings named after Iraq.",
+      "cited_from": [
+        "Kuwait (Kanso series)"
+      ],
+      "retrieved_doc_ids": [
+        "Kuwait (Kanso series)",
+        "Place des Martyres (paintings)",
+        "Prime Minister of Iraq"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What city was [the creator of paintings] born in?",
+      "resolved_query": "What city was Nabil Kanso born in?",
+      "dependencies": {
+        "step_2": "Who is the creator of paintings named after [the country Al Ahmadi is located in]?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Nabil Kanso in relation to his artworks like 'Kuwait' and 'Place des Martyres'. However, none of the documents contain information about his birthplace.",
+      "cited_from": [
+        "Kuwait (Kanso series)",
+        "Place des Martyres (paintings)"
+      ],
+      "retrieved_doc_ids": [
+        "Kuwait (Kanso series)",
+        "Place des Martyres (paintings)",
+        "Israel",
+        "Morteza Ahmadi",
+        "Khan Shaykhun chemical attack"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

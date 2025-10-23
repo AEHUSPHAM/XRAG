@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "43674a71",
+      "query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+      "original_query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "e2b67082",
+        "dfda5aa1"
+      ]
+    },
+    {
+      "id": "e2b67082",
+      "query": "In which season of Grey's Anatomy did the character Eric die?",
+      "original_query": "In which season of Grey's Anatomy did the character Eric die?",
+      "parent_id": "43674a71",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The character Eric Dane, who portrayed Mark Sloan, died in the eighth season finale of Grey's Anatomy.",
+      "reasoning": "I searched for information about the death of the character portrayed by Eric Dane. The document 'Mark Sloan (Grey's Anatomy)' explicitly states that Mark Sloan, portrayed by Eric Dane, sustained life-threatening injuries and died in the eighth season finale.",
+      "cited_from": "Mark Sloan (Grey's Anatomy)",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "dfda5aa1",
+      "query": "What was the premiere date of the first season of Grey's Anatomy?",
+      "original_query": "What was the premiere date of season #1 of Grey's Anatomy?",
+      "parent_id": "43674a71",
+      "depth": 1,
+      "dependencies": {
+        "#1": "e2b67082"
+      },
+      "depends_on": [
+        "e2b67082"
+      ],
+      "answer": "The first season of Grey's Anatomy premiered on March 27, 2005.",
+      "reasoning": "I looked for information about the premiere date of the first season of Grey's Anatomy. Document 'Grey's Anatomy' explicitly states, 'Grey's Anatomy is an American medical drama television series that premiered on March 27, 2005, on American Broadcasting Company (ABC) as a mid-season replacement.' This directly answers the question.",
+      "cited_from": "Grey's Anatomy",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "43674a71",
+      "to": "e2b67082",
+      "type": "decomposition"
+    },
+    {
+      "from": "43674a71",
+      "to": "dfda5aa1",
+      "type": "decomposition"
+    },
+    {
+      "from": "e2b67082",
+      "to": "dfda5aa1",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

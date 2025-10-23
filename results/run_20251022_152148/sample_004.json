@@ -1,0 +1,216 @@
+{
+  "example_id": 4,
+  "question": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+  "initial_decomposition": [
+    "Who is Alfred Seaman?",
+    "What county is [Alfred Seaman's birthplace]?",
+    "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?"
+  ],
+  "gold_answer": "Ralph Vaughan Williams",
+  "predicted_answer": "Ralph Vaughan Williams",
+  "final_answer_reasoning": "The question asks for the composer of Rhapsody No. 1, inspired by Norfolk. The context directly states: 'Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.' This directly answers the question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.088815927505493,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "e8be2881",
+        "query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+        "original_query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "393a95d2",
+          "e1e7606a",
+          "3a127a4e"
+        ]
+      },
+      {
+        "id": "393a95d2",
+        "query": "Who is Alfred Seaman?",
+        "original_query": "Who is Alfred Seaman?",
+        "parent_id": "e8be2881",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+        "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+        "cited_from": "Alfred Seaman",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Seaman, Ohio",
+          "Johannes Alfred Hultman",
+          "Noblesville West Middle School shooting",
+          "Alfred Seaman",
+          "Norfolk Rhapsodies"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "e1e7606a",
+        "query": "What county is Norfolk?",
+        "original_query": "What county is [Alfred Seaman's birthplace]?",
+        "parent_id": "e8be2881",
+        "depth": 1,
+        "dependencies": {
+          "[Alfred Seaman's birthplace]": "393a95d2"
+        },
+        "depends_on": [
+          "393a95d2"
+        ],
+        "answer": "The context states that the Norfolk Rhapsodies were based on folk songs collected in the English county of Norfolk.",
+        "reasoning": "The question asks about the county of Norfolk. I searched the documents for mentions of 'Norfolk' and found a document that explicitly states 'the English county of Norfolk'. This document directly answers the question.",
+        "cited_from": "Norfolk Rhapsodies",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Norfolk Rhapsodies",
+          "Alfred Seaman",
+          "Seaman, Ohio"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "3a127a4e",
+        "query": "Who composed Rhapsody No. 1, named after and inspired by Norfolk?",
+        "original_query": "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?",
+        "parent_id": "e8be2881",
+        "depth": 1,
+        "dependencies": {
+          "[the county where Alfred Seaman was born]": "393a95d2"
+        },
+        "depends_on": [
+          "393a95d2"
+        ],
+        "answer": "Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.",
+        "reasoning": "The question asks about a composition named Rhapsody, inspired by Norfolk. The document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question by identifying the composer and the inspiration.",
+        "cited_from": "Norfolk Rhapsodies",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Norfolk Rhapsodies",
+          "Rhapsody (Ashton)",
+          "Zigeunerweisen"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "e8be2881",
+        "to": "393a95d2",
+        "type": "decomposition"
+      },
+      {
+        "from": "e8be2881",
+        "to": "e1e7606a",
+        "type": "decomposition"
+      },
+      {
+        "from": "393a95d2",
+        "to": "e1e7606a",
+        "type": "dependency"
+      },
+      {
+        "from": "e8be2881",
+        "to": "3a127a4e",
+        "type": "decomposition"
+      },
+      {
+        "from": "393a95d2",
+        "to": "3a127a4e",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Alfred Seaman?",
+      "original_query": "Who is Alfred Seaman?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+      "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+      "cited_from": "Alfred Seaman",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Seaman, Ohio",
+        "Johannes Alfred Hultman",
+        "Noblesville West Middle School shooting",
+        "Alfred Seaman",
+        "Norfolk Rhapsodies"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What county is Norfolk?",
+      "original_query": "What county is [Alfred Seaman's birthplace]?",
+      "dependencies": {
+        "[Alfred Seaman's birthplace]": "393a95d2"
+      },
+      "depends_on": [
+        "393a95d2"
+      ],
+      "answer": "The context states that the Norfolk Rhapsodies were based on folk songs collected in the English county of Norfolk.",
+      "reasoning": "The question asks about the county of Norfolk. I searched the documents for mentions of 'Norfolk' and found a document that explicitly states 'the English county of Norfolk'. This document directly answers the question.",
+      "cited_from": "Norfolk Rhapsodies",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Alfred Seaman",
+        "Seaman, Ohio"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who composed Rhapsody No. 1, named after and inspired by Norfolk?",
+      "original_query": "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?",
+      "dependencies": {
+        "[the county where Alfred Seaman was born]": "393a95d2"
+      },
+      "depends_on": [
+        "393a95d2"
+      ],
+      "answer": "Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.",
+      "reasoning": "The question asks about a composition named Rhapsody, inspired by Norfolk. The document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question by identifying the composer and the inspiration.",
+      "cited_from": "Norfolk Rhapsodies",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Rhapsody (Ashton)",
+        "Zigeunerweisen"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

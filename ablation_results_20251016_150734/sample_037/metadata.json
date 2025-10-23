@@ -1,0 +1,20 @@
+{
+  "sample_index": 37,
+  "example_id": "2hop__35893_798003",
+  "question": "What is the language for the person who translated Plato's work to Latin?",
+  "gold_answer": "Italian",
+  "question_decomposition": [
+    {
+      "id": 35893,
+      "question": "Who undertook translating Plato's works to Latin?",
+      "answer": "Marsilio Ficino",
+      "paragraph_support_idx": 3
+    },
+    {
+      "id": 798003,
+      "question": "#1 >> languages spoken, written or signed",
+      "answer": "Italian",
+      "paragraph_support_idx": 16
+    }
+  ]
+}

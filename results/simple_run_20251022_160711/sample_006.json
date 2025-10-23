@@ -1,0 +1,55 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "Who is Nasir Zaidi?",
+    "What is the birthplace of [Nasir Zaidi]?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Karachi is the capital of Pakistan.",
+  "final_answer_reasoning": "The reasoning first establishes that Nasir Zaidi's birthplace is Karachi, Pakistan (A2). The original question asks what Nasir Zaidi's birthplace is the capital of. Therefore, the task is to determine what Karachi is the capital of. Based on general knowledge, Karachi is the capital of Pakistan. Thus, Nasir Zaidi's birthplace (Karachi) is the capital of Pakistan.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.316860914230347,
+  "reasoning_steps": [
+    {
+      "query": "Who is Nasir Zaidi?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention individuals with the surname Zaidi, specifically Laila Zaidi in the context of the TV series 'Benidorm' and Shehryar Zaidi and Ismat Zaidi in the context of the TV show 'Mann Mayal'. However, none of the documents mention a person named 'Nasir Zaidi'. Therefore, there is not enough information to answer the question.",
+      "cited_from": [
+        "Benidorm (TV series)",
+        "Mann Mayal"
+      ],
+      "retrieved_doc_ids": [
+        "Khokhra Par, Karachi",
+        "Benidorm (TV series)",
+        "Mann Mayal",
+        "Al-Nasir",
+        "Haidar Nasir"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What is the birthplace of [Nasir Zaidi]?",
+      "resolved_query": "What is the birthplace of Nasir Zaidi?",
+      "dependencies": {},
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The document 'Nasir Zaidi' explicitly states that he was 'Born in Karachi, Pakistan'.",
+      "cited_from": [
+        "Nasir Zaidi"
+      ],
+      "retrieved_doc_ids": [
+        "Nasir Zaidi",
+        "Nasir Shafiq",
+        "Haidar Nasir"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

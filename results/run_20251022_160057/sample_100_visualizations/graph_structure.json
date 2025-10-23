@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "06a197b5",
+      "query": "Nasser is a leader of a country that in the 1st century BC became a colony of an empire. Who is the mother of the emperor under who the empire reached it's greatest extent?",
+      "original_query": "Nasser is a leader of a country that in the 1st century BC became a colony of an empire. Who is the mother of the emperor under who the empire reached it's greatest extent?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "6954b6e3",
+        "0d6dff3a",
+        "3e6f7bbd",
+        "ca189252"
+      ]
+    },
+    {
+      "id": "6954b6e3",
+      "query": "Which country did Nasser lead?",
+      "original_query": "Which country did Nasser lead?",
+      "parent_id": "06a197b5",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Gamal Abdel Nasser led Egypt.",
+      "reasoning": "The document 'Gamal Abdel Nasser' states that Nasser was able to symbolize the popular Arab will and that incoming Arab nationalist heads of state sought good relations with Egypt to gain popular legitimacy. This implies Nasser was the leader of Egypt.",
+      "cited_from": "Gamal Abdel Nasser",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Gamal Abdel Nasser",
+        "Josip Broz Tito",
+        "British Empire"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "0d6dff3a",
+      "query": "Which empire conquered Egypt in the 1st century BC?",
+      "original_query": "Which empire conquered [the country led by Nasser] in the 1st century BC?",
+      "parent_id": "06a197b5",
+      "depth": 1,
+      "dependencies": {
+        "[the country led by Nasser]": "6954b6e3"
+      },
+      "depends_on": [
+        "6954b6e3"
+      ],
+      "answer": "The Roman Empire annexed Egypt, ending its nominal independence.",
+      "reasoning": "The question asks which empire conquered Egypt in the 1st century BC. I looked for information about the conquest or annexation of Egypt and the time period. The 'History of Egypt' document states that the death of Cleopatra ended Egypt's nominal independence, resulting in Egypt becoming a province of the Roman Empire. While it doesn't explicitly state 'conquered' in the 1st century BC, it implies the Roman annexation occurred around that time, as Cleopatra's reign ended in 30 BC, which is the end of the 1st century BC. This document provides the necessary information to answer the question.",
+      "cited_from": "History of Egypt",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "History of Egypt",
+        "Greece",
+        "Mithridates II of Commagene"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "3e6f7bbd",
+      "query": "Who was the emperor of the Roman Empire when it reached its greatest extent?",
+      "original_query": "Who was the emperor of [the empire that conquered the country] when it reached its greatest extent?",
+      "parent_id": "06a197b5",
+      "depth": 1,
+      "dependencies": {
+        "[the empire that conquered the country]": "0d6dff3a"
+      },
+      "depends_on": [
+        "0d6dff3a"
+      ],
+      "answer": "The Roman Empire reached its greatest extent under Trajan.",
+      "reasoning": "The question asks about the emperor of the Roman Empire when it reached its greatest extent. I scanned the 'Roman Empire' document for keywords like 'greatest extent' and 'emperor'. The document states, 'The empire reached its greatest extent under Trajan, the second in this line.' This directly answers the question.",
+      "cited_from": "Roman Empire",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Roman Empire",
+        "History of India",
+        "Age of Enlightenment"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "ca189252",
+      "query": "Who was the mother of Trajan?",
+      "original_query": "Who was the mother of [the emperor who ruled during the empire's greatest extent]?",
+      "parent_id": "06a197b5",
+      "depth": 1,
+      "dependencies": {
+        "[the emperor who ruled during the empire's greatest extent]": "3e6f7bbd"
+      },
+      "depends_on": [
+        "3e6f7bbd"
+      ],
+      "answer": "Trajan's mother was from the Gens Marcia, an Italic family of Sabine origin.",
+      "reasoning": "The question asks about Trajan's mother. I scanned the documents for mentions of Trajan and his family. Document Trajan explicitly states, 'and on his mother's side from the Gens Marcia, of an Italic family of Sabine origin.' This directly answers the question.",
+      "cited_from": "Trajan",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Trajan",
+        "Olympias",
+        "Marcus Antonius Creticus"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "06a197b5",
+      "to": "6954b6e3",
+      "type": "decomposition"
+    },
+    {
+      "from": "06a197b5",
+      "to": "0d6dff3a",
+      "type": "decomposition"
+    },
+    {
+      "from": "6954b6e3",
+      "to": "0d6dff3a",
+      "type": "dependency"
+    },
+    {
+      "from": "06a197b5",
+      "to": "3e6f7bbd",
+      "type": "decomposition"
+    },
+    {
+      "from": "0d6dff3a",
+      "to": "3e6f7bbd",
+      "type": "dependency"
+    },
+    {
+      "from": "06a197b5",
+      "to": "ca189252",
+      "type": "decomposition"
+    },
+    {
+      "from": "3e6f7bbd",
+      "to": "ca189252",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 5,
+    "leaf_nodes": 4,
+    "failed_nodes": 0,
+    "dependent_nodes": 3,
+    "max_depth": 1,
+    "total_edges": 7
+  }
+}

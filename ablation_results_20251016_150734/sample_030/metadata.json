@@ -1,0 +1,20 @@
+{
+  "sample_index": 30,
+  "example_id": "2hop__143789_699083",
+  "question": "What instrument did the artiste for Vi skall fara bortom m\u00e5nen play?",
+  "gold_answer": "violin",
+  "question_decomposition": [
+    {
+      "id": 143789,
+      "question": "Who was the artiste for Vi skall fara bortom m\u00e5nen?",
+      "answer": "Carl \u00d6st",
+      "paragraph_support_idx": 12
+    },
+    {
+      "id": 699083,
+      "question": "#1 >> instrument",
+      "answer": "violin",
+      "paragraph_support_idx": 16
+    }
+  ]
+}

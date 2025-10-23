@@ -1,0 +1,20 @@
+{
+  "sample_index": 14,
+  "example_id": "2hop__121445_444063",
+  "question": "What type of university is the college Kyeon Mi-ri attended?",
+  "gold_answer": "private university",
+  "question_decomposition": [
+    {
+      "id": 121445,
+      "question": "The college Kyeon Mi-ri attended was what?",
+      "answer": "Sejong University",
+      "paragraph_support_idx": 15
+    },
+    {
+      "id": 444063,
+      "question": "#1 >> instance of",
+      "answer": "private university",
+      "paragraph_support_idx": 3
+    }
+  ]
+}

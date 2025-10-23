@@ -1,0 +1,153 @@
+{
+  "example_id": 21,
+  "question": "How much rain does the city where WNJN-FM is located receive annually?",
+  "initial_decomposition": [
+    "Where is WNJN-FM located?",
+    "What is the annual rainfall in [the city where WNJN-FM is located]?"
+  ],
+  "gold_answer": "40 inches",
+  "predicted_answer": "40 inches",
+  "final_answer_reasoning": "The original question asks for the annual rainfall in the city where WNJN-FM is located. The context identifies WNJN-FM's location as Atlantic City, New Jersey. The context then states that Atlantic City, New Jersey receives 40 inches of annual precipitation. Therefore, the answer is 40 inches.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.628107070922852,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "685691d3",
+        "query": "How much rain does the city where WNJN-FM is located receive annually?",
+        "original_query": "How much rain does the city where WNJN-FM is located receive annually?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "8571d367",
+          "b407998f"
+        ]
+      },
+      {
+        "id": "8571d367",
+        "query": "Where is WNJN-FM located?",
+        "original_query": "Where is WNJN-FM located?",
+        "parent_id": "685691d3",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "WNJN-FM is located in Atlantic City, New Jersey.",
+        "reasoning": "The question asks for the location of WNJN-FM. Document WNJN-FM explicitly states that WNJN-FM is 'licensed to Atlantic City, New Jersey'.",
+        "cited_from": "WNJN-FM",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "WNJN-FM",
+          "WETS-FM",
+          "WKOA"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "b407998f",
+        "query": "What is the annual rainfall in Atlantic City, New Jersey?",
+        "original_query": "What is the annual rainfall in [the city where WNJN-FM is located]?",
+        "parent_id": "685691d3",
+        "depth": 1,
+        "dependencies": {
+          "[the city where WNJN-FM is located]": "8571d367"
+        },
+        "depends_on": [
+          "8571d367"
+        ],
+        "answer": "Atlantic City, New Jersey receives 40 inches (1,020 mm) of annual precipitation.",
+        "reasoning": "The question asks for the annual rainfall in Atlantic City, New Jersey. I searched the provided documents for information related to precipitation in Atlantic City. Document 'Atlantic City, New Jersey' directly states the annual precipitation amount.",
+        "cited_from": "Atlantic City, New Jersey",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Atlantic City, New Jersey",
+          "New York City",
+          "Boston"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "685691d3",
+        "to": "8571d367",
+        "type": "decomposition"
+      },
+      {
+        "from": "685691d3",
+        "to": "b407998f",
+        "type": "decomposition"
+      },
+      {
+        "from": "8571d367",
+        "to": "b407998f",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Where is WNJN-FM located?",
+      "original_query": "Where is WNJN-FM located?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "WNJN-FM is located in Atlantic City, New Jersey.",
+      "reasoning": "The question asks for the location of WNJN-FM. Document WNJN-FM explicitly states that WNJN-FM is 'licensed to Atlantic City, New Jersey'.",
+      "cited_from": "WNJN-FM",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "WNJN-FM",
+        "WETS-FM",
+        "WKOA"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the annual rainfall in Atlantic City, New Jersey?",
+      "original_query": "What is the annual rainfall in [the city where WNJN-FM is located]?",
+      "dependencies": {
+        "[the city where WNJN-FM is located]": "8571d367"
+      },
+      "depends_on": [
+        "8571d367"
+      ],
+      "answer": "Atlantic City, New Jersey receives 40 inches (1,020 mm) of annual precipitation.",
+      "reasoning": "The question asks for the annual rainfall in Atlantic City, New Jersey. I searched the provided documents for information related to precipitation in Atlantic City. Document 'Atlantic City, New Jersey' directly states the annual precipitation amount.",
+      "cited_from": "Atlantic City, New Jersey",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Atlantic City, New Jersey",
+        "New York City",
+        "Boston"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

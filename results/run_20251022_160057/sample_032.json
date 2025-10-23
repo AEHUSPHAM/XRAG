@@ -1,0 +1,153 @@
+{
+  "example_id": 32,
+  "question": "What is the highest elevation on the island country where the islet of Avalau is found?",
+  "initial_decomposition": [
+    "What country is the islet of Avalau located in?",
+    "What is the highest elevation on [the island country]?"
+  ],
+  "gold_answer": "4.6 metres",
+  "predicted_answer": "4.6 metres",
+  "final_answer_reasoning": "The question asks for the highest elevation on the island country where Avalau is found. The context states Avalau is in Tuvalu. The context also states the highest elevation on Tuvalu is 4.6 metres. Therefore, the answer is 4.6 metres.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.9491331577301025,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "4a7bcd2b",
+        "query": "What is the highest elevation on the island country where the islet of Avalau is found?",
+        "original_query": "What is the highest elevation on the island country where the islet of Avalau is found?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "f2e7cd7d",
+          "6f1c60f7"
+        ]
+      },
+      {
+        "id": "f2e7cd7d",
+        "query": "What country is the islet of Avalau located in?",
+        "original_query": "What country is the islet of Avalau located in?",
+        "parent_id": "4a7bcd2b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The islet of Avalau is located in Tuvalu.",
+        "reasoning": "The document 'Avalau' states that 'Avalau is an islet within the atoll of Funafuti, Tuvalu.' This directly answers the question about the country where Avalau is located.",
+        "cited_from": "Avalau",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Avalau",
+          "Tuvalu",
+          "Denali National Park and Preserve"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "6f1c60f7",
+        "query": "What is the highest elevation on Tuvalu?",
+        "original_query": "What is the highest elevation on [the island country]?",
+        "parent_id": "4a7bcd2b",
+        "depth": 1,
+        "dependencies": {
+          "[the island country]": "f2e7cd7d"
+        },
+        "depends_on": [
+          "f2e7cd7d"
+        ],
+        "answer": "The highest elevation on Tuvalu is 4.6 metres (15 ft) above sea level on Niulakita.",
+        "reasoning": "I searched the provided documents for information about the highest elevation in Tuvalu. The document 'Tuvalu' explicitly states the highest elevation and its location.",
+        "cited_from": "Tuvalu",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Tuvalu",
+          "List of mountain peaks of the Caribbean",
+          "Tibet"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "4a7bcd2b",
+        "to": "f2e7cd7d",
+        "type": "decomposition"
+      },
+      {
+        "from": "4a7bcd2b",
+        "to": "6f1c60f7",
+        "type": "decomposition"
+      },
+      {
+        "from": "f2e7cd7d",
+        "to": "6f1c60f7",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What country is the islet of Avalau located in?",
+      "original_query": "What country is the islet of Avalau located in?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The islet of Avalau is located in Tuvalu.",
+      "reasoning": "The document 'Avalau' states that 'Avalau is an islet within the atoll of Funafuti, Tuvalu.' This directly answers the question about the country where Avalau is located.",
+      "cited_from": "Avalau",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Avalau",
+        "Tuvalu",
+        "Denali National Park and Preserve"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the highest elevation on Tuvalu?",
+      "original_query": "What is the highest elevation on [the island country]?",
+      "dependencies": {
+        "[the island country]": "f2e7cd7d"
+      },
+      "depends_on": [
+        "f2e7cd7d"
+      ],
+      "answer": "The highest elevation on Tuvalu is 4.6 metres (15 ft) above sea level on Niulakita.",
+      "reasoning": "I searched the provided documents for information about the highest elevation in Tuvalu. The document 'Tuvalu' explicitly states the highest elevation and its location.",
+      "cited_from": "Tuvalu",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Tuvalu",
+        "List of mountain peaks of the Caribbean",
+        "Tibet"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

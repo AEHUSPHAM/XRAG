@@ -1,0 +1,52 @@
+{
+  "example_id": 96,
+  "question": "Who founded the school that publishes Encyclopedia Brunoniana?",
+  "initial_decomposition": [
+    "What is Encyclopedia Brunoniana?",
+    "What school publishes [the encyclopedia]?"
+  ],
+  "gold_answer": "James Manning",
+  "predicted_answer": "Brown University founded the school that publishes Encyclopedia Brunoniana.",
+  "final_answer_reasoning": "The reasoning establishes that Encyclopedia Brunoniana is a reference work about Brown University, published by the Brown University Library. Therefore, the school that publishes the encyclopedia is Brown University.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.350010871887207,
+  "reasoning_steps": [
+    {
+      "query": "What is Encyclopedia Brunoniana?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The Encyclopedia Brunoniana is an American reference work by Martha Mitchell that covers Brown University. It was published in 1993 by the Brown University Library, contains 629 pages, and a digital version is available online for free.",
+      "reasoning": "The answer is directly stated in the 'Encyclopedia Brunoniana' document. No other documents are needed to answer this question.",
+      "cited_from": [
+        "Encyclopedia Brunoniana"
+      ],
+      "retrieved_doc_ids": [
+        "Encyclopedia Brunoniana",
+        "Biologia Centrali-Americana",
+        "The Dune Encyclopedia"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What school publishes [the encyclopedia]?",
+      "resolved_query": "What school publishes the Encyclopedia Brunoniana?",
+      "dependencies": {},
+      "answer": "The Brown University Library publishes the Encyclopedia Brunoniana.",
+      "reasoning": "The document 'Encyclopedia Brunoniana' explicitly states that the encyclopedia was 'Published in 1993 by the Brown University Library'.",
+      "cited_from": [
+        "Encyclopedia Brunoniana"
+      ],
+      "retrieved_doc_ids": [
+        "Encyclopedia Brunoniana",
+        "Nordisk familjebok",
+        "The Dune Encyclopedia"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

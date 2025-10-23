@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "847595ba",
+      "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+      "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "498abbf7",
+        "cada25e9"
+      ]
+    },
+    {
+      "id": "498abbf7",
+      "query": "In which country were leeches first used for blood-letting?",
+      "original_query": "In which country were leeches first used for blood-letting?",
+      "parent_id": "847595ba",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+      "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This directly answers the question by identifying China as the earliest mentioned location.",
+      "cited_from": "Annelid",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "cada25e9",
+      "query": "What is the total debt owed by China to the user's country?",
+      "original_query": "What is the total debt owed by #1 to the user's country?",
+      "parent_id": "847595ba",
+      "depth": 1,
+      "dependencies": {
+        "#1": "498abbf7"
+      },
+      "depends_on": [
+        "498abbf7"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "847595ba",
+      "to": "498abbf7",
+      "type": "decomposition"
+    },
+    {
+      "from": "847595ba",
+      "to": "cada25e9",
+      "type": "decomposition"
+    },
+    {
+      "from": "498abbf7",
+      "to": "cada25e9",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

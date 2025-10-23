@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who was the first Muslim elected president of the political party of Pradeep Tamta?
+
+├── ✓ What is the political party of Pradeep Tamta?
+│      → Pradeep Tamta is a politician of the Indian National Congres...
+└── ✓ Who was the first Muslim elected president of the Indian National Congress (INC)?
+       → Badruddin Tayyab Ji was the first Muslim to become the Presi...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

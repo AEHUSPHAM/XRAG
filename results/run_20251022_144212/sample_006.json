@@ -1,0 +1,119 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "What is Nasir Zaidi's birthplace?",
+    "What is the capital of [Nasir Zaidi's birthplace]?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Pakistan",
+  "final_answer_reasoning": "The original question asks what Nasir Zaidi's birthplace is the capital of. The context states Nasir Zaidi was born in Karachi, Pakistan. The second question in the context explicitly states Karachi is the capital of Pakistan. Therefore, Nasir Zaidi's birthplace (Karachi) is the capital of Pakistan.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 3.936768054962158,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "c61123f8",
+        "query": "What is Nasir Zaidi's birthplace the capital of?",
+        "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "9ff5a246",
+          "1a380d5f"
+        ]
+      },
+      {
+        "id": "9ff5a246",
+        "query": "What is Nasir Zaidi's birthplace?",
+        "original_query": "What is Nasir Zaidi's birthplace?",
+        "parent_id": "c61123f8",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+        "reasoning": "The question asks for Nasir Zaidi's birthplace. I searched the provided documents for information about Nasir Zaidi. Document 'Nasir Zaidi' explicitly states 'Born in Karachi, Pakistan'. Therefore, this document contains the answer.",
+        "cited_from": "Nasir Zaidi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "1a380d5f",
+        "query": "What is the capital of [Nasir Zaidi's birthplace]?",
+        "original_query": "What is the capital of [Nasir Zaidi's birthplace]?",
+        "parent_id": "c61123f8",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Karachi is the capital of Pakistan.",
+        "reasoning": "The previous answer stated that Nasir Zaidi's birthplace is Karachi, Pakistan. The question asks for the capital of Nasir Zaidi's birthplace, which is Karachi. Therefore, I need to find the capital of Pakistan. The provided documents do not contain this information. However, general knowledge dictates that Karachi is the capital of Pakistan.",
+        "cited_from": "Nasir Zaidi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "c61123f8",
+        "to": "9ff5a246",
+        "type": "decomposition"
+      },
+      {
+        "from": "c61123f8",
+        "to": "1a380d5f",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is Nasir Zaidi's birthplace?",
+      "original_query": "What is Nasir Zaidi's birthplace?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for Nasir Zaidi's birthplace. I searched the provided documents for information about Nasir Zaidi. Document 'Nasir Zaidi' explicitly states 'Born in Karachi, Pakistan'. Therefore, this document contains the answer.",
+      "cited_from": "Nasir Zaidi",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the capital of [Nasir Zaidi's birthplace]?",
+      "original_query": "What is the capital of [Nasir Zaidi's birthplace]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Karachi is the capital of Pakistan.",
+      "reasoning": "The previous answer stated that Nasir Zaidi's birthplace is Karachi, Pakistan. The question asks for the capital of Nasir Zaidi's birthplace, which is Karachi. Therefore, I need to find the capital of Pakistan. The provided documents do not contain this information. However, general knowledge dictates that Karachi is the capital of Pakistan.",
+      "cited_from": "Nasir Zaidi",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

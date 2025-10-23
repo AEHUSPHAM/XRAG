@@ -1,0 +1,119 @@
+{
+  "example_id": 10,
+  "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+  "initial_decomposition": [
+    "Which country is historically associated with the origin of using leeches for blood-letting?",
+    "What is the current debt owed by [the country where leeches began being used for blood-letting] to us?"
+  ],
+  "gold_answer": "about $1.18 trillion",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The original question asks about debt owed by the country where leeches began being used for blood-letting. The context identifies China as the country historically associated with the origin of using leeches for blood-letting. However, the context explicitly states 'Not enough information' regarding the current debt owed by that country.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.744056224822998,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "65b7366b",
+        "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "bf9aa35b",
+          "5b31ff4d"
+        ]
+      },
+      {
+        "id": "bf9aa35b",
+        "query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+        "original_query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+        "parent_id": "65b7366b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+        "reasoning": "The question asks about the historical origin of using leeches for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence directly answers the question by providing the country and approximate time of origin for this practice.",
+        "cited_from": "Annelid",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "5b31ff4d",
+        "query": "What is the current debt owed by [the country where leeches began being used for blood-letting] to us?",
+        "original_query": "What is the current debt owed by [the country where leeches began being used for blood-letting] to us?",
+        "parent_id": "65b7366b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "65b7366b",
+        "to": "bf9aa35b",
+        "type": "decomposition"
+      },
+      {
+        "from": "65b7366b",
+        "to": "5b31ff4d",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+      "original_query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+      "reasoning": "The question asks about the historical origin of using leeches for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence directly answers the question by providing the country and approximate time of origin for this practice.",
+      "cited_from": "Annelid",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the current debt owed by [the country where leeches began being used for blood-letting] to us?",
+      "original_query": "What is the current debt owed by [the country where leeches began being used for blood-letting] to us?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

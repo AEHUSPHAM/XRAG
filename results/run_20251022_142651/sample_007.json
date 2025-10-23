@@ -1,0 +1,132 @@
+{
+  "example_id": 7,
+  "question": "Who founded the publisher of Journal of Bisexuality?",
+  "initial_decomposition": [
+    "What is the name of the publisher of the Journal of Bisexuality?",
+    "Who founded #1?"
+  ],
+  "gold_answer": "George Routledge",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that the publisher of the Journal of Bisexuality is Taylor & Francis Group. However, it does not provide any information about who founded Taylor & Francis Group. Therefore, the question 'Who founded the publisher of Journal of Bisexuality?' cannot be answered from the given context.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.352979898452759,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "b32847ae",
+        "query": "Who founded the publisher of Journal of Bisexuality?",
+        "original_query": "Who founded the publisher of Journal of Bisexuality?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "d71ec16a",
+          "67e41341"
+        ]
+      },
+      {
+        "id": "d71ec16a",
+        "query": "What is the name of the publisher of the Journal of Bisexuality?",
+        "original_query": "What is the name of the publisher of the Journal of Bisexuality?",
+        "parent_id": "b32847ae",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The publisher of the Journal of Bisexuality is Taylor & Francis Group.",
+        "reasoning": "I searched the provided documents for information about the 'Journal of Bisexuality'. Document 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group'.",
+        "cited_from": "Journal of Bisexuality",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "67e41341",
+        "query": "Who founded the Journal of Bisexuality?",
+        "original_query": "Who founded #1?",
+        "parent_id": "b32847ae",
+        "depth": 1,
+        "dependencies": {
+          "#1": "d71ec16a"
+        },
+        "depends_on": [
+          "d71ec16a"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "b32847ae",
+        "to": "d71ec16a",
+        "type": "decomposition"
+      },
+      {
+        "from": "b32847ae",
+        "to": "67e41341",
+        "type": "decomposition"
+      },
+      {
+        "from": "d71ec16a",
+        "to": "67e41341",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the name of the publisher of the Journal of Bisexuality?",
+      "original_query": "What is the name of the publisher of the Journal of Bisexuality?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The publisher of the Journal of Bisexuality is Taylor & Francis Group.",
+      "reasoning": "I searched the provided documents for information about the 'Journal of Bisexuality'. Document 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group'.",
+      "cited_from": "Journal of Bisexuality",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who founded the Journal of Bisexuality?",
+      "original_query": "Who founded #1?",
+      "dependencies": {
+        "#1": "d71ec16a"
+      },
+      "depends_on": [
+        "d71ec16a"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

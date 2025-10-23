@@ -1,0 +1,28 @@
+{
+  "sample_index": 33,
+  "example_id": "2hop__135799_442683",
+  "question": "What languages are spoken, written or signed by the person the Schiff test is named after?",
+  "gold_answer": "Italian",
+  "num_total_docs": 18,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.008573619026556605,
+  "baseline_answer": "The person the Schiff test is named after, Hugo Schiff, likely spoke German and Italian.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Hugo Schiff",
+      "num_docs_in_ablation": 17,
+      "gct_score": 0.07801562869486638,
+      "gct_drop": -0.06944200966830977,
+      "answer": "The provided context does not contain information about what languages Hugo Schiff spoke, wrote, or signed."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Schiff test",
+      "num_docs_in_ablation": 17,
+      "gct_score": 0.05067703017432919,
+      "gct_drop": -0.04210341114777258,
+      "answer": "Hugo (Ugo) Schiff, the person the Schiff test is named after, spoke German and Italian. The provided context does not state what languages he wrote or signed."
+    }
+  ]
+}

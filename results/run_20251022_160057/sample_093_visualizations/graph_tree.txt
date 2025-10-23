@@ -1,0 +1,27 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the death city of Nicholas I, Lord of the birth place of Albert, King of the country having Vinberg?
+
+├── ✓ What is the death city of Nicholas I?
+│      → Nicholas I, Lord of Mecklenburg died near Waschow, now part ...
+├── ✗ What is the birth place of Albert?
+│      → Not enough information
+├── ✓ What is the country Albert is king of?
+│      → Albert was King of Sweden.
+├── ✓ What is the location of Vinberg?
+│      → Vinberg is a locality and a parish situated in Falkenberg Mu...
+└── ✗ Does near Waschow, now part of Wittendörp have any relation to Not enough information or Sweden or Vinberg is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 6
+leaf_nodes: 5
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 9

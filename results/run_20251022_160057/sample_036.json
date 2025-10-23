@@ -1,0 +1,203 @@
+{
+  "example_id": 36,
+  "question": "Who did the producer of Songs I Wrote with Amy write the song \"Thinking Out Loud\" for?",
+  "initial_decomposition": [
+    "Who is the producer of 'Songs I Wrote with Amy'?",
+    "Who wrote the song 'Thinking Out Loud'?",
+    "For whom did [the producer of 'Songs I Wrote with Amy'] write 'Thinking Out Loud'?"
+  ],
+  "gold_answer": "his then - girlfriend, Athina Andrelos",
+  "predicted_answer": "Athina Andrelos",
+  "final_answer_reasoning": "The original question asks who the song \"Thinking Out Loud\" was written for. The context states that Ed Sheeran and Amy Wadge wrote the song, and that Ed Sheeran revealed the lyrics were inspired by his then-girlfriend, Athina Andrelos. Therefore, Athina Andrelos is the direct answer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 15.752708911895752,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "b1489b7f",
+        "query": "Who did the producer of Songs I Wrote with Amy write the song \"Thinking Out Loud\" for?",
+        "original_query": "Who did the producer of Songs I Wrote with Amy write the song \"Thinking Out Loud\" for?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "6adb617b",
+          "ad091e85",
+          "c9a57b84"
+        ]
+      },
+      {
+        "id": "6adb617b",
+        "query": "Who is the producer of 'Songs I Wrote with Amy'?",
+        "original_query": "Who is the producer of 'Songs I Wrote with Amy'?",
+        "parent_id": "b1489b7f",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Songs I Wrote with Amy",
+          "Burn (Usher song)",
+          "Thinking Out Loud",
+          "All I Want for Christmas Is You",
+          "Four (One Direction album)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "ad091e85",
+        "query": "Who wrote the song 'Thinking Out Loud'?",
+        "original_query": "Who wrote the song 'Thinking Out Loud'?",
+        "parent_id": "b1489b7f",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The song \"Thinking Out Loud\" was written by Ed Sheeran and Amy Wadge.",
+        "reasoning": "The question asks who wrote the song 'Thinking Out Loud'. I searched the provided documents for mentions of 'Thinking Out Loud' and its writers. Document 'Thinking Out Loud' explicitly states, 'Sheeran and Wadge began writing the song...'. This directly answers the question.",
+        "cited_from": "Thinking Out Loud",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Thinking Out Loud",
+          "Killer (Kiss song)",
+          "Fool (If You Think It's Over)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "c9a57b84",
+        "query": "For whom did Ed Sheeran and Amy Wadge write 'Thinking Out Loud'?",
+        "original_query": "For whom did [the producer of 'Songs I Wrote with Amy'] write 'Thinking Out Loud'?",
+        "parent_id": "b1489b7f",
+        "depth": 1,
+        "dependencies": {
+          "[the producer of 'Songs I Wrote with Amy']": "6adb617b"
+        },
+        "depends_on": [
+          "6adb617b"
+        ],
+        "answer": "Ed Sheeran and Amy Wadge wrote \"Thinking Out Loud\" about \"everlasting love\", inspired by circumstances relevant at the time, and Ed Sheeran also revealed that the lyrics were inspired by his then-girlfriend, Athina Andrelos, whom he met in early 2014. He wrote the song \"in a relationship at a really, really happy point\".",
+        "reasoning": "The question asks for whom the song was written. The document \"Thinking Out Loud\" explicitly states that the lyrical content resulted from Wadge and Sheeran talking about \"everlasting love\", inspired by circumstances relevant at that time. It also mentions that Sheeran revealed the lyrics were inspired by his then-girlfriend, Athina Andrelos, and that he wrote the song \"in a relationship at a really, really happy point\". This directly answers the question about the inspiration and context for the writing of the song.",
+        "cited_from": "Thinking Out Loud",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Thinking Out Loud",
+          "Songs I Wrote with Amy",
+          "Four (One Direction album)"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "b1489b7f",
+        "to": "6adb617b",
+        "type": "decomposition"
+      },
+      {
+        "from": "b1489b7f",
+        "to": "ad091e85",
+        "type": "decomposition"
+      },
+      {
+        "from": "b1489b7f",
+        "to": "c9a57b84",
+        "type": "decomposition"
+      },
+      {
+        "from": "6adb617b",
+        "to": "c9a57b84",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 4
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the producer of 'Songs I Wrote with Amy'?",
+      "original_query": "Who is the producer of 'Songs I Wrote with Amy'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Songs I Wrote with Amy",
+        "Burn (Usher song)",
+        "Thinking Out Loud",
+        "All I Want for Christmas Is You",
+        "Four (One Direction album)"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who wrote the song 'Thinking Out Loud'?",
+      "original_query": "Who wrote the song 'Thinking Out Loud'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The song \"Thinking Out Loud\" was written by Ed Sheeran and Amy Wadge.",
+      "reasoning": "The question asks who wrote the song 'Thinking Out Loud'. I searched the provided documents for mentions of 'Thinking Out Loud' and its writers. Document 'Thinking Out Loud' explicitly states, 'Sheeran and Wadge began writing the song...'. This directly answers the question.",
+      "cited_from": "Thinking Out Loud",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Thinking Out Loud",
+        "Killer (Kiss song)",
+        "Fool (If You Think It's Over)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "For whom did Ed Sheeran and Amy Wadge write 'Thinking Out Loud'?",
+      "original_query": "For whom did [the producer of 'Songs I Wrote with Amy'] write 'Thinking Out Loud'?",
+      "dependencies": {
+        "[the producer of 'Songs I Wrote with Amy']": "6adb617b"
+      },
+      "depends_on": [
+        "6adb617b"
+      ],
+      "answer": "Ed Sheeran and Amy Wadge wrote \"Thinking Out Loud\" about \"everlasting love\", inspired by circumstances relevant at the time, and Ed Sheeran also revealed that the lyrics were inspired by his then-girlfriend, Athina Andrelos, whom he met in early 2014. He wrote the song \"in a relationship at a really, really happy point\".",
+      "reasoning": "The question asks for whom the song was written. The document \"Thinking Out Loud\" explicitly states that the lyrical content resulted from Wadge and Sheeran talking about \"everlasting love\", inspired by circumstances relevant at that time. It also mentions that Sheeran revealed the lyrics were inspired by his then-girlfriend, Athina Andrelos, and that he wrote the song \"in a relationship at a really, really happy point\". This directly answers the question about the inspiration and context for the writing of the song.",
+      "cited_from": "Thinking Out Loud",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Thinking Out Loud",
+        "Songs I Wrote with Amy",
+        "Four (One Direction album)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

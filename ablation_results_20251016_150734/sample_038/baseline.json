@@ -1,0 +1,44 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__32506_32631",
+  "question": "What did Goring believe the person whom he refused to work with in 1940 and 1941 would gain with further support?",
+  "final_answer": "Goring believed that the Kriegsmarine would gain control of more Luftwaffe units with further support.",
+  "num_hops": 1,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What did Goring believe the person whom he refused to work with in 1940 and 1941 would gain with further support?",
+      "query": "What did Goring believe the person whom he refused to work with in 1940 and 1941 would gain with further support?",
+      "query_for_relevance": "What did Goring believe the person whom he refused to work with in 1940 and 1941 would gain with further support?",
+      "retrieved_docs": [
+        {
+          "id": "The Blitz",
+          "text": "A major problem in the managing of the Luftwaffe was Hermann G\u00f6ring. Hitler believed the Luftwaffe was \"the most effective strategic weapon\", and in reply to repeated requests from the Kriegsmarine for control over aircraft insisted, \"We should never have been able to hold our own in this war if we had not had an undivided Luftwaffe\". Such principles made it much harder to integrate the air force into the overall strategy and produced in G\u00f6ring a jealous and damaging defence of his \"empire\" while removing Hitler voluntarily from the systematic direction of the Luftwaffe at either the strategic or operational level. When Hitler tried to intervene more in the running of the air force later in the war, he was faced with a political conflict of his own making between himself and G\u00f6ring, which was not fully resolved until the war was almost over. In 1940 and 1941, G\u00f6ring's refusal to cooperate with the Kriegsmarine denied the entire Wehrmacht military forces of the Reich the chance to strangle British sea communications, which might have had strategic or decisive effect in the war against the British Empire.",
+          "score": 0.48779296875
+        },
+        {
+          "id": "The Blitz",
+          "text": "Directive 23 was the only concession made by G\u00f6ring to the Kriegsmarine over the strategic bombing strategy of the Luftwaffe against Britain. Thereafter, he would refuse to make available any air units to destroy British dockyards, ports, port facilities, or shipping in dock or at sea, lest Kriegsmarine gain control of more Luftwaffe units. Raeder's successor\u2014Karl D\u00f6nitz\u2014would\u2014on the intervention of Hitler\u2014gain control of one unit (KG 40), but G\u00f6ring would soon regain it. G\u00f6ring's lack of cooperation was detrimental to the one air strategy with potentially decisive strategic effect on Britain. Instead, he wasted aircraft of Fliegerf\u00fchrer Atlantik (Flying Command Atlantic) on bombing mainland Britain instead of attacks against convoys. For G\u00f6ring, his prestige had been damaged by the defeat in the Battle of Britain, and he wanted to regain it by subduing Britain by air power alone. He was always reluctant to cooperate with Raeder.",
+          "score": 0.45947265625
+        },
+        {
+          "id": "Castle Goring",
+          "text": "Castle Goring was designed by John Rebecca for Sir Bysshe Shelley, 1st Baronet. It was intended that his grandson, the renowned poet Percy Bysshe Shelley, would live at Castle Goring; however, he drowned in Italy aged just 29, so he never took possession of the house.",
+          "score": 0.392578125
+        }
+      ],
+      "answer": "Goring believed that the Kriegsmarine would gain control of more Luftwaffe units with further support."
+    }
+  ],
+  "gct_score": 0.008498200359240343,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4529806176821391,
+      "p_entail": 0.0346766822040081,
+      "faithfulness_impact": 0.541015625,
+      "link_score": 0.008498200359240343,
+      "query_used": "What did Goring believe the person whom he refused to work with in 1940 and 1941 would gain with further support?"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "example_id": 31,
+  "question": "When did the country that released the film Sepet gain independence from Great Britain?",
+  "initial_decomposition": [
+    "Which country released the film Sepet?",
+    "When did [the country that released Sepet] gain independence from Great Britain?"
+  ],
+  "gold_answer": "31 August 1957",
+  "predicted_answer": "The country that released the film Sepet, Malaysia, gained independence from Great Britain on August 31, 1957.",
+  "final_answer_reasoning": "The first step identified that the film 'Sepet' was released by Malaysia. The second step then determined the independence date of Malaysia from Great Britain, which was August 31, 1957. The final answer synthesizes these two pieces of information to directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.6792151927948,
+  "reasoning_steps": [
+    {
+      "query": "Which country released the film Sepet?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Malaysia",
+      "reasoning": "The document 'Sepet' explicitly states that Sepet is a '2005 Malaysian teen romantic comedy-drama film'. Therefore, the country of release is Malaysia.",
+      "cited_from": [
+        "Sepet"
+      ],
+      "retrieved_doc_ids": [
+        "Sepet",
+        "Act of Reprisal",
+        "Indian Police Service"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [the country that released Sepet] gain independence from Great Britain?",
+      "resolved_query": "When did Malaysia gain independence from Great Britain?",
+      "dependencies": {
+        "step_1": "Which country released the film Sepet?"
+      },
+      "answer": "Malaysia, specifically the Federation of Malaya, gained independence on August 31, 1957.",
+      "reasoning": "The 'History of Malaysia' document states that a tough military response was needed to end the insurgency and bring about the establishment of an independent, multi-racial Federation of Malaya on 31 August 1957. This directly answers the question about when Malaysia gained independence from British rule, as the preceding text mentions the end of British domination due to the Japanese invasion and the subsequent fight against the British by the Malayan Communist Party.",
+      "cited_from": [
+        "History of Malaysia"
+      ],
+      "retrieved_doc_ids": [
+        "History of Malaysia",
+        "Elizabeth II",
+        "Decolonisation of Africa"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

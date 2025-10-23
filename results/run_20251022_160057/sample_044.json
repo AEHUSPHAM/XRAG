@@ -1,0 +1,153 @@
+{
+  "example_id": 44,
+  "question": "Who is the son of the painter of The Last Sleep of Arthur in Avalon?",
+  "initial_decomposition": [
+    "Who is the painter of The Last Sleep of Arthur in Avalon?",
+    "Who is the son of [the painter of The Last Sleep of Arthur in Avalon]?"
+  ],
+  "gold_answer": "Philip Burne-Jones",
+  "predicted_answer": "Philip Burne-Jones",
+  "final_answer_reasoning": "The original question asks for the son of the painter of 'The Last Sleep of Arthur in Avalon'. The context first identifies Edward Burne-Jones as the painter of that work. Then, it states that Philip Burne-Jones was the son of Edward Burne-Jones. Therefore, Philip Burne-Jones is the son of the painter.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.062580108642578,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "4c3ac5da",
+        "query": "Who is the son of the painter of The Last Sleep of Arthur in Avalon?",
+        "original_query": "Who is the son of the painter of The Last Sleep of Arthur in Avalon?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "a103c777",
+          "9c403a20"
+        ]
+      },
+      {
+        "id": "a103c777",
+        "query": "Who is the painter of The Last Sleep of Arthur in Avalon?",
+        "original_query": "Who is the painter of The Last Sleep of Arthur in Avalon?",
+        "parent_id": "4c3ac5da",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The painter of The Last Sleep of Arthur in Avalon is Edward Burne-Jones.",
+        "reasoning": "The question asks for the painter of 'The Last Sleep of Arthur in Avalon'. I searched the provided documents for this title and found it in the document titled 'The Last Sleep of Arthur in Avalon'. This document explicitly states that the painting is 'by Edward Burne-Jones'.",
+        "cited_from": "The Last Sleep of Arthur in Avalon",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "The Last Sleep of Arthur in Avalon",
+          "Sleeping Beauty (1959 film)",
+          "Sleeping Beauty (1959 film)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "9c403a20",
+        "query": "Who is the son of Edward Burne-Jones?",
+        "original_query": "Who is the son of [the painter of The Last Sleep of Arthur in Avalon]?",
+        "parent_id": "4c3ac5da",
+        "depth": 1,
+        "dependencies": {
+          "[the painter of The Last Sleep of Arthur in Avalon]": "a103c777"
+        },
+        "depends_on": [
+          "a103c777"
+        ],
+        "answer": "Philip Burne-Jones was the son of Edward Burne-Jones.",
+        "reasoning": "The question asks for the son of Edward Burne-Jones. I scanned the provided documents for mentions of Edward Burne-Jones and his family. Document 'Georgiana Burne-Jones' explicitly states that Edward Burne-Jones was the father of painter Philip Burne-Jones. Therefore, this document contains the answer.",
+        "cited_from": "Georgiana Burne-Jones",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Georgiana Burne-Jones",
+          "The Last Sleep of Arthur in Avalon",
+          "Paulene Stone"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "4c3ac5da",
+        "to": "a103c777",
+        "type": "decomposition"
+      },
+      {
+        "from": "4c3ac5da",
+        "to": "9c403a20",
+        "type": "decomposition"
+      },
+      {
+        "from": "a103c777",
+        "to": "9c403a20",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the painter of The Last Sleep of Arthur in Avalon?",
+      "original_query": "Who is the painter of The Last Sleep of Arthur in Avalon?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The painter of The Last Sleep of Arthur in Avalon is Edward Burne-Jones.",
+      "reasoning": "The question asks for the painter of 'The Last Sleep of Arthur in Avalon'. I searched the provided documents for this title and found it in the document titled 'The Last Sleep of Arthur in Avalon'. This document explicitly states that the painting is 'by Edward Burne-Jones'.",
+      "cited_from": "The Last Sleep of Arthur in Avalon",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Last Sleep of Arthur in Avalon",
+        "Sleeping Beauty (1959 film)",
+        "Sleeping Beauty (1959 film)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the son of Edward Burne-Jones?",
+      "original_query": "Who is the son of [the painter of The Last Sleep of Arthur in Avalon]?",
+      "dependencies": {
+        "[the painter of The Last Sleep of Arthur in Avalon]": "a103c777"
+      },
+      "depends_on": [
+        "a103c777"
+      ],
+      "answer": "Philip Burne-Jones was the son of Edward Burne-Jones.",
+      "reasoning": "The question asks for the son of Edward Burne-Jones. I scanned the provided documents for mentions of Edward Burne-Jones and his family. Document 'Georgiana Burne-Jones' explicitly states that Edward Burne-Jones was the father of painter Philip Burne-Jones. Therefore, this document contains the answer.",
+      "cited_from": "Georgiana Burne-Jones",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Georgiana Burne-Jones",
+        "The Last Sleep of Arthur in Avalon",
+        "Paulene Stone"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

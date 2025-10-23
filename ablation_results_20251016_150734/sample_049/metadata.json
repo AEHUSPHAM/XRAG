@@ -1,0 +1,20 @@
+{
+  "sample_index": 49,
+  "example_id": "2hop__159330_466510",
+  "question": "Who is the spouse of one of the artist who have had concerts in the stadium?",
+  "gold_answer": "David Furnish",
+  "question_decomposition": [
+    {
+      "id": 159330,
+      "question": "What are two concerts that have been held at the stadium?",
+      "answer": "Elton John and The Who",
+      "paragraph_support_idx": 17
+    },
+    {
+      "id": 466510,
+      "question": "#1 >> spouse",
+      "answer": "David Furnish",
+      "paragraph_support_idx": 7
+    }
+  ]
+}

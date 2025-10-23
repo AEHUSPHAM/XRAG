@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__7483_160863",
+  "question": "When was the territory covered by RIBA's Cambridge branch office created?",
+  "removed_document_id": "East of England",
+  "removed_document_title": "East of England",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The territory covered by RIBA's Cambridge branch office, which is the East of England, was established in 1966 with the opening of its first regional office in Cambridge.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the specific geographical region or administrative area that RIBA's Cambridge branch office covers?",
+      "query": "What is the specific geographical region or administrative area that RIBA's Cambridge branch office covers?",
+      "query_for_relevance": "What is the specific geographical region or administrative area that RIBA's Cambridge branch office covers?",
+      "retrieved_docs": [
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "RIBA Enterprises is the commercial arm of RIBA, with a registered office in Newcastle upon Tyne, a base at 15 Bonhill Street in London, and an office in Newark. It employs over 250 staff, approximately 180 of whom are based in Newcastle.",
+          "score": 0.58349609375
+        },
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "The Institute also maintains a dozen regional offices around the United Kingdom, it opened its first regional office for the East of England at Cambridge in 1966.",
+          "score": 0.5390625
+        },
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "Its services include RIBA Insight, RIBA Appointments, and RIBA Publishing. It publishes the RIBA Product Selector and RIBA Journal. In Newcastle is the NBS, the National Building Specification, which has 130 staff and deals with the building regulations and the Construction Information Service. RIBA Bookshops, which operates online and at 66 Portland Place, is also part of RIBA Enterprises.",
+          "score": 0.48681640625
+        }
+      ],
+      "answer": "The Cambridge branch office of RIBA covers the East of England."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When was this particular geographical region or administrative area formally established or created?",
+      "query": "When was this particular geographical region or administrative area formally established or created?\n\nPrevious context:  The Cambridge branch office of RIBA covers the East of England.",
+      "query_for_relevance": "When was this particular geographical region or administrative area formally established or created?",
+      "retrieved_docs": [
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "The Institute also maintains a dozen regional offices around the United Kingdom, it opened its first regional office for the East of England at Cambridge in 1966.",
+          "score": 0.62890625
+        },
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "RIBA Enterprises is the commercial arm of RIBA, with a registered office in Newcastle upon Tyne, a base at 15 Bonhill Street in London, and an office in Newark. It employs over 250 staff, approximately 180 of whom are based in Newcastle.",
+          "score": 0.58154296875
+        },
+        {
+          "id": "Royal Institute of British Architects",
+          "text": "The British Architectural Library, sometimes referred to as the RIBA Library, was established in 1834 upon the founding of the institute with donations from members. Now, with over four million items, it is one of the three largest architectural libraries in the world and the largest in Europe. Some items from the collections are on permanent display at the Victoria and Albert Museum (V&A) in the V&A + RIBA Architecture Gallery and included in temporary exhibitions at the RIBA and across Europe and North America. Its collections include:",
+          "score": 0.5625
+        }
+      ],
+      "answer": "The first regional office for the East of England at Cambridge was opened in 1966."
+    }
+  ],
+  "gct_score": 0.16752687825639778,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5228067636489868,
+      "p_entail": 0.9976280331611633,
+      "faithfulness_impact": 0.2890625,
+      "link_score": 0.15076536940368906,
+      "query_used": "What is the specific geographical region or administrative area that RIBA's Cambridge branch office covers?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.3290539085865021,
+      "p_entail": 0.998785674571991,
+      "faithfulness_impact": 0.56640625,
+      "link_score": 0.18615186663448188,
+      "query_used": "When was this particular geographical region or administrative area formally established or created?"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "example_id": 73,
+  "question": "The famous chain of music-themed restaurants opening its first establishment in the British city having the George Inn was founded by who?",
+  "initial_decomposition": [
+    "Which British city has the George Inn?",
+    "What is the name of the famous chain of music-themed restaurants?",
+    "Who founded [the famous music-themed restaurant chain] that opened its first establishment in [the British city with the George Inn]?"
+  ],
+  "gold_answer": "Peter Morton",
+  "predicted_answer": "The famous chain of music-themed restaurants opening its first establishment in the British city having the George Inn was founded by Isaac Tigrett and Peter Morton.",
+  "final_answer_reasoning": "The reasoning synthesizes the answers from the sub-questions to directly address the original question. Q1 identified London as the British city with the George Inn. Q2 identified Hard Rock Caf\u00e9 as the famous chain of music-themed restaurants. Q3, by referencing the founders of the Hard Rock Caf\u00e9 and the city identified in Q1, directly answers the original question by stating that Isaac Tigrett and Peter Morton founded the first Hard Rock Caf\u00e9, which opened in London, the city with the George Inn.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 5.883080959320068,
+  "reasoning_steps": [
+    {
+      "query": "Which British city has the George Inn?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "London",
+      "reasoning": "Document Pub states that the George Inn is located in Southwark, London. It also mentions The George, Southwark as a famous London inn. Document Pub also mentions that the National Trust owns the George Inn, Southwark, London.",
+      "cited_from": [
+        "Pub",
+        "Pub",
+        "Pub"
+      ],
+      "retrieved_doc_ids": [
+        "Pub",
+        "Pub",
+        "London"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the name of the famous chain of music-themed restaurants?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Hard Rock Caf\u00e9",
+      "reasoning": "Document 'Isaac Tigrett' states that Isaac Tigrett and Peter Morton started the first Hard Rock Caf\u00e9 (HRC) restaurant. The description of the restaurant as combining rock music, memorabilia related to rock 'n' roll, and American cuisine clearly indicates it is a music-themed restaurant chain. Document 'London' further confirms London as the home of the first and original Hard Rock Cafe.",
+      "cited_from": [
+        "Isaac Tigrett",
+        "London"
+      ],
+      "retrieved_doc_ids": [
+        "Isaac Tigrett",
+        "London",
+        "Twisters"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who founded [the famous music-themed restaurant chain] that opened its first establishment in [the British city with the George Inn]?",
+      "resolved_query": "Who founded Hard Rock Caf\u00e9 that opened its first establishment in London?",
+      "dependencies": {
+        "step_1": "Which British city has the George Inn?",
+        "step_2": "What is the name of the famous chain of music-themed restaurants?"
+      },
+      "answer": "Isaac Tigrett and Peter Morton founded the first Hard Rock Caf\u00e9.",
+      "reasoning": "The document 'Isaac Tigrett' states that 'On June 14, 1971 he and Peter Morton started the first Hard Rock Caf\u00e9 (HRC) restaurant in London's fashionable Mayfair district.' This directly answers who founded the Hard Rock Caf\u00e9 and where its first establishment opened.",
+      "cited_from": [
+        "Isaac Tigrett"
+      ],
+      "retrieved_doc_ids": [
+        "Isaac Tigrett",
+        "London",
+        "McDonald's Canada"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

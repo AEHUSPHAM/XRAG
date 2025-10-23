@@ -1,0 +1,199 @@
+{
+  "example_id": 18,
+  "question": "In 2017, who was the leader of the country where Prince of Thieves was filmed, titled after the character who also inspired the series that includes Sherriff Got Your Tongue?",
+  "initial_decomposition": [
+    "In what country was Prince of Thieves filmed?",
+    "What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?",
+    "Who was the leader of [the country where Prince of Thieves was filmed] in 2017?"
+  ],
+  "gold_answer": "Theresa May",
+  "predicted_answer": "Theresa May",
+  "final_answer_reasoning": "The original question asks for the leader of the country where 'Prince of Thieves' was filmed in 2017. The context states 'Prince of Thieves' was filmed in the United Kingdom. The character who inspired the series including 'Sherriff Got Your Tongue?' is Robin Hood, which is relevant to the film title. The context then states Theresa May was the leader of the United Kingdom in 2017. Therefore, the answer is Theresa May.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 5.929456949234009,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "0be31b4c",
+        "query": "In 2017, who was the leader of the country where Prince of Thieves was filmed, titled after the character who also inspired the series that includes Sherriff Got Your Tongue?",
+        "original_query": "In 2017, who was the leader of the country where Prince of Thieves was filmed, titled after the character who also inspired the series that includes Sherriff Got Your Tongue?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "7127b247",
+          "9d7b49f6",
+          "6e1498bd"
+        ]
+      },
+      {
+        "id": "7127b247",
+        "query": "In what country was Prince of Thieves filmed?",
+        "original_query": "In what country was Prince of Thieves filmed?",
+        "parent_id": "0be31b4c",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Principal exteriors for the film Robin Hood: Prince of Thieves were shot on location in the United Kingdom, with a second unit filming in France.",
+        "reasoning": "The question asks about the filming location of the movie. Document 3 explicitly states, 'Principal exteriors were shot on location in the United Kingdom. A second unit filmed the medieval walls and towers of the Cit\u00e9 de Carcassonne in the town of Carcassonne in Aude, France, for the portrayal of Nottingham and its castle.' This document directly answers the question about the countries where the film was shot.",
+        "cited_from": "Robin Hood: Prince of Thieves",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Robin Hood: Prince of Thieves",
+          "Robin Hood: Prince of Thieves",
+          "Robin Hood: Prince of Thieves"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "9d7b49f6",
+        "query": "What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?",
+        "original_query": "What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?",
+        "parent_id": "0be31b4c",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The character who inspired the series that includes \"Sheriff Got Your Tongue?\" is Robin Hood.",
+        "reasoning": "The question asks about the character that inspired the series containing the episode \"Sheriff Got Your Tongue?\". Document 'Sheriff Got Your Tongue?' explicitly states that it is the second episode of the 2006 'Robin Hood' television series. Therefore, Robin Hood is the character that inspired this series.",
+        "cited_from": "Sheriff Got Your Tongue?",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Sheriff Got Your Tongue?",
+          "240-Robert",
+          "Robin Hood (1973 film)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "6e1498bd",
+        "query": "Who was the leader of the United Kingdom in 2017?",
+        "original_query": "Who was the leader of [the country where Prince of Thieves was filmed] in 2017?",
+        "parent_id": "0be31b4c",
+        "depth": 1,
+        "dependencies": {
+          "[the country where Prince of Thieves was filmed]": "7127b247"
+        },
+        "depends_on": [
+          "7127b247"
+        ],
+        "answer": "Theresa May was the leader of the United Kingdom in 2017.",
+        "reasoning": "The question asks about the leader of the United Kingdom in 2017. I searched the documents for information about leaders of the United Kingdom and found that Document Prime Minister of the United Kingdom states, 'The current holder of the office, Theresa May, leader of the Conservative Party, was appointed by the Queen on 13 July 2016.' This indicates she was in office in 2017.",
+        "cited_from": "Prime Minister of the United Kingdom",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Prime Minister of the United Kingdom",
+          "Sigmar Gabriel",
+          "The Worst Witch (2017 TV series)"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "0be31b4c",
+        "to": "7127b247",
+        "type": "decomposition"
+      },
+      {
+        "from": "0be31b4c",
+        "to": "9d7b49f6",
+        "type": "decomposition"
+      },
+      {
+        "from": "0be31b4c",
+        "to": "6e1498bd",
+        "type": "decomposition"
+      },
+      {
+        "from": "7127b247",
+        "to": "6e1498bd",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 4
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In what country was Prince of Thieves filmed?",
+      "original_query": "In what country was Prince of Thieves filmed?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Principal exteriors for the film Robin Hood: Prince of Thieves were shot on location in the United Kingdom, with a second unit filming in France.",
+      "reasoning": "The question asks about the filming location of the movie. Document 3 explicitly states, 'Principal exteriors were shot on location in the United Kingdom. A second unit filmed the medieval walls and towers of the Cit\u00e9 de Carcassonne in the town of Carcassonne in Aude, France, for the portrayal of Nottingham and its castle.' This document directly answers the question about the countries where the film was shot.",
+      "cited_from": "Robin Hood: Prince of Thieves",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Robin Hood: Prince of Thieves",
+        "Robin Hood: Prince of Thieves",
+        "Robin Hood: Prince of Thieves"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?",
+      "original_query": "What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The character who inspired the series that includes \"Sheriff Got Your Tongue?\" is Robin Hood.",
+      "reasoning": "The question asks about the character that inspired the series containing the episode \"Sheriff Got Your Tongue?\". Document 'Sheriff Got Your Tongue?' explicitly states that it is the second episode of the 2006 'Robin Hood' television series. Therefore, Robin Hood is the character that inspired this series.",
+      "cited_from": "Sheriff Got Your Tongue?",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Sheriff Got Your Tongue?",
+        "240-Robert",
+        "Robin Hood (1973 film)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was the leader of the United Kingdom in 2017?",
+      "original_query": "Who was the leader of [the country where Prince of Thieves was filmed] in 2017?",
+      "dependencies": {
+        "[the country where Prince of Thieves was filmed]": "7127b247"
+      },
+      "depends_on": [
+        "7127b247"
+      ],
+      "answer": "Theresa May was the leader of the United Kingdom in 2017.",
+      "reasoning": "The question asks about the leader of the United Kingdom in 2017. I searched the documents for information about leaders of the United Kingdom and found that Document Prime Minister of the United Kingdom states, 'The current holder of the office, Theresa May, leader of the Conservative Party, was appointed by the Queen on 13 July 2016.' This indicates she was in office in 2017.",
+      "cited_from": "Prime Minister of the United Kingdom",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Prime Minister of the United Kingdom",
+        "Sigmar Gabriel",
+        "The Worst Witch (2017 TV series)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When does it get cold in the state where The White Foliage was formed?
+
+├── ✓ In which state was The White Foliage formed?
+│      → The White Foliage was formed in North Dakota.
+└── ✓ When does it get cold in North Dakota?
+       → North Dakota experiences cold temperatures and blizzards dur...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

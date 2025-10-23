@@ -1,0 +1,144 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__160187_350741",
+  "question": "What language did the leader of the least radicalized faction use?",
+  "removed_document_id": "Great Leap Forward",
+  "removed_document_title": "Great Leap Forward",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about what language Dadabhai Naoroji and Gopal Krishna Gokhale, the leaders of the least radicalized faction, used.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What are the different factions?",
+      "query": "What are the different factions?",
+      "query_for_relevance": "What are the different factions?",
+      "retrieved_docs": [
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.412353515625
+        },
+        {
+          "id": "Dialect",
+          "text": "Unlike most languages that use alphabets to indicate the pronunciation, Chinese characters have developed from logograms that do not always give hints to its pronunciation. Although the written characters remained relatively consistent for the last two thousand years, the pronunciation and grammar in different regions has developed to an extent that the varieties of the spoken language are often mutually unintelligible. As a series of migration to the south throughout the history, the regional languages of the south, including Xiang, Wu, Gan, Min, Yue (Cantonese), and Hakka often show traces of Old Chinese or Middle Chinese. From the Ming dynasty onward, Beijing has been the capital of China and the dialect spoken in Beijing has had the most prestige among other varieties. With the founding of the Republic of China, Standard Mandarin was designated as the official language, based on the spoken language of Beijing. Since then, other spoken varieties are regarded as fangyan (dialects). Cantonese is still the most commonly used language in Hong Kong, Macau and among some overseas Chinese communities, whereas Southern Min has been accepted in Taiwan as an important local language along with Mandarin.",
+          "score": 0.392578125
+        },
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.39208984375
+        }
+      ],
+      "answer": "The different factions mentioned in the documents include the radicals, led by Tilak, and the moderates, led by Dadabhai Naoroji and Gopal Krishna Gokhale, within the Congress in 1907. In the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc (which included representatives of the CPRF, the Fatherland faction, Agrarian Union, and the faction \"Russia\" led by Sergey Baburin), alongside 'centrist' groups (e.g., 'Change' (\u0421\u043c\u0435\u043d\u0430)), and Yeltsin supporters ('Democratic Russia', 'Radical democrats')."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which of these factions is the least radicalized?",
+      "query": "Which of these factions is the least radicalized?\n\nPrevious context:  The different factions mentioned in the documents include the radicals, led by Tilak, and the moderates, led by Dadabhai Naoroji and Gopal Krishna Gokhale, within the Congress in 1907. In the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc (which included representatives of the CPRF, the Fatherland faction, Agrarian Union, and the faction \"Russia\" led by Sergey Baburin), alongside 'centrist' groups (e.g., 'Change' (\u0421\u043c\u0435\u043d\u0430)), and Yeltsin supporters ('Democratic Russia', 'Radical democrats').",
+      "query_for_relevance": "Which of these factions is the least radicalized?",
+      "retrieved_docs": [
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.57861328125
+        },
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.49072265625
+        },
+        {
+          "id": "Bombard the Headquarters",
+          "text": "It is commonly believed that this \"big-character poster\" directly targeted Chinese President Liu Shaoqi and senior leader Deng Xiaoping, who were then in charge of Chinese government's daily affairs and who tried to cool down the mass hysteria which had been coming into shape in several universities in Beijing since the May 16 Notice, through which Mao officially launched the Cultural Revolution, was issued.",
+          "score": 0.332275390625
+        }
+      ],
+      "answer": "The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, are the least radicalized faction as they wanted reform within the framework of British rule."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who is the leader of the least radicalized faction?",
+      "query": "Who is the leader of the least radicalized faction?\n\nPrevious context:  The different factions mentioned in the documents include the radicals, led by Tilak, and the moderates, led by Dadabhai Naoroji and Gopal Krishna Gokhale, within the Congress in 1907. In the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc (which included representatives of the CPRF, the Fatherland faction, Agrarian Union, and the faction \"Russia\" led by Sergey Baburin), alongside 'centrist' groups (e.g., 'Change' (\u0421\u043c\u0435\u043d\u0430)), and Yeltsin supporters ('Democratic Russia', 'Radical democrats'). The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, are the least radicalized faction as they wanted reform within the framework of British rule.",
+      "query_for_relevance": "Who is the leader of the least radicalized faction?",
+      "retrieved_docs": [
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.546875
+        },
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.52392578125
+        },
+        {
+          "id": "Bombard the Headquarters",
+          "text": "It is commonly believed that this \"big-character poster\" directly targeted Chinese President Liu Shaoqi and senior leader Deng Xiaoping, who were then in charge of Chinese government's daily affairs and who tried to cool down the mass hysteria which had been coming into shape in several universities in Beijing since the May 16 Notice, through which Mao officially launched the Cultural Revolution, was issued.",
+          "score": 0.3623046875
+        }
+      ],
+      "answer": "The leaders of the least radicalized faction are Dadabhai Naoroji and Gopal Krishna Gokhale."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What language does that leader use?",
+      "query": "What language does that leader use?\n\nPrevious context:  The different factions mentioned in the documents include the radicals, led by Tilak, and the moderates, led by Dadabhai Naoroji and Gopal Krishna Gokhale, within the Congress in 1907. In the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc (which included representatives of the CPRF, the Fatherland faction, Agrarian Union, and the faction \"Russia\" led by Sergey Baburin), alongside 'centrist' groups (e.g., 'Change' (\u0421\u043c\u0435\u043d\u0430)), and Yeltsin supporters ('Democratic Russia', 'Radical democrats'). The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, are the least radicalized faction as they wanted reform within the framework of British rule. The leaders of the least radicalized faction are Dadabhai Naoroji and Gopal Krishna Gokhale.",
+      "query_for_relevance": "What language does that leader use?",
+      "retrieved_docs": [
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.53271484375
+        },
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.5302734375
+        },
+        {
+          "id": "Ottoman Empire",
+          "text": "Ottoman Turkish was the official language of the Empire. It was an Oghuz Turkic language highly influenced by Persian and Arabic. The Ottomans had several influential languages: Turkish, spoken by the majority of the people in Anatolia and by the majority of Muslims of the Balkans except in Albania and Bosnia; Persian, only spoken by the educated; Arabic, spoken mainly in Arabia, North Africa, Iraq, Kuwait, the Levant and parts of the Horn of Africa; and Somali throughout the Horn of Africa. In the last two centuries, usage of these became limited, though, and specific: Persian served mainly as a literary language for the educated, while Arabic was used for religious rites.",
+          "score": 0.4208984375
+        }
+      ],
+      "answer": "The provided context does not contain information about what language Dadabhai Naoroji and Gopal Krishna Gokhale use."
+    }
+  ],
+  "gct_score": 0.05509267739577608,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.47635361552238464,
+      "p_entail": 0.5246432423591614,
+      "faithfulness_impact": 0.576171875,
+      "link_score": 0.14399440054759005,
+      "query_used": "What are the different factions?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.3953072230021159,
+      "p_entail": 0.02969082072377205,
+      "faithfulness_impact": 0.5576171875,
+      "link_score": 0.0065447506373054,
+      "query_used": "Which of these factions is the least radicalized?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.42048555612564087,
+      "p_entail": 0.3623565435409546,
+      "faithfulness_impact": 0.41748046875,
+      "link_score": 0.06360970082091245,
+      "query_used": "Who is the leader of the least radicalized faction?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.4295053382714589,
+      "p_entail": 0.9406701922416687,
+      "faithfulness_impact": 0.38037109375,
+      "link_score": 0.1536786206274295,
+      "query_used": "What language does that leader use?"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What position was it that the person who said man cannot live by bread alone was the Son of God?
+
+├── ✓ Who said 'man cannot live by bread alone'?
+│      → The phrase "man cannot live by bread alone" is mentioned in ...
+└── ✓ What position was [the speaker] in when they said 'man cannot live by bread alone'?
+       → Jesus was fasting in the desert when he said 'man cannot liv...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 0
+max_depth: 1
+total_edges: 2

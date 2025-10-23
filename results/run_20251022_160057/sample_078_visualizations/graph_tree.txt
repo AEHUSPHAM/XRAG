@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did Britain withdraw from the country where Barbar is located?
+
+├── ✗ Where is Barbar located?
+│      → Not enough information
+└── ✓ When did Britain withdraw from the country where Barbar is located?
+       → Britain withdrew from Bahrain in 1971.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

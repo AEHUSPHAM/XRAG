@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the torch arrive in the country where Drunken Master was filmed?
+
+├── ✓ Which country was Drunken Master filmed in?
+│      → The film Drunken Master was filmed in Hong Kong.
+└── ✓ When did the torch arrive in Hong Kong?
+       → The torch relay event was held in Hong Kong on May 2.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

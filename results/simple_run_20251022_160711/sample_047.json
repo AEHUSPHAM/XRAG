@@ -1,0 +1,55 @@
+{
+  "example_id": 47,
+  "question": "What county was Suzanne Reynolds born in?",
+  "initial_decomposition": [
+    "Who is Suzanne Reynolds?",
+    "What county was [Suzanne Reynolds] born in?"
+  ],
+  "gold_answer": "Davidson County",
+  "predicted_answer": "The provided information does not specify the county in which Suzanne Reynolds was born. It only states that she was born in Lexington, North Carolina.",
+  "final_answer_reasoning": "The original question asks for the county of Suzanne Reynolds' birth. The first sub-answer (A1) states she was born in 'Lexington, North Carolina'. The second sub-answer (A2) reiterates this and explicitly states that 'The provided documents do not specify the county within North Carolina where Lexington is located.' Therefore, based on the available information, the county of her birth cannot be determined.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.631339073181152,
+  "reasoning_steps": [
+    {
+      "query": "Who is Suzanne Reynolds?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Suzanne Reynolds is a law professor and dean at Wake Forest University School of Law. She was born in 1949 in Lexington, North Carolina, and is the first woman to lead the school. Prior to becoming dean, she served for four years as executive associate dean for academic affairs.",
+      "reasoning": "The document 'Suzanne Reynolds' directly answers the question about who Suzanne Reynolds is by providing her profession, affiliation, birth year and location, and her achievements at Wake Forest University School of Law. No other documents were needed as the information was fully contained within this single document.",
+      "cited_from": [
+        "Suzanne Reynolds"
+      ],
+      "retrieved_doc_ids": [
+        "Suzanne Reynolds",
+        "Reynolds County, Missouri",
+        "Reynolds View"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What county was [Suzanne Reynolds] born in?",
+      "resolved_query": "What county was Suzanne Reynolds born in?",
+      "dependencies": {},
+      "answer": "Suzanne Reynolds was born in Lexington, North Carolina. The provided documents do not specify the county within North Carolina where Lexington is located.",
+      "reasoning": "The document 'Suzanne Reynolds' states that Suzanne Reynolds was born in Lexington, North Carolina. The document 'Churchland, North Carolina' mentions that Churchland is located southwest of Lexington, North Carolina, and is in Davidson County. However, it does not explicitly state that Lexington itself is in Davidson County. Therefore, while we know the town of birth, the specific county is not definitively stated for Suzanne Reynolds.",
+      "cited_from": [
+        "Suzanne Reynolds",
+        "Churchland, North Carolina"
+      ],
+      "retrieved_doc_ids": [
+        "Suzanne Reynolds",
+        "Reynolds County, Missouri",
+        "Reynolds View",
+        "Churchland, North Carolina",
+        "Moogerah Dam"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

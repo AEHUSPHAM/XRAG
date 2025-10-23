@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When was the last time Arsenal's greatest rival won a trophy?
+
+├── ✓ Who is Arsenal's greatest rival?
+│      → A 2003 online poll by the Football Fans Census listed Manche...
+└── ✗ When did Manchester United last win a trophy?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,144 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__94680_446437",
+  "question": "What languages can the star of Accident on Hill Road speak, write or sign?",
+  "removed_document_id": "Accident on Hill Road",
+  "removed_document_title": "Accident on Hill Road",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about the movie \"Accident on Hill Road\" or its star, and therefore cannot answer what languages they can speak, write, or sign.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the star of the movie \"Accident on Hill Road\"?",
+      "query": "Who is the star of the movie \"Accident on Hill Road\"?",
+      "query_for_relevance": "Who is the star of the movie \"Accident on Hill Road\"?",
+      "retrieved_docs": [
+        {
+          "id": "Navarathinam",
+          "text": "Navarathinam (), is a 1977 Indian Tamil-language action road film, written and directed by A. P. Nagarajan, starring M. G. Ramachandran in the lead role, Latha, Jayachitra, Zarina Wahab and others enacting supporting roles.",
+          "score": 0.42626953125
+        },
+        {
+          "id": "Casanova Brown",
+          "text": "Casanova Brown is a 1944 American romantic comedy film directed by Sam Wood, written by Nunnally Johnson, and starring Gary Cooper, Teresa Wright, and Frank Morgan. The film had its world premiere in western France after the Allies had liberated those territories following the D-Day Invasion. The film is based on the 1927 novel \"An Unmarried Father\" by Floyd Dell and the 1928 play \"Little Accident\" by Dell and Thomas Mitchell, which had been previously filmed by Universal Pictures in 1930 as \"The Little Accident\" and in 1939 as \"Little Accident\".",
+          "score": 0.4033203125
+        },
+        {
+          "id": "The Sea Inside",
+          "text": "The Sea Inside () is a 2004 Spanish drama film written, produced, directed, and scored by Alejandro Amen\u00e1bar, which won the Academy Award for Best Foreign Language Film. It is based on the real-life story of Ram\u00f3n Sampedro (played by Javier Bardem), who was left quadriplegic after a diving accident, and his 28-year campaign in support of euthanasia and the right to end his life.",
+          "score": 0.390869140625
+        }
+      ],
+      "answer": "The provided context does not contain information about the movie \"Accident on Hill Road\"."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What languages can this person speak?",
+      "query": "What languages can this person speak?\n\nPrevious context:  The provided context does not contain information about the movie \"Accident on Hill Road\".",
+      "query_for_relevance": "What languages can this person speak?",
+      "retrieved_docs": [
+        {
+          "id": "Languages of Mexico",
+          "text": "Many different languages are spoken in Mexico. The indigenous languages are from eleven distinct language families, including four isolates and one that immigrated from the United States. The Mexican government recognizes 68 national languages, 63 of which are indigenous, including around 350 dialects of those languages. The large majority of the population is monolingual in Spanish. Some immigrant and indigenous populations are bilingual, while some indigenous people are monolingual in their languages. Mexican Sign Language is spoken by much of the deaf population, and there are one or two indigenous sign languages as well.",
+          "score": 0.392578125
+        },
+        {
+          "id": "Languages of Brazil",
+          "text": "Portuguese is the official language of Brazil, and is widely spoken by most of population. Brazilian Sign Language is also an official language. Minority languages include indigenous languages and languages of more recent European and Asian immigrants. The population speaks or signs approximately 210 languages, of which 180 are indigenous. Less than forty thousand people actually speak any one of the indigenous languages in the Brazilian territory.",
+          "score": 0.390380859375
+        },
+        {
+          "id": "Togo",
+          "text": "Togo is a multilingual country. According to Ethnologue, 39 distinct languages are spoken in the country, many of them by communities that number fewer than 100,000 members. Of the 39 languages, the sole official language is French. Two spoken indigenous languages were designated politically as national languages in 1975: Ew\u00e9 (Ewe: \u00c8\u028begbe; French: Ev\u00e9) and Kabiy\u00e9; they are also the two most widely spoken indigenous languages.",
+          "score": 0.370849609375
+        }
+      ],
+      "answer": "The provided context does not contain information about a specific person and the languages they can speak."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What languages can this person write?",
+      "query": "What languages can this person write?\n\nPrevious context:  The provided context does not contain information about the movie \"Accident on Hill Road\". The provided context does not contain information about a specific person and the languages they can speak.",
+      "query_for_relevance": "What languages can this person write?",
+      "retrieved_docs": [
+        {
+          "id": "Languages of Mexico",
+          "text": "Many different languages are spoken in Mexico. The indigenous languages are from eleven distinct language families, including four isolates and one that immigrated from the United States. The Mexican government recognizes 68 national languages, 63 of which are indigenous, including around 350 dialects of those languages. The large majority of the population is monolingual in Spanish. Some immigrant and indigenous populations are bilingual, while some indigenous people are monolingual in their languages. Mexican Sign Language is spoken by much of the deaf population, and there are one or two indigenous sign languages as well.",
+          "score": 0.419677734375
+        },
+        {
+          "id": "Languages of Brazil",
+          "text": "Portuguese is the official language of Brazil, and is widely spoken by most of population. Brazilian Sign Language is also an official language. Minority languages include indigenous languages and languages of more recent European and Asian immigrants. The population speaks or signs approximately 210 languages, of which 180 are indigenous. Less than forty thousand people actually speak any one of the indigenous languages in the Brazilian territory.",
+          "score": 0.41015625
+        },
+        {
+          "id": "Togo",
+          "text": "Togo is a multilingual country. According to Ethnologue, 39 distinct languages are spoken in the country, many of them by communities that number fewer than 100,000 members. Of the 39 languages, the sole official language is French. Two spoken indigenous languages were designated politically as national languages in 1975: Ew\u00e9 (Ewe: \u00c8\u028begbe; French: Ev\u00e9) and Kabiy\u00e9; they are also the two most widely spoken indigenous languages.",
+          "score": 0.386962890625
+        }
+      ],
+      "answer": "The provided context does not contain information about a specific person or the languages they can write."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What languages can this person sign?",
+      "query": "What languages can this person sign?\n\nPrevious context:  The provided context does not contain information about the movie \"Accident on Hill Road\". The provided context does not contain information about a specific person and the languages they can speak. The provided context does not contain information about a specific person or the languages they can write.",
+      "query_for_relevance": "What languages can this person sign?",
+      "retrieved_docs": [
+        {
+          "id": "Languages of Brazil",
+          "text": "Portuguese is the official language of Brazil, and is widely spoken by most of population. Brazilian Sign Language is also an official language. Minority languages include indigenous languages and languages of more recent European and Asian immigrants. The population speaks or signs approximately 210 languages, of which 180 are indigenous. Less than forty thousand people actually speak any one of the indigenous languages in the Brazilian territory.",
+          "score": 0.410400390625
+        },
+        {
+          "id": "Languages of Mexico",
+          "text": "Many different languages are spoken in Mexico. The indigenous languages are from eleven distinct language families, including four isolates and one that immigrated from the United States. The Mexican government recognizes 68 national languages, 63 of which are indigenous, including around 350 dialects of those languages. The large majority of the population is monolingual in Spanish. Some immigrant and indigenous populations are bilingual, while some indigenous people are monolingual in their languages. Mexican Sign Language is spoken by much of the deaf population, and there are one or two indigenous sign languages as well.",
+          "score": 0.406494140625
+        },
+        {
+          "id": "Nicaraguan Sign Language",
+          "text": "In 1980, a vocational school for deaf adolescents was opened in the area of Managua called Villa Libertad. By 1983, there were over 400 deaf students enrolled in the two schools. Initially, the language program emphasized spoken Spanish and lipreading, and the use of signs by teachers was limited to fingerspelling (using simple signs to sign the alphabet). The program achieved little success, with most students failing to grasp the concept of Spanish words.",
+          "score": 0.384521484375
+        }
+      ],
+      "answer": "The provided context does not contain information about a specific person and the languages they can sign."
+    }
+  ],
+  "gct_score": 0.05405795451908035,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4890116850535075,
+      "p_entail": 0.9874976873397827,
+      "faithfulness_impact": 0.09033203125,
+      "link_score": 0.043621148922561886,
+      "query_used": "Who is the star of the movie \"Accident on Hill Road\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5351734360059103,
+      "p_entail": 0.9949912428855896,
+      "faithfulness_impact": 0.10888671875,
+      "link_score": 0.05798140270602759,
+      "query_used": "What languages can this person speak?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.46064268549283344,
+      "p_entail": 0.9922167062759399,
+      "faithfulness_impact": 0.15087890625,
+      "link_score": 0.06896031580296343,
+      "query_used": "What languages can this person write?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.4951651692390442,
+      "p_entail": 0.9926658272743225,
+      "faithfulness_impact": 0.099609375,
+      "link_score": 0.048961348946026155,
+      "query_used": "What languages can this person sign?"
+    }
+  ]
+}

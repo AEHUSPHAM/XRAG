@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: During the Blitz, what did Goring believe the operator of the F class escort ships would gain with further support?
+
+├── ✗ What was Goring's belief regarding support for the operator of F class escort ships during the Blitz?
+│      → Not enough information
+└── ✗ What did Goring believe the operator of the F class escort ships would gain with further support during the Blitz?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 0
+max_depth: 1
+total_edges: 2

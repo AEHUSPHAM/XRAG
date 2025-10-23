@@ -1,0 +1,28 @@
+{
+  "sample_index": 24,
+  "example_id": "2hop__79482_65123",
+  "question": "When was the season of Greys Anatomy when Derek died filmed?",
+  "gold_answer": "filming for the eleventh season would begin on July 25, 2014",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.07282263711990182,
+  "baseline_answer": "The provided context does not contain information about when the season of Grey's Anatomy when Derek died was filmed.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Derek Shepherd",
+      "num_docs_in_ablation": 18,
+      "gct_score": 0.057198304045949055,
+      "gct_drop": 0.015624333073952765,
+      "answer": "The provided context does not contain information about when the season of Grey's Anatomy in which Derek died was filmed."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Grey's Anatomy (season 11)",
+      "num_docs_in_ablation": 18,
+      "gct_score": 0.0737674971814286,
+      "gct_drop": -0.0009448600615267755,
+      "answer": "Unable to determine when the season of Grey's Anatomy when Derek died was filmed, as information about the filming dates for Season 11 is unavailable."
+    }
+  ]
+}

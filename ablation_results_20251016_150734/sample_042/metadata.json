@@ -1,0 +1,20 @@
+{
+  "sample_index": 42,
+  "example_id": "2hop__158204_27721",
+  "question": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+  "gold_answer": "2007",
+  "question_decomposition": [
+    {
+      "id": 158204,
+      "question": "What competition has Samoa been featured in for nearly 30 years?",
+      "answer": "Rugby World Cup",
+      "paragraph_support_idx": 17
+    },
+    {
+      "id": 27721,
+      "question": "In what year did France host #1 finals?",
+      "answer": "2007",
+      "paragraph_support_idx": 8
+    }
+  ]
+}

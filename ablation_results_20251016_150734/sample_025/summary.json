@@ -1,0 +1,28 @@
+{
+  "sample_index": 25,
+  "example_id": "2hop__1007_59746",
+  "question": "When did the manufacturer of a pedometer accessory for the iPod become a publicly traded company?",
+  "gold_answer": "1980",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.05028279965615887,
+  "baseline_answer": "The provided context does not specify who manufactured the Nike+iPod pedometer accessory, and therefore, it is not possible to determine when that manufacturer became a publicly traded company.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "IPod",
+      "num_docs_in_ablation": 16,
+      "gct_score": 0.02917245920421477,
+      "gct_drop": 0.021110340451944102,
+      "answer": "The provided context does not contain information about the manufacturer of a pedometer accessory for the iPod or when that company became publicly traded."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Nike, Inc.",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.036265535280652544,
+      "gct_drop": 0.014017264375506329,
+      "answer": "The provided context does not specify the manufacturer of the Nike+iPod pedometer accessory, nor does it provide information on when that manufacturer became a publicly traded company."
+    }
+  ]
+}

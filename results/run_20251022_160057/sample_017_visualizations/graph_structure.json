@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "83c7eaca",
+      "query": "Which body of water is by the author of The Hollow Chest's birthplace?",
+      "original_query": "Which body of water is by the author of The Hollow Chest's birthplace?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "a29145b5",
+        "63abd21a",
+        "65c7e32b"
+      ]
+    },
+    {
+      "id": "a29145b5",
+      "query": "Who is the author of The Hollow Chest?",
+      "original_query": "Who is the author of The Hollow Chest?",
+      "parent_id": "83c7eaca",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Phoebe Atwood Taylor, writing as Alice Tilton, is the author of The Hollow Chest.",
+      "reasoning": "The question asks for the author of 'The Hollow Chest'. I scanned the provided documents for mentions of this title. Document 'The Hollow Chest' explicitly states that 'The Hollow Chest is a novel that was published in 1941 by Phoebe Atwood Taylor writing as Alice Tilton.' This directly answers the question.",
+      "cited_from": "The Hollow Chest",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "The Hollow Man (Carr novel)",
+        "The Legend of Sleepy Hollow"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "63abd21a",
+      "query": "What is the birthplace of Phoebe Atwood Taylor, writing as Alice Tilton?",
+      "original_query": "What is the birthplace of [the author of The Hollow Chest]?",
+      "parent_id": "83c7eaca",
+      "depth": 1,
+      "dependencies": {
+        "[the author of The Hollow Chest]": "a29145b5"
+      },
+      "depends_on": [
+        "a29145b5"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "The Adventures of Leonidas Witherall",
+        "The Hollow Man (Carr novel)",
+        "The Legend of Sleepy Hollow",
+        "Fallow Hollow"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "65c7e32b",
+      "query": "Which body of water is by the birthplace of Phoebe Atwood Taylor, writing as Alice Tilton?",
+      "original_query": "Which body of water is by [the birthplace of the author]?",
+      "parent_id": "83c7eaca",
+      "depth": 1,
+      "dependencies": {
+        "[the birthplace of the author]": "a29145b5"
+      },
+      "depends_on": [
+        "a29145b5"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "The Adventures of Leonidas Witherall",
+        "Boston",
+        "Fallow Hollow",
+        "Saw Kill"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "83c7eaca",
+      "to": "a29145b5",
+      "type": "decomposition"
+    },
+    {
+      "from": "83c7eaca",
+      "to": "63abd21a",
+      "type": "decomposition"
+    },
+    {
+      "from": "a29145b5",
+      "to": "63abd21a",
+      "type": "dependency"
+    },
+    {
+      "from": "83c7eaca",
+      "to": "65c7e32b",
+      "type": "decomposition"
+    },
+    {
+      "from": "a29145b5",
+      "to": "65c7e32b",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 2,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

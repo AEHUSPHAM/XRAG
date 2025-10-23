@@ -1,0 +1,28 @@
+{
+  "sample_index": 16,
+  "example_id": "2hop__7483_160863",
+  "question": "When was the territory covered by RIBA's Cambridge branch office created?",
+  "gold_answer": "1994",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.15617491590572422,
+  "baseline_answer": "The territory covered by RIBA's Cambridge branch office, which is the East of England, was created in 1994.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "East of England",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.16752687825639778,
+      "gct_drop": -0.011351962350673567,
+      "answer": "The territory covered by RIBA's Cambridge branch office, which is the East of England, was established in 1966 with the opening of its first regional office in Cambridge."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Royal Institute of British Architects",
+      "num_docs_in_ablation": 13,
+      "gct_score": 0.04689308626737585,
+      "gct_drop": 0.10928182963834837,
+      "answer": "The provided reasoning indicates that the context does not contain information about the specific territory covered by RIBA's Cambridge branch office. Therefore, based on the given information, it is not possible to determine when that specific territory was created, even though the East of England region was created in 1994."
+    }
+  ]
+}

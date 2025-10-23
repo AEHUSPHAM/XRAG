@@ -1,0 +1,56 @@
+{
+  "example_id": 40,
+  "question": "Where did Chopin live with his family in the city where Andrzej Strug died?",
+  "initial_decomposition": [
+    "In which city did Andrzej Strug die?",
+    "Where did Chopin live with his family in [the city where Andrzej Strug died]?"
+  ],
+  "gold_answer": "Saxon Palace.",
+  "predicted_answer": "Chopin lived with his family in Warsaw in the Saxon Palace grounds and later in the south annex of the Krasi\u0144ski Palace on Krakowskie Przedmie\u015bcie.",
+  "final_answer_reasoning": "The original question asks where Chopin lived with his family in the city where Andrzej Strug died. The first step identified that Andrzej Strug died in Warsaw. The second step then directly answered where Chopin lived with his family in Warsaw, providing the specific locations of the Saxon Palace grounds and the south annex of the Krasi\u0144ski Palace on Krakowskie Przedmie\u015bcie. Therefore, the final answer synthesizes these two pieces of information to directly address the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.3780601024627686,
+  "reasoning_steps": [
+    {
+      "query": "In which city did Andrzej Strug die?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Warsaw",
+      "reasoning": "The document 'Andrzej Strug' explicitly states that Andrzej Strug died in Warsaw on December 9, 1937. The document 'Warsaw' mentions that Warsaw is a city in Poland, which aligns with Andrzej Strug being a Polish politician.",
+      "cited_from": [
+        "Andrzej Strug",
+        "Warsaw"
+      ],
+      "retrieved_doc_ids": [
+        "Andrzej Strug",
+        "Strug",
+        "Warsaw"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Where did Chopin live with his family in [the city where Andrzej Strug died]?",
+      "resolved_query": "Where did Chopin live with his family in Warsaw?",
+      "dependencies": {
+        "step_1": "In which city did Andrzej Strug die?"
+      },
+      "answer": "Chopin lived with his family in Warsaw in the Saxon Palace grounds and later in the south annex of the Krasi\u0144ski Palace on Krakowskie Przedmie\u015bcie.",
+      "reasoning": "The first document states that Chopin lived in the south annex of the Krasi\u0144ski Palace on Krakowskie Przedmie\u015bcie from 1827 until he left Warsaw in 1830. The second document mentions that in October 1810, when Chopin was seven months old, his family moved to Warsaw and lived in the Saxon Palace grounds, where his father taught French. Therefore, Chopin lived in two different locations with his family in Warsaw.",
+      "cited_from": [
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Fr\u00e9d\u00e9ric Chopin"
+      ],
+      "retrieved_doc_ids": [
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Warsaw"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

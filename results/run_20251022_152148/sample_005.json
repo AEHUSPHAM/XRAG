@@ -1,0 +1,153 @@
+{
+  "example_id": 5,
+  "question": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+  "initial_decomposition": [
+    "What is the birth city of Mahdi Tajik?",
+    "What region is [the birth city of Mahdi Tajik] located in?"
+  ],
+  "gold_answer": "Qaleh Now Rural District",
+  "predicted_answer": "Iran",
+  "final_answer_reasoning": "The question asks for the region of Mahdi Tajik's birth city. The context states Mahdi Tajik was born in Tehran. The context also states Tehran is a province in Iran. Therefore, the region is Iran.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.485997915267944,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "9c5ac984",
+        "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+        "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "60a6e48a",
+          "c1ff4ee9"
+        ]
+      },
+      {
+        "id": "60a6e48a",
+        "query": "What is the birth city of Mahdi Tajik?",
+        "original_query": "What is the birth city of Mahdi Tajik?",
+        "parent_id": "9c5ac984",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Mahdi Tajik was born in Tehran.",
+        "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik and found a document that explicitly states his birth city. The document 'Mahdi Tajik' mentions 'Mahdi Tajik (born 1381, Tehran)'.",
+        "cited_from": "Mahdi Tajik",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Mahdi Tajik",
+          "Tajikistan",
+          "Istalif District"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "c1ff4ee9",
+        "query": "What region is Tehran located in?",
+        "original_query": "What region is [the birth city of Mahdi Tajik] located in?",
+        "parent_id": "9c5ac984",
+        "depth": 1,
+        "dependencies": {
+          "[the birth city of Mahdi Tajik]": "60a6e48a"
+        },
+        "depends_on": [
+          "60a6e48a"
+        ],
+        "answer": "Tehran is a province in Iran.",
+        "reasoning": "The question asks about the region Tehran is located in. Document Qaleh Now-e Khaleseh, Tehran states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly indicates that Tehran is a province within Iran.",
+        "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Qaleh Now-e Khaleseh, Tehran",
+          "Istalif District",
+          "Qeshlaq-e Qaleh Now-e Amlak"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "9c5ac984",
+        "to": "60a6e48a",
+        "type": "decomposition"
+      },
+      {
+        "from": "9c5ac984",
+        "to": "c1ff4ee9",
+        "type": "decomposition"
+      },
+      {
+        "from": "60a6e48a",
+        "to": "c1ff4ee9",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the birth city of Mahdi Tajik?",
+      "original_query": "What is the birth city of Mahdi Tajik?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik and found a document that explicitly states his birth city. The document 'Mahdi Tajik' mentions 'Mahdi Tajik (born 1381, Tehran)'.",
+      "cited_from": "Mahdi Tajik",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Mahdi Tajik",
+        "Tajikistan",
+        "Istalif District"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What region is Tehran located in?",
+      "original_query": "What region is [the birth city of Mahdi Tajik] located in?",
+      "dependencies": {
+        "[the birth city of Mahdi Tajik]": "60a6e48a"
+      },
+      "depends_on": [
+        "60a6e48a"
+      ],
+      "answer": "Tehran is a province in Iran.",
+      "reasoning": "The question asks about the region Tehran is located in. Document Qaleh Now-e Khaleseh, Tehran states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly indicates that Tehran is a province within Iran.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Qaleh Now-e Khaleseh, Tehran",
+        "Istalif District",
+        "Qeshlaq-e Qaleh Now-e Amlak"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

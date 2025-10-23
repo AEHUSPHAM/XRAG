@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__95637_487859",
+  "question": "In what language is the star of Koyelaanchal fluent?",
+  "removed_document_id": "Achanak (1973 film)",
+  "removed_document_title": "Achanak (1973 film)",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The context does not provide information about the language in which any of the stars of Koyelaanchal are fluent.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the star of Koyelaanchal?",
+      "query": "Who is the star of Koyelaanchal?",
+      "query_for_relevance": "Who is the star of Koyelaanchal?",
+      "retrieved_docs": [
+        {
+          "id": "Koyelaanchal",
+          "text": "Koyelaanchal is a 2014 Bollywood film produced and directed by Ashu Trikha, starring Vinod Khanna, Sunil Shetty, Vipinno and Roopali Krishnarao.",
+          "score": 0.61767578125
+        },
+        {
+          "id": "Is Raat Ki Subah Nahin",
+          "text": "Is Raat Ki Subah Nahin () is a 1996 Indian Hindi-language thriller film directed by Sudhir Mishra. The film features Tara Deshpande and Nirmal Pandey, with the entire plot taking place over a single night. The film is based on a story written by Sudhir Mishra's brother, Sudhanshu Mishra, who died in 1995.",
+          "score": 0.341064453125
+        },
+        {
+          "id": "Love in Mandya",
+          "text": "Love in Mandya () is a 2014 Indian Kannada language romance film written and directed by Arasu Anthare. It stars Sathish Ninasam and Sindhu Lokanath in the lead roles. The supporting cast features Manjunath, Prakash Shenoy, Jayashree Krishna and Rajendra Kamath.",
+          "score": 0.33447265625
+        }
+      ],
+      "answer": "The stars of Koyelaanchal are Vinod Khanna, Sunil Shetty, Vipinno, and Roopali Krishnarao."
+    },
+    {
+      "hop": 2,
+      "subquestion": "In what language is that person fluent?",
+      "query": "In what language is that person fluent?\n\nPrevious context:  The stars of Koyelaanchal are Vinod Khanna, Sunil Shetty, Vipinno, and Roopali Krishnarao.",
+      "query_for_relevance": "In what language is that person fluent?",
+      "retrieved_docs": [
+        {
+          "id": "Koyelaanchal",
+          "text": "Koyelaanchal is a 2014 Bollywood film produced and directed by Ashu Trikha, starring Vinod Khanna, Sunil Shetty, Vipinno and Roopali Krishnarao.",
+          "score": 0.70703125
+        },
+        {
+          "id": "Languages of Sierra Leone",
+          "text": "Sierra Leone is a multilingual country. English is the de facto official language, and Krio is the most widely spoken and is spoken in different countries.",
+          "score": 0.41357421875
+        },
+        {
+          "id": "Is Raat Ki Subah Nahin",
+          "text": "Is Raat Ki Subah Nahin () is a 1996 Indian Hindi-language thriller film directed by Sudhir Mishra. The film features Tara Deshpande and Nirmal Pandey, with the entire plot taking place over a single night. The film is based on a story written by Sudhir Mishra's brother, Sudhanshu Mishra, who died in 1995.",
+          "score": 0.368896484375
+        }
+      ],
+      "answer": "The context does not provide information about the language in which any of the mentioned persons are fluent."
+    }
+  ],
+  "gct_score": 0.09430321574096479,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.49443739652633667,
+      "p_entail": 0.9962377548217773,
+      "faithfulness_impact": 0.486328125,
+      "link_score": 0.23955414697659239,
+      "query_used": "Who is the star of Koyelaanchal?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.42491928736368817,
+      "p_entail": 0.98853999376297,
+      "faithfulness_impact": 0.08837890625,
+      "link_score": 0.03712353391217194,
+      "query_used": "In what language is that person fluent?"
+    }
+  ]
+}

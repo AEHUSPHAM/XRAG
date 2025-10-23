@@ -1,0 +1,132 @@
+{
+  "example_id": 2,
+  "question": "What date was the start of the season of Grey's Anatomy where Eric died?",
+  "initial_decomposition": [
+    "In which season of Grey's Anatomy did Eric die?",
+    "What was the premiere date of season #1 of Grey's Anatomy?"
+  ],
+  "gold_answer": "September 25, 2014",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Eric (Mark Sloan) died in the eighth season finale. However, when asked for the premiere date of that season, the context explicitly states 'Not enough information'. Therefore, the start date of the season cannot be determined from the provided text.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 40.08869004249573,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "04529b08",
+        "query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+        "original_query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "d124bede",
+          "16719716"
+        ]
+      },
+      {
+        "id": "d124bede",
+        "query": "In which season of Grey's Anatomy did Eric die?",
+        "original_query": "In which season of Grey's Anatomy did Eric die?",
+        "parent_id": "04529b08",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The character portrayed by Eric Dane, Mark Sloan, died in the eighth season finale of Grey's Anatomy.",
+        "reasoning": "The question asks in which season 'Eric' died. Document Mark Sloan (Grey's Anatomy) states that Mark Everett Sloan is 'portrayed by Eric Dane' and that 'Both he and Lexie sustained life - threatening injuries after an aviation accident in the eighth season finale, which resulted in their deaths.' This directly answers the question by identifying the character portrayed by Eric Dane and the season of their death.",
+        "cited_from": "Document Mark Sloan (Grey's Anatomy)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "16719716",
+        "query": "What was the premiere date of season The character portrayed by Eric Dane, Mark Sloan, died in the eighth season finale of Grey's Anatomy. of Grey's Anatomy?",
+        "original_query": "What was the premiere date of season #1 of Grey's Anatomy?",
+        "parent_id": "04529b08",
+        "depth": 1,
+        "dependencies": {
+          "#1": "d124bede"
+        },
+        "depends_on": [
+          "d124bede"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "04529b08",
+        "to": "d124bede",
+        "type": "decomposition"
+      },
+      {
+        "from": "04529b08",
+        "to": "16719716",
+        "type": "decomposition"
+      },
+      {
+        "from": "d124bede",
+        "to": "16719716",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which season of Grey's Anatomy did Eric die?",
+      "original_query": "In which season of Grey's Anatomy did Eric die?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The character portrayed by Eric Dane, Mark Sloan, died in the eighth season finale of Grey's Anatomy.",
+      "reasoning": "The question asks in which season 'Eric' died. Document Mark Sloan (Grey's Anatomy) states that Mark Everett Sloan is 'portrayed by Eric Dane' and that 'Both he and Lexie sustained life - threatening injuries after an aviation accident in the eighth season finale, which resulted in their deaths.' This directly answers the question by identifying the character portrayed by Eric Dane and the season of their death.",
+      "cited_from": "Document Mark Sloan (Grey's Anatomy)",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What was the premiere date of season The character portrayed by Eric Dane, Mark Sloan, died in the eighth season finale of Grey's Anatomy. of Grey's Anatomy?",
+      "original_query": "What was the premiere date of season #1 of Grey's Anatomy?",
+      "dependencies": {
+        "#1": "d124bede"
+      },
+      "depends_on": [
+        "d124bede"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

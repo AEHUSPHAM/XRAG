@@ -1,0 +1,28 @@
+{
+  "sample_index": 42,
+  "example_id": "2hop__158204_27721",
+  "question": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+  "gold_answer": "2007",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.09435793258975288,
+  "baseline_answer": "The provided context does not state the year France hosted the finals of the competition featuring Samoa for going on 30 years.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "St. John's, Newfoundland and Labrador",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.09038172884041322,
+      "gct_drop": 0.003976203749339657,
+      "answer": "Based on the provided context, it is not possible to determine in what year France hosted the finals of the competition featuring Samoa for going on 30 years, as the information about the years France hosted the Rugby World Cup finals is not available."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Samoa",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.02533545166845082,
+      "gct_drop": 0.06902248092130206,
+      "answer": "The provided context does not contain information about Samoa participating in any major international competition for approximately 30 years, nor does it contain information about France hosting the Rugby World Cup or its final match. Therefore, it is not possible to determine the year France hosted the finals of the competition featuring Samoa based on the given information."
+    }
+  ]
+}

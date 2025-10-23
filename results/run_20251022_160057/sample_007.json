@@ -1,0 +1,157 @@
+{
+  "example_id": 7,
+  "question": "Who founded the publisher of Journal of Bisexuality?",
+  "initial_decomposition": [
+    "What is the publisher of the Journal of Bisexuality?",
+    "Who founded [the publisher of the Journal of Bisexuality]?"
+  ],
+  "gold_answer": "George Routledge",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that the publisher of the Journal of Bisexuality is Taylor & Francis Group. However, when asked who founded Taylor & Francis Group, the context explicitly states 'Not enough information'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.957778930664062,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "6ba6876a",
+        "query": "Who founded the publisher of Journal of Bisexuality?",
+        "original_query": "Who founded the publisher of Journal of Bisexuality?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "8da8f59a",
+          "dc0dcdc1"
+        ]
+      },
+      {
+        "id": "8da8f59a",
+        "query": "What is the publisher of the Journal of Bisexuality?",
+        "original_query": "What is the publisher of the Journal of Bisexuality?",
+        "parent_id": "6ba6876a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The Journal of Bisexuality is published by the Taylor & Francis Group under the Routledge imprint.",
+        "reasoning": "I searched the provided documents for information about the publisher of the 'Journal of Bisexuality'. The document titled 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group under the Routledge imprint'.",
+        "cited_from": "Journal of Bisexuality",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Journal of Bisexuality",
+          "European Biophysics Journal",
+          "Journal of Infrared, Millimeter, and Terahertz Waves"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "dc0dcdc1",
+        "query": "Who founded the Taylor & Francis Group?",
+        "original_query": "Who founded [the publisher of the Journal of Bisexuality]?",
+        "parent_id": "6ba6876a",
+        "depth": 1,
+        "dependencies": {
+          "[the publisher of the Journal of Bisexuality]": "8da8f59a"
+        },
+        "depends_on": [
+          "8da8f59a"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Journal of Bisexuality",
+          "Theoretical and Applied Climatology",
+          "The Journal of Finance",
+          "Calcified Tissue International",
+          "George Routledge"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "6ba6876a",
+        "to": "8da8f59a",
+        "type": "decomposition"
+      },
+      {
+        "from": "6ba6876a",
+        "to": "dc0dcdc1",
+        "type": "decomposition"
+      },
+      {
+        "from": "8da8f59a",
+        "to": "dc0dcdc1",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the publisher of the Journal of Bisexuality?",
+      "original_query": "What is the publisher of the Journal of Bisexuality?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Journal of Bisexuality is published by the Taylor & Francis Group under the Routledge imprint.",
+      "reasoning": "I searched the provided documents for information about the publisher of the 'Journal of Bisexuality'. The document titled 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group under the Routledge imprint'.",
+      "cited_from": "Journal of Bisexuality",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Journal of Bisexuality",
+        "European Biophysics Journal",
+        "Journal of Infrared, Millimeter, and Terahertz Waves"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who founded the Taylor & Francis Group?",
+      "original_query": "Who founded [the publisher of the Journal of Bisexuality]?",
+      "dependencies": {
+        "[the publisher of the Journal of Bisexuality]": "8da8f59a"
+      },
+      "depends_on": [
+        "8da8f59a"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Journal of Bisexuality",
+        "Theoretical and Applied Climatology",
+        "The Journal of Finance",
+        "Calcified Tissue International",
+        "George Routledge"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

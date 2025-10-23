@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__140732_126525",
+  "question": "When did the network which airs Alt for Norge start?",
+  "final_answer": "The network which airs Alt for Norge, TVNorge, started on 5 December 1988.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which network airs \"Alt for Norge\"?",
+      "query": "Which network airs \"Alt for Norge\"?",
+      "query_for_relevance": "Which network airs \"Alt for Norge\"?",
+      "retrieved_docs": [
+        {
+          "id": "Alt for Norge",
+          "text": "Alt for Norge (\"All for Norway\", though marketed in the United States as \"The Great Norway Adventure\") is a Norwegian reality television series which debuted in 2010 and appears on TVNorge and hosted by . The reality show features Norwegian Americans participating in challenges relating to Norwegian history and culture, competing to win a reunion with their distant Norwegian relatives. The original Norwegian concept has also been exported to Sweden and Denmark.",
+          "score": 0.734375
+        },
+        {
+          "id": "TVNorge",
+          "text": "TVNorge went on the air on 5 December 1988 and was the first advertising-supported Norwegian channel. The channel was started with 50 000 NOK. The first broadcast was a live variety show from Oslo Cabaret with Swedish singer Lill-Babs and Norwegian pop group Tomboy as musical guests. Originally TVNorge broadcast via satellite and cable, later they have affiliated several local television broadcasters. The local broadcasters generally were allowed the 17.30-18.30 timeslot for local programming, along with a second slot from 19.30-20.30. The rest of the time was assigned to TVNorge's own schedule.",
+          "score": 0.50830078125
+        },
+        {
+          "id": "Statnett",
+          "text": "Statnett's operations were originally part of \"Norges vassdrags- og energiverk\" (NVE). In 1986 NVE was split in an operation company, Statskraftverkene and a directorate, Norges vassdrags- og energidirektorat. Statskraftverkene was split into Statnett (power grid) and Statkraft (production) in 1992.",
+          "score": 0.401611328125
+        }
+      ],
+      "answer": "Alt for Norge appears on TVNorge."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did that network start?",
+      "query": "When did that network start?\n\nPrevious context:  Alt for Norge appears on TVNorge.",
+      "query_for_relevance": "When did that network start?",
+      "retrieved_docs": [
+        {
+          "id": "Alt for Norge",
+          "text": "Alt for Norge (\"All for Norway\", though marketed in the United States as \"The Great Norway Adventure\") is a Norwegian reality television series which debuted in 2010 and appears on TVNorge and hosted by . The reality show features Norwegian Americans participating in challenges relating to Norwegian history and culture, competing to win a reunion with their distant Norwegian relatives. The original Norwegian concept has also been exported to Sweden and Denmark.",
+          "score": 0.72119140625
+        },
+        {
+          "id": "TVNorge",
+          "text": "TVNorge went on the air on 5 December 1988 and was the first advertising-supported Norwegian channel. The channel was started with 50 000 NOK. The first broadcast was a live variety show from Oslo Cabaret with Swedish singer Lill-Babs and Norwegian pop group Tomboy as musical guests. Originally TVNorge broadcast via satellite and cable, later they have affiliated several local television broadcasters. The local broadcasters generally were allowed the 17.30-18.30 timeslot for local programming, along with a second slot from 19.30-20.30. The rest of the time was assigned to TVNorge's own schedule.",
+          "score": 0.65869140625
+        },
+        {
+          "id": "Statnett",
+          "text": "Statnett's operations were originally part of \"Norges vassdrags- og energiverk\" (NVE). In 1986 NVE was split in an operation company, Statskraftverkene and a directorate, Norges vassdrags- og energidirektorat. Statskraftverkene was split into Statnett (power grid) and Statkraft (production) in 1992.",
+          "score": 0.5048828125
+        }
+      ],
+      "answer": "TVNorge started on 5 December 1988."
+    }
+  ],
+  "gct_score": 0.2574960080194071,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5424851377805074,
+      "p_entail": 0.9927120208740234,
+      "faithfulness_impact": 0.32421875,
+      "link_score": 0.1746020154135839,
+      "query_used": "Which network airs \"Alt for Norge\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.6187988718350729,
+      "p_entail": 0.9974741339683533,
+      "faithfulness_impact": 0.615234375,
+      "link_score": 0.3797447239590806,
+      "query_used": "When did that network start?"
+    }
+  ]
+}

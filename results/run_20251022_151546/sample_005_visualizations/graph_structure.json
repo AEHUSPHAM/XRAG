@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "47c27082",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "9a13e28d",
+        "433709c5"
+      ]
+    },
+    {
+      "id": "9a13e28d",
+      "query": "Where is Mahdi Tajik from?",
+      "original_query": "Where is Mahdi Tajik from?",
+      "parent_id": "47c27082",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik is from Tehran.",
+      "reasoning": "The question asks for the origin of Mahdi Tajik. The document 'Mahdi Tajik' explicitly states his birth place as 'born 1381, Tehran'. Therefore, this document directly answers the question.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "433709c5",
+      "query": "What region is Tehran located in?",
+      "original_query": "What region is [Mahdi Tajik's birth city] located in?",
+      "parent_id": "47c27082",
+      "depth": 1,
+      "dependencies": {
+        "[Mahdi Tajik's birth city]": "9a13e28d"
+      },
+      "depends_on": [
+        "9a13e28d"
+      ],
+      "answer": "Tehran is a province in Iran.",
+      "reasoning": "The question asks about the region Tehran is located in. Document Qaleh Now-e Khaleseh, Tehran states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly indicates that Tehran is a province within Iran.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "47c27082",
+      "to": "9a13e28d",
+      "type": "decomposition"
+    },
+    {
+      "from": "47c27082",
+      "to": "433709c5",
+      "type": "decomposition"
+    },
+    {
+      "from": "9a13e28d",
+      "to": "433709c5",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

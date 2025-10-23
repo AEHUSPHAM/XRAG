@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the present Food Minister in the state Kabbinale is located?
+
+├── ✓ Which state is Kabbinale located in?
+│      → Kabbinale is located in the state of Karnataka.
+└── ✓ Who is the present Food Minister in Karnataka?
+       → The Food and Civil Supplies portfolio is held by Zameer Ahme...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

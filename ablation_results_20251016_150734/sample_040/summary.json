@@ -1,0 +1,28 @@
+{
+  "sample_index": 40,
+  "example_id": "2hop__146496_719024",
+  "question": "What city is the place Kara V\u00e2s\u0131f Bey died located in?",
+  "gold_answer": "Istanbul",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.04775020609287203,
+  "baseline_answer": "The city where Kara V\u00e2s\u0131f Bey died is Istanbul.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Kara V\u00e2s\u0131f Bey",
+      "num_docs_in_ablation": 19,
+      "gct_score": NaN,
+      "gct_drop": NaN,
+      "answer": "The provided context does not contain information about the city where Kara V\u00e2s\u0131f Bey died."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Kad\u0131k\u00f6y",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.021582046933948218,
+      "gct_drop": 0.026168159158923815,
+      "answer": "The provided context states Kara V\u00e2s\u0131f Bey died in Kad\u0131k\u00f6y, but does not provide information about the city Kad\u0131k\u00f6y is located in."
+    }
+  ]
+}

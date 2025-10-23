@@ -1,0 +1,119 @@
+{
+  "example_id": 9,
+  "question": "Who is the spouse of the director of The Yellow Ticket?",
+  "initial_decomposition": [
+    "Who directed The Yellow Ticket?",
+    "Who is the spouse of [the director]?"
+  ],
+  "gold_answer": "Miriam Cooper",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Raoul Walsh directed The Yellow Ticket. However, when asked about the spouse of the director, the provided information is 'Not enough information'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.4154372215271,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "3f97edc1",
+        "query": "Who is the spouse of the director of The Yellow Ticket?",
+        "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "b2effe87",
+          "ea5238b9"
+        ]
+      },
+      {
+        "id": "b2effe87",
+        "query": "Who directed The Yellow Ticket?",
+        "original_query": "Who directed The Yellow Ticket?",
+        "parent_id": "3f97edc1",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Raoul Walsh directed The Yellow Ticket.",
+        "reasoning": "The question asks for the director of the film 'The Yellow Ticket'. I scanned the provided documents for mentions of 'The Yellow Ticket' and its director. Document 'The Yellow Ticket' explicitly states, '...directed by Raoul Walsh.' Therefore, this document contains the answer.",
+        "cited_from": "The Yellow Ticket",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "ea5238b9",
+        "query": "Who is the spouse of [the director]?",
+        "original_query": "Who is the spouse of [the director]?",
+        "parent_id": "3f97edc1",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "3f97edc1",
+        "to": "b2effe87",
+        "type": "decomposition"
+      },
+      {
+        "from": "3f97edc1",
+        "to": "ea5238b9",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "The question asks for the director of the film 'The Yellow Ticket'. I scanned the provided documents for mentions of 'The Yellow Ticket' and its director. Document 'The Yellow Ticket' explicitly states, '...directed by Raoul Walsh.' Therefore, this document contains the answer.",
+      "cited_from": "The Yellow Ticket",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the spouse of [the director]?",
+      "original_query": "Who is the spouse of [the director]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

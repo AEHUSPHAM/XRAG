@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the child of the president who ended the Emergency Energy Conservation Act?
+
+├── ✓ Which president ended the Emergency Energy Conservation Act?
+│      → Bill Clinton signed the National Highway Designation Act, wh...
+└── ✓ Who is the child of Bill Clinton?
+       → Chelsea Clinton is the daughter of Hillary Clinton, who was ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "id": "b7d9418c",
+      "query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+      "original_query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "c87b7742",
+        "d92f1f50",
+        "149448fb"
+      ]
+    },
+    {
+      "id": "c87b7742",
+      "query": "Who is Alfred Seaman?",
+      "original_query": "Who is Alfred Seaman?",
+      "parent_id": "b7d9418c",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations.",
+      "reasoning": "The question asks for information about Alfred Seaman. I scanned the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business. Therefore, this document is sufficient to answer the question.",
+      "cited_from": "Alfred Seaman",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    },
+    {
+      "id": "d92f1f50",
+      "query": "Which county is Alfred Seaman associated with?",
+      "original_query": "Which county is #1 associated with?",
+      "parent_id": "b7d9418c",
+      "depth": 1,
+      "dependencies": {
+        "#1": "c87b7742"
+      },
+      "depends_on": [
+        "c87b7742"
+      ],
+      "answer": "Alfred Seaman is associated with Derbyshire.",
+      "reasoning": "The question asks which county Alfred Seaman is associated with. I reviewed the provided documents. Document 'Alfred Seaman' states that he opened his first studio in Chesterfield Derbyshire in 1880. This directly links him to the county of Derbyshire.",
+      "cited_from": "Alfred Seaman",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "149448fb",
+      "query": "Who composed Rhapsody No. 1, named after and inspired by Derbyshire?",
+      "original_query": "Who composed Rhapsody No. 1, named after and inspired by #2?",
+      "parent_id": "b7d9418c",
+      "depth": 1,
+      "dependencies": {
+        "#2": "d92f1f50"
+      },
+      "depends_on": [
+        "d92f1f50"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "b7d9418c",
+      "to": "c87b7742",
+      "type": "decomposition"
+    },
+    {
+      "from": "b7d9418c",
+      "to": "d92f1f50",
+      "type": "decomposition"
+    },
+    {
+      "from": "c87b7742",
+      "to": "d92f1f50",
+      "type": "dependency"
+    },
+    {
+      "from": "b7d9418c",
+      "to": "149448fb",
+      "type": "decomposition"
+    },
+    {
+      "from": "d92f1f50",
+      "to": "149448fb",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 1,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

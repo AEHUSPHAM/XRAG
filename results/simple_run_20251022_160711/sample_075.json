@@ -1,0 +1,52 @@
+{
+  "example_id": 75,
+  "question": "Which episode of Doctor Who had the creator of La Mousm\u00e9?",
+  "initial_decomposition": [
+    "Who created La Mousm\u00e9?",
+    "Which episode of Doctor Who featured [the creator of La Mousm\u00e9]?"
+  ],
+  "gold_answer": "``Vincent and the Doctor ''",
+  "predicted_answer": "The episode of Doctor Who that featured the creator of La Mousm\u00e9 was \"Vincent and the Doctor\".",
+  "final_answer_reasoning": "The reasoning synthesized the information from the sub-answers by first identifying the creator of La Mousm\u00e9 as Vincent van Gogh (from A1) and then identifying the Doctor Who episode that featured Vincent van Gogh as \"Vincent and the Doctor\" (from A2). This directly answers the original question by linking the creator of La Mousm\u00e9 to the specific Doctor Who episode.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.675968170166016,
+  "reasoning_steps": [
+    {
+      "query": "Who created La Mousm\u00e9?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Vincent van Gogh created La Mousm\u00e9.",
+      "reasoning": "The document titled 'La Mousm\u00e9' explicitly states that 'La Mousm\u00e9... was painted by Vincent van Gogh in 1888'.",
+      "cited_from": [
+        "La Mousm\u00e9"
+      ],
+      "retrieved_doc_ids": [
+        "La Mousm\u00e9",
+        "Mummy on the Orient Express",
+        "La dottoressa sotto il lenzuolo"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Which episode of Doctor Who featured [the creator of La Mousm\u00e9]?",
+      "resolved_query": "Which episode of Doctor Who featured Vincent van Gogh?",
+      "dependencies": {},
+      "answer": "The episode \"Vincent and the Doctor\" featured Vincent van Gogh.",
+      "reasoning": "The document titled \"Vincent and the Doctor\" explicitly states that this episode is about Vincent van Gogh. The question asks which episode featured Vincent van Gogh, and this document directly answers that.",
+      "cited_from": [
+        "Vincent and the Doctor"
+      ],
+      "retrieved_doc_ids": [
+        "Vincent and the Doctor",
+        "Twice Upon a Time (Doctor Who)",
+        "Doctor Who (series 1)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

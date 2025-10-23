@@ -1,0 +1,157 @@
+{
+  "example_id": 84,
+  "question": "What title did the resident of Sandringham House hold?",
+  "initial_decomposition": [
+    "What is Sandringham House?",
+    "What title did the resident of [Sandringham House] hold?"
+  ],
+  "gold_answer": "Emperor of India",
+  "predicted_answer": "King",
+  "final_answer_reasoning": "The context states that George V, a resident of Sandringham House, held the title of King of the United Kingdom. The question asks for the title of the resident, and 'King' is the most concise answer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.103846311569214,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "630fb0bc",
+        "query": "What title did the resident of Sandringham House hold?",
+        "original_query": "What title did the resident of Sandringham House hold?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "f0c161d5",
+          "ec96fb2d"
+        ]
+      },
+      {
+        "id": "f0c161d5",
+        "query": "What is Sandringham House?",
+        "original_query": "What is Sandringham House?",
+        "parent_id": "630fb0bc",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Sandringham House is a royal estate in Norfolk, England. The Appleton Water Tower was constructed to improve the water supply to it and its estate, and Wolferton railway station was known as the nearest station to it.",
+        "reasoning": "The question asks about Sandringham House. I looked for mentions of Sandringham House in the provided documents. Document 'Appleton Water Tower' mentions that the tower was built to improve the water supply to 'Sandringham House and its estate'. Document 'Wolferton railway station' states it was the 'nearest station to Sandringham House'. These documents provide context about Sandringham House being a royal estate and its location relative to these structures.",
+        "cited_from": "Appleton Water Tower",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Sandringham time",
+          "Appleton Water Tower",
+          "Wolferton railway station"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "ec96fb2d",
+        "query": "What title did the resident of Sandringham House hold?",
+        "original_query": "What title did the resident of [Sandringham House] hold?",
+        "parent_id": "630fb0bc",
+        "depth": 1,
+        "dependencies": {
+          "[Sandringham House]": "f0c161d5"
+        },
+        "depends_on": [
+          "f0c161d5"
+        ],
+        "answer": "George V was King of the United Kingdom and the British Dominions, and Emperor of India.",
+        "reasoning": "The question asks about the title held by the resident of Sandringham House. The document 'George V' states that George V was King of the United Kingdom and the British Dominions, Emperor of India, and that he died at Sandringham House. Therefore, this document directly answers the question by providing his title and linking him to Sandringham House.",
+        "cited_from": "George V",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Sandringham time",
+          "Appleton Water Tower",
+          "Wolferton railway station",
+          "Michael Sweetser House",
+          "George V"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "630fb0bc",
+        "to": "f0c161d5",
+        "type": "decomposition"
+      },
+      {
+        "from": "630fb0bc",
+        "to": "ec96fb2d",
+        "type": "decomposition"
+      },
+      {
+        "from": "f0c161d5",
+        "to": "ec96fb2d",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is Sandringham House?",
+      "original_query": "What is Sandringham House?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Sandringham House is a royal estate in Norfolk, England. The Appleton Water Tower was constructed to improve the water supply to it and its estate, and Wolferton railway station was known as the nearest station to it.",
+      "reasoning": "The question asks about Sandringham House. I looked for mentions of Sandringham House in the provided documents. Document 'Appleton Water Tower' mentions that the tower was built to improve the water supply to 'Sandringham House and its estate'. Document 'Wolferton railway station' states it was the 'nearest station to Sandringham House'. These documents provide context about Sandringham House being a royal estate and its location relative to these structures.",
+      "cited_from": "Appleton Water Tower",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Sandringham time",
+        "Appleton Water Tower",
+        "Wolferton railway station"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What title did the resident of Sandringham House hold?",
+      "original_query": "What title did the resident of [Sandringham House] hold?",
+      "dependencies": {
+        "[Sandringham House]": "f0c161d5"
+      },
+      "depends_on": [
+        "f0c161d5"
+      ],
+      "answer": "George V was King of the United Kingdom and the British Dominions, and Emperor of India.",
+      "reasoning": "The question asks about the title held by the resident of Sandringham House. The document 'George V' states that George V was King of the United Kingdom and the British Dominions, Emperor of India, and that he died at Sandringham House. Therefore, this document directly answers the question by providing his title and linking him to Sandringham House.",
+      "cited_from": "George V",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Sandringham time",
+        "Appleton Water Tower",
+        "Wolferton railway station",
+        "Michael Sweetser House",
+        "George V"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

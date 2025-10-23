@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "02eaded8",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "5f57d69e",
+        "c73f2e62"
+      ]
+    },
+    {
+      "id": "5f57d69e",
+      "query": "What is the birth city of Mahdi Tajik?",
+      "original_query": "What is the birth city of Mahdi Tajik?",
+      "parent_id": "02eaded8",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "The question asks for the birth city of Mahdi Tajik. I scanned the provided documents for information related to Mahdi Tajik. Document 'Mahdi Tajik' explicitly states his birth city: 'Mahdi Tajik (born 1381, Tehran)'. Therefore, this document directly answers the question.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "c73f2e62",
+      "query": "What region is Qaleh Now-e Khaleseh in Tehran located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in #1 located?",
+      "parent_id": "02eaded8",
+      "depth": 1,
+      "dependencies": {
+        "#1": "5f57d69e"
+      },
+      "depends_on": [
+        "5f57d69e"
+      ],
+      "answer": "Qaleh Now-e Khaleseh is located in Qaleh Now Rural District, Qaleh Now District, Ray County, Tehran Province, Iran.",
+      "reasoning": "The question asks for the region of Qaleh Now-e Khaleseh in Tehran. Document Qaleh Now-e Khaleseh, Tehran explicitly states that the village is in 'Qaleh Now Rural District, Qaleh Now District, Ray County, Tehran Province, Iran'. This directly answers the question by providing the administrative divisions it belongs to within Tehran.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "02eaded8",
+      "to": "5f57d69e",
+      "type": "decomposition"
+    },
+    {
+      "from": "02eaded8",
+      "to": "c73f2e62",
+      "type": "decomposition"
+    },
+    {
+      "from": "5f57d69e",
+      "to": "c73f2e62",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

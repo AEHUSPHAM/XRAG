@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__52582_47867",
+  "question": "How many championships in a row were won by the person who played in the most NBA finals games?",
+  "final_answer": "The person who played in the most NBA finals games won 8 championships in a row.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who played in the most NBA finals games?",
+      "query": "Who played in the most NBA finals games?",
+      "query_for_relevance": "Who played in the most NBA finals games?",
+      "retrieved_docs": [
+        {
+          "id": "NBA Finals",
+          "text": "A total of 19 franchises have won the NBA Finals, with the Golden State Warriors the current champion. The Boston Celtics hold the record for the most victories, having won the competition 17 times, as well as winning the competition the most times in a row, winning it eight times from 1959 to 1966. The Los Angeles Lakers have contested the NBA Finals the most times, with 31 appearances. The Eastern Conference has provided the most champions, with 38 wins from ten franchises; the Western Conference has 32, from nine franchises.",
+          "score": 0.67529296875
+        },
+        {
+          "id": "NBA Finals",
+          "text": "Most years in Finals (12) -- Bill Russell Most games played in Finals (70) -- Bill Russell Most career points in Finals (1,679) -- Jerry West Most career assists in Finals (584) -- Magic Johnson Most career rebounds in Finals (1,718) -- Bill Russell Most career blocks in Finals (116) -- Kareem Abdul - Jabbar Most career steals in Finals (102) -- Magic Johnson Most career turnovers in Finals (190) -- Magic Johnson",
+          "score": 0.63720703125
+        },
+        {
+          "id": "List of oldest and youngest National Basketball Association players",
+          "text": "The oldest player ever to play in the NBA was Nat Hickey who played one game in the 1947 -- 48 season when he was 45 years and 363 days old. Hickey, who was coaching the Providence Steamrollers at the time, decided to activate himself and played in a game for the Steamrollers. In his first and only game as a player for the Steamrollers, he missed all six of his shot attempts and only scored two points from three free throw attempts. The second oldest player is Kevin Willis. Willis, who had played 20 seasons (excluding the 1988 -- 89 season he missed due to injury) in the league before he sat out the 2005 -- 06 season and earned a contract with the Dallas Mavericks on April 2, 2007. He then played 5 games for the Mavericks at the age of 44. The third oldest player is Hall of Famer Robert Parish. Parish, who starred with the Boston Celtics in the 1980s, played his last season with the Chicago Bulls at the age of 43. He played in 1,611 regular season games during his 21 - year career, more than any other player in NBA history. When the Bulls won the 1997 Finals, Parish became the oldest player ever to win the NBA championship. There are currently 27 players who played in the NBA after they turned 40.",
+          "score": 0.5791015625
+        }
+      ],
+      "answer": "Bill Russell played in the most NBA Finals games."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What years did that person win NBA championships?",
+      "query": "What years did that person win NBA championships?\n\nPrevious context:  Bill Russell played in the most NBA Finals games.",
+      "query_for_relevance": "What years did that person win NBA championships?",
+      "retrieved_docs": [
+        {
+          "id": "NBA Finals",
+          "text": "Most years in Finals (12) -- Bill Russell Most games played in Finals (70) -- Bill Russell Most career points in Finals (1,679) -- Jerry West Most career assists in Finals (584) -- Magic Johnson Most career rebounds in Finals (1,718) -- Bill Russell Most career blocks in Finals (116) -- Kareem Abdul - Jabbar Most career steals in Finals (102) -- Magic Johnson Most career turnovers in Finals (190) -- Magic Johnson",
+          "score": 0.66650390625
+        },
+        {
+          "id": "List of NBA players with most championships",
+          "text": "Boston Celtics center Bill Russell holds the record for the most NBA championships won with 11 titles during his 13 - year playing career. He won his first championship with the Boston Celtics in his rookie year. Afterwards, he went on to win 10 championships in the next 12 years, including eight consecutive championships from 1959 to 1966. He won the last two championships in 1968 and 1969 as player - coach. Russell's teammate, Sam Jones, won 10 championships from 1959 to 1969, the second most in NBA history. Four Celtics players, Tom Heinsohn, K.C. Jones, Satch Sanders and John Havlicek, won eight championships each. Two other Celtics, Jim Loscutoff and Frank Ramsey, won seven championships each. Four players, Bob Cousy, Kareem Abdul - Jabbar, Michael Jordan and Scottie Pippen, won six championships each. Jordan and Pippen are members of the Chicago Bulls team who won three consecutive championships twice in the 1990s. George Mikan won 2 championships in the NBL before it merged with the BAA to form the NBA, and won 5 championships in the NBA.",
+          "score": 0.64013671875
+        },
+        {
+          "id": "NBA Finals",
+          "text": "A total of 19 franchises have won the NBA Finals, with the Golden State Warriors the current champion. The Boston Celtics hold the record for the most victories, having won the competition 17 times, as well as winning the competition the most times in a row, winning it eight times from 1959 to 1966. The Los Angeles Lakers have contested the NBA Finals the most times, with 31 appearances. The Eastern Conference has provided the most champions, with 38 wins from ten franchises; the Western Conference has 32, from nine franchises.",
+          "score": 0.6240234375
+        }
+      ],
+      "answer": "Bill Russell won NBA championships in 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1968, and 1969."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the longest streak of consecutive NBA championships won by that person?",
+      "query": "What is the longest streak of consecutive NBA championships won by that person?\n\nPrevious context:  Bill Russell played in the most NBA Finals games. Bill Russell won NBA championships in 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1968, and 1969.",
+      "query_for_relevance": "What is the longest streak of consecutive NBA championships won by that person?",
+      "retrieved_docs": [
+        {
+          "id": "List of NBA players with most championships",
+          "text": "Boston Celtics center Bill Russell holds the record for the most NBA championships won with 11 titles during his 13 - year playing career. He won his first championship with the Boston Celtics in his rookie year. Afterwards, he went on to win 10 championships in the next 12 years, including eight consecutive championships from 1959 to 1966. He won the last two championships in 1968 and 1969 as player - coach. Russell's teammate, Sam Jones, won 10 championships from 1959 to 1969, the second most in NBA history. Four Celtics players, Tom Heinsohn, K.C. Jones, Satch Sanders and John Havlicek, won eight championships each. Two other Celtics, Jim Loscutoff and Frank Ramsey, won seven championships each. Four players, Bob Cousy, Kareem Abdul - Jabbar, Michael Jordan and Scottie Pippen, won six championships each. Jordan and Pippen are members of the Chicago Bulls team who won three consecutive championships twice in the 1990s. George Mikan won 2 championships in the NBL before it merged with the BAA to form the NBA, and won 5 championships in the NBA.",
+          "score": 0.77294921875
+        },
+        {
+          "id": "Boston Celtics",
+          "text": "With Bill Russell, the Celtics advanced to the 1957 NBA Finals and defeated the St. Louis Hawks in seven games, giving the Celtics the first of their record 17 championships. Russell went on to win 11 championships, making him the most decorated player in NBA history. In 1958, the Celtics again advanced to the NBA Finals, this time losing to the Hawks in 6 games. However, with the acquisition of K.C. Jones that year, the Celtics began a dynasty that would last for more than a decade. In 1959, the Celtics won the NBA Championship after sweeping the Minneapolis Lakers, the first of their record eight consecutive championships. During that time, the Celtics met the Lakers in the Finals five times, starting an intense and often bitter rivalry that has spanned generations. In 1964, the Celtics became the first NBA team to have an all African - American starting lineup. On December 26, 1964, Willie Naulls replaced an injured Tommy Heinsohn, joining Tom 'Satch' Sanders, K.C. Jones, Sam Jones, and Bill Russell in the starting lineup. The Celtics defeated St. Louis 97 -- 84. Boston won its next 11 games with Naulls starting in place of Heinsohn. The Celtics of the late - 1950s -- 1960s are widely considered as one of the most dominant teams of all time.",
+          "score": 0.71044921875
+        },
+        {
+          "id": "NBA Finals",
+          "text": "A total of 19 franchises have won the NBA Finals, with the Golden State Warriors the current champion. The Boston Celtics hold the record for the most victories, having won the competition 17 times, as well as winning the competition the most times in a row, winning it eight times from 1959 to 1966. The Los Angeles Lakers have contested the NBA Finals the most times, with 31 appearances. The Eastern Conference has provided the most champions, with 38 wins from ten franchises; the Western Conference has 32, from nine franchises.",
+          "score": 0.6904296875
+        }
+      ],
+      "answer": "The longest streak of consecutive NBA championships won by Bill Russell is 8."
+    }
+  ],
+  "gct_score": 0.12930310092223996,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6386670271555582,
+      "p_entail": 0.5736536383628845,
+      "faithfulness_impact": 0.40185546875,
+      "link_score": 0.14722926041613718,
+      "query_used": "Who played in the most NBA finals games?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5573122799396515,
+      "p_entail": 0.3819073438644409,
+      "faithfulness_impact": 0.5380859375,
+      "link_score": 0.11452710014323067,
+      "query_used": "What years did that person win NBA championships?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.5462058087189993,
+      "p_entail": 0.5635715126991272,
+      "faithfulness_impact": 0.41650390625,
+      "link_score": 0.12821074555014086,
+      "query_used": "What is the longest streak of consecutive NBA championships won by that person?"
+    }
+  ]
+}

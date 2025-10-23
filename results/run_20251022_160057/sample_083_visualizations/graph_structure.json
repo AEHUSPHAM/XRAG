@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "eb902176",
+      "query": "When were the mosaics at the church in the same city as Hagios Demetrios created?",
+      "original_query": "When were the mosaics at the church in the same city as Hagios Demetrios created?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "38b112c4",
+        "db0b90ab"
+      ]
+    },
+    {
+      "id": "38b112c4",
+      "query": "In which city is Hagios Demetrios located?",
+      "original_query": "In which city is Hagios Demetrios located?",
+      "parent_id": "eb902176",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Hagios Demetrios is located in Thessaloniki, Greece.",
+      "reasoning": "The document 'Hagios Demetrios' explicitly states that Hagios Demetrios is the main sanctuary dedicated to Saint Demetrius, the patron saint of Thessaloniki (in Central Macedonia, Greece).",
+      "cited_from": "Hagios Demetrios",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Hagios Demetrios",
+        "Mosaic",
+        "Mosaic"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "db0b90ab",
+      "query": "When were the mosaics at the church in Thessaloniki created?",
+      "original_query": "When were the mosaics at the church in [the city of Hagios Demetrios] created?",
+      "parent_id": "eb902176",
+      "depth": 1,
+      "dependencies": {
+        "[the city of Hagios Demetrios]": "38b112c4"
+      },
+      "depends_on": [
+        "38b112c4"
+      ],
+      "answer": "The mosaics at the Church of the Holy Apostles in Thessaloniki were created between 1310 and 1314.",
+      "reasoning": "The question asks for the creation date of mosaics in a church in Thessaloniki. I searched the documents for mentions of churches in Thessaloniki and their mosaic creation dates. Document Mosaic states, 'The Church of the Holy Apostles in Thessaloniki was built in 1310\u201314.' This directly answers the question.",
+      "cited_from": "Document Mosaic",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Mosaic",
+        "Mosaic",
+        "Mosaic"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "eb902176",
+      "to": "38b112c4",
+      "type": "decomposition"
+    },
+    {
+      "from": "eb902176",
+      "to": "db0b90ab",
+      "type": "decomposition"
+    },
+    {
+      "from": "38b112c4",
+      "to": "db0b90ab",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

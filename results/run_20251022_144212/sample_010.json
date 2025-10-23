@@ -1,0 +1,119 @@
+{
+  "example_id": 10,
+  "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+  "initial_decomposition": [
+    "Which country is historically associated with the origin of using leeches for blood-letting?",
+    "What is the current national debt of [the country]?"
+  ],
+  "gold_answer": "about $1.18 trillion",
+  "predicted_answer": "Not specified",
+  "final_answer_reasoning": "The context identifies China as the country where leeches began being used for blood-letting. However, it does not provide any information about China's national debt. The debt figure provided is for the United States.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.022172927856445,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "ef0a0bf6",
+        "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "592223d1",
+          "5ffbd9d9"
+        ]
+      },
+      {
+        "id": "592223d1",
+        "query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+        "original_query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+        "parent_id": "ef0a0bf6",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+        "reasoning": "The question asks about the historical origin of using leeches for blood-letting and specifies citing from exactly one document. Document Annelid directly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence provides the answer and the specific country and time period requested.",
+        "cited_from": "Annelid",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "5ffbd9d9",
+        "query": "What is the current national debt of [the country]?",
+        "original_query": "What is the current national debt of [the country]?",
+        "parent_id": "ef0a0bf6",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "As of July 31, 2018, the national debt of the United States was $21.4 trillion, consisting of $15.6 trillion in debt held by the public and $5.7 trillion in intragovernmental holdings.",
+        "reasoning": "The question asks for the current national debt of the country. The document 'National debt of the United States' directly provides this information with a specific date. I looked for figures related to the national debt and found the total amount and its components as of July 31, 2018.",
+        "cited_from": "National debt of the United States",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "ef0a0bf6",
+        "to": "592223d1",
+        "type": "decomposition"
+      },
+      {
+        "from": "ef0a0bf6",
+        "to": "5ffbd9d9",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+      "original_query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+      "reasoning": "The question asks about the historical origin of using leeches for blood-letting and specifies citing from exactly one document. Document Annelid directly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence provides the answer and the specific country and time period requested.",
+      "cited_from": "Annelid",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the current national debt of [the country]?",
+      "original_query": "What is the current national debt of [the country]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "As of July 31, 2018, the national debt of the United States was $21.4 trillion, consisting of $15.6 trillion in debt held by the public and $5.7 trillion in intragovernmental holdings.",
+      "reasoning": "The question asks for the current national debt of the country. The document 'National debt of the United States' directly provides this information with a specific date. I looked for figures related to the national debt and found the total amount and its components as of July 31, 2018.",
+      "cited_from": "National debt of the United States",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

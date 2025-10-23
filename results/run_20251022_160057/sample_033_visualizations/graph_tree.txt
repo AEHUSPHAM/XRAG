@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the performer of Out from Under release her first album?
+
+├── ✓ Who is the performer of the song 'Out from Under'?
+│      → The song 'Out from Under' is performed by American recording...
+└── ✓ When did Britney Spears release her first album?
+       → Britney Spears' first studio album, "...Baby One More Time",...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

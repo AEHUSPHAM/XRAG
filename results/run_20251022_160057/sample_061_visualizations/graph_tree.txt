@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Which year witnessed the formation of the publisher of The Space Vampires?
+
+├── ✓ What is the title of the book published by the publisher of The Space Vampires?
+│      → The Space Vampires was first published in England and the Un...
+├── ✓ Who is the publisher of The Space Vampires?
+│      → The Space Vampires was first published in England and the Un...
+└── ✗ When was Random House formed?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 1
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

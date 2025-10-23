@@ -1,0 +1,20 @@
+{
+  "sample_index": 43,
+  "example_id": "2hop__704076_119680",
+  "question": "In which year did the publisher of Roald Dahl's Guide to Railway Safety cease to exist?",
+  "gold_answer": "2001",
+  "question_decomposition": [
+    {
+      "id": 704076,
+      "question": "Roald Dahl's Guide to Railway Safety >> publisher",
+      "answer": "British Railways Board",
+      "paragraph_support_idx": 6
+    },
+    {
+      "id": 119680,
+      "question": "In which year #1 ceased to exist?",
+      "answer": "2001",
+      "paragraph_support_idx": 14
+    }
+  ]
+}

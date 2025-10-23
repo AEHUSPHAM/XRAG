@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What was the importance to the American Revolution of the battle named after the capital of the county where Princeton is also located?
+
+├── ✓ What battle is named after the capital of the county where Princeton is located?
+│      → The Battle of Princeton.
+└── ✓ What was the importance of the Battle of Princeton to the American Revolution?
+       → The battles of Trenton and Princeton were a boost to the mor...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

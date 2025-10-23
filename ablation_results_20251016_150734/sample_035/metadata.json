@@ -1,0 +1,20 @@
+{
+  "sample_index": 35,
+  "example_id": "2hop__11598_11596",
+  "question": "When did the majority of the patents held by the company the Italian patents firm was representing expire?",
+  "gold_answer": "2015",
+  "question_decomposition": [
+    {
+      "id": 11598,
+      "question": "Which company was the Italian patents firm representing?",
+      "answer": "Sisvel",
+      "paragraph_support_idx": 10
+    },
+    {
+      "id": 11596,
+      "question": "When did the majority of the patents held by #1 expire?",
+      "answer": "2015",
+      "paragraph_support_idx": 8
+    }
+  ]
+}

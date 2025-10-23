@@ -1,0 +1,28 @@
+# requirements.txt
+
+# Core deep learning framework
+torch>=2.0.0
+
+# Hugging Face's main library for models and tokenizers
+transformers>=4.30.0
+
+# For sentence embeddings and cross-encoder models
+sentence-transformers>=2.2.2
+
+# For efficient array operations (used by sentence-transformers)
+numpy>=1.23.5
+
+# For the cosine similarity calculation
+scikit-learn>=1.2.2
+
+# For BGE-M3 embeddings
+FlagEmbedding
+
+# For loading environment variables
+python-dotenv
+
+# Optional: For Google Gemini API support (official SDK)
+google-genai
+
+# For dataset loading
+datasets

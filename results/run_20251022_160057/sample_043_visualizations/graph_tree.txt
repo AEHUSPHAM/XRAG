@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who was the first Muslim elected president of Lal Mia's political party?
+
+├── ✓ Who is Lal Mia's political party?
+│      → Chowdhury Abd-Allah Zaheeruddin, also known as Lal Mia, was ...
+└── ✗ Who was the first Muslim elected president of the Muslim League?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "50120089",
+      "query": "Who founded the publisher of Journal of Bisexuality?",
+      "original_query": "Who founded the publisher of Journal of Bisexuality?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "744401e0",
+        "7638acb5"
+      ]
+    },
+    {
+      "id": "744401e0",
+      "query": "What is the name of the publisher of the Journal of Bisexuality?",
+      "original_query": "What is the name of the publisher of the Journal of Bisexuality?",
+      "parent_id": "50120089",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The publisher of the Journal of Bisexuality is Taylor & Francis Group.",
+      "reasoning": "I looked for information about the publisher of the 'Journal of Bisexuality'. The document 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group'.",
+      "cited_from": "Journal of Bisexuality",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "7638acb5",
+      "query": "Who founded the Journal of Bisexuality?",
+      "original_query": "Who founded #1?",
+      "parent_id": "50120089",
+      "depth": 1,
+      "dependencies": {
+        "#1": "744401e0"
+      },
+      "depends_on": [
+        "744401e0"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "50120089",
+      "to": "744401e0",
+      "type": "decomposition"
+    },
+    {
+      "from": "50120089",
+      "to": "7638acb5",
+      "type": "decomposition"
+    },
+    {
+      "from": "744401e0",
+      "to": "7638acb5",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

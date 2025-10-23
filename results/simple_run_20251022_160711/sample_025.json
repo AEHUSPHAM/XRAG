@@ -1,0 +1,58 @@
+{
+  "example_id": 25,
+  "question": "What county shares a border with the county where Bill Short was born?",
+  "initial_decomposition": [
+    "What county was Bill Short born in?",
+    "What counties share a border with [the birth county of Bill Short]?"
+  ],
+  "gold_answer": "Greene County",
+  "predicted_answer": "There is not enough information to determine which county shares a border with the county where Bill Short was born.",
+  "final_answer_reasoning": "The first sub-question established that Bill Short was born in Kingston, New York. However, the second sub-question, which aimed to identify bordering counties, returned 'Not enough information'. This indicates that the provided sources for Kingston, New York, and Chichester, New York, did not contain the necessary geographical data to list the bordering counties. Therefore, without knowing the bordering counties of Kingston, New York, it's impossible to answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.968118906021118,
+  "reasoning_steps": [
+    {
+      "query": "What county was Bill Short born in?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Bill Short was born in Kingston, New York.",
+      "reasoning": "The document 'Bill Short' states that William Ross Short was born in Kingston, New York. The document 'Kingston (town), New York' confirms that Kingston is a town in Ulster County, New York. Therefore, Bill Short was born in Kingston, which is in Ulster County, New York.",
+      "cited_from": [
+        "Bill Short",
+        "Kingston (town), New York"
+      ],
+      "retrieved_doc_ids": [
+        "Bill Short",
+        "Kingston (town), New York",
+        "Tatra County",
+        "Chichester, New York",
+        "Northern Territory"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "What counties share a border with [the birth county of Bill Short]?",
+      "resolved_query": "What counties share a border with Kingston, New York?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention that the Town of Kingston is in Ulster County, New York. Document 'Chichester, New York' states that Chichester is next to the borderline between Ulster County and Greene County. However, none of the documents explicitly state which counties share a border with the Town of Kingston itself. Therefore, there is not enough information to answer the question.",
+      "cited_from": [
+        "Kingston (town), New York",
+        "Chichester, New York"
+      ],
+      "retrieved_doc_ids": [
+        "Kingston (town), New York",
+        "Chichester, New York",
+        "Geography of Yukon",
+        "Tatra County",
+        "Northern Territory"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

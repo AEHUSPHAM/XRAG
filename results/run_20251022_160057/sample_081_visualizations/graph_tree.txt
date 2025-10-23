@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the civil war start in the country where Ana Maria is a citizen?
+
+├── ✗ What country is Ana Maria a citizen of?
+│      → Not enough information
+└── ✓ When did the civil war start in Not enough information?
+       → The civil war in Sierra Leone began on March 23, 1991.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

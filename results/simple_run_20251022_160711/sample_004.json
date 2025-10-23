@@ -1,0 +1,72 @@
+{
+  "example_id": 4,
+  "question": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+  "initial_decomposition": [
+    "Who is Alfred Seaman?",
+    "What county is [Alfred Seaman's birthplace]?",
+    "Who is the composer of Rhapsody No. 1, named after and inspired by [the county Seaman was born in]?"
+  ],
+  "gold_answer": "Ralph Vaughan Williams",
+  "predicted_answer": "The composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born, is Ralph Vaughan Williams.",
+  "final_answer_reasoning": "The original question asks for the composer of Rhapsody No. 1, which is named after and inspired by Alfred Seaman's birthplace.  Sub-answer A1 establishes that Alfred Seaman was born in Norfolk. Sub-answer A2 confirms that Norfolk is an English county. Sub-answer A3 directly answers the question by stating that Ralph Vaughan Williams composed the Norfolk Rhapsodies. Therefore, by connecting Alfred Seaman's birthplace (Norfolk) to the composition (Norfolk Rhapsodies) and its composer (Ralph Vaughan Williams), the final answer is derived.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.327718257904053,
+  "reasoning_steps": [
+    {
+      "query": "Who is Alfred Seaman?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in several other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+      "reasoning": "The document 'Alfred Seaman' directly provides all the information needed to answer the question about who Alfred Seaman is, including his birth year, birthplace, early career, hobby, and the locations of his photography studios.",
+      "cited_from": [
+        "Document Alfred Seaman"
+      ],
+      "retrieved_doc_ids": [
+        "Seaman, Ohio",
+        "Johannes Alfred Hultman",
+        "Noblesville West Middle School shooting",
+        "Alfred Seaman",
+        "Norfolk Rhapsodies"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "What county is [Alfred Seaman's birthplace]?",
+      "resolved_query": "What county is Norfolk?",
+      "dependencies": {},
+      "answer": "Norfolk is an English county.",
+      "reasoning": "The document 'Norfolk Rhapsodies' states that the folk songs used by Ralph Vaughan Williams were collected in the 'English county of Norfolk'. This directly answers the question about what kind of place Norfolk is.",
+      "cited_from": [
+        "Norfolk Rhapsodies"
+      ],
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Alfred Seaman",
+        "Seaman, Ohio"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the composer of Rhapsody No. 1, named after and inspired by [the county Seaman was born in]?",
+      "resolved_query": "Who is the composer of Rhapsody No. 1, named after and inspired by Norfolk?",
+      "dependencies": {},
+      "answer": "Ralph Vaughan Williams composed the Norfolk Rhapsodies.",
+      "reasoning": "The question asks for the composer of 'Rhapsody No. 1, named after and inspired by Norfolk'. Document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question by identifying the composer and the inspiration for the rhapsodies, including the first one.",
+      "cited_from": [
+        "Norfolk Rhapsodies"
+      ],
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Rhapsody (Ashton)",
+        "Zigeunerweisen"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

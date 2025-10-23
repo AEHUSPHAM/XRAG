@@ -1,0 +1,91 @@
+{
+  "example_id": 8,
+  "question": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+  "initial_decomposition": [
+    "Who is the performer of As Seen Through Windows?",
+    "What country released [the performer of As Seen Through Windows]?",
+    "What is the country of the 48th Highlanders?",
+    "Where is the headquarters of the 48th Highlanders of [the country that released the performer]?"
+  ],
+  "gold_answer": "Moss Park Armoury",
+  "predicted_answer": "The headquarters of the 48th Highlanders of Canada, the country which released the performer of As Seen Through Windows (Bell Orchestre), is located in Toronto, parading out of Moss Park Armoury.",
+  "final_answer_reasoning": "The original question asks for the headquarters of the 48th Highlanders of the country that released the performer of 'As Seen Through Windows'.\n\nStep 1: Identify the performer of 'As Seen Through Windows'. According to A1, the performer is the Canadian band Bell Orchestre.\n\nStep 2: Determine the country that released Bell Orchestre. According to A2, this country is Canada.\n\nStep 3: Confirm the country of the 48th Highlanders. According to A3, the 48th Highlanders are of Canada.\n\nStep 4: Find the headquarters of the 48th Highlanders of Canada. According to A4, their headquarters is located in Toronto, parading out of Moss Park Armoury.\n\nSynthesizing these steps, the country that released the performer (Canada) is the same country as the 48th Highlanders (Canada). Therefore, the headquarters of the 48th Highlanders of Canada is the direct answer to the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 7.721487998962402,
+  "reasoning_steps": [
+    {
+      "query": "Who is the performer of As Seen Through Windows?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The performer of As Seen Through Windows is Canadian band Bell Orchestre.",
+      "reasoning": "The document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' This directly answers the question about the performer of the album.",
+      "cited_from": [
+        "As Seen Through Windows"
+      ],
+      "retrieved_doc_ids": [
+        "As Seen Through Windows",
+        "Still in Saigon",
+        "Circuit's Edge"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What country released [the performer of As Seen Through Windows]?",
+      "resolved_query": "What country released Bell Orchestre?",
+      "dependencies": {},
+      "answer": "Canada",
+      "reasoning": "The document 'Bell Orchestre' explicitly states that Bell Orchestre is a six-piece instrumental band from Montreal, Quebec, Canada. Therefore, Canada is the country of origin for Bell Orchestre.",
+      "cited_from": [
+        "Bell Orchestre"
+      ],
+      "retrieved_doc_ids": [
+        "Bell Orchestre",
+        "As Seen Through Windows",
+        "Country of the Deaf"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the country of the 48th Highlanders?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Canada",
+      "reasoning": "Document 48th Highlanders of Canada explicitly states that the 48th Highlanders of Canada is a 'Canadian Forces Primary Reserve' infantry regiment. The mention of 'Canadian Forces' directly indicates the country of origin.",
+      "cited_from": [
+        "48th Highlanders of Canada"
+      ],
+      "retrieved_doc_ids": [
+        "48th Highlanders of Canada",
+        "48th Armored Medical Battalion",
+        "Nepal"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Where is the headquarters of the 48th Highlanders of [the country that released the performer]?",
+      "resolved_query": "Where is the headquarters of the 48th Highlanders of Canada?",
+      "dependencies": {
+        "step_2": "What country released [the performer of As Seen Through Windows]?",
+        "step_3": "What is the country of the 48th Highlanders?"
+      },
+      "answer": "The headquarters of the 48th Highlanders of Canada is located in Toronto, parading out of Moss Park Armoury.",
+      "reasoning": "Document 48th Highlanders of Canada explicitly states that the regiment is 'based in Toronto, parading out of Moss Park Armoury'. This directly answers the question about the location of their headquarters.",
+      "cited_from": [
+        "48th Highlanders of Canada"
+      ],
+      "retrieved_doc_ids": [
+        "48th Highlanders of Canada",
+        "48th Armored Medical Battalion",
+        "Highland, Marion County, West Virginia"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

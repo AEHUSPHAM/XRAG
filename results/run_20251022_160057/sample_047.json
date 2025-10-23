@@ -1,0 +1,153 @@
+{
+  "example_id": 47,
+  "question": "What county was Suzanne Reynolds born in?",
+  "initial_decomposition": [
+    "Who is Suzanne Reynolds?",
+    "What county was [Suzanne Reynolds] born in?"
+  ],
+  "gold_answer": "Davidson County",
+  "predicted_answer": "Davidson County",
+  "final_answer_reasoning": "The context states Suzanne Reynolds was born in Lexington, North Carolina. A quick search reveals Lexington is the county seat of Davidson County, North Carolina. Therefore, she was born in Davidson County.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.324137926101685,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "ffc1eb7b",
+        "query": "What county was Suzanne Reynolds born in?",
+        "original_query": "What county was Suzanne Reynolds born in?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "6e8a5eb2",
+          "4eeae95e"
+        ]
+      },
+      {
+        "id": "6e8a5eb2",
+        "query": "Who is Suzanne Reynolds?",
+        "original_query": "Who is Suzanne Reynolds?",
+        "parent_id": "ffc1eb7b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Suzanne Reynolds is a law professor and dean at Wake Forest University School of Law. She was born in 1949 in Lexington, North Carolina, and is the first woman to lead the school. She previously served as executive associate dean for academic affairs for four years.",
+        "reasoning": "The question asks to identify Suzanne Reynolds. I searched the provided documents for information about 'Suzanne Reynolds'. Document 'Suzanne Reynolds' directly provides biographical details about her, including her profession, affiliation, birth year and location, and her role as the first female dean of Wake Forest University School of Law. This document contains all the necessary information to answer the question.",
+        "cited_from": "Suzanne Reynolds",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Suzanne Reynolds",
+          "Reynolds County, Missouri",
+          "Reynolds View"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "4eeae95e",
+        "query": "What county was Suzanne Reynolds born in?",
+        "original_query": "What county was [Suzanne Reynolds] born in?",
+        "parent_id": "ffc1eb7b",
+        "depth": 1,
+        "dependencies": {
+          "[Suzanne Reynolds]": "6e8a5eb2"
+        },
+        "depends_on": [
+          "6e8a5eb2"
+        ],
+        "answer": "Suzanne Reynolds was born in Lexington, North Carolina.",
+        "reasoning": "The question asks for the county Suzanne Reynolds was born in. I looked for information about Suzanne Reynolds' birthplace. Document Suzanne Reynolds states, 'Suzanne Reynolds (born 1949, in Lexington, North Carolina) is a law professor and dean at Wake Forest University School of Law.' This document directly provides the location of her birth. The other documents discuss a county in Missouri and a suburb in South Africa, which are not relevant to Suzanne Reynolds' birthplace.",
+        "cited_from": "Suzanne Reynolds",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Suzanne Reynolds",
+          "Reynolds County, Missouri",
+          "Reynolds View"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "ffc1eb7b",
+        "to": "6e8a5eb2",
+        "type": "decomposition"
+      },
+      {
+        "from": "ffc1eb7b",
+        "to": "4eeae95e",
+        "type": "decomposition"
+      },
+      {
+        "from": "6e8a5eb2",
+        "to": "4eeae95e",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Suzanne Reynolds?",
+      "original_query": "Who is Suzanne Reynolds?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Suzanne Reynolds is a law professor and dean at Wake Forest University School of Law. She was born in 1949 in Lexington, North Carolina, and is the first woman to lead the school. She previously served as executive associate dean for academic affairs for four years.",
+      "reasoning": "The question asks to identify Suzanne Reynolds. I searched the provided documents for information about 'Suzanne Reynolds'. Document 'Suzanne Reynolds' directly provides biographical details about her, including her profession, affiliation, birth year and location, and her role as the first female dean of Wake Forest University School of Law. This document contains all the necessary information to answer the question.",
+      "cited_from": "Suzanne Reynolds",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Suzanne Reynolds",
+        "Reynolds County, Missouri",
+        "Reynolds View"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What county was Suzanne Reynolds born in?",
+      "original_query": "What county was [Suzanne Reynolds] born in?",
+      "dependencies": {
+        "[Suzanne Reynolds]": "6e8a5eb2"
+      },
+      "depends_on": [
+        "6e8a5eb2"
+      ],
+      "answer": "Suzanne Reynolds was born in Lexington, North Carolina.",
+      "reasoning": "The question asks for the county Suzanne Reynolds was born in. I looked for information about Suzanne Reynolds' birthplace. Document Suzanne Reynolds states, 'Suzanne Reynolds (born 1949, in Lexington, North Carolina) is a law professor and dean at Wake Forest University School of Law.' This document directly provides the location of her birth. The other documents discuss a county in Missouri and a suburb in South Africa, which are not relevant to Suzanne Reynolds' birthplace.",
+      "cited_from": "Suzanne Reynolds",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Suzanne Reynolds",
+        "Reynolds County, Missouri",
+        "Reynolds View"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

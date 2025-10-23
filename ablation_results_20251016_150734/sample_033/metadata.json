@@ -1,0 +1,20 @@
+{
+  "sample_index": 33,
+  "example_id": "2hop__135799_442683",
+  "question": "What languages are spoken, written or signed by the person the Schiff test is named after?",
+  "gold_answer": "Italian",
+  "question_decomposition": [
+    {
+      "id": 135799,
+      "question": "Whom is Schiff test named after?",
+      "answer": "Hugo Schiff",
+      "paragraph_support_idx": 17
+    },
+    {
+      "id": 442683,
+      "question": "#1 >> languages spoken, written or signed",
+      "answer": "Italian",
+      "paragraph_support_idx": 13
+    }
+  ]
+}

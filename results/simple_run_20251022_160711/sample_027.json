@@ -1,0 +1,54 @@
+{
+  "example_id": 27,
+  "question": "By what means did the British govern the area with the only Reformed church?",
+  "initial_decomposition": [
+    "What area had the only Reformed church?",
+    "By what means did the British govern [the area with the only Reformed church]?"
+  ],
+  "gold_answer": "British protectorate",
+  "predicted_answer": "The British governed Tuvalu, the area with the only Reformed church, first as a British Protectorate from 1892 to 1916, with administration handled by a Resident Commissioner as part of the British Western Pacific Territories. Subsequently, from 1916 to 1974, it was administered as part of the Gilbert and Ellice Islands colony.",
+  "final_answer_reasoning": "The reasoning process involved synthesizing the information from two sub-questions. Q1 identified the area with the only Reformed church as Tuvalu. Q2 then provided the specific means by which the British governed this area. By combining these two pieces of information, the final answer directly addresses the original question by stating that the British governed Tuvalu (identified as the area with the only Reformed church) through a Protectorate and later as part of a larger colony, detailing the administrative structures and timeframes involved.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.784329891204834,
+  "reasoning_steps": [
+    {
+      "query": "What area had the only Reformed church?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Tuvalu has the only established church in the Reformed tradition in the world.",
+      "reasoning": "The document 'Protestantism' explicitly states that 'Tuvalu has the only established church in Reformed tradition in the world'. This directly answers the question about which area has the only Reformed church.",
+      "cited_from": [
+        "Protestantism"
+      ],
+      "retrieved_doc_ids": [
+        "First Christian Reformed Church of Toronto",
+        "Dutch Reformed Church at Romopock",
+        "Greenpoint Reformed Church",
+        "Protestantism",
+        "Presbyterian Reformed Church (North America)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "By what means did the British govern [the area with the only Reformed church]?",
+      "resolved_query": "By what means did the British govern Tuvalu?",
+      "dependencies": {},
+      "answer": "The British governed Tuvalu, previously known as the Ellice Islands, as a British Protectorate from 1892 to 1916, administered by a Resident Commissioner as part of the British Western Pacific Territories (BWPT). Following this, it was administered as part of the Gilbert and Ellice Islands colony from 1916 to 1974.",
+      "reasoning": "The document 'Tuvalu' explicitly states the administrative history of the islands under British rule. It mentions that the islands came under Britain's sphere of influence in the late 19th century and were declared a British Protectorate. It further details that they were administered by a Resident Commissioner as part of the British Western Pacific Territories (BWPT) from 1892 to 1916, and then as part of the Gilbert and Ellice Islands colony from 1916 to 1974. This directly answers the question about the means of British governance.",
+      "cited_from": [
+        "Tuvalu"
+      ],
+      "retrieved_doc_ids": [
+        "Tuvalu",
+        "Protestantism",
+        "Plymouth Colony"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

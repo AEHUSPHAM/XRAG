@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__120751_127300",
+  "question": "When was the inception of the company that released Poptropica?",
+  "removed_document_id": "Pearson Education",
+  "removed_document_title": "Pearson Education",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about when Pearson Education's Family Education Network was founded.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which company released Poptropica?",
+      "query": "Which company released Poptropica?",
+      "query_for_relevance": "Which company released Poptropica?",
+      "retrieved_docs": [
+        {
+          "id": "Poptropica",
+          "text": "Poptropica is an online role-playing game, developed in 2007 by Pearson Education's Family Education Network, and targeted towards children aged 6 to 15. \"Poptropica\" was primarily the creation of Jeff Kinney, the author of the \"Diary of a Wimpy Kid\" series. As of 2015, he remains at the company as the Creative Director.",
+          "score": 0.5625
+        },
+        {
+          "id": "Pok\u00e9mon (video game series)",
+          "text": "Pok\u00e9mon Genres Adventure Augmented reality Fighting Puzzle Role - playing Strategy Developer (s) Ambrella Bandai Namco Entertainment Chunsoft Creatures Inc. Game Freak Genius Sonority HAL Laboratory Hudson Soft Intelligent Systems Niantic Labs Nintendo Tecmo Koei Publisher (s) Nintendo Creator (s) Satoshi Tajiri Platforms Android Arcade Game Boy Game Boy Advance Game Boy Color GameCube iOS Nintendo 3DS Nintendo 64 Nintendo DS Nintendo Switch Wii Wii U Platform of origin Game Boy Year of inception First release Pok\u00e9mon Red and Blue February 27, 1996 Latest release Pok\u00e9mon Ultra Sun and Ultra Moon November 17, 2017",
+          "score": 0.399169921875
+        },
+        {
+          "id": "Adidas Telstar 18",
+          "text": "Telstar 18 The Adidas Telstar 18. Type Ball Inception 2017 (2017) Manufacturer Adidas (Speed Sports) Available Yes Current supplier Sialkot, Pakistan (official World Cup match balls) Speed Sports Last production year 2018",
+          "score": 0.329345703125
+        }
+      ],
+      "answer": "Pearson Education's Family Education Network released Poptropica."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When was that company founded?",
+      "query": "When was that company founded?\n\nPrevious context:  Pearson Education's Family Education Network released Poptropica.",
+      "query_for_relevance": "When was that company founded?",
+      "retrieved_docs": [
+        {
+          "id": "Poptropica",
+          "text": "Poptropica is an online role-playing game, developed in 2007 by Pearson Education's Family Education Network, and targeted towards children aged 6 to 15. \"Poptropica\" was primarily the creation of Jeff Kinney, the author of the \"Diary of a Wimpy Kid\" series. As of 2015, he remains at the company as the Creative Director.",
+          "score": 0.6240234375
+        },
+        {
+          "id": "Pok\u00e9mon (video game series)",
+          "text": "Pok\u00e9mon Genres Adventure Augmented reality Fighting Puzzle Role - playing Strategy Developer (s) Ambrella Bandai Namco Entertainment Chunsoft Creatures Inc. Game Freak Genius Sonority HAL Laboratory Hudson Soft Intelligent Systems Niantic Labs Nintendo Tecmo Koei Publisher (s) Nintendo Creator (s) Satoshi Tajiri Platforms Android Arcade Game Boy Game Boy Advance Game Boy Color GameCube iOS Nintendo 3DS Nintendo 64 Nintendo DS Nintendo Switch Wii Wii U Platform of origin Game Boy Year of inception First release Pok\u00e9mon Red and Blue February 27, 1996 Latest release Pok\u00e9mon Ultra Sun and Ultra Moon November 17, 2017",
+          "score": 0.4169921875
+        },
+        {
+          "id": "Surf Excel",
+          "text": "Surf Excel Surf Excel logo. Inception 1948 Manufacturer Unilever Available Bangladesh, Pakistan, Sri Lanka, India Website Surf Excel Pakistan Surf Excel Srilanka Surf Excel India",
+          "score": 0.392578125
+        }
+      ],
+      "answer": "The provided context does not contain information about when Pearson Education's Family Education Network was founded."
+    }
+  ],
+  "gct_score": 0.13800819688061675,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5085689425468445,
+      "p_entail": 0.6376979351043701,
+      "faithfulness_impact": 0.431640625,
+      "link_score": 0.13998682335741056,
+      "query_used": "Which company released Poptropica?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.45287415385246277,
+      "p_entail": 0.9907941222190857,
+      "faithfulness_impact": 0.30322265625,
+      "link_score": 0.1360575370555461,
+      "query_used": "When was that company founded?"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__144408_215084",
+  "question": "Jan \u0160indel's was born in what country?",
+  "removed_document_id": "Hradec Kr\u00e1lov\u00e9",
+  "removed_document_title": "Hradec Kr\u00e1lov\u00e9",
+  "num_docs_in_ablation": 19,
+  "final_answer": "Jan \u0160indel was born in Bohemia.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is Jan \u0160indel?",
+      "query": "Who is Jan \u0160indel?",
+      "query_for_relevance": "Who is Jan \u0160indel?",
+      "retrieved_docs": [
+        {
+          "id": "Jan \u0160indel",
+          "text": "Jan \u0160indel was born in the Bohemian town Hradec Kr\u00e1lov\u00e9 probably in the 1370s. As a young man he came to Prague to study at Charles University. In 1395 or 1399 he became the Master of Arts at Prague University. In 1406 he worked at the parish school of the St. Nicolas Church in the Lesser Town of Prague. Later he worked as a teacher of mathematics in Vienna, where he also studied medicine. Then he came back to Prague and became the professor of astronomy at Charles University, where he became Doctor of Medicine and rector of the university in 1410.",
+          "score": 0.59716796875
+        },
+        {
+          "id": "Jan Schnider",
+          "text": "Jan Schnider (born January 7, 1983 in Oensingen) is a beach volleyball player from Switzerland, who with his team mate Martin Laciga is representing his native country at the 2008 Summer Olympics, in Beijing, China.",
+          "score": 0.48974609375
+        },
+        {
+          "id": "Jan Cremer",
+          "text": "Jan Cremer (; born 20 April 1940, Enschede, Netherlands) is a Dutch author, photographer and painter. His best known work is the novel \"\" (\"I, Jan Cremer\"; 1964) and the sequel \"Ik, Jan Cremer, tweede boek\" (\"I, Jan Cremer, second book\"; 1966). The publication of this book created scandal in the Netherlands because of its explicit sexual contents. He has since been active as photographer and painter.",
+          "score": 0.359130859375
+        }
+      ],
+      "answer": "Jan \u0160indel was born in Hradec Kr\u00e1lov\u00e9, became a Master of Arts at Prague University, worked as a teacher of mathematics, and later became a professor of astronomy, Doctor of Medicine, and rector of Charles University in 1410."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is Jan \u0160indel's birthplace (city/region)?",
+      "query": "What is Jan \u0160indel's birthplace (city/region)?\n\nPrevious context:  Jan \u0160indel was born in Hradec Kr\u00e1lov\u00e9, became a Master of Arts at Prague University, worked as a teacher of mathematics, and later became a professor of astronomy, Doctor of Medicine, and rector of Charles University in 1410.",
+      "query_for_relevance": "What is Jan \u0160indel's birthplace (city/region)?",
+      "retrieved_docs": [
+        {
+          "id": "Jan \u0160indel",
+          "text": "Jan \u0160indel was born in the Bohemian town Hradec Kr\u00e1lov\u00e9 probably in the 1370s. As a young man he came to Prague to study at Charles University. In 1395 or 1399 he became the Master of Arts at Prague University. In 1406 he worked at the parish school of the St. Nicolas Church in the Lesser Town of Prague. Later he worked as a teacher of mathematics in Vienna, where he also studied medicine. Then he came back to Prague and became the professor of astronomy at Charles University, where he became Doctor of Medicine and rector of the university in 1410.",
+          "score": 0.904296875
+        },
+        {
+          "id": "Prague astronomical clock",
+          "text": "The oldest part of the Orloj, the mechanical clock and astronomical dial, dates back to 1410 when it was made by clockmaker Mikul\u00e1\u0161 of Kada\u0148 and Jan \u0160indel, then later a professor of mathematics and astronomy at Charles University. The first recorded mention of the clock was on 9 October 1410. Later, presumably around 1490, the calendar dial was added and the clock facade was decorated with gothic sculptures.",
+          "score": 0.493408203125
+        },
+        {
+          "id": "Sazhdenik",
+          "text": "Sazhdenik is a village in Kyustendil Municipality, Kyustendil Province, south-western Bulgaria. It is the birthplace of Czech politician Vaclav Klaus.",
+          "score": 0.433349609375
+        }
+      ],
+      "answer": "Jan \u0160indel's birthplace is Hradec Kr\u00e1lov\u00e9."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What country was that birthplace located in at the time of Jan \u0160indel's birth?",
+      "query": "What country was that birthplace located in at the time of Jan \u0160indel's birth?\n\nPrevious context:  Jan \u0160indel was born in Hradec Kr\u00e1lov\u00e9, became a Master of Arts at Prague University, worked as a teacher of mathematics, and later became a professor of astronomy, Doctor of Medicine, and rector of Charles University in 1410. Jan \u0160indel's birthplace is Hradec Kr\u00e1lov\u00e9.",
+      "query_for_relevance": "What country was that birthplace located in at the time of Jan \u0160indel's birth?",
+      "retrieved_docs": [
+        {
+          "id": "Jan \u0160indel",
+          "text": "Jan \u0160indel was born in the Bohemian town Hradec Kr\u00e1lov\u00e9 probably in the 1370s. As a young man he came to Prague to study at Charles University. In 1395 or 1399 he became the Master of Arts at Prague University. In 1406 he worked at the parish school of the St. Nicolas Church in the Lesser Town of Prague. Later he worked as a teacher of mathematics in Vienna, where he also studied medicine. Then he came back to Prague and became the professor of astronomy at Charles University, where he became Doctor of Medicine and rector of the university in 1410.",
+          "score": 0.89111328125
+        },
+        {
+          "id": "Prague astronomical clock",
+          "text": "The oldest part of the Orloj, the mechanical clock and astronomical dial, dates back to 1410 when it was made by clockmaker Mikul\u00e1\u0161 of Kada\u0148 and Jan \u0160indel, then later a professor of mathematics and astronomy at Charles University. The first recorded mention of the clock was on 9 October 1410. Later, presumably around 1490, the calendar dial was added and the clock facade was decorated with gothic sculptures.",
+          "score": 0.4833984375
+        },
+        {
+          "id": "Sazhdenik",
+          "text": "Sazhdenik is a village in Kyustendil Municipality, Kyustendil Province, south-western Bulgaria. It is the birthplace of Czech politician Vaclav Klaus.",
+          "score": 0.474853515625
+        }
+      ],
+      "answer": "At the time of Jan \u0160indel's birth, Hradec Kr\u00e1lov\u00e9 was located in Bohemia."
+    }
+  ],
+  "gct_score": 0.10495441108695468,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5820507804552714,
+      "p_entail": 0.09279540926218033,
+      "faithfulness_impact": 0.53173828125,
+      "link_score": 0.0287200568251315,
+      "query_used": "Who is Jan \u0160indel?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5225137968858083,
+      "p_entail": 0.987957775592804,
+      "faithfulness_impact": 0.3330078125,
+      "link_score": 0.171905815287459,
+      "query_used": "What is Jan \u0160indel's birthplace (city/region)?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.5258794029553732,
+      "p_entail": 0.9966643452644348,
+      "faithfulness_impact": 0.44677734375,
+      "link_score": 0.23416728736017114,
+      "query_used": "What country was that birthplace located in at the time of Jan \u0160indel's birth?"
+    }
+  ]
+}

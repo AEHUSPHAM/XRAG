@@ -1,0 +1,157 @@
+{
+  "example_id": 2,
+  "question": "What date was the start of the season of Grey's Anatomy where Eric died?",
+  "initial_decomposition": [
+    "In which season of Grey's Anatomy did the character Eric die?",
+    "What was the start date of [the identified season of Grey's Anatomy]?"
+  ],
+  "gold_answer": "September 25, 2014",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Eric (Mark Sloan) died in the eighth season finale. However, it explicitly states that there is 'Not enough information' regarding the start date of the eighth season.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 11.994261980056763,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "f4f438a7",
+        "query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+        "original_query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "7c48ae95",
+          "bf6641da"
+        ]
+      },
+      {
+        "id": "7c48ae95",
+        "query": "In which season of Grey's Anatomy did the character Eric die?",
+        "original_query": "In which season of Grey's Anatomy did the character Eric die?",
+        "parent_id": "f4f438a7",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Mark Sloan died in the eighth season finale of Grey's Anatomy.",
+        "reasoning": "The question asks about the season in which Eric Dane's character died. The document 'Mark Sloan (Grey's Anatomy)' states that Mark Sloan, portrayed by Eric Dane, sustained life-threatening injuries in the eighth season finale, which resulted in his death. Therefore, this document directly answers the question.",
+        "cited_from": "Mark Sloan (Grey's Anatomy)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Mark Sloan (Grey's Anatomy)",
+          "Derek Shepherd",
+          "Derek Shepherd"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "bf6641da",
+        "query": "What was the start date of the eighth season of Grey's Anatomy?",
+        "original_query": "What was the start date of [the identified season of Grey's Anatomy]?",
+        "parent_id": "f4f438a7",
+        "depth": 1,
+        "dependencies": {
+          "[the identified season of Grey's Anatomy]": "7c48ae95"
+        },
+        "depends_on": [
+          "7c48ae95"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Grey's Anatomy (season 11)",
+          "Grey's Anatomy (season 5)",
+          "Grey's Anatomy",
+          "Grey's Anatomy (season 14)",
+          "Grey's Anatomy (season 4)"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "f4f438a7",
+        "to": "7c48ae95",
+        "type": "decomposition"
+      },
+      {
+        "from": "f4f438a7",
+        "to": "bf6641da",
+        "type": "decomposition"
+      },
+      {
+        "from": "7c48ae95",
+        "to": "bf6641da",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which season of Grey's Anatomy did the character Eric die?",
+      "original_query": "In which season of Grey's Anatomy did the character Eric die?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mark Sloan died in the eighth season finale of Grey's Anatomy.",
+      "reasoning": "The question asks about the season in which Eric Dane's character died. The document 'Mark Sloan (Grey's Anatomy)' states that Mark Sloan, portrayed by Eric Dane, sustained life-threatening injuries in the eighth season finale, which resulted in his death. Therefore, this document directly answers the question.",
+      "cited_from": "Mark Sloan (Grey's Anatomy)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Mark Sloan (Grey's Anatomy)",
+        "Derek Shepherd",
+        "Derek Shepherd"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What was the start date of the eighth season of Grey's Anatomy?",
+      "original_query": "What was the start date of [the identified season of Grey's Anatomy]?",
+      "dependencies": {
+        "[the identified season of Grey's Anatomy]": "7c48ae95"
+      },
+      "depends_on": [
+        "7c48ae95"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Grey's Anatomy (season 11)",
+        "Grey's Anatomy (season 5)",
+        "Grey's Anatomy",
+        "Grey's Anatomy (season 14)",
+        "Grey's Anatomy (season 4)"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

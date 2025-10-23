@@ -1,0 +1,79 @@
+{
+  "example_id": 43,
+  "question": "Who was the first Muslim elected president of Lal Mia's political party?",
+  "initial_decomposition": [
+    "Who is Lal Mia?",
+    "What is Lal Mia's political party?",
+    "Who was the first Muslim elected president of [Lal Mia's political party]?"
+  ],
+  "gold_answer": "Badruddin Tayyab Ji",
+  "predicted_answer": "There is not enough information to determine who was the first Muslim elected president of Lal Mia's political party.",
+  "final_answer_reasoning": "The reasoning indicates that while Lal Mia was associated with the Indian National Congress and the Muslim League, there is insufficient information to identify the first Muslim elected president of either of these parties. Therefore, the original question cannot be answered.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 10.8158860206604,
+  "reasoning_steps": [
+    {
+      "query": "Who is Lal Mia?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "I have reviewed all the provided documents (Aliu Mahama, Dominican Republic, Friedrich Ebert Foundation, National League for Democracy, 2020 United States presidential election) and none of them contain any information about an individual named Lal Mia.",
+      "cited_from": [
+        "Aliu Mahama",
+        "Dominican Republic",
+        "Friedrich Ebert Foundation",
+        "National League for Democracy",
+        "2020 United States presidential election"
+      ],
+      "retrieved_doc_ids": [
+        "Aliu Mahama",
+        "Dominican Republic",
+        "Friedrich Ebert Foundation",
+        "National League for Democracy",
+        "2020 United States presidential election"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What is Lal Mia's political party?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Lal Mia was a politician in the Indian National Congress and later the Muslim League.",
+      "reasoning": "The document 'Chowdhury Abd-Allah Zaheeruddin (Lal Mia)' explicitly states that Lal Mia was a prominent Bengali politician in the Indian National Congress or the Congress Party and later the Muslim League. Therefore, this document directly answers the question about his political party.",
+      "cited_from": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)"
+      ],
+      "retrieved_doc_ids": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "National League for Democracy",
+        "Master Mohan Lal"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who was the first Muslim elected president of [Lal Mia's political party]?",
+      "resolved_query": "Who was the first Muslim elected president of the Muslim League?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention several Muslim politicians and their affiliations with political parties like the Indian National Congress and the Muslim League. However, none of the documents specify who was the first Muslim elected president of the Muslim League. Document 'Chowdhury Abd-Allah Zaheeruddin (Lal Mia)' mentions Lal Mia was a politician in the Muslim League, but not as its president. Document 'Rahimtulla M. Sayani' mentions Sayani as the second Muslim to become President of the Indian National Congress, not the Muslim League. Therefore, the information to answer this specific question is not present.",
+      "cited_from": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "Rahimtulla M. Sayani"
+      ],
+      "retrieved_doc_ids": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "Rahimtulla M. Sayani",
+        "Aliu Mahama",
+        "List of presidents of India",
+        "K. Avukader Kutty Naha"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

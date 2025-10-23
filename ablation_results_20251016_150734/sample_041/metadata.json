@@ -1,0 +1,20 @@
+{
+  "sample_index": 41,
+  "example_id": "2hop__94680_446437",
+  "question": "What languages can the star of Accident on Hill Road speak, write or sign?",
+  "gold_answer": "Hindi",
+  "question_decomposition": [
+    {
+      "id": 94680,
+      "question": "In the film Accident on Hill Road, who was the star?",
+      "answer": "Farooq Sheikh",
+      "paragraph_support_idx": 2
+    },
+    {
+      "id": 446437,
+      "question": "#1 >> languages spoken, written or signed",
+      "answer": "Hindi",
+      "paragraph_support_idx": 14
+    }
+  ]
+}

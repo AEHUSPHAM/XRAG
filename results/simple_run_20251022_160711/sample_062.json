@@ -1,0 +1,109 @@
+{
+  "example_id": 62,
+  "question": "Who was president when the state where the 49ers quarterback went to college became a state?",
+  "initial_decomposition": [
+    "Who is the current quarterback for the 49ers?",
+    "Which college did [the 49ers quarterback] attend?",
+    "In which state is [the college attended by the 49ers quarterback] located?",
+    "When did [the state where the 49ers QB went to college] become a state?",
+    "Who was the President of the United States in [the year the state became a state]?"
+  ],
+  "gold_answer": "President James K. Polk",
+  "predicted_answer": "James K. Polk was president when Iowa became a state.",
+  "final_answer_reasoning": "The reasoning traces the identity of the 49ers quarterback (C.J. Beathard), the college he attended (University of Iowa), the state where that college is located (Iowa), the date Iowa became a state (December 28, 1846), and finally, the U.S. President during that year (James K. Polk). By synthesizing these pieces of information, we can directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 5,
+  "elapsed_time_seconds": 11.931851148605347,
+  "reasoning_steps": [
+    {
+      "query": "Who is the current quarterback for the 49ers?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "As of Week 12 of the 2017 season, C.J. Beathard was the active quarterback for the San Francisco 49ers.",
+      "reasoning": "The document 'C. J. Beathard' explicitly states his position as Quarterback and his career history with the San Francisco 49ers from 2017 to the present. It also provides his NFL statistics as of Week 12, 2017, indicating he was actively playing for the team at that time.",
+      "cited_from": [
+        "C. J. Beathard"
+      ],
+      "retrieved_doc_ids": [
+        "Kellen Moore",
+        "List of New England Patriots starting quarterbacks",
+        "Zac Robinson",
+        "C. J. Beathard",
+        "Matt McGloin"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "Which college did [the 49ers quarterback] attend?",
+      "resolved_query": "Which college did C.J. Beathard attend?",
+      "dependencies": {},
+      "answer": "C.J. Beathard attended the University of Iowa.",
+      "reasoning": "Document C. J. Beathard lists 'College: Iowa' under his career information. This directly answers the question about which college he attended.",
+      "cited_from": [
+        "C. J. Beathard"
+      ],
+      "retrieved_doc_ids": [
+        "C. J. Beathard",
+        "Austin Lane Poole",
+        "Eduardo J. Padr\u00f3n"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "In which state is [the college attended by the 49ers quarterback] located?",
+      "resolved_query": "In which state is the University of Iowa located?",
+      "dependencies": {},
+      "answer": "The University of Iowa is located in Iowa.",
+      "reasoning": "The previous answer stated that C.J. Beathard attended the University of Iowa. Document Iowa explicitly states that Iowa became the 29th state in the Union. By combining these two pieces of information, we can infer that the University of Iowa is located in the state of Iowa.",
+      "cited_from": [
+        "Iowa",
+        "Previous answers"
+      ],
+      "retrieved_doc_ids": [
+        "Iowa",
+        "Seneca Wallace",
+        "Matt McGloin"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [the state where the 49ers QB went to college] become a state?",
+      "resolved_query": "When did Iowa become a state?",
+      "dependencies": {},
+      "answer": "Iowa became the 29th state in the Union on December 28, 1846.",
+      "reasoning": "Document Iowa explicitly states, \"On December 28, 1846, Iowa became the 29th state in the Union when President James K. Polk signed Iowa's admission bill into law.\" This directly answers the question about when Iowa became a state.",
+      "cited_from": [
+        "Iowa"
+      ],
+      "retrieved_doc_ids": [
+        "Iowa",
+        "Seneca Wallace",
+        "U.S. national anthem protests (2016\u2013present)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who was the President of the United States in [the year the state became a state]?",
+      "resolved_query": "Who was the President of the United States in 1846?",
+      "dependencies": {},
+      "answer": "James K. Polk was the President of the United States in 1846.",
+      "reasoning": "Document Iowa states that 'On December 28, 1846, Iowa became the 29th state in the Union when President James K. Polk signed Iowa's admission bill into law.' This directly identifies President James K. Polk as the president at the time of Iowa's statehood in 1846.",
+      "cited_from": [
+        "Document Iowa"
+      ],
+      "retrieved_doc_ids": [
+        "Iowa",
+        "President of Trinidad and Tobago",
+        "U.S. national anthem protests (2016\u2013present)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

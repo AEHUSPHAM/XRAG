@@ -1,0 +1,54 @@
+{
+  "example_id": 65,
+  "question": "When was the country where the groups not from the United States originated from in The Sing-Off annexed by the United States?",
+  "initial_decomposition": [
+    "Which countries were represented by groups not from the United States in The Sing-Off?",
+    "For each country identified in [the countries represented by groups not from the US], when was it annexed by the United States?"
+  ],
+  "gold_answer": "1898",
+  "predicted_answer": "Puerto Rico, where the group not from the United States originated from in The Sing-Off, was annexed by the United States in 1898.",
+  "final_answer_reasoning": "The reasoning first identifies the country represented by a group not from the United States in The Sing-Off, which is Puerto Rico (from Document A). It then determines when Puerto Rico was annexed by the United States, which was in 1898 (from History of Puerto Rico). Therefore, the final answer directly addresses the original question by stating the annexation date for Puerto Rico.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.349384069442749,
+  "reasoning_steps": [
+    {
+      "query": "Which countries were represented by groups not from the United States in The Sing-Off?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Puerto Rico",
+      "reasoning": "Document A states that The Sing-Off featured eight a cappella groups from the United States and Puerto Rico. It also mentions that the show was won by an all-male group from Puerto Rico called Nota. This directly answers the question about which countries (or territories in this case) were represented by groups not from the United States.",
+      "cited_from": [
+        "Document A"
+      ],
+      "retrieved_doc_ids": [
+        "A cappella",
+        "Group of Eight",
+        "Group of Eight"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "For each country identified in [the countries represented by groups not from the US], when was it annexed by the United States?",
+      "resolved_query": "For Puerto Rico, when was it annexed by the United States?",
+      "dependencies": {
+        "step_1": "Which countries were represented by groups not from the United States in The Sing-Off?"
+      },
+      "answer": "Puerto Rico became a possession of the United States in 1898.",
+      "reasoning": "The document 'History of Puerto Rico' explicitly states that 'In 1898, during the Spanish -- American War, Puerto Rico was invaded and subsequently became a possession of the United States.' This directly answers the question about when it was annexed or became a possession.",
+      "cited_from": [
+        "History of Puerto Rico"
+      ],
+      "retrieved_doc_ids": [
+        "History of Puerto Rico",
+        "Texas annexation",
+        "History of Texas (1845\u20131860)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

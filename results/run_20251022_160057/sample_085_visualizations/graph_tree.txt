@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where can you find the show ESPN College Football on the original broadcaster of The Bachelor?
+
+├── ✓ What is the original broadcaster of The Bachelor?
+│      → The Bachelor was originally broadcast on ABC.
+└── ✓ Where can you find ESPN College Football on ABC?
+       → ESPN College Football on ABC is televised on the American Br...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

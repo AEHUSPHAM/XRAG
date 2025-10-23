@@ -1,0 +1,74 @@
+{
+  "example_id": 76,
+  "question": "How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?",
+  "initial_decomposition": [
+    "Which series features the episode 'Adverse Events'?",
+    "Who was the original broadcaster of [the series with 'Adverse Events']?",
+    "What were the Nielsen ratings for [the original broadcaster] in the 18-49 demographic during the run of [the series with 'Adverse Events']?"
+  ],
+  "gold_answer": "eight years",
+  "predicted_answer": "The provided information is insufficient to determine how long the original broadcaster of the series featuring the episode 'Adverse Events' (which is 'House' on Fox) reigned in the 18-49 demographics in the Nielsen ratings.",
+  "final_answer_reasoning": "The reasoning chain successfully identified that the series featuring the episode 'Adverse Events' is 'House' and that its original broadcaster was Fox. However, the subsequent step to determine the Nielsen ratings for Fox in the 18-49 demographic during the run of 'House' was marked as 'Not enough information'. Therefore, the final answer reflects this lack of data to answer the original question comprehensively.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 9.699113845825195,
+  "reasoning_steps": [
+    {
+      "query": "Which series features the episode 'Adverse Events'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The series that features the episode 'Adverse Events' is 'House'.",
+      "reasoning": "The document titled 'Adverse Events' explicitly states that 'Adverse Events' is the third episode of the fifth season of 'House'.",
+      "cited_from": [
+        "Adverse Events"
+      ],
+      "retrieved_doc_ids": [
+        "Adverse Events",
+        "Do the Handicapped Go to Hell?",
+        "Looking for par'Mach in All the Wrong Places"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who was the original broadcaster of [the series with 'Adverse Events']?",
+      "resolved_query": "Who was the original broadcaster of 'House'?",
+      "dependencies": {},
+      "answer": "The original broadcaster of 'House' was Fox.",
+      "reasoning": "The document 'List of House episodes' explicitly states that 'House', also known as 'House, M.D.', is an American medical drama series which premiered on Fox on November 16, 2004. This directly answers the question about the original broadcaster.",
+      "cited_from": [
+        "List of House episodes"
+      ],
+      "retrieved_doc_ids": [
+        "List of House episodes",
+        "90210 (season 1)",
+        "List of Once Upon a Time episodes"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What were the Nielsen ratings for [the original broadcaster] in the 18-49 demographic during the run of [the series with 'Adverse Events']?",
+      "resolved_query": "What were the Nielsen ratings for Fox in the 18-49 demographic during the run of House?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss the Nielsen ratings for 'American Idol' and 'Once Upon a Time' in the 18-49 demographic, and mention that 'House' was a show that benefited from 'American Idol's' strong ratings. However, none of the documents provide specific Nielsen ratings for 'House' in the 18-49 demographic during its run.",
+      "cited_from": [
+        "American Idol",
+        "List of Once Upon a Time episodes",
+        "Ellen's Game of Games"
+      ],
+      "retrieved_doc_ids": [
+        "American Idol",
+        "American Idol",
+        "American Idol",
+        "List of Once Upon a Time episodes",
+        "Ellen's Game of Games"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

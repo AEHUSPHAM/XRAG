@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__28482_46077",
+  "question": "Which major Russian city borders the body of water in which Saaremaa is located?",
+  "final_answer": "The provided context does not specify which major Russian city borders the Baltic Sea, as it does not state which Russian cities are considered major.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What body of water is Saaremaa located in?",
+      "query": "What body of water is Saaremaa located in?",
+      "query_for_relevance": "What body of water is Saaremaa located in?",
+      "retrieved_docs": [
+        {
+          "id": "Estonia",
+          "text": "The Oeselians or Osilians (Estonian saarlased; singular: saarlane) were a historical subdivision of Estonians inhabiting Saaremaa (Danish: \u00d8sel; German: \u00d6sel; Swedish: \u00d6sel), an Estonian island in the Baltic Sea. They were first mentioned as early as the second century BC in Ptolemy's Geography III. The Oeselians were known in the Old Norse Icelandic Sagas and in Heimskringla as V\u00edkingr fr\u00e1 Esthland (Estonian Vikings). Their sailing vessels were called pirate ships by Henry of Latvia in his Latin chronicles written at the beginning of the 13th century.",
+          "score": 0.53515625
+        },
+        {
+          "id": "Estonia",
+          "text": "The superior god of Oeselians as described by Henry of Latvia was called Tharapita. According to the legend in the chronicle Tharapita was born on a forested mountain in Virumaa (Latin: Vironia), mainland Estonia from where he flew to Oesel, Saaremaa The name Taarapita has been interpreted as \"Taara, help!\"/\"Thor, help!\" (Taara a(v)ita in Estonian) or \"Taara keeper\"/\"Thor keeper\" (Taara pidaja) Taara is associated with the Scandinavian god Thor. The story of Tharapita's or Taara's flight from Vironia to Saaremaa has been associated with a major meteor disaster estimated to have happened in 660 \u00b1 85 BC that formed Kaali crater in Saaremaa.",
+          "score": 0.505859375
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "Since May 2004, with the accession of the Baltic states and Poland, the Baltic Sea has been almost entirely surrounded by countries of the European Union (EU). The only remaining non-EU shore areas are Russian: the Saint Petersburg area and the exclave of the Kaliningrad Oblast.",
+          "score": 0.43017578125
+        }
+      ],
+      "answer": "Saaremaa is located in the Baltic Sea."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which Russian cities border this body of water?",
+      "query": "Which Russian cities border this body of water?\n\nPrevious context:  Saaremaa is located in the Baltic Sea.",
+      "query_for_relevance": "Which Russian cities border this body of water?",
+      "retrieved_docs": [
+        {
+          "id": "Baltic Sea",
+          "text": "Since May 2004, with the accession of the Baltic states and Poland, the Baltic Sea has been almost entirely surrounded by countries of the European Union (EU). The only remaining non-EU shore areas are Russian: the Saint Petersburg area and the exclave of the Kaliningrad Oblast.",
+          "score": 0.56787109375
+        },
+        {
+          "id": "Belarus",
+          "text": "Belarus (; , ), officially the Republic of Belarus (, ), formerly known by its Russian name Byelorussia or Belorussia (), is a landlocked country in Eastern Europe bordered by Russia to the northeast, Ukraine to the south, Poland to the west, and Lithuania and Latvia to the northwest. Its capital and most populous city is Minsk. Over 40% of its is forested. Its major economic sectors are service industries and manufacturing. Until the 20th century, different states at various times controlled the lands of modern-day Belarus, including the Principality of Polotsk (11th to 14th centuries), the Grand Duchy of Lithuania, the Polish\u2013Lithuanian Commonwealth, and the Russian Empire.",
+          "score": 0.49365234375
+        },
+        {
+          "id": "R\u0113zekne",
+          "text": "R\u0113zekne (Latgalian \"R\u0113zekne\" or \"R\u0113zne\" , ; see other names) is a city in the R\u0113zekne River valley in Latgale region of eastern Latvia. It is called \"The Heart of Latgale\" (Latvian \"Latgales sirds\", Latgalian \"Latgolys sirds\"). Built on seven hills, R\u0113zekne is situated east of Riga, and west of the Latvian-Russian border, at the intersection of the Moscow \u2013 Ventspils and Warsaw \u2013 Saint Petersburg Railways. It has a population of 31,216 (2016) making it the 7th largest city in Latvia.",
+          "score": 0.479248046875
+        }
+      ],
+      "answer": "The Russian shore areas bordering the Baltic Sea are the Saint Petersburg area and the exclave of the Kaliningrad Oblast."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Which of these Russian cities are considered major?",
+      "query": "Which of these Russian cities are considered major?\n\nPrevious context:  Saaremaa is located in the Baltic Sea. The Russian shore areas bordering the Baltic Sea are the Saint Petersburg area and the exclave of the Kaliningrad Oblast.",
+      "query_for_relevance": "Which of these Russian cities are considered major?",
+      "retrieved_docs": [
+        {
+          "id": "Baltic Sea",
+          "text": "Since May 2004, with the accession of the Baltic states and Poland, the Baltic Sea has been almost entirely surrounded by countries of the European Union (EU). The only remaining non-EU shore areas are Russian: the Saint Petersburg area and the exclave of the Kaliningrad Oblast.",
+          "score": 0.72265625
+        },
+        {
+          "id": "Belarus",
+          "text": "Belarus (; , ), officially the Republic of Belarus (, ), formerly known by its Russian name Byelorussia or Belorussia (), is a landlocked country in Eastern Europe bordered by Russia to the northeast, Ukraine to the south, Poland to the west, and Lithuania and Latvia to the northwest. Its capital and most populous city is Minsk. Over 40% of its is forested. Its major economic sectors are service industries and manufacturing. Until the 20th century, different states at various times controlled the lands of modern-day Belarus, including the Principality of Polotsk (11th to 14th centuries), the Grand Duchy of Lithuania, the Polish\u2013Lithuanian Commonwealth, and the Russian Empire.",
+          "score": 0.54833984375
+        },
+        {
+          "id": "Russian Soviet Federative Socialist Republic",
+          "text": "The Russian Soviet Federative Socialist Republic (Russian SFSR or RSFSR; Russian: \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0430\u044f \u0421\u043e\u0432\u0435\u0442\u0441\u043a\u0430\u044f \u0424\u0435\u0434\u0435\u0440\u0430\u0442\u0438\u0432\u043d\u0430\u044f \u0421\u043e\u0446\u0438\u0430\u043b\u0438\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430, tr. Rossiyskaya Sovetskaya Federativnaya Sotsialisticheskaya Respublika  listen (help\u00b7info)) commonly referred to as Soviet Russia or simply as Russia, was a sovereign state in 1917\u201322, the largest, most populous, and most economically developed republic of the Soviet Union in 1922\u201391 and a sovereign part of the Soviet Union with its own legislation in 1990\u201391. The Republic comprised sixteen autonomous republics, five autonomous oblasts, ten autonomous okrugs, six krais, and forty oblasts. Russians formed the largest ethnic group. To the west it bordered Finland, Norway and Poland; and to the south, China, Mongolia and North Korea whilst bordering the Arctic Ocean to the north, the Pacific Ocean to the east and the Black sea and Caspian Sea to the south. Within the USSR, it bordered the Baltic republics (Lithuania, Latvia and Estonia), the Byelorussian SSR and the Ukrainian SSR to the west. To the south it bordered the Georgian, Azerbaijan and Kazakh SSRs.",
+          "score": 0.50439453125
+        }
+      ],
+      "answer": "The provided context does not state which Russian cities are considered major."
+    }
+  ],
+  "gct_score": 0.07808382006678413,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5067987243334452,
+      "p_entail": 0.9993969202041626,
+      "faithfulness_impact": 0.3154296875,
+      "link_score": 0.15976295528975062,
+      "query_used": "What body of water is Saaremaa located in?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5108302036921183,
+      "p_entail": 0.9157330393791199,
+      "faithfulness_impact": 0.51220703125,
+      "link_score": 0.2396023025831478,
+      "query_used": "Which Russian cities border this body of water?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.504205455382665,
+      "p_entail": 0.9905315637588501,
+      "faithfulness_impact": 0.02490234375,
+      "link_score": 0.012437012854967115,
+      "query_used": "Which of these Russian cities are considered major?"
+    }
+  ]
+}

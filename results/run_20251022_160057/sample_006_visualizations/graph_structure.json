@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "8e7b7d7d",
+      "query": "What is Nasir Zaidi's birthplace the capital of?",
+      "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "82c53348",
+        "43573976"
+      ]
+    },
+    {
+      "id": "82c53348",
+      "query": "Who is Nasir Zaidi?",
+      "original_query": "Who is Nasir Zaidi?",
+      "parent_id": "8e7b7d7d",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Khokhra Par, Karachi",
+        "Benidorm (TV series)",
+        "Mann Mayal",
+        "Al-Nasir",
+        "Haidar Nasir"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "43573976",
+      "query": "What is the birthplace of Nasir Zaidi?",
+      "original_query": "What is the birthplace of [Nasir Zaidi]?",
+      "parent_id": "8e7b7d7d",
+      "depth": 1,
+      "dependencies": {
+        "[Nasir Zaidi]": "82c53348"
+      },
+      "depends_on": [
+        "82c53348"
+      ],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for the birthplace of Nasir Zaidi. I searched the provided documents for information about Nasir Zaidi and found the document 'Nasir Zaidi' which explicitly states 'Born in Karachi, Pakistan'.",
+      "cited_from": "Nasir Zaidi",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Nasir Zaidi",
+        "Nasir Shafiq",
+        "Haidar Nasir"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "8e7b7d7d",
+      "to": "82c53348",
+      "type": "decomposition"
+    },
+    {
+      "from": "8e7b7d7d",
+      "to": "43573976",
+      "type": "decomposition"
+    },
+    {
+      "from": "82c53348",
+      "to": "43573976",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

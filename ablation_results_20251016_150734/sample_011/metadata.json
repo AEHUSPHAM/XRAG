@@ -1,0 +1,20 @@
+{
+  "sample_index": 11,
+  "example_id": "2hop__465230_21416",
+  "question": "When was the employer of John J. Collins established?",
+  "gold_answer": "1822",
+  "question_decomposition": [
+    {
+      "id": 465230,
+      "question": "John J. Collins >> employer",
+      "answer": "Yale Divinity School",
+      "paragraph_support_idx": 16
+    },
+    {
+      "id": 21416,
+      "question": "When was #1 established?",
+      "answer": "1822",
+      "paragraph_support_idx": 2
+    }
+  ]
+}

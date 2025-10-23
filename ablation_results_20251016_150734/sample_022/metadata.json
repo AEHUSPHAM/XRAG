@@ -1,0 +1,20 @@
+{
+  "sample_index": 22,
+  "example_id": "2hop__22777_22785",
+  "question": "Who failed to take back what the French believed instrumental in their defense?",
+  "gold_answer": "the Russian defences",
+  "question_decomposition": [
+    {
+      "id": 22777,
+      "question": "What did the French believe was instrumental in their defense?",
+      "answer": "the Malakoff",
+      "paragraph_support_idx": 15
+    },
+    {
+      "id": 22785,
+      "question": "Who failed to take back #1 ?",
+      "answer": "the Russian defences",
+      "paragraph_support_idx": 6
+    }
+  ]
+}

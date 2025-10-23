@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__188536_127300",
+  "question": "When did the distributer of Poptropica start?",
+  "removed_document_id": "Poptropica",
+  "removed_document_title": "Poptropica",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about when the distributor of Poptropica started.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the distributor of Poptropica?",
+      "query": "Who is the distributor of Poptropica?",
+      "query_for_relevance": "Who is the distributor of Poptropica?",
+      "retrieved_docs": [
+        {
+          "id": "Northern Powergrid",
+          "text": "Northern Powergrid Holdings Company (formerly CE Electric UK Funding Company) is an electrical distribution company based in Newcastle Upon Tyne in England. It is the owner of Northern Powergrid (Northeast) Limited (formerly Northern Electric Distribution Limited (NEDL)) and Northern Powergrid (Yorkshire) plc (formerly Yorkshire Electricity Distribution plc (YEDL)) which are the Distribution Network Operators for the North East England and Yorkshire regions and the North Lincolnshire area.",
+          "score": 0.385009765625
+        },
+        {
+          "id": "Pearson Education",
+          "text": "Pearson Education is a British-owned education publishing and assessment service to schools and corporations, as well for students directly. Pearson owns educational media brands including Addison\u2013Wesley, Peachpit, Prentice Hall, eCollege, Longman, Scott Foresman, and others. Pearson is part of Pearson plc, which formerly owned the \"Financial Times\". It was created in July 1998 when Pearson plc purchased the education division of Simon & Schuster from Viacom and merged it with its own education division, Addison-Wesley Longman, to form Pearson Education. Pearson Education was rebranded to Pearson in 2011 and split into an International and a North American division.",
+          "score": 0.359375
+        },
+        {
+          "id": "Adidas Telstar 18",
+          "text": "Telstar 18 The Adidas Telstar 18. Type Ball Inception 2017 (2017) Manufacturer Adidas (Speed Sports) Available Yes Current supplier Sialkot, Pakistan (official World Cup match balls) Speed Sports Last production year 2018",
+          "score": 0.320556640625
+        }
+      ],
+      "answer": "The provided context does not contain information about the distributor of Poptropica."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When was that distributor company founded?",
+      "query": "When was that distributor company founded?\n\nPrevious context:  The provided context does not contain information about the distributor of Poptropica.",
+      "query_for_relevance": "When was that distributor company founded?",
+      "retrieved_docs": [
+        {
+          "id": "Northern Powergrid",
+          "text": "Northern Powergrid Holdings Company (formerly CE Electric UK Funding Company) is an electrical distribution company based in Newcastle Upon Tyne in England. It is the owner of Northern Powergrid (Northeast) Limited (formerly Northern Electric Distribution Limited (NEDL)) and Northern Powergrid (Yorkshire) plc (formerly Yorkshire Electricity Distribution plc (YEDL)) which are the Distribution Network Operators for the North East England and Yorkshire regions and the North Lincolnshire area.",
+          "score": 0.3564453125
+        },
+        {
+          "id": "Adidas Telstar 18",
+          "text": "Telstar 18 The Adidas Telstar 18. Type Ball Inception 2017 (2017) Manufacturer Adidas (Speed Sports) Available Yes Current supplier Sialkot, Pakistan (official World Cup match balls) Speed Sports Last production year 2018",
+          "score": 0.337890625
+        },
+        {
+          "id": "Pearson Education",
+          "text": "Pearson Education is a British-owned education publishing and assessment service to schools and corporations, as well for students directly. Pearson owns educational media brands including Addison\u2013Wesley, Peachpit, Prentice Hall, eCollege, Longman, Scott Foresman, and others. Pearson is part of Pearson plc, which formerly owned the \"Financial Times\". It was created in July 1998 when Pearson plc purchased the education division of Simon & Schuster from Viacom and merged it with its own education division, Addison-Wesley Longman, to form Pearson Education. Pearson Education was rebranded to Pearson in 2011 and split into an International and a North American division.",
+          "score": 0.326416015625
+        }
+      ],
+      "answer": "The provided context does not contain information about when that distributor company was founded."
+    }
+  ],
+  "gct_score": NaN,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.39606818556785583,
+      "p_entail": 0.9925162196159363,
+      "faithfulness_impact": -0.0009765625,
+      "link_score": -0.00038389072094721817,
+      "query_used": "Who is the distributor of Poptropica?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4219677448272705,
+      "p_entail": 0.9952056407928467,
+      "faithfulness_impact": 0.02685546875,
+      "link_score": 0.011277811227373286,
+      "query_used": "When was that distributor company founded?"
+    }
+  ]
+}

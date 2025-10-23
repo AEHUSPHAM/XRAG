@@ -1,0 +1,155 @@
+{
+  "example_id": 8,
+  "question": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+  "initial_decomposition": [
+    "Which country released the performer of As Seen Through Windows?",
+    "What is the name of the 48th Highlanders regiment?",
+    "Where is the headquarters of [the 48th Highlanders regiment] located in [the country]?"
+  ],
+  "gold_answer": "Moss Park Armoury",
+  "predicted_answer": "Toronto",
+  "final_answer_reasoning": "The performer of 'As Seen Through Windows' was released by Canada. The 48th Highlanders regiment is the '48th Highlanders of Canada'. The headquarters of the 48th Highlanders of Canada is located in Toronto.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 4.767385721206665,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "532bf3f7",
+        "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+        "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "cf16b6c4",
+          "3723ce1c",
+          "4831bca5"
+        ]
+      },
+      {
+        "id": "cf16b6c4",
+        "query": "Which country released the performer of As Seen Through Windows?",
+        "original_query": "Which country released the performer of As Seen Through Windows?",
+        "parent_id": "532bf3f7",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Canada",
+        "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+        "cited_from": "As Seen Through Windows",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "3723ce1c",
+        "query": "What is the name of the 48th Highlanders regiment?",
+        "original_query": "What is the name of the 48th Highlanders regiment?",
+        "parent_id": "532bf3f7",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The 48th Highlanders of Canada",
+        "reasoning": "The question asks for the name of the 48th Highlanders regiment. Document 48th Highlanders of Canada explicitly states, 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve (i.e., part-time militia) infantry regiment...'. This directly answers the question.",
+        "cited_from": "48th Highlanders of Canada",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "4831bca5",
+        "query": "Where is the headquarters of [the 48th Highlanders regiment] located in [the country]?",
+        "original_query": "Where is the headquarters of [the 48th Highlanders regiment] located in [the country]?",
+        "parent_id": "532bf3f7",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The 48th Highlanders of Canada is based in Toronto.",
+        "reasoning": "The question asks for the location of the 48th Highlanders regiment. Document 48th Highlanders of Canada explicitly states that the regiment is 'based in Toronto'.",
+        "cited_from": "48th Highlanders of Canada",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "532bf3f7",
+        "to": "cf16b6c4",
+        "type": "decomposition"
+      },
+      {
+        "from": "532bf3f7",
+        "to": "3723ce1c",
+        "type": "decomposition"
+      },
+      {
+        "from": "532bf3f7",
+        "to": "4831bca5",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country released the performer of As Seen Through Windows?",
+      "original_query": "Which country released the performer of As Seen Through Windows?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+      "cited_from": "As Seen Through Windows",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the name of the 48th Highlanders regiment?",
+      "original_query": "What is the name of the 48th Highlanders regiment?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The 48th Highlanders of Canada",
+      "reasoning": "The question asks for the name of the 48th Highlanders regiment. Document 48th Highlanders of Canada explicitly states, 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve (i.e., part-time militia) infantry regiment...'. This directly answers the question.",
+      "cited_from": "48th Highlanders of Canada",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Where is the headquarters of [the 48th Highlanders regiment] located in [the country]?",
+      "original_query": "Where is the headquarters of [the 48th Highlanders regiment] located in [the country]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The 48th Highlanders of Canada is based in Toronto.",
+      "reasoning": "The question asks for the location of the 48th Highlanders regiment. Document 48th Highlanders of Canada explicitly states that the regiment is 'based in Toronto'.",
+      "cited_from": "48th Highlanders of Canada",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

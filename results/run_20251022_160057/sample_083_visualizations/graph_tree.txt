@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When were the mosaics at the church in the same city as Hagios Demetrios created?
+
+├── ✓ In which city is Hagios Demetrios located?
+│      → Hagios Demetrios is located in Thessaloniki, Greece.
+└── ✓ When were the mosaics at the church in Thessaloniki created?
+       → The mosaics at the Church of the Holy Apostles in Thessaloni...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

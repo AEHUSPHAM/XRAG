@@ -1,0 +1,144 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__135799_442683",
+  "question": "What languages are spoken, written or signed by the person the Schiff test is named after?",
+  "removed_document_id": "Schiff test",
+  "removed_document_title": "Schiff test",
+  "num_docs_in_ablation": 17,
+  "final_answer": "Hugo (Ugo) Schiff, the person the Schiff test is named after, spoke German and Italian. The provided context does not state what languages he wrote or signed.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the Schiff test named after?",
+      "query": "Who is the Schiff test named after?",
+      "query_for_relevance": "Who is the Schiff test named after?",
+      "retrieved_docs": [
+        {
+          "id": "Hugo Schiff",
+          "text": "Hugo (Ugo) Schiff (26 April 1834 \u2013 8 September 1915) was an Italian naturalized chemist, German by nationality. He discovered Schiff bases and other imines, and was responsible for research into aldehydes; leading to his development of the Schiff test. He also worked in the field of amino acids and the Biuret reagent.",
+          "score": 0.6201171875
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.505859375
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "The Baltic Sea was known in ancient Latin language sources as Mare Suebicum or Mare Germanicum. Older native names in languages that used to be spoken on the shores of the sea or near it usually indicate the geographical location of the sea (in Germanic languages), or its size in relation to smaller gulfs (in Old Latvian), or tribes associated with it (in Old Russian the sea was known as the Varanghian Sea). In modern languages it is known by the equivalents of ``East Sea '',`` West Sea'', or ``Baltic Sea ''in different languages:",
+          "score": 0.294677734375
+        }
+      ],
+      "answer": "The Schiff test is named after Hugo (Ugo) Schiff."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What languages did this person speak?",
+      "query": "What languages did this person speak?\n\nPrevious context:  The Schiff test is named after Hugo (Ugo) Schiff.",
+      "query_for_relevance": "What languages did this person speak?",
+      "retrieved_docs": [
+        {
+          "id": "Hugo Schiff",
+          "text": "Hugo (Ugo) Schiff (26 April 1834 \u2013 8 September 1915) was an Italian naturalized chemist, German by nationality. He discovered Schiff bases and other imines, and was responsible for research into aldehydes; leading to his development of the Schiff test. He also worked in the field of amino acids and the Biuret reagent.",
+          "score": 0.66748046875
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.463623046875
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "The Baltic Sea was known in ancient Latin language sources as Mare Suebicum or Mare Germanicum. Older native names in languages that used to be spoken on the shores of the sea or near it usually indicate the geographical location of the sea (in Germanic languages), or its size in relation to smaller gulfs (in Old Latvian), or tribes associated with it (in Old Russian the sea was known as the Varanghian Sea). In modern languages it is known by the equivalents of ``East Sea '',`` West Sea'', or ``Baltic Sea ''in different languages:",
+          "score": 0.44970703125
+        }
+      ],
+      "answer": "Hugo (Ugo) Schiff was German by nationality and an Italian naturalized chemist, implying he spoke German and Italian."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What languages did this person write?",
+      "query": "What languages did this person write?\n\nPrevious context:  The Schiff test is named after Hugo (Ugo) Schiff. Hugo (Ugo) Schiff was German by nationality and an Italian naturalized chemist, implying he spoke German and Italian.",
+      "query_for_relevance": "What languages did this person write?",
+      "retrieved_docs": [
+        {
+          "id": "Hugo Schiff",
+          "text": "Hugo (Ugo) Schiff (26 April 1834 \u2013 8 September 1915) was an Italian naturalized chemist, German by nationality. He discovered Schiff bases and other imines, and was responsible for research into aldehydes; leading to his development of the Schiff test. He also worked in the field of amino acids and the Biuret reagent.",
+          "score": 0.74072265625
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.44677734375
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "The Baltic Sea was known in ancient Latin language sources as Mare Suebicum or Mare Germanicum. Older native names in languages that used to be spoken on the shores of the sea or near it usually indicate the geographical location of the sea (in Germanic languages), or its size in relation to smaller gulfs (in Old Latvian), or tribes associated with it (in Old Russian the sea was known as the Varanghian Sea). In modern languages it is known by the equivalents of ``East Sea '',`` West Sea'', or ``Baltic Sea ''in different languages:",
+          "score": 0.39794921875
+        }
+      ],
+      "answer": "The context does not state what languages Hugo (Ugo) Schiff wrote."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What languages did this person sign?",
+      "query": "What languages did this person sign?\n\nPrevious context:  The Schiff test is named after Hugo (Ugo) Schiff. Hugo (Ugo) Schiff was German by nationality and an Italian naturalized chemist, implying he spoke German and Italian. The context does not state what languages Hugo (Ugo) Schiff wrote.",
+      "query_for_relevance": "What languages did this person sign?",
+      "retrieved_docs": [
+        {
+          "id": "Hugo Schiff",
+          "text": "Hugo (Ugo) Schiff (26 April 1834 \u2013 8 September 1915) was an Italian naturalized chemist, German by nationality. He discovered Schiff bases and other imines, and was responsible for research into aldehydes; leading to his development of the Schiff test. He also worked in the field of amino acids and the Biuret reagent.",
+          "score": 0.70166015625
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.452392578125
+        },
+        {
+          "id": "Languages of Brazil",
+          "text": "Portuguese is the official language of Brazil, and is widely spoken by most of population. Brazilian Sign Language is also an official language. Minority languages include indigenous languages and languages of more recent European and Asian immigrants. The population speaks or signs approximately 210 languages, of which 180 are indigenous. Less than forty thousand people actually speak any one of the indigenous languages in the Brazilian territory.",
+          "score": 0.402099609375
+        }
+      ],
+      "answer": "The context does not provide information about what languages Hugo (Ugo) Schiff signed."
+    }
+  ],
+  "gct_score": 0.05067703017432919,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5206023852030436,
+      "p_entail": 0.18507418036460876,
+      "faithfulness_impact": 0.36279296875,
+      "link_score": 0.03495512421133985,
+      "query_used": "Who is the Schiff test named after?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.41593022147814435,
+      "p_entail": 0.10141647607088089,
+      "faithfulness_impact": 0.5517578125,
+      "link_score": 0.02327434590316147,
+      "query_used": "What languages did this person speak?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.40681400895118713,
+      "p_entail": 0.9741367101669312,
+      "faithfulness_impact": 0.22216796875,
+      "link_score": 0.08804349094235162,
+      "query_used": "What languages did this person write?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.41959813237190247,
+      "p_entail": 0.9770068526268005,
+      "faithfulness_impact": 0.224609375,
+      "link_score": 0.0920786695855995,
+      "query_used": "What languages did this person sign?"
+    }
+  ]
+}

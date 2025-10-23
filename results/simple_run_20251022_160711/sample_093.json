@@ -1,0 +1,94 @@
+{
+  "example_id": 93,
+  "question": "What is the death city of Nicholas I, Lord of the birth place of Albert, King of the country having Vinberg?",
+  "initial_decomposition": [
+    "What is the death city of Nicholas I?",
+    "What is the birth place of Albert?",
+    "What country is Vinberg located in?",
+    "What is the name of the King of [the country having Vinberg]?"
+  ],
+  "gold_answer": "Wittend\u00f6rp",
+  "predicted_answer": "Nicholas I, Lord of Mecklenburg, died near Waschow, now part of Wittend\u00f6rp. The birthplace of Albert, King of Sweden, is not provided. Vinberg is located in Sweden, and Albert is the King of Sweden.",
+  "final_answer_reasoning": "The original question asks for the death city of Nicholas I, Lord of the birthplace of Albert, King of the country having Vinberg.  I broke this down into sub-questions. Q1 identified Nicholas I's death city as near Waschow, now part of Wittend\u00f6rp. Q2 determined that Albert's birthplace is not provided. Q3 established that Vinberg is in Sweden. Q4 identified Albert as the King of Sweden. Therefore, the final answer synthesizes these pieces of information, noting what is known and what is missing.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 8.623010873794556,
+  "reasoning_steps": [
+    {
+      "query": "What is the death city of Nicholas I?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "near Waschow, now part of Wittend\u00f6rp",
+      "reasoning": "The document 'Nicholas I, Lord of Mecklenburg' explicitly states the death location of Nicholas I as 'near Waschow, now part of Wittend\u00f6rp'.",
+      "cited_from": [
+        "Nicholas I, Lord of Mecklenburg"
+      ],
+      "retrieved_doc_ids": [
+        "Nicholas I, Lord of Mecklenburg",
+        "Nicholas III, Lord of Mecklenburg",
+        "Crimean War"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the birth place of Albert?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The query asks for the birthplace of 'Albert'. There are multiple individuals named Albert mentioned in the documents: Albert, King of Sweden; Prince Leopold (son of King Albert I of the Belgians); and King Albert I of the Belgians. None of the documents provide the birthplace for any of these Alberts.",
+      "cited_from": [
+        "Albert, King of Sweden",
+        "Leopold III of Belgium"
+      ],
+      "retrieved_doc_ids": [
+        "Albert, King of Sweden",
+        "John I Albert",
+        "Leopold III of Belgium",
+        "Archibald Alexander Gordon",
+        "Aragorn"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What country is Vinberg located in?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Sweden",
+      "reasoning": "The document 'Vinberg' explicitly states that Vinberg is a locality and parish situated in Falkenberg Municipality, Halland County, Sweden. Therefore, Vinberg is located in Sweden.",
+      "cited_from": [
+        "Vinberg"
+      ],
+      "retrieved_doc_ids": [
+        "Vinberg",
+        "G-Men from Hell",
+        "Albert, King of Sweden"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the name of the King of [the country having Vinberg]?",
+      "resolved_query": "What is the name of the King of Sweden?",
+      "dependencies": {
+        "step_3": "What country is Vinberg located in?"
+      },
+      "answer": "Albert",
+      "reasoning": "The document 'Albert, King of Sweden' explicitly states that Albert was the King of Sweden from 1364 to 1389. The document 'Bo Jonsson (Grip)' also mentions 'Albert of Sweden\u2019s reign', further confirming Albert as a King of Sweden.",
+      "cited_from": [
+        "Albert, King of Sweden",
+        "Bo Jonsson (Grip)"
+      ],
+      "retrieved_doc_ids": [
+        "Albert, King of Sweden",
+        "Aragorn",
+        "Bo Jonsson (Grip)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "example_id": 21,
+  "question": "How much rain does the city where WNJN-FM is located receive annually?",
+  "initial_decomposition": [
+    "What city is WNJN-FM located in?",
+    "What is the average annual rainfall in [the city where WNJN-FM is located]?"
+  ],
+  "gold_answer": "40 inches",
+  "predicted_answer": "The city where WNJN-FM is located, Atlantic City, New Jersey, receives an average of 40 inches of rain annually.",
+  "final_answer_reasoning": "The reasoning process first identified the city where WNJN-FM is located as Atlantic City, New Jersey. Subsequently, it determined the average annual rainfall for Atlantic City, New Jersey, which was found to be 40 inches. By combining these two pieces of information, the final answer directly addresses the original question about the annual rainfall in the city where WNJN-FM is located.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 3.9715819358825684,
+  "reasoning_steps": [
+    {
+      "query": "What city is WNJN-FM located in?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Atlantic City, New Jersey",
+      "reasoning": "Document WNJN-FM explicitly states that WNJN-FM is licensed to Atlantic City, New Jersey.",
+      "cited_from": [
+        "WNJN-FM"
+      ],
+      "retrieved_doc_ids": [
+        "WNJN-FM",
+        "WETS-FM",
+        "WKOA"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the average annual rainfall in [the city where WNJN-FM is located]?",
+      "resolved_query": "What is the average annual rainfall in Atlantic City, New Jersey?",
+      "dependencies": {
+        "step_1": "What city is WNJN-FM located in?"
+      },
+      "answer": "The average annual precipitation in Atlantic City, New Jersey is 40 inches (1,020 mm).",
+      "reasoning": "The document 'Atlantic City, New Jersey' explicitly states the annual precipitation for the city.",
+      "cited_from": [
+        "Atlantic City, New Jersey"
+      ],
+      "retrieved_doc_ids": [
+        "Atlantic City, New Jersey",
+        "New York City",
+        "Boston"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

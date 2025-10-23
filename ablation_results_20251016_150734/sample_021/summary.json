@@ -1,0 +1,28 @@
+{
+  "sample_index": 21,
+  "example_id": "2hop__140732_126525",
+  "question": "When did the network which airs Alt for Norge start?",
+  "gold_answer": "1988",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.2574960080194071,
+  "baseline_answer": "The network which airs Alt for Norge, TVNorge, started on 5 December 1988.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Alt for Norge",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.024423975127404855,
+      "gct_drop": 0.23307203289200223,
+      "answer": "The provided context does not contain information about which network airs the show \"Alt for Norge,\" nor when that network started."
+    },
+    {
+      "index": 2,
+      "removed_doc": "TVNorge",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.17016699664764323,
+      "gct_drop": 0.08732901137176385,
+      "answer": "The provided context does not state when TVNorge started."
+    }
+  ]
+}

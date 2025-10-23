@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "413aa599",
+      "query": "Where is the district in which Latrigg is located in the UK?",
+      "original_query": "Where is the district in which Latrigg is located in the UK?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "f8abbffd",
+        "5293ecdd"
+      ]
+    },
+    {
+      "id": "f8abbffd",
+      "query": "What is Latrigg?",
+      "original_query": "What is Latrigg?",
+      "parent_id": "413aa599",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Me Before You (film)",
+        "Mussoorie",
+        "Fortitude (TV series)",
+        "Heathrow Terminal 3",
+        "Pirates of the Caribbean: On Stranger Tides"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "5293ecdd",
+      "query": "What is the administrative county or unitary authority in which Latrigg is located?",
+      "original_query": "What is the administrative county or unitary authority in which [the geographical feature Latrigg] is located?",
+      "parent_id": "413aa599",
+      "depth": 1,
+      "dependencies": {
+        "[the geographical feature Latrigg]": "f8abbffd"
+      },
+      "depends_on": [
+        "f8abbffd"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Latrigg",
+        "Fortitude (TV series)",
+        "Lake District",
+        "Natal Ridge",
+        "Plymouth"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "413aa599",
+      "to": "f8abbffd",
+      "type": "decomposition"
+    },
+    {
+      "from": "413aa599",
+      "to": "5293ecdd",
+      "type": "decomposition"
+    },
+    {
+      "from": "f8abbffd",
+      "to": "5293ecdd",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 2,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

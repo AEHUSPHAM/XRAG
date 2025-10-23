@@ -1,0 +1,54 @@
+{
+  "example_id": 58,
+  "question": "What county shares a border with the community of Dean, in the province where Chignecto Bay can be found?",
+  "initial_decomposition": [
+    "In which Canadian province is Chignecto Bay located?",
+    "What county shares a border with the community of Dean in [the province where Chignecto Bay is located]?"
+  ],
+  "gold_answer": "Colchester County",
+  "predicted_answer": "The community of Dean is located in Nova Scotia. Therefore, the county that shares a border with Dean would be in Nova Scotia. However, the provided reasoning states that there is not enough information to determine which county borders Dean in Nova Scotia.",
+  "final_answer_reasoning": "The initial question asks about a county bordering Dean in the province where Chignecto Bay is found. Sub-question 1 establishes that Chignecto Bay is located in both New Brunswick and Nova Scotia. Sub-question 2, however, specifically addresses Dean in Nova Scotia and concludes that there is 'Not enough information' to determine which county borders it. Since the original question requires a specific county, and the provided reasoning explicitly states a lack of information for the relevant location (Dean in Nova Scotia), a definitive answer cannot be provided.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.6148669719696045,
+  "reasoning_steps": [
+    {
+      "query": "In which Canadian province is Chignecto Bay located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Chignecto Bay is located between the Canadian provinces of New Brunswick and Nova Scotia.",
+      "reasoning": "The document 'Chignecto Bay' explicitly states that 'Chignecto Bay is an inlet of the Bay of Fundy located between the Canadian provinces of New Brunswick and Nova Scotia'. Therefore, both provinces are involved in its location.",
+      "cited_from": [
+        "Chignecto Bay"
+      ],
+      "retrieved_doc_ids": [
+        "Chignecto Bay",
+        "Tidnish River",
+        "Gymea Bay, New South Wales"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What county shares a border with the community of Dean in [the province where Chignecto Bay is located]?",
+      "resolved_query": "What county shares a border with the community of Dean in New Brunswick and Nova Scotia?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention that Dean is located along the Halifax Regional Municipality/Colchester County county line in Nova Scotia. However, none of the documents mention any county in New Brunswick that shares a border with Dean. Therefore, there is not enough information to answer the question.",
+      "cited_from": [
+        "Dean, Nova Scotia"
+      ],
+      "retrieved_doc_ids": [
+        "Dean, Nova Scotia",
+        "Chignecto Bay",
+        "Tidnish River",
+        "Enterprise, Northwest Territories",
+        "Northern Territory"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

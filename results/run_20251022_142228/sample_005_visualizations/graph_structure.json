@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "bc749956",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "5daf9ea5",
+        "5ec144aa"
+      ]
+    },
+    {
+      "id": "5daf9ea5",
+      "query": "What region is Mahdi Tajik's birth city located in?",
+      "original_query": "What region is Mahdi Tajik's birth city located in?",
+      "parent_id": "bc749956",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Tehran, Mahdi Tajik's birth city, is located in Iran.",
+      "reasoning": "The question asks for the region of Mahdi Tajik's birth city. I searched the provided documents for information about Mahdi Tajik. Document 'Mahdi Tajik' states that he was born in Tehran. It also mentions he is an 'Iranian students\u2019 activist'. This directly links Tehran to Iran, answering the question.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "5ec144aa",
+      "query": "What region is Qaleh Now-e Khaleseh in Iran located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in #1 located?",
+      "parent_id": "bc749956",
+      "depth": 1,
+      "dependencies": {
+        "#1": "5daf9ea5"
+      },
+      "depends_on": [
+        "5daf9ea5"
+      ],
+      "answer": "Qaleh Now-e Khaleseh is located in Tehran Province, Iran.",
+      "reasoning": "The question asks for the region of Qaleh Now-e Khaleseh in Iran. Document Qaleh Now-e Khaleseh, Tehran explicitly states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. Therefore, this document directly answers the question.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "bc749956",
+      "to": "5daf9ea5",
+      "type": "decomposition"
+    },
+    {
+      "from": "bc749956",
+      "to": "5ec144aa",
+      "type": "decomposition"
+    },
+    {
+      "from": "5daf9ea5",
+      "to": "5ec144aa",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

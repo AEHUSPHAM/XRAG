@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "fcc6712a",
+      "query": "Who composed a numbered rhapsody named after John Fastolf's birthplace?",
+      "original_query": "Who composed a numbered rhapsody named after John Fastolf's birthplace?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "14480ba5",
+        "290572be",
+        "0e43c691"
+      ]
+    },
+    {
+      "id": "14480ba5",
+      "query": "Who composed a numbered rhapsody?",
+      "original_query": "Who composed a numbered rhapsody?",
+      "parent_id": "fcc6712a",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Ralph Vaughan Williams composed a numbered rhapsody, specifically the first rhapsody.",
+      "reasoning": "The question asks who composed a numbered rhapsody. I looked for mentions of rhapsodies and composers. Document 'Norfolk Rhapsodies' explicitly states that Ralph Vaughan Williams composed three orchestral rhapsodies and mentions 'the first rhapsody'. This directly answers the question.",
+      "cited_from": "Norfolk Rhapsodies",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Rhapsody (Ashton)",
+        "Somewhere in Time (film)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "290572be",
+      "query": "What is the birthplace of John Fastolf?",
+      "original_query": "What is the birthplace of John Fastolf?",
+      "parent_id": "fcc6712a",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Sill\u00e9-le-Guillaume",
+        "The Prince of the Pagodas",
+        "John Thorndike",
+        "Michael Johns (singer)",
+        "Rhapsody (Ashton)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "0e43c691",
+      "query": "Which composer's numbered rhapsody is named after a location for which there is not enough information about John Fastolf's birthplace?",
+      "original_query": "Which composer's numbered rhapsody is named after [John Fastolf's birthplace]?",
+      "parent_id": "fcc6712a",
+      "depth": 1,
+      "dependencies": {
+        "[John Fastolf's birthplace]": "290572be"
+      },
+      "depends_on": [
+        "290572be"
+      ],
+      "answer": "Ralph Vaughan Williams composed a numbered rhapsody, the first rhapsody, which was based on folk songs collected in the English county of Norfolk.",
+      "reasoning": "The question asks about a composer's numbered rhapsody named after a location. The document 'Norfolk Rhapsodies' directly mentions Ralph Vaughan Williams and his 'Norfolk Rhapsodies', which are described as orchestral rhapsodies based on folk songs collected in Norfolk. The first rhapsody is mentioned as surviving in its entirety. The question also mentions a location for which there is not enough information about John Fastolf's birthplace, but this part of the question is a distractor as the core of the question is about the rhapsody and its composer. The document 'Norfolk Rhapsodies' provides sufficient information to answer the part of the question related to the rhapsody and its composer.",
+      "cited_from": "Norfolk Rhapsodies",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Somewhere in Time (film)",
+        "Norfolk Rhapsodies",
+        "Rhapsody (Ashton)"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "fcc6712a",
+      "to": "14480ba5",
+      "type": "decomposition"
+    },
+    {
+      "from": "fcc6712a",
+      "to": "290572be",
+      "type": "decomposition"
+    },
+    {
+      "from": "fcc6712a",
+      "to": "0e43c691",
+      "type": "decomposition"
+    },
+    {
+      "from": "290572be",
+      "to": "0e43c691",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 4
+  }
+}

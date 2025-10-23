@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__140732_126525",
+  "question": "When did the network which airs Alt for Norge start?",
+  "removed_document_id": "TVNorge",
+  "removed_document_title": "TVNorge",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not state when TVNorge started.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What network airs \"Alt for Norge\"?",
+      "query": "What network airs \"Alt for Norge\"?",
+      "query_for_relevance": "What network airs \"Alt for Norge\"?",
+      "retrieved_docs": [
+        {
+          "id": "Alt for Norge",
+          "text": "Alt for Norge (\"All for Norway\", though marketed in the United States as \"The Great Norway Adventure\") is a Norwegian reality television series which debuted in 2010 and appears on TVNorge and hosted by . The reality show features Norwegian Americans participating in challenges relating to Norwegian history and culture, competing to win a reunion with their distant Norwegian relatives. The original Norwegian concept has also been exported to Sweden and Denmark.",
+          "score": 0.73828125
+        },
+        {
+          "id": "Statnett",
+          "text": "Statnett's operations were originally part of \"Norges vassdrags- og energiverk\" (NVE). In 1986 NVE was split in an operation company, Statskraftverkene and a directorate, Norges vassdrags- og energidirektorat. Statskraftverkene was split into Statnett (power grid) and Statkraft (production) in 1992.",
+          "score": 0.40185546875
+        },
+        {
+          "id": "Coop Norge",
+          "text": "In 2000, NKL rebranded itself as Coop. In 2002, in collaboration with Sweden's KF and Denmark's FDB, it established Coop Norden and rebranded its own operations as Coop NKL. Coop Norden was dissolved in 2008 and Coop NKL resumed control of its outlets in Norway as Coop Norge.",
+          "score": 0.385986328125
+        }
+      ],
+      "answer": "\"Alt for Norge\" airs on TVNorge."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did that network start?",
+      "query": "When did that network start?\n\nPrevious context:  \"Alt for Norge\" airs on TVNorge.",
+      "query_for_relevance": "When did that network start?",
+      "retrieved_docs": [
+        {
+          "id": "Alt for Norge",
+          "text": "Alt for Norge (\"All for Norway\", though marketed in the United States as \"The Great Norway Adventure\") is a Norwegian reality television series which debuted in 2010 and appears on TVNorge and hosted by . The reality show features Norwegian Americans participating in challenges relating to Norwegian history and culture, competing to win a reunion with their distant Norwegian relatives. The original Norwegian concept has also been exported to Sweden and Denmark.",
+          "score": 0.72021484375
+        },
+        {
+          "id": "Statnett",
+          "text": "Statnett's operations were originally part of \"Norges vassdrags- og energiverk\" (NVE). In 1986 NVE was split in an operation company, Statskraftverkene and a directorate, Norges vassdrags- og energidirektorat. Statskraftverkene was split into Statnett (power grid) and Statkraft (production) in 1992.",
+          "score": 0.485595703125
+        },
+        {
+          "id": "Coop Norge",
+          "text": "In 2000, NKL rebranded itself as Coop. In 2002, in collaboration with Sweden's KF and Denmark's FDB, it established Coop Norden and rebranded its own operations as Coop NKL. Coop Norden was dissolved in 2008 and Coop NKL resumed control of its outlets in Norway as Coop Norge.",
+          "score": 0.44921875
+        }
+      ],
+      "answer": "The provided context does not state when TVNorge started."
+    }
+  ],
+  "gct_score": 0.17016699664764323,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.518340528011322,
+      "p_entail": 0.9894160032272339,
+      "faithfulness_impact": 0.3212890625,
+      "link_score": 0.16477451372385832,
+      "query_used": "What network airs \"Alt for Norge\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5951528151830038,
+      "p_entail": 0.9979056119918823,
+      "faithfulness_impact": 0.2958984375,
+      "link_score": 0.17573595633003689,
+      "query_used": "When did that network start?"
+    }
+  ]
+}

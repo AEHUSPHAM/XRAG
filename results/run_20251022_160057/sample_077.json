@@ -1,0 +1,157 @@
+{
+  "example_id": 77,
+  "question": "In which country did the performer of Burning hold citizenship?",
+  "initial_decomposition": [
+    "Who is the performer of Burning?",
+    "In which country does [the performer of Burning] hold citizenship?"
+  ],
+  "gold_answer": "Norway",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that there is not enough information to determine Maria Arredondo's citizenship.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.740167140960693,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "a68bba20",
+        "query": "In which country did the performer of Burning hold citizenship?",
+        "original_query": "In which country did the performer of Burning hold citizenship?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "ec71c29b",
+          "26e76d73"
+        ]
+      },
+      {
+        "id": "ec71c29b",
+        "query": "Who is the performer of Burning?",
+        "original_query": "Who is the performer of Burning?",
+        "parent_id": "a68bba20",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The performer of the song \"Burning\" is Maria Arredondo.",
+        "reasoning": "The question asks for the performer of the song \"Burning\". I looked for a document that mentions a song titled \"Burning\" and its performer. Document 'Burning (Maria Arredondo song)' explicitly states that '\"Burning\" is the second single released from Maria Arredondo's album \"Not Going Under\"'. This directly answers the question.",
+        "cited_from": "Burning (Maria Arredondo song)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Burning (Maria Arredondo song)",
+          "Karla Burns",
+          "Burn One Down"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "26e76d73",
+        "query": "In which country does Maria Arredondo hold citizenship?",
+        "original_query": "In which country does [the performer of Burning] hold citizenship?",
+        "parent_id": "a68bba20",
+        "depth": 1,
+        "dependencies": {
+          "[the performer of Burning]": "ec71c29b"
+        },
+        "depends_on": [
+          "ec71c29b"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Maria Arredondo (album)",
+          "Burning (Maria Arredondo song)",
+          "Myanmar",
+          "Albano Carrisi",
+          "Karla Burns"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "a68bba20",
+        "to": "ec71c29b",
+        "type": "decomposition"
+      },
+      {
+        "from": "a68bba20",
+        "to": "26e76d73",
+        "type": "decomposition"
+      },
+      {
+        "from": "ec71c29b",
+        "to": "26e76d73",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the performer of Burning?",
+      "original_query": "Who is the performer of Burning?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The performer of the song \"Burning\" is Maria Arredondo.",
+      "reasoning": "The question asks for the performer of the song \"Burning\". I looked for a document that mentions a song titled \"Burning\" and its performer. Document 'Burning (Maria Arredondo song)' explicitly states that '\"Burning\" is the second single released from Maria Arredondo's album \"Not Going Under\"'. This directly answers the question.",
+      "cited_from": "Burning (Maria Arredondo song)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Burning (Maria Arredondo song)",
+        "Karla Burns",
+        "Burn One Down"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "In which country does Maria Arredondo hold citizenship?",
+      "original_query": "In which country does [the performer of Burning] hold citizenship?",
+      "dependencies": {
+        "[the performer of Burning]": "ec71c29b"
+      },
+      "depends_on": [
+        "ec71c29b"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Maria Arredondo (album)",
+        "Burning (Maria Arredondo song)",
+        "Myanmar",
+        "Albano Carrisi",
+        "Karla Burns"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

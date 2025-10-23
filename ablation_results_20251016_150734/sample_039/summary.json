@@ -1,0 +1,28 @@
+{
+  "sample_index": 39,
+  "example_id": "2hop__80262_77732",
+  "question": "Who was the president of the body that petitioned the king of England to recognize the rights of colonists when the declaration of independence was adopted?",
+  "gold_answer": "President John Hancock",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.1664801879996786,
+  "baseline_answer": "The provided context does not state who was the president of the Continental Congress when the Declaration of Independence was adopted.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "President of the Continental Congress",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.16660973504597446,
+      "gct_drop": -0.00012954704629586367,
+      "answer": "The provided context does not state who was the president of the Continental Congress when the Declaration of Independence was adopted."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Petition to the King",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.08210230731069094,
+      "gct_drop": 0.08437788068898765,
+      "answer": "The provided context does not contain information about a body petitioning the King of England to recognize the rights of colonists when the Declaration of Independence was adopted, nor who was the president of such a body."
+    }
+  ]
+}

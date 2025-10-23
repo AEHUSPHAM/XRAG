@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the name of the castle in the city where Josef Lada resided when he died?
+
+├── ✓ In which city did Josef Lada reside when he died?
+│      → Josef Lada died in Prague.
+└── ✓ What is the name of the castle in Prague?
+       → The castle in Prague is called Prague Castle.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

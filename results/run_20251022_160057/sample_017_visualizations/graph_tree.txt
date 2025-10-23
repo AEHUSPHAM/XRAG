@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Which body of water is by the author of The Hollow Chest's birthplace?
+
+├── ✓ Who is the author of The Hollow Chest?
+│      → Phoebe Atwood Taylor, writing as Alice Tilton, is the author...
+├── ✗ What is the birthplace of Phoebe Atwood Taylor, writing as Alice Tilton?
+│      → Not enough information
+└── ✗ Which body of water is by the birthplace of Phoebe Atwood Taylor, writing as Alice Tilton?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 2
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

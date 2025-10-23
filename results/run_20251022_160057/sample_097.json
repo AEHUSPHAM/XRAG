@@ -1,0 +1,153 @@
+{
+  "example_id": 97,
+  "question": "Who was the first Muslim elected president of the political party of Pradeep Tamta?",
+  "initial_decomposition": [
+    "What is the political party of Pradeep Tamta?",
+    "Who was the first Muslim elected president of [Pradeep Tamta's political party]?"
+  ],
+  "gold_answer": "Badruddin Tayyab Ji",
+  "predicted_answer": "Badruddin Tayyab Ji",
+  "final_answer_reasoning": "The original question asks for the first Muslim elected president of Pradeep Tamta's political party. The context establishes that Pradeep Tamta's party is the Indian National Congress (INC). The context then directly answers who the first Muslim president of the INC was: Badruddin Tayyab Ji.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.047168970108032,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "774145e8",
+        "query": "Who was the first Muslim elected president of the political party of Pradeep Tamta?",
+        "original_query": "Who was the first Muslim elected president of the political party of Pradeep Tamta?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "326f81a0",
+          "f4971d7f"
+        ]
+      },
+      {
+        "id": "326f81a0",
+        "query": "What is the political party of Pradeep Tamta?",
+        "original_query": "What is the political party of Pradeep Tamta?",
+        "parent_id": "774145e8",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Pradeep Tamta is a politician of the Indian National Congress (INC).",
+        "reasoning": "The question asks for the political party of Pradeep Tamta. I searched the provided documents for information about Pradeep Tamta and found the document titled 'Pradeep Tamta'. This document explicitly states his political affiliation: 'Pradeep Tamta (born 16 June 1958) is an Indian politician of Indian National Congress (INC) from Uttarakhand state.'",
+        "cited_from": "Pradeep Tamta",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Pradeep Tamta",
+          "List of presidents of India",
+          "List of presidents of India"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "f4971d7f",
+        "query": "Who was the first Muslim elected president of the Indian National Congress (INC)?",
+        "original_query": "Who was the first Muslim elected president of [Pradeep Tamta's political party]?",
+        "parent_id": "774145e8",
+        "depth": 1,
+        "dependencies": {
+          "[Pradeep Tamta's political party]": "326f81a0"
+        },
+        "depends_on": [
+          "326f81a0"
+        ],
+        "answer": "Badruddin Tayyab Ji was the first Muslim to become the President of the Indian National Congress.",
+        "reasoning": "The question asks for the first Muslim president of the Indian National Congress. I searched the provided documents for mentions of the Indian National Congress and its presidents, specifically looking for information about religious affiliation and the order of presidents. Document 'Rahimtulla M. Sayani' directly states that Rahimtullah M. Sayani was the 'Second Muslim' to become the 'President of Indian National Congress', and explicitly mentions that the 'First was Badruddin Tayyab Ji'. This directly answers the question.",
+        "cited_from": "Rahimtulla M. Sayani",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Rahimtulla M. Sayani",
+          "List of presidents of India",
+          "List of presidents of India"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "774145e8",
+        "to": "326f81a0",
+        "type": "decomposition"
+      },
+      {
+        "from": "774145e8",
+        "to": "f4971d7f",
+        "type": "decomposition"
+      },
+      {
+        "from": "326f81a0",
+        "to": "f4971d7f",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the political party of Pradeep Tamta?",
+      "original_query": "What is the political party of Pradeep Tamta?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Pradeep Tamta is a politician of the Indian National Congress (INC).",
+      "reasoning": "The question asks for the political party of Pradeep Tamta. I searched the provided documents for information about Pradeep Tamta and found the document titled 'Pradeep Tamta'. This document explicitly states his political affiliation: 'Pradeep Tamta (born 16 June 1958) is an Indian politician of Indian National Congress (INC) from Uttarakhand state.'",
+      "cited_from": "Pradeep Tamta",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Pradeep Tamta",
+        "List of presidents of India",
+        "List of presidents of India"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was the first Muslim elected president of the Indian National Congress (INC)?",
+      "original_query": "Who was the first Muslim elected president of [Pradeep Tamta's political party]?",
+      "dependencies": {
+        "[Pradeep Tamta's political party]": "326f81a0"
+      },
+      "depends_on": [
+        "326f81a0"
+      ],
+      "answer": "Badruddin Tayyab Ji was the first Muslim to become the President of the Indian National Congress.",
+      "reasoning": "The question asks for the first Muslim president of the Indian National Congress. I searched the provided documents for mentions of the Indian National Congress and its presidents, specifically looking for information about religious affiliation and the order of presidents. Document 'Rahimtulla M. Sayani' directly states that Rahimtullah M. Sayani was the 'Second Muslim' to become the 'President of Indian National Congress', and explicitly mentions that the 'First was Badruddin Tayyab Ji'. This directly answers the question.",
+      "cited_from": "Rahimtulla M. Sayani",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Rahimtulla M. Sayani",
+        "List of presidents of India",
+        "List of presidents of India"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

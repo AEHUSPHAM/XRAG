@@ -1,0 +1,70 @@
+{
+  "example_id": 54,
+  "question": "What is the county of the location of formation of A Different Breed of Killer?",
+  "initial_decomposition": [
+    "What is 'A Different Breed of Killer'?",
+    "What is the location of formation of [the entity 'A Different Breed of Killer']?",
+    "What is the county of [the location of formation of 'A Different Breed of Killer']?"
+  ],
+  "gold_answer": "Knox County",
+  "predicted_answer": "Knox County",
+  "final_answer_reasoning": "The original question asks for the county of the location of formation of 'A Different Breed of Killer'. Sub-answer A1 identifies 'A Different Breed of Killer' as an American deathcore band from Knoxville, Tennessee. Sub-answer A2 confirms that the band was formed in Knoxville, Tennessee. Sub-answer A3 directly states that the county of this location (Knoxville, Tennessee) is Knox County, Tennessee. Therefore, the county of the location of formation of 'A Different Breed of Killer' is Knox County.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 6.531741142272949,
+  "reasoning_steps": [
+    {
+      "query": "What is 'A Different Breed of Killer'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "A Different Breed of Killer is an American deathcore band from Knoxville, Tennessee. They released their debut album, \"I, Colossus\", on April 29, 2008.",
+      "reasoning": "The question asks for the definition of 'A Different Breed of Killer'. Document A directly provides this information, stating it is an American deathcore band and giving details about their origin and debut album. No other document is relevant to this specific query.",
+      "cited_from": [
+        "Document A"
+      ],
+      "retrieved_doc_ids": [
+        "A Different Breed of Killer",
+        "Mongrel",
+        "On the Origin of Species"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the location of formation of [the entity 'A Different Breed of Killer']?",
+      "resolved_query": "What is the location of formation of the American deathcore band A Different Breed of Killer?",
+      "dependencies": {},
+      "answer": "The American deathcore band A Different Breed of Killer was formed in Knoxville, Tennessee.",
+      "reasoning": "Document A explicitly states that 'A Different Breed of Killer is an American deathcore band from Knoxville, Tennessee.' This directly answers the question about the band's location of formation.",
+      "cited_from": [
+        "Document A"
+      ],
+      "retrieved_doc_ids": [
+        "A Different Breed of Killer",
+        "Breed (community), Wisconsin",
+        "Pain Killer (Moumoon album)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the county of [the location of formation of 'A Different Breed of Killer']?",
+      "resolved_query": "What is the county of Knoxville, Tennessee?",
+      "dependencies": {},
+      "answer": "Knox County, Tennessee.",
+      "reasoning": "The document 'Knoxville City-County Building' states that the building houses the offices of the city government of Knoxville and the county government of Knox County, Tennessee. This directly links Knoxville to Knox County.",
+      "cited_from": [
+        "Knoxville City-County Building"
+      ],
+      "retrieved_doc_ids": [
+        "Knoxville City-County Building",
+        "A Different Breed of Killer",
+        "Breed (community), Wisconsin"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__121445_444063",
+  "question": "What type of university is the college Kyeon Mi-ri attended?",
+  "removed_document_id": "Sejong University",
+  "removed_document_title": "Sejong University",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The college Kyeon Mi-ri attended, Sejong University, is a university where she studied Dance.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which college or university did Kyeon Mi-ri attend?",
+      "query": "Which college or university did Kyeon Mi-ri attend?",
+      "query_for_relevance": "Which college or university did Kyeon Mi-ri attend?",
+      "retrieved_docs": [
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.6259765625
+        },
+        {
+          "id": "Chung Il-mi",
+          "text": "Chung Il-mi, or Il-Mi Chung (Korean: \uc815\uc77c\ubbf8; born 15 January 1972 in Busan) is a South Korean professional golfer. She attended Ewha Womans University and turned professional in 1995 and joined the LPGA of Korea Tour where she has eight wins. She qualified for the LPGA Tour via the 2003 LPGA Final Qualifying Tournament.",
+          "score": 0.38330078125
+        },
+        {
+          "id": "Gene Hiser",
+          "text": "He was born in Baltimore, Maryland. He attended college at the University of Maryland, where he played on the baseball team.",
+          "score": 0.341064453125
+        }
+      ],
+      "answer": "Kyeon Mi-ri attended Sejong University."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the name of that college or university?",
+      "query": "What is the name of that college or university?\n\nPrevious context:  Kyeon Mi-ri attended Sejong University.",
+      "query_for_relevance": "What is the name of that college or university?",
+      "retrieved_docs": [
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.56689453125
+        },
+        {
+          "id": "Chung Il-mi",
+          "text": "Chung Il-mi, or Il-Mi Chung (Korean: \uc815\uc77c\ubbf8; born 15 January 1972 in Busan) is a South Korean professional golfer. She attended Ewha Womans University and turned professional in 1995 and joined the LPGA of Korea Tour where she has eight wins. She qualified for the LPGA Tour via the 2003 LPGA Final Qualifying Tournament.",
+          "score": 0.406982421875
+        },
+        {
+          "id": "Ri (administrative division)",
+          "text": "A ri or village is an administrative unit in both North Korea and South Korea similar to the unit of village.",
+          "score": 0.385498046875
+        }
+      ],
+      "answer": "The name of that college or university is Sejong University."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What type of university is that institution?",
+      "query": "What type of university is that institution?\n\nPrevious context:  Kyeon Mi-ri attended Sejong University. The name of that college or university is Sejong University.",
+      "query_for_relevance": "What type of university is that institution?",
+      "retrieved_docs": [
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.52685546875
+        },
+        {
+          "id": "Ri (administrative division)",
+          "text": "A ri or village is an administrative unit in both North Korea and South Korea similar to the unit of village.",
+          "score": 0.445556640625
+        },
+        {
+          "id": "Class reunion",
+          "text": "A class reunion is a meeting of former classmates, often organized at or near their former school or college by one or more class members. It is scheduled near an anniversary of their graduation, e.g. every 5 years. Their teachers and administrators may be invited. Those attending reminisce about their student days and bring each other up to date on what has happened since they last meet.",
+          "score": 0.4345703125
+        }
+      ],
+      "answer": "Sejong University is a university where Kyeon Mi-ri studied Dance."
+    }
+  ],
+  "gct_score": 0.018986492371926844,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5252800087134043,
+      "p_entail": 0.03592803701758385,
+      "faithfulness_impact": 0.3720703125,
+      "link_score": 0.007021814967485737,
+      "query_used": "Which college or university did Kyeon Mi-ri attend?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.36617815494537354,
+      "p_entail": 0.029571201652288437,
+      "faithfulness_impact": 0.37939453125,
+      "link_score": 0.004108208448754561,
+      "query_used": "What is the name of that college or university?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.3741327226161957,
+      "p_entail": 0.9990639090538025,
+      "faithfulness_impact": 0.634765625,
+      "link_score": 0.2372642824562705,
+      "query_used": "What type of university is that institution?"
+    }
+  ]
+}

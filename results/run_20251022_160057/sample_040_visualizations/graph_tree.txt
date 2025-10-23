@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where did Chopin live with his family in the city where Andrzej Strug died?
+
+├── ✓ In which city did Andrzej Strug die?
+│      → Andrzej Strug died in Warsaw.
+└── ✓ Where did Chopin live with his family in Warsaw?
+       → Fryderyk Chopin lived with his family in the grounds of the ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

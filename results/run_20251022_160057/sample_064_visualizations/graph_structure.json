@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "04b16581",
+      "query": "What city was the creator of the paintings named after the country Al Ahmadi is located born in?",
+      "original_query": "What city was the creator of the paintings named after the country Al Ahmadi is located born in?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "3cfe317b",
+        "3248472f",
+        "d96dd5d2",
+        "9afd3cb9"
+      ]
+    },
+    {
+      "id": "3cfe317b",
+      "query": "What country is Al Ahmadi located in?",
+      "original_query": "What country is Al Ahmadi located in?",
+      "parent_id": "04b16581",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Iraq",
+      "reasoning": "The question asks for the country where Al Ahmadi is located. Document 'Hilal Al-Ahmadi' states that Hilal Al-Ahmadi was an 'Iraqi veteran journalist' and was assassinated in 'Mosul, Iraq'. This directly answers the question about the country.",
+      "cited_from": "Hilal Al-Ahmadi",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Morteza Ahmadi",
+        "Aziz Mushabber Ahmadi",
+        "Hilal Al-Ahmadi"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "3248472f",
+      "query": "What country is Iraq named after?",
+      "original_query": "What country is [the country Al Ahmadi is located in] named after?",
+      "parent_id": "04b16581",
+      "depth": 1,
+      "dependencies": {
+        "[the country Al Ahmadi is located in]": "3cfe317b"
+      },
+      "depends_on": [
+        "3cfe317b"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Prime Minister of Iraq",
+        "Hilal Al-Ahmadi",
+        "Mohammed Younis al-Ahmed",
+        "Kuwait (Kanso series)",
+        "Place des Martyres (paintings)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "d96dd5d2",
+      "query": "What city is Iraq named after?",
+      "original_query": "What city is [the country named after Al Ahmadi] named after?",
+      "parent_id": "04b16581",
+      "depth": 1,
+      "dependencies": {
+        "[the country named after Al Ahmadi]": "3cfe317b"
+      },
+      "depends_on": [
+        "3cfe317b"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Prime Minister of Iraq",
+        "Israel",
+        "Hilal Al-Ahmadi",
+        "Place des Martyres (paintings)",
+        "Mohammed Younis al-Ahmed"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "9afd3cb9",
+      "query": "What is the name of the creator of the paintings named after the city that Iraq is named after?",
+      "original_query": "What is the name of the creator of the paintings named after [the city named after Al Ahmadi]?",
+      "parent_id": "04b16581",
+      "depth": 1,
+      "dependencies": {
+        "[the city named after Al Ahmadi]": "3cfe317b"
+      },
+      "depends_on": [
+        "3cfe317b"
+      ],
+      "answer": "Nabil Kanso",
+      "reasoning": "The question asks for the creator of paintings named after a city that Iraq is named after. The document 'Place des Martyres (paintings)' mentions that 'Place des Martyrs' is a name for a district in Beirut, and that this name was given in memory of Arab nationalists. The document also states that 'Place des Martyrs' is French for 'Martyrs' Place'. The question implies that Iraq is named after a city, and 'Place des Martyrs' is a location in Beirut. The document clearly states that Nabil Kanso is the creator of the 'Place des Martyres' series of watercolors and drawings. Therefore, Nabil Kanso is the creator of the paintings named after the city (Beirut) that Iraq is named after (assuming the implied connection between Iraq and Beirut is valid based on the question's premise).",
+      "cited_from": "Place des Martyres (paintings)",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Kuwait (Kanso series)",
+        "Place des Martyres (paintings)",
+        "Prime Minister of Iraq"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "04b16581",
+      "to": "3cfe317b",
+      "type": "decomposition"
+    },
+    {
+      "from": "04b16581",
+      "to": "3248472f",
+      "type": "decomposition"
+    },
+    {
+      "from": "3cfe317b",
+      "to": "3248472f",
+      "type": "dependency"
+    },
+    {
+      "from": "04b16581",
+      "to": "d96dd5d2",
+      "type": "decomposition"
+    },
+    {
+      "from": "3cfe317b",
+      "to": "d96dd5d2",
+      "type": "dependency"
+    },
+    {
+      "from": "04b16581",
+      "to": "9afd3cb9",
+      "type": "decomposition"
+    },
+    {
+      "from": "3cfe317b",
+      "to": "9afd3cb9",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 5,
+    "leaf_nodes": 4,
+    "failed_nodes": 2,
+    "dependent_nodes": 3,
+    "max_depth": 1,
+    "total_edges": 7
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__26852_71366",
+  "question": "What year did the council which was seated in 1949 adopt the convention of cybercrime in?",
+  "final_answer": "The Council of Europe adopted the convention identified in step 2 in 2001.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which international council or organization was established or first met in 1949?",
+      "query": "Which international council or organization was established or first met in 1949?",
+      "query_for_relevance": "Which international council or organization was established or first met in 1949?",
+      "retrieved_docs": [
+        {
+          "id": "Fourth Geneva Convention",
+          "text": "The Geneva Convention relative to the Protection of Civilian Persons in Time of War, commonly referred to as the Fourth Geneva Convention and abbreviated as GCIV, is one of the four treaties of the Geneva Conventions. It was adopted in August 1949. While the first three conventions dealt with combatants, the Fourth Geneva Convention was the first to deal with humanitarian protections for civilians in a war zone. There are currently 196 countries party to the 1949 Geneva Conventions, including this and the other three treaties.",
+          "score": 0.537109375
+        },
+        {
+          "id": "European Convention on Human Rights",
+          "text": "The European Convention on Human Rights (ECHR) (formally the Convention for the Protection of Human Rights and Fundamental Freedoms) is an international treaty to protect human rights and fundamental freedoms in Europe. Drafted in 1950 by the then newly formed Council of Europe, the convention entered into force on 3 September 1953. All Council of Europe member states are party to the Convention and new members are expected to ratify the convention at the earliest opportunity.",
+          "score": 0.482177734375
+        },
+        {
+          "id": "Convention on Cybercrime",
+          "text": "The Convention and its Explanatory Report was adopted by the Committee of Ministers of the Council of Europe at its 109th Session on 8 November 2001. It was opened for signature in Budapest, on 23 November 2001 and it entered into force on 1 July 2004. As of December 2016, 52 states have ratified the convention, while a further four states had signed the convention but not ratified it.",
+          "score": 0.454833984375
+        }
+      ],
+      "answer": "Unable to generate answer"
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the official name of the \"Convention of Cybercrime\"?",
+      "query": "What is the official name of the \"Convention of Cybercrime\"?\n\nPrevious context:  Unable to generate answer",
+      "query_for_relevance": "What is the official name of the \"Convention of Cybercrime\"?",
+      "retrieved_docs": [
+        {
+          "id": "European Convention on Human Rights",
+          "text": "The European Convention on Human Rights (ECHR) (formally the Convention for the Protection of Human Rights and Fundamental Freedoms) is an international treaty to protect human rights and fundamental freedoms in Europe. Drafted in 1950 by the then newly formed Council of Europe, the convention entered into force on 3 September 1953. All Council of Europe member states are party to the Convention and new members are expected to ratify the convention at the earliest opportunity.",
+          "score": 0.4775390625
+        },
+        {
+          "id": "Convention on Cybercrime",
+          "text": "The Convention and its Explanatory Report was adopted by the Committee of Ministers of the Council of Europe at its 109th Session on 8 November 2001. It was opened for signature in Budapest, on 23 November 2001 and it entered into force on 1 July 2004. As of December 2016, 52 states have ratified the convention, while a further four states had signed the convention but not ratified it.",
+          "score": 0.46240234375
+        },
+        {
+          "id": "Political corruption",
+          "text": "Further conventions were adopted at the regional level under the aegis of the Organization of American States (OAS or OEA), the African Union, and in 2003, at the universal level under that of the United Nations Convention against Corruption.",
+          "score": 0.460205078125
+        }
+      ],
+      "answer": "The provided context does not contain information about the official name of the \"Convention of Cybercrime.\""
+    },
+    {
+      "hop": 3,
+      "subquestion": "In what year did the council identified in step 1 adopt the convention identified in step 2?",
+      "query": "In what year did the council identified in step 1 adopt the convention identified in step 2?\n\nPrevious context:  Unable to generate answer The provided context does not contain information about the official name of the \"Convention of Cybercrime.\"",
+      "query_for_relevance": "In what year did the council identified in step 1 adopt the convention identified in step 2?",
+      "retrieved_docs": [
+        {
+          "id": "Political corruption",
+          "text": "Further conventions were adopted at the regional level under the aegis of the Organization of American States (OAS or OEA), the African Union, and in 2003, at the universal level under that of the United Nations Convention against Corruption.",
+          "score": 0.495849609375
+        },
+        {
+          "id": "Convention on Cybercrime",
+          "text": "The Convention and its Explanatory Report was adopted by the Committee of Ministers of the Council of Europe at its 109th Session on 8 November 2001. It was opened for signature in Budapest, on 23 November 2001 and it entered into force on 1 July 2004. As of December 2016, 52 states have ratified the convention, while a further four states had signed the convention but not ratified it.",
+          "score": 0.490966796875
+        },
+        {
+          "id": "European Convention on Human Rights",
+          "text": "The European Convention on Human Rights (ECHR) (formally the Convention for the Protection of Human Rights and Fundamental Freedoms) is an international treaty to protect human rights and fundamental freedoms in Europe. Drafted in 1950 by the then newly formed Council of Europe, the convention entered into force on 3 September 1953. All Council of Europe member states are party to the Convention and new members are expected to ratify the convention at the earliest opportunity.",
+          "score": 0.431884765625
+        }
+      ],
+      "answer": "The Council of Europe adopted the convention identified in step 2 in 2001."
+    }
+  ],
+  "gct_score": NaN,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4707645575205485,
+      "p_entail": 0.007707464508712292,
+      "faithfulness_impact": 0.59765625,
+      "link_score": 0.0021685366063067925,
+      "query_used": "Which international council or organization was established or first met in 1949?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4516158898671468,
+      "p_entail": 0.9344683885574341,
+      "faithfulness_impact": -0.0009765625,
+      "link_score": -0.000412129660987387,
+      "query_used": "What is the official name of the \"Convention of Cybercrime\"?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.4762340684731801,
+      "p_entail": 0.01665063202381134,
+      "faithfulness_impact": 0.453125,
+      "link_score": 0.0035930991985802397,
+      "query_used": "In what year did the council identified in step 1 adopt the convention identified in step 2?"
+    }
+  ]
+}

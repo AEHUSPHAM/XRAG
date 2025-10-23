@@ -1,0 +1,28 @@
+{
+  "sample_index": 6,
+  "example_id": "2hop__63119_153058",
+  "question": "What city is the person who broadened the doctrine of philosophy of language from?",
+  "gold_answer": "Copenhagen",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.24327389705153438,
+  "baseline_answer": "The person who broadened the doctrine of philosophy of language is from Copenhagen.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "S\u00f8ren Kierkegaard",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.21655335332250228,
+      "gct_drop": 0.026720543729032098,
+      "answer": "The provided context states that S\u00f8ren Kierkegaard broadened the doctrine of philosophy of language and was a Danish philosopher, but it does not specify what city he was from."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Philosophy of language",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.039016327527713085,
+      "gct_drop": 0.2042575695238213,
+      "answer": "The provided context does not contain information about who broadened the doctrine of philosophy of language, nor does it specify the city of their origin."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "example_id": 80,
+  "question": "What is the main subject of biographies of the composer of Piano Sonata No. 14?",
+  "initial_decomposition": [
+    "Who composed Piano Sonata No. 14?",
+    "What is the main subject of biographies of [the composer of Piano Sonata No. 14]?"
+  ],
+  "gold_answer": "Wolfgang Amadeus Mozart",
+  "predicted_answer": "The main subject of biographies of the composer of Piano Sonata No. 14, Wolfgang Amadeus Mozart, is his life and career as a composer, his posthumous rise in reputation, and his lasting legacy as one of the most celebrated composers.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the two sub-answers. Q1 identifies Wolfgang Amadeus Mozart as the composer of Piano Sonata No. 14. Q2 then states that biographies of Wolfgang Amadeus Mozart focus on his life and career as a composer, his post-death rise in reputation, and his enduring status as a celebrated composer. By combining these two pieces of information, the final answer directly addresses the original question by stating the main subject of biographies of the identified composer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.873222827911377,
+  "reasoning_steps": [
+    {
+      "query": "Who composed Piano Sonata No. 14?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Wolfgang Amadeus Mozart composed Piano Sonata No. 14.",
+      "reasoning": "The document 'Piano Sonata No. 14 (Mozart)' explicitly states that the piano sonata was composed by Mozart. Therefore, this document directly answers the question.",
+      "cited_from": [
+        "Piano Sonata No. 14 (Mozart)"
+      ],
+      "retrieved_doc_ids": [
+        "Sonata pian' e forte",
+        "Piano Sonata No. 14 (Mozart)",
+        "Horn Sonata (Beethoven)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the main subject of biographies of [the composer of Piano Sonata No. 14]?",
+      "resolved_query": "What is the main subject of biographies of Wolfgang Amadeus Mozart?",
+      "dependencies": {},
+      "answer": "Biographies of Wolfgang Amadeus Mozart focus on his life and career as a composer, noting his rapid rise in reputation after his death and his enduring status as one of the most celebrated composers.",
+      "reasoning": "The document 'Biographies of Mozart' directly addresses the subject of biographies of Mozart. It states that his reputation as a composer rose rapidly after his death and that he remains one of the most celebrated composers. This information directly answers the question about the main subject of his biographies.",
+      "cited_from": [
+        "Biographies of Mozart"
+      ],
+      "retrieved_doc_ids": [
+        "Biographies of Mozart",
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Piano Sonata No. 14 (Mozart)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

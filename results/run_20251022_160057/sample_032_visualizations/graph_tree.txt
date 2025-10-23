@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the highest elevation on the island country where the islet of Avalau is found?
+
+├── ✓ What country is the islet of Avalau located in?
+│      → The islet of Avalau is located in Tuvalu.
+└── ✓ What is the highest elevation on Tuvalu?
+       → The highest elevation on Tuvalu is 4.6 metres (15 ft) above ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

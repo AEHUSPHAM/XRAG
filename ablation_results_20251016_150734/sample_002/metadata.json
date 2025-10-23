@@ -1,0 +1,20 @@
+{
+  "sample_index": 2,
+  "example_id": "2hop__129292_160863",
+  "question": "What year saw the creation of the region where the county of Hertfordshire is located?",
+  "gold_answer": "1994",
+  "question_decomposition": [
+    {
+      "id": 129292,
+      "question": "In which state is Hertfordshire located?",
+      "answer": "East of England",
+      "paragraph_support_idx": 6
+    },
+    {
+      "id": 160863,
+      "question": "When was #1 birthed?",
+      "answer": "1994",
+      "paragraph_support_idx": 10
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "example_id": 52,
+  "question": "When did the country Luis Villafane is from become independent from Spain?",
+  "initial_decomposition": [
+    "Which country is Luis Villafane from?",
+    "When did [the country Luis Villafane is from] become independent from Spain?"
+  ],
+  "gold_answer": "1898",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Luis Villafa\u00f1e is from Puerto Rico. However, the provided information explicitly states 'Not enough information' when asked about Puerto Rico's independence from Spain.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.02781891822815,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "a80314af",
+        "query": "When did the country Luis Villafane is from become independent from Spain?",
+        "original_query": "When did the country Luis Villafane is from become independent from Spain?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "5770ba99",
+          "984297d0"
+        ]
+      },
+      {
+        "id": "5770ba99",
+        "query": "Which country is Luis Villafane from?",
+        "original_query": "Which country is Luis Villafane from?",
+        "parent_id": "a80314af",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Luis Villafa\u00f1e is from Puerto Rico.",
+        "reasoning": "The document 'Luis Villafa\u00f1e' explicitly states his birthplace as 'San Juan, Puerto Rico'.",
+        "cited_from": "Luis Villafa\u00f1e",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Luis Villafa\u00f1e",
+          "Igor Hern\u00e1ndez",
+          "\u00c1ngel Andreo"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "984297d0",
+        "query": "When did Puerto Rico become independent from Spain?",
+        "original_query": "When did [the country Luis Villafane is from] become independent from Spain?",
+        "parent_id": "a80314af",
+        "depth": 1,
+        "dependencies": {
+          "[the country Luis Villafane is from]": "5770ba99"
+        },
+        "depends_on": [
+          "5770ba99"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "History of Puerto Rico",
+          "Decolonization of the Americas",
+          "Decolonization of the Americas",
+          "Separation of Panama from Colombia",
+          "History of El Salvador"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "a80314af",
+        "to": "5770ba99",
+        "type": "decomposition"
+      },
+      {
+        "from": "a80314af",
+        "to": "984297d0",
+        "type": "decomposition"
+      },
+      {
+        "from": "5770ba99",
+        "to": "984297d0",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country is Luis Villafane from?",
+      "original_query": "Which country is Luis Villafane from?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Luis Villafa\u00f1e is from Puerto Rico.",
+      "reasoning": "The document 'Luis Villafa\u00f1e' explicitly states his birthplace as 'San Juan, Puerto Rico'.",
+      "cited_from": "Luis Villafa\u00f1e",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Luis Villafa\u00f1e",
+        "Igor Hern\u00e1ndez",
+        "\u00c1ngel Andreo"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Puerto Rico become independent from Spain?",
+      "original_query": "When did [the country Luis Villafane is from] become independent from Spain?",
+      "dependencies": {
+        "[the country Luis Villafane is from]": "5770ba99"
+      },
+      "depends_on": [
+        "5770ba99"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "History of Puerto Rico",
+        "Decolonization of the Americas",
+        "Decolonization of the Americas",
+        "Separation of Panama from Colombia",
+        "History of El Salvador"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

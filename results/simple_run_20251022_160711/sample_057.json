@@ -1,0 +1,54 @@
+{
+  "example_id": 57,
+  "question": "What is the body of water by the city where Karl-Heinz Metzner died?",
+  "initial_decomposition": [
+    "Where did Karl-Heinz Metzner die?",
+    "What is the body of water by [the city where Karl-Heinz Metzner died]?"
+  ],
+  "gold_answer": "Fulda",
+  "predicted_answer": "There is not enough information to determine the body of water by the city where Karl-Heinz Metzner died.",
+  "final_answer_reasoning": "The provided reasoning indicates that the answer to Q1 ('Where did Karl-Heinz Metzner die?') is 'Not enough information'. Consequently, Q2 ('What is the body of water by [the city where Karl-Heinz Metzner died]?') also yields 'Not enough information' because the city of death is unknown. Therefore, the original question cannot be answered.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 9.71462082862854,
+  "reasoning_steps": [
+    {
+      "query": "Where did Karl-Heinz Metzner die?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Ralph Metzner and Karl-Heinz Bendert, but there is no individual named Karl-Heinz Metzner. Therefore, information about where Karl-Heinz Metzner died is not available in the given context.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Ralph Metzner",
+        "Karl-Heinz Bendert",
+        "Karl Allmenr\u00f6der",
+        "Kassel",
+        "John Kerry"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What is the body of water by [the city where Karl-Heinz Metzner died]?",
+      "resolved_query": "What is the body of water by [Not enough information]?",
+      "dependencies": {
+        "step_1": "Where did Karl-Heinz Metzner die?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The sub-query asks for a body of water by '[Not enough information]'. Since '[Not enough information]' is not a specific location or identifier, it's impossible to determine which body of water the question is referring to. The provided documents mention various bodies of water like seas, oceans, groundwater, glaciers, rivers, lakes, and specific named locations like Butterfly Pond and Lake Oesa, but none are associated with the placeholder '[Not enough information]'.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Body water",
+        "Water",
+        "Cape Town water crisis",
+        "Butterfly Pond",
+        "Lake Oesa"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

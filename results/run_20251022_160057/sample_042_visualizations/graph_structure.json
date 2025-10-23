@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "cfb4e213",
+      "query": "What was the importance to the American Revolution of the battle named after the capital of the county where Princeton is also located?",
+      "original_query": "What was the importance to the American Revolution of the battle named after the capital of the county where Princeton is also located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "fa9734e1",
+        "9df617f3"
+      ]
+    },
+    {
+      "id": "fa9734e1",
+      "query": "What battle is named after the capital of the county where Princeton is located?",
+      "original_query": "What battle is named after the capital of the county where Princeton is located?",
+      "parent_id": "cfb4e213",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Battle of Princeton.",
+      "reasoning": "The question asks about a battle named after the capital of the county where Princeton is located. The document 'Princeton, New Jersey' states that Princeton is in Mercer County. The document 'Battle of Princeton' explicitly mentions the 'Battle of Princeton' and its location. Therefore, the Battle of Princeton is the battle named after the county where Princeton is located.",
+      "cited_from": "Battle of Princeton",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Battle of Princeton",
+        "Princeton, New Jersey",
+        "The Death of General Mercer at the Battle of Princeton, January 3, 1777"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "9df617f3",
+      "query": "What was the importance of the Battle of Princeton to the American Revolution?",
+      "original_query": "What was the importance of [the named battle] to the American Revolution?",
+      "parent_id": "cfb4e213",
+      "depth": 1,
+      "dependencies": {
+        "[the named battle]": "fa9734e1"
+      },
+      "depends_on": [
+        "fa9734e1"
+      ],
+      "answer": "The battles of Trenton and Princeton were a boost to the morale of the Continental troops, leading many recruits to join the Continental Army in the spring.",
+      "reasoning": "The question asks about the importance of the Battle of Princeton to the American Revolution. I searched the provided documents for information related to the 'Battle of Princeton' and its impact. The document titled 'Battle of Princeton' explicitly states its importance in the last sentence: 'The battles of Trenton and Princeton were a boost to the morale of the Continental troops, leading many recruits to join the Continental Army in the spring.' This directly answers the question.",
+      "cited_from": "Battle of Princeton",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Battle of Princeton",
+        "Battle of Trenton",
+        "Boston"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "cfb4e213",
+      "to": "fa9734e1",
+      "type": "decomposition"
+    },
+    {
+      "from": "cfb4e213",
+      "to": "9df617f3",
+      "type": "decomposition"
+    },
+    {
+      "from": "fa9734e1",
+      "to": "9df617f3",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

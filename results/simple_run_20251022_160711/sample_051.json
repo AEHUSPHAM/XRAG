@@ -1,0 +1,72 @@
+{
+  "example_id": 51,
+  "question": "Since what time has the creator of swift remained profitable?",
+  "initial_decomposition": [
+    "Who is the creator of Swift?",
+    "When did [the creator of Swift] first become profitable?",
+    "What is the earliest date [the creator of Swift] achieved profitability?"
+  ],
+  "gold_answer": "Steve Jobs' return",
+  "predicted_answer": "It is not possible to determine since what time the creator of Swift has remained profitable, as the provided information indicates that the earliest date of profitability for Apple (the creator of Swift) is not available.",
+  "final_answer_reasoning": "The original question asks about the profitability of the creator of Swift. Sub-answer 1 identifies Apple as the creator of Swift. Sub-answer 2 states that Apple has remained profitable since Steve Jobs' return and reorganization. However, sub-answer 3 explicitly states 'Not enough information' regarding the earliest date Apple achieved profitability. Therefore, while we know Apple is the creator and has been profitable since a certain point, the specific start date of that profitability is not provided, making it impossible to give a definitive answer to the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 9.794116020202637,
+  "reasoning_steps": [
+    {
+      "query": "Who is the creator of Swift?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Apple is the creator of the Swift programming language.",
+      "reasoning": "The document 'Swift (programming language)' explicitly states that 'Apple intended Swift to support many core concepts associated with Objective-C...'. This directly identifies Apple as the entity behind the creation and development of Swift.",
+      "cited_from": [
+        "Swift (programming language)"
+      ],
+      "retrieved_doc_ids": [
+        "Taylor Swift (album)",
+        "Teardrops on My Guitar",
+        "Swift (programming language)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [the creator of Swift] first become profitable?",
+      "resolved_query": "When did Apple first become profitable?",
+      "dependencies": {},
+      "answer": "Apple has remained profitable since Steve Jobs' return and the company's subsequent reorganization.",
+      "reasoning": "The document 'Macintosh' explicitly states that 'Apple has remained profitable since Steve Jobs' return and the company's subsequent reorganization.' This directly answers the question about when Apple became profitable.",
+      "cited_from": [
+        "Macintosh"
+      ],
+      "retrieved_doc_ids": [
+        "Macintosh",
+        "British Empire",
+        "Swift (programming language)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the earliest date [the creator of Swift] achieved profitability?",
+      "resolved_query": "What is the earliest date Apple achieved profitability?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The context states that Apple has remained profitable since Steve Jobs' return and the company's subsequent reorganization. However, it does not provide a specific date for when this profitability began.",
+      "cited_from": [
+        "Macintosh"
+      ],
+      "retrieved_doc_ids": [
+        "Macintosh",
+        "British Empire",
+        "Swift (programming language)",
+        "Taylor Swift (album)",
+        "Look What You Made Me Do"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "example_id": 35,
+  "question": "Where are the badlands located in the state where Aurora County exists?",
+  "initial_decomposition": [
+    "In which US state is Aurora County located?",
+    "Where are the badlands located within [the state where Aurora County exists]?"
+  ],
+  "gold_answer": "southwestern South Dakota",
+  "predicted_answer": "The badlands are located in southwestern South Dakota, which is also the state where Aurora County exists.",
+  "final_answer_reasoning": "The reasoning process first identified the state where Aurora County is located (South Dakota) using the information from Q1. Then, it determined the location of the badlands within that identified state (southwestern South Dakota) using the information from Q2. Finally, these two pieces of information were synthesized to directly answer the original question about the location of the badlands in the state where Aurora County exists.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.94701075553894,
+  "reasoning_steps": [
+    {
+      "query": "In which US state is Aurora County located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "South Dakota",
+      "reasoning": "The document 'South Dakota Highway 258' explicitly states that 'South Dakota Highway 258 (SD 258) is a state highway in Aurora County, South Dakota.' This directly answers the question about the location of Aurora County.",
+      "cited_from": [
+        "South Dakota Highway 258"
+      ],
+      "retrieved_doc_ids": [
+        "South Dakota Highway 258",
+        "Gilman, Taylor County, Wisconsin",
+        "Albion, Oklahoma"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Where are the badlands located within [the state where Aurora County exists]?",
+      "resolved_query": "Where are the badlands located within South Dakota?",
+      "dependencies": {
+        "step_1": "In which US state is Aurora County located?"
+      },
+      "answer": "The Badlands are located in southwestern South Dakota.",
+      "reasoning": "The document 'Badlands National Park' explicitly states that Badlands National Park is located in southwestern South Dakota. No other document provides information about the location of the badlands.",
+      "cited_from": [
+        "Badlands National Park"
+      ],
+      "retrieved_doc_ids": [
+        "Badlands National Park",
+        "South Dakota Highway 258",
+        "Wardville, Oklahoma"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

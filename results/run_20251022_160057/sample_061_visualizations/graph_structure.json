@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "7ad2ab61",
+      "query": "Which year witnessed the formation of the publisher of The Space Vampires?",
+      "original_query": "Which year witnessed the formation of the publisher of The Space Vampires?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "6b7fde03",
+        "18630034",
+        "8a16fc7c"
+      ]
+    },
+    {
+      "id": "6b7fde03",
+      "query": "What is the title of the book published by the publisher of The Space Vampires?",
+      "original_query": "What is the title of the book published by the publisher of The Space Vampires?",
+      "parent_id": "7ad2ab61",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Space Vampires was first published in England and the United States by Random House in 1976.",
+      "reasoning": "The question asks for the publisher of 'The Space Vampires'. The document 'The Space Vampires' explicitly states that the book was 'first published in England and the United States by Random House in 1976'. Therefore, Random House is the publisher.",
+      "cited_from": "The Space Vampires",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "The Space Vampires",
+        "Tales in Time",
+        "The Next Witness",
+        "Vampire Rites",
+        "From Bauhaus to Our House"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "18630034",
+      "query": "Who is the publisher of The Space Vampires?",
+      "original_query": "Who is the publisher of [the book published by the publisher of The Space Vampires]?",
+      "parent_id": "7ad2ab61",
+      "depth": 1,
+      "dependencies": {
+        "[the book published by the publisher of The Space Vampires]": "6b7fde03"
+      },
+      "depends_on": [
+        "6b7fde03"
+      ],
+      "answer": "The Space Vampires was first published in England and the United States by Random House in 1976.",
+      "reasoning": "The question asks for the publisher of 'The Space Vampires'. I looked for the document that mentions 'The Space Vampires' and found it in the document titled 'The Space Vampires'. This document explicitly states that the book was 'first published in England and the United States by Random House in 1976'.",
+      "cited_from": "The Space Vampires",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Space Vampires",
+        "Tales in Time",
+        "Random House"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "8a16fc7c",
+      "query": "When was Random House formed?",
+      "original_query": "When was [the publisher of The Space Vampires] formed?",
+      "parent_id": "7ad2ab61",
+      "depth": 1,
+      "dependencies": {
+        "[the publisher of The Space Vampires]": "6b7fde03"
+      },
+      "depends_on": [
+        "6b7fde03"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Random House",
+        "Charles R. Tanner",
+        "From Bauhaus to Our House",
+        "The Space Vampires",
+        "True Blood (season 1)"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "7ad2ab61",
+      "to": "6b7fde03",
+      "type": "decomposition"
+    },
+    {
+      "from": "7ad2ab61",
+      "to": "18630034",
+      "type": "decomposition"
+    },
+    {
+      "from": "6b7fde03",
+      "to": "18630034",
+      "type": "dependency"
+    },
+    {
+      "from": "7ad2ab61",
+      "to": "8a16fc7c",
+      "type": "decomposition"
+    },
+    {
+      "from": "6b7fde03",
+      "to": "8a16fc7c",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 1,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

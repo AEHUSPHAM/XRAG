@@ -1,0 +1,53 @@
+{
+  "example_id": 33,
+  "question": "When did the performer of Out from Under release her first album?",
+  "initial_decomposition": [
+    "Who performed the song 'Out from Under'?",
+    "When did [the performer of 'Out from Under'] release her first album?"
+  ],
+  "gold_answer": "1999",
+  "predicted_answer": "The performer of 'Out from Under', Britney Spears, released her first album in 1999.",
+  "final_answer_reasoning": "The reasoning first identified the performer of 'Out from Under' as Britney Spears. Then, it determined that Britney Spears' first studio album, '...Baby One More Time', was released in 1999. By combining these two pieces of information, the final answer directly addresses the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.262087821960449,
+  "reasoning_steps": [
+    {
+      "query": "Who performed the song 'Out from Under'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The song 'Out from Under' was performed by Britney Spears.",
+      "reasoning": "The document 'Out from Under' explicitly states that 'Out from Under' is a song by American recording artist Britney Spears. It also mentions that the song was taken from her sixth studio album, 'Circus'. The document 'Britney Spears' provides background information on Britney Spears as an American singer, confirming her identity and career. Therefore, the information directly answers the question.",
+      "cited_from": [
+        "Out from Under",
+        "Britney Spears"
+      ],
+      "retrieved_doc_ids": [
+        "Out from Under",
+        "Britney Spears",
+        "For Whom the Bell Tolls (Metallica song)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [the performer of 'Out from Under'] release her first album?",
+      "resolved_query": "When did Britney Spears release her first album?",
+      "dependencies": {},
+      "answer": "Britney Spears' first studio album, \"...Baby One More Time\", was released in 1999.",
+      "reasoning": "The document 'Britney Spears' states that her first and second studio albums, \"...Baby One More Time\" (1999) and \"Oops!... I Did It Again\" (2000), became international successes. This directly answers the question about the release year of her first album.",
+      "cited_from": [
+        "Britney Spears"
+      ],
+      "retrieved_doc_ids": [
+        "Britney Spears",
+        "Out from Under",
+        "Radio Nowhere"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

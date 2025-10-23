@@ -1,0 +1,140 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__22777_22785",
+  "question": "Who failed to take back what the French believed instrumental in their defense?",
+  "final_answer": "The Russians failed to take back the Malakoff, which the French believed was instrumental in their defense.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What did the French believe was instrumental in their defense?",
+      "query": "What did the French believe was instrumental in their defense?",
+      "query_for_relevance": "What did the French believe was instrumental in their defense?",
+      "retrieved_docs": [
+        {
+          "id": "Crimean War",
+          "text": "The Allies had had time to consider the problem. The French being brought around to agree that the key to the defence was the Malakoff.:441 Emphasis of the siege at Sevastopol shifted to the British left, against the fortifications on Malakoff hill.:339 In March, there was fighting by the French over a new fort being built by the Russians at Mamelon, located on a hill in front of the Malakoff. Several weeks of fighting saw little change in the front line, and the Mamelon remained in Russian hands.",
+          "score": 0.5234375
+        },
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.475341796875
+        },
+        {
+          "id": "Crimean War",
+          "text": "For months each side had been building forward rifle pits and defensive positions, which resulted in many skirmishes. Artillery fire aiming to gain superiority over the enemy guns.:450\u2013462 September saw the final assault. On 5 September, another French bombardment (the sixth) was followed by an assault by the French Army on 8 September resulting in the capture of the Malakoff by the French, and following their failure to retake it, the collapse of the Russian defences. Meanwhile, the British captured the Great Redan, just south of the city of Sevastopol. The Russians retreated to the north, blowing up their magazines and the city fell on 9 September 1855 after a 337-day-long siege.:106",
+          "score": 0.42578125
+        }
+      ],
+      "answer": "The French believed that the key to their defense was the Malakoff."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who attempted to take back this item or location?",
+      "query": "Who attempted to take back this item or location?\n\nPrevious context:  The French believed that the key to their defense was the Malakoff.",
+      "query_for_relevance": "Who attempted to take back this item or location?",
+      "retrieved_docs": [
+        {
+          "id": "Crimean War",
+          "text": "The Allies had had time to consider the problem. The French being brought around to agree that the key to the defence was the Malakoff.:441 Emphasis of the siege at Sevastopol shifted to the British left, against the fortifications on Malakoff hill.:339 In March, there was fighting by the French over a new fort being built by the Russians at Mamelon, located on a hill in front of the Malakoff. Several weeks of fighting saw little change in the front line, and the Mamelon remained in Russian hands.",
+          "score": 0.63037109375
+        },
+        {
+          "id": "Crimean War",
+          "text": "For months each side had been building forward rifle pits and defensive positions, which resulted in many skirmishes. Artillery fire aiming to gain superiority over the enemy guns.:450\u2013462 September saw the final assault. On 5 September, another French bombardment (the sixth) was followed by an assault by the French Army on 8 September resulting in the capture of the Malakoff by the French, and following their failure to retake it, the collapse of the Russian defences. Meanwhile, the British captured the Great Redan, just south of the city of Sevastopol. The Russians retreated to the north, blowing up their magazines and the city fell on 9 September 1855 after a 337-day-long siege.:106",
+          "score": 0.50927734375
+        },
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.481689453125
+        }
+      ],
+      "answer": "The Russians attempted to retake the Malakoff."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Did this attempt succeed or fail?",
+      "query": "Did this attempt succeed or fail?\n\nPrevious context:  The French believed that the key to their defense was the Malakoff. The Russians attempted to retake the Malakoff.",
+      "query_for_relevance": "Did this attempt succeed or fail?",
+      "retrieved_docs": [
+        {
+          "id": "Crimean War",
+          "text": "The Allies had had time to consider the problem. The French being brought around to agree that the key to the defence was the Malakoff.:441 Emphasis of the siege at Sevastopol shifted to the British left, against the fortifications on Malakoff hill.:339 In March, there was fighting by the French over a new fort being built by the Russians at Mamelon, located on a hill in front of the Malakoff. Several weeks of fighting saw little change in the front line, and the Mamelon remained in Russian hands.",
+          "score": 0.64208984375
+        },
+        {
+          "id": "Crimean War",
+          "text": "For months each side had been building forward rifle pits and defensive positions, which resulted in many skirmishes. Artillery fire aiming to gain superiority over the enemy guns.:450\u2013462 September saw the final assault. On 5 September, another French bombardment (the sixth) was followed by an assault by the French Army on 8 September resulting in the capture of the Malakoff by the French, and following their failure to retake it, the collapse of the Russian defences. Meanwhile, the British captured the Great Redan, just south of the city of Sevastopol. The Russians retreated to the north, blowing up their magazines and the city fell on 9 September 1855 after a 337-day-long siege.:106",
+          "score": 0.58203125
+        },
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.4501953125
+        }
+      ],
+      "answer": "The Russian attempt to retake the Malakoff failed."
+    },
+    {
+      "hop": 4,
+      "subquestion": "Who was responsible for this failure?",
+      "query": "Who was responsible for this failure?\n\nPrevious context:  The French believed that the key to their defense was the Malakoff. The Russians attempted to retake the Malakoff. The Russian attempt to retake the Malakoff failed.",
+      "query_for_relevance": "Who was responsible for this failure?",
+      "retrieved_docs": [
+        {
+          "id": "Crimean War",
+          "text": "The Allies had had time to consider the problem. The French being brought around to agree that the key to the defence was the Malakoff.:441 Emphasis of the siege at Sevastopol shifted to the British left, against the fortifications on Malakoff hill.:339 In March, there was fighting by the French over a new fort being built by the Russians at Mamelon, located on a hill in front of the Malakoff. Several weeks of fighting saw little change in the front line, and the Mamelon remained in Russian hands.",
+          "score": 0.64013671875
+        },
+        {
+          "id": "Crimean War",
+          "text": "For months each side had been building forward rifle pits and defensive positions, which resulted in many skirmishes. Artillery fire aiming to gain superiority over the enemy guns.:450\u2013462 September saw the final assault. On 5 September, another French bombardment (the sixth) was followed by an assault by the French Army on 8 September resulting in the capture of the Malakoff by the French, and following their failure to retake it, the collapse of the Russian defences. Meanwhile, the British captured the Great Redan, just south of the city of Sevastopol. The Russians retreated to the north, blowing up their magazines and the city fell on 9 September 1855 after a 337-day-long siege.:106",
+          "score": 0.56640625
+        },
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.43994140625
+        }
+      ],
+      "answer": "The French Army was responsible for this failure, as their assault on September 8 resulted in the capture of the Malakoff, and the Russians subsequently failed to retake it."
+    }
+  ],
+  "gct_score": 0.09316528750715215,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.49196728070576984,
+      "p_entail": 0.9951240420341492,
+      "faithfulness_impact": 0.4287109375,
+      "link_score": 0.20988335728305113,
+      "query_used": "What did the French believe was instrumental in their defense?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.45018842816352844,
+      "p_entail": 0.6225914359092712,
+      "faithfulness_impact": 0.54052734375,
+      "link_score": 0.15150087408765447,
+      "query_used": "Who attempted to take back this item or location?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.4302584230899811,
+      "p_entail": 0.9698161482810974,
+      "faithfulness_impact": 0.451171875,
+      "link_score": 0.18826119510814493,
+      "query_used": "Did this attempt succeed or fail?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.4546939432621002,
+      "p_entail": 0.06298408657312393,
+      "faithfulness_impact": 0.439453125,
+      "link_score": 0.01258527071192661,
+      "query_used": "Who was responsible for this failure?"
+    }
+  ]
+}

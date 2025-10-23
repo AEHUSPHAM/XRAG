@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "449c3264",
+      "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+      "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "cad1b74f",
+        "1bf20206"
+      ]
+    },
+    {
+      "id": "cad1b74f",
+      "query": "In which country were leeches first used for blood-letting?",
+      "original_query": "In which country were leeches first used for blood-letting?",
+      "parent_id": "449c3264",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+      "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This directly answers the question by identifying China as the earliest mentioned location.",
+      "cited_from": "Annelid",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "1bf20206",
+      "query": "What is the current national debt of China?",
+      "original_query": "What is the current national debt of #1?",
+      "parent_id": "449c3264",
+      "depth": 1,
+      "dependencies": {
+        "#1": "cad1b74f"
+      },
+      "depends_on": [
+        "cad1b74f"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "449c3264",
+      "to": "cad1b74f",
+      "type": "decomposition"
+    },
+    {
+      "from": "449c3264",
+      "to": "1bf20206",
+      "type": "decomposition"
+    },
+    {
+      "from": "cad1b74f",
+      "to": "1bf20206",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

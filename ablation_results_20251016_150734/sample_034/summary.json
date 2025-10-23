@@ -1,0 +1,28 @@
+{
+  "sample_index": 34,
+  "example_id": "2hop__160187_350741",
+  "question": "What language did the leader of the least radicalized faction use?",
+  "gold_answer": "Chinese",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.03500252172084894,
+  "baseline_answer": "The provided context does not contain information about what language Liu Shaoqi, the leader of the least radicalized faction, used.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Bombard the Headquarters",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.009618906540807217,
+      "gct_drop": 0.025383615180041723,
+      "answer": "The provided context does not contain information about what language Liu Shaoqi, the leader of the least radicalized faction, used."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Great Leap Forward",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.05509267739577608,
+      "gct_drop": -0.02009015567492714,
+      "answer": "The provided context does not contain information about what language Dadabhai Naoroji and Gopal Krishna Gokhale, the leaders of the least radicalized faction, used."
+    }
+  ]
+}

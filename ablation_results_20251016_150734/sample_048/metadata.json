@@ -1,0 +1,20 @@
+{
+  "sample_index": 48,
+  "example_id": "2hop__3826_78497",
+  "question": "What is the population of the city where the torch event was held in Vietnam?",
+  "gold_answer": "8,426,100",
+  "question_decomposition": [
+    {
+      "id": 3826,
+      "question": "Where was the torch event held in Vietnam?",
+      "answer": "Ho Chi Minh City.",
+      "paragraph_support_idx": 18
+    },
+    {
+      "id": 78497,
+      "question": "what is the population of #1",
+      "answer": "8,426,100",
+      "paragraph_support_idx": 0
+    }
+  ]
+}

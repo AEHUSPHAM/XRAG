@@ -1,0 +1,56 @@
+{
+  "example_id": 71,
+  "question": "Who did the original singer of dancing in the dark father?",
+  "initial_decomposition": [
+    "Who is the original singer of Dancing in the Dark?",
+    "Who is the father of [the original singer of Dancing in the Dark]?"
+  ],
+  "gold_answer": "Phillip Crosby",
+  "predicted_answer": "There is not enough information to determine who the original singer of \"Dancing in the Dark\" fathered.",
+  "final_answer_reasoning": "The sub-questions established that John Barker is the original singer of \"Dancing in the Dark.\" However, the second sub-question, which sought to identify the father of the original singer, returned 'Not enough information.' Therefore, the original question, which asks who the original singer fathered, cannot be answered with the provided information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.257097959518433,
+  "reasoning_steps": [
+    {
+      "query": "Who is the original singer of Dancing in the Dark?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "John Barker",
+      "reasoning": "The document 'Dancing in the Dark (Howard Dietz and Arthur Schwartz song)' states that the song was first introduced by John Barker in the 1931 revue The Band Wagon. This directly answers the question about the original singer.",
+      "cited_from": [
+        "Dancing in the Dark (Howard Dietz and Arthur Schwartz song)"
+      ],
+      "retrieved_doc_ids": [
+        "Dancing in the Dark (Howard Dietz and Arthur Schwartz song)",
+        "Dancing in the Dark (Kim Wilde song)",
+        "Dancing Tonight"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the father of [the original singer of Dancing in the Dark]?",
+      "resolved_query": "Who is the father of John Barker?",
+      "dependencies": {
+        "step_1": "Who is the original singer of Dancing in the Dark?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention John Barker as the original singer introduced in the 1931 revue The Band Wagon for the song 'Dancing in the Dark'. However, none of the documents contain any information about John Barker's father.",
+      "cited_from": [
+        "Dancing in the Dark (Howard Dietz and Arthur Schwartz song)"
+      ],
+      "retrieved_doc_ids": [
+        "Dancing with the Stars (Irish TV series)",
+        "Dancing in the Dark (Howard Dietz and Arthur Schwartz song)",
+        "Dennis Crosby",
+        "America's Got Talent",
+        "Dark Ages (historiography)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

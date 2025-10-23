@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__46304_83854",
+  "question": "When did the country formerly known as Zaire become independent?",
+  "removed_document_id": "History of the Democratic Republic of the Congo",
+  "removed_document_title": "History of the Democratic Republic of the Congo",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The country formerly known as Zaire became independent in 1960, five years before Zaire was established in 1965 following a period of political upheaval.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the current name of the country formerly known as Zaire?",
+      "query": "What is the current name of the country formerly known as Zaire?",
+      "query_for_relevance": "What is the current name of the country formerly known as Zaire?",
+      "retrieved_docs": [
+        {
+          "id": "Zaire",
+          "text": "Zaire (/ z\u0251\u02d0\u02c8\u026a\u0259r /), officially the Republic of Zaire (French: R\u00e9publique du Za\u00efre; French pronunciation: \u200b (za. i\u0281)), was the name for the Democratic Republic of the Congo that existed between 1971 and 1997 in Central Africa. The country was a one - party totalitarian dictatorship, run by Mobutu Sese Seko and his ruling Popular Movement of the Revolution party. Zaire was established following Mobutu's seizure of power in a military coup in 1965, following five years of political upheaval following independence known as the Congo Crisis. Zaire had a strongly centralist constitution and foreign assets were nationalised. The period is sometimes referred to as the Second Congolese Republic.",
+          "score": 0.68359375
+        },
+        {
+          "id": "Tshibumba Kanda-Matulu",
+          "text": "Tshibumba Kanda-Matulu (1947 in \u00c9lisabethville, Belgian Congo \u2013 1981 in Zaire), commonly abbreviated to TKM, was a noted artist and painter from Zaire (the modern-day Democratic Republic of the Congo). TKM worked within the style termed \"African popular art\" or \"genre painting\" and is known for his prolific paintings depicting key moments of Congolese history as they appeared in folk memory. TKM disappeared in 1981 and is believed to have been killed in rioting.",
+          "score": 0.40673828125
+        },
+        {
+          "id": "Premier of the Northern Cape",
+          "text": "Name Elected Left office Party Dipico! Manne Dipico 000000001994 - 05 - 07 - 0000 7 May 1994 30 April 2004 African National Congress Peters! Elizabeth Dipuo Peters 000000002004 - 04 - 30 - 0000 30 April 2004 6 May 2009 African National Congress Jenkins! Hazel Jenkins 000000002009 - 05 - 06 - 0000 6 May 2009 26 February 2012 African National Congress Cjiekella! Grizelda Cjiekella (acting) 000000002012 - 02 - 26 - 0000 26 February 2012 2 April 2013 African National Congress Lucas! Sylvia Lucas (acting until 23 May) 000000002013 - 04 - 02 - 0000 2 April 2013 incumbent African National Congress",
+          "score": 0.401123046875
+        }
+      ],
+      "answer": "The current name of the country formerly known as Zaire is the Democratic Republic of the Congo."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did that country become independent?",
+      "query": "When did that country become independent?\n\nPrevious context:  The current name of the country formerly known as Zaire is the Democratic Republic of the Congo.",
+      "query_for_relevance": "When did that country become independent?",
+      "retrieved_docs": [
+        {
+          "id": "Zaire",
+          "text": "Zaire (/ z\u0251\u02d0\u02c8\u026a\u0259r /), officially the Republic of Zaire (French: R\u00e9publique du Za\u00efre; French pronunciation: \u200b (za. i\u0281)), was the name for the Democratic Republic of the Congo that existed between 1971 and 1997 in Central Africa. The country was a one - party totalitarian dictatorship, run by Mobutu Sese Seko and his ruling Popular Movement of the Revolution party. Zaire was established following Mobutu's seizure of power in a military coup in 1965, following five years of political upheaval following independence known as the Congo Crisis. Zaire had a strongly centralist constitution and foreign assets were nationalised. The period is sometimes referred to as the Second Congolese Republic.",
+          "score": 0.71923828125
+        },
+        {
+          "id": "Yugoslavia at the Olympics",
+          "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992\u20132002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics.",
+          "score": 0.46875
+        },
+        {
+          "id": "South Sudan",
+          "text": "On 9 July 2011 South Sudan became the 54th independent country in Africa and since 14 July 2011, South Sudan is the 193rd member of the United Nations. On 27 July 2011 South Sudan became the 54th country to join the African Union.",
+          "score": 0.464599609375
+        }
+      ],
+      "answer": "The country became independent before 1965, as Zaire was established in 1965 following five years of political upheaval that occurred after independence."
+    }
+  ],
+  "gct_score": 0.010545375868290543,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.500591645638148,
+      "p_entail": 0.7330122590065002,
+      "faithfulness_impact": 0.26611328125,
+      "link_score": 0.0976475576610865,
+      "query_used": "What is the current name of the country formerly known as Zaire?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5105459491411845,
+      "p_entail": 0.004824006464332342,
+      "faithfulness_impact": 0.46240234375,
+      "link_score": 0.0011388400782075144,
+      "query_used": "When did that country become independent?"
+    }
+  ]
+}

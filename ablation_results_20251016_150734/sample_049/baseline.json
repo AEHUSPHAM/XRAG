@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__159330_466510",
+  "question": "Who is the spouse of one of the artist who have had concerts in the stadium?",
+  "final_answer": "The context does not provide information about the spouse of any of the artists who have had concerts in the stadium.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What concerts have taken place in the stadium?",
+      "query": "What concerts have taken place in the stadium?",
+      "query_for_relevance": "What concerts have taken place in the stadium?",
+      "retrieved_docs": [
+        {
+          "id": "Nissan Stadium",
+          "text": "Nissan Stadium is a multi-purpose stadium in Nashville, Tennessee, United States, owned by the Metropolitan Government of Nashville and Davidson County. It is primarily used for football and is the home field of the Tennessee Titans of the National Football League (NFL) and the Tennessee State Tigers of Tennessee State University. The stadium is also the site of the Franklin American Mortgage Music City Bowl, a postseason college football bowl game played each December, and is occasionally used as a venue for soccer matches. Nissan Stadium is used for large concerts, such as the CMA Music Festival nightly concerts which take place for four days every June. Facilities are included to enable the stadium to host other public events, meetings, parties, and gatherings.",
+          "score": 0.60595703125
+        },
+        {
+          "id": "KCOM Stadium",
+          "text": "The bowl-shaped stadium contains a continuous single tier of seats with a second tier on the west side. Its current capacity is 25,400. The stadium hosts two tenants, association football club Hull City A.F.C., which moved there from Boothferry Park, and rugby league football club Hull FC, relocated from the Boulevard. It is also the 2nd largest rugby league stadium in England. The ground also hosts international association football and rugby league football competitions and acts as a venue for concerts by musical artists, such as Elton John and The Who.",
+          "score": 0.60400390625
+        },
+        {
+          "id": "Yankee Stadium",
+          "text": "Yankee Stadium is a stadium located in the Concourse section of the Bronx, a borough of New York City. It serves as the home ballpark for the New York Yankees of Major League Baseball (MLB). The $2.3 billion stadium, built with $1.2 billion in public subsidies, replaced the original Yankee Stadium in 2009. It is located one block north of the original, on the 24 - acre former site of Macombs Dam Park; the 8 - acre site of the original stadium is now a public park called Heritage Field. The stadium incorporates replicas of some design elements from the original Yankee Stadium, and like its predecessor, it has hosted additional events, including college football games, soccer matches, two outdoor NHL games, and concerts. Although Yankee Stadium's construction began in August 2006, the project spanned many years and faced many controversies, including the high public cost and the loss of public parkland. The overall price tag makes the new Yankee Stadium the most expensive stadium ever built. It is also the home park for New York City FC of Major League Soccer (MLS).",
+          "score": 0.57373046875
+        }
+      ],
+      "answer": "Concerts that have taken place in the stadiums include the CMA Music Festival nightly concerts, and performances by musical artists such as Elton John and The Who."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who are the artists that performed in these concerts?",
+      "query": "Who are the artists that performed in these concerts?\n\nPrevious context:  Concerts that have taken place in the stadiums include the CMA Music Festival nightly concerts, and performances by musical artists such as Elton John and The Who.",
+      "query_for_relevance": "Who are the artists that performed in these concerts?",
+      "retrieved_docs": [
+        {
+          "id": "Live at Shea Stadium: The Concert",
+          "text": "Live at Shea Stadium: The Concert is a CD and DVD music compilation of songs performed by American singer / songwriter Billy Joel during two concerts at Shea Stadium in New York City on July 16 and 18 of 2008. It was released on March 8, 2011. The film was produced by Jon Small, Joel's former bandmate in the 1960s groups The Hassles and Attila.",
+          "score": 0.525390625
+        },
+        {
+          "id": "KCOM Stadium",
+          "text": "The bowl-shaped stadium contains a continuous single tier of seats with a second tier on the west side. Its current capacity is 25,400. The stadium hosts two tenants, association football club Hull City A.F.C., which moved there from Boothferry Park, and rugby league football club Hull FC, relocated from the Boulevard. It is also the 2nd largest rugby league stadium in England. The ground also hosts international association football and rugby league football competitions and acts as a venue for concerts by musical artists, such as Elton John and The Who.",
+          "score": 0.52001953125
+        },
+        {
+          "id": "Nissan Stadium",
+          "text": "Nissan Stadium is a multi-purpose stadium in Nashville, Tennessee, United States, owned by the Metropolitan Government of Nashville and Davidson County. It is primarily used for football and is the home field of the Tennessee Titans of the National Football League (NFL) and the Tennessee State Tigers of Tennessee State University. The stadium is also the site of the Franklin American Mortgage Music City Bowl, a postseason college football bowl game played each December, and is occasionally used as a venue for soccer matches. Nissan Stadium is used for large concerts, such as the CMA Music Festival nightly concerts which take place for four days every June. Facilities are included to enable the stadium to host other public events, meetings, parties, and gatherings.",
+          "score": 0.5107421875
+        }
+      ],
+      "answer": "The artists that performed in these concerts include Elton John, The Who, and those featured in the CMA Music Festival nightly concerts."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who is the spouse of each of these artists?",
+      "query": "Who is the spouse of each of these artists?\n\nPrevious context:  Concerts that have taken place in the stadiums include the CMA Music Festival nightly concerts, and performances by musical artists such as Elton John and The Who. The artists that performed in these concerts include Elton John, The Who, and those featured in the CMA Music Festival nightly concerts.",
+      "query_for_relevance": "Who is the spouse of each of these artists?",
+      "retrieved_docs": [
+        {
+          "id": "Live at Shea Stadium: The Concert",
+          "text": "Live at Shea Stadium: The Concert is a CD and DVD music compilation of songs performed by American singer / songwriter Billy Joel during two concerts at Shea Stadium in New York City on July 16 and 18 of 2008. It was released on March 8, 2011. The film was produced by Jon Small, Joel's former bandmate in the 1960s groups The Hassles and Attila.",
+          "score": 0.4931640625
+        },
+        {
+          "id": "Jimmy Page",
+          "text": "On 10 December 2007, the surviving members of Led Zeppelin, as well as John Bonham's son, Jason Bonham played a charity concert at the O2 Arena London. According to Guinness World Records 2009, Led Zeppelin set the world record for the \"Highest Demand for Tickets for One Music Concert\" as 20 million requests for the reunion show were rendered online. On 7 June 2008, Page and John Paul Jones appeared with the Foo Fighters to close the band's concert at Wembley Stadium, performing \"Rock and Roll\" and \"Ramble On\". For the 2008 Summer Olympics, Page, David Beckham and Leona Lewis represented Britain during the closing ceremonies on 24 August 2008. Beckham rode a double-decker bus into the stadium, and Page and Lewis performed \"Whole Lotta Love\".",
+          "score": 0.48681640625
+        },
+        {
+          "id": "KCOM Stadium",
+          "text": "The bowl-shaped stadium contains a continuous single tier of seats with a second tier on the west side. Its current capacity is 25,400. The stadium hosts two tenants, association football club Hull City A.F.C., which moved there from Boothferry Park, and rugby league football club Hull FC, relocated from the Boulevard. It is also the 2nd largest rugby league stadium in England. The ground also hosts international association football and rugby league football competitions and acts as a venue for concerts by musical artists, such as Elton John and The Who.",
+          "score": 0.484375
+        }
+      ],
+      "answer": "The context does not provide information about the spouse of each of these artists."
+    }
+  ],
+  "gct_score": 0.062042855947137765,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6190217336018881,
+      "p_entail": 0.8483266234397888,
+      "faithfulness_impact": 0.44921875,
+      "link_score": 0.23589941783893917,
+      "query_used": "What concerts have taken place in the stadium?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5313260555267334,
+      "p_entail": 0.6683242917060852,
+      "faithfulness_impact": 0.4482421875,
+      "link_score": 0.1591699534802007,
+      "query_used": "Who are the artists that performed in these concerts?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.37567338347435,
+      "p_entail": 0.8668559193611145,
+      "faithfulness_impact": 0.01953125,
+      "link_score": 0.006360443285374183,
+      "query_used": "Who is the spouse of each of these artists?"
+    }
+  ]
+}

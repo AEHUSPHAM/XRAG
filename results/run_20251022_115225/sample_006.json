@@ -1,0 +1,132 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "What is Nasir Zaidi's birthplace?",
+    "What is the capital of #1?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states Nasir Zaidi was born in Karachi, Pakistan. It then asks for the capital of Pakistan, but the provided information states 'Not enough information' for that specific question. Therefore, the capital of Pakistan is not provided.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.392661094665527,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "44edebca",
+        "query": "What is Nasir Zaidi's birthplace the capital of?",
+        "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "6f7474db",
+          "08fc25c2"
+        ]
+      },
+      {
+        "id": "6f7474db",
+        "query": "What is Nasir Zaidi's birthplace?",
+        "original_query": "What is Nasir Zaidi's birthplace?",
+        "parent_id": "44edebca",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+        "reasoning": "The question asks for Nasir Zaidi's birthplace. I searched the documents for information about Nasir Zaidi and found the document 'Nasir Zaidi' which states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+        "cited_from": "Nasir Zaidi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "08fc25c2",
+        "query": "What is the capital of Pakistan?",
+        "original_query": "What is the capital of #1?",
+        "parent_id": "44edebca",
+        "depth": 1,
+        "dependencies": {
+          "#1": "6f7474db"
+        },
+        "depends_on": [
+          "6f7474db"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "44edebca",
+        "to": "6f7474db",
+        "type": "decomposition"
+      },
+      {
+        "from": "44edebca",
+        "to": "08fc25c2",
+        "type": "decomposition"
+      },
+      {
+        "from": "6f7474db",
+        "to": "08fc25c2",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is Nasir Zaidi's birthplace?",
+      "original_query": "What is Nasir Zaidi's birthplace?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for Nasir Zaidi's birthplace. I searched the documents for information about Nasir Zaidi and found the document 'Nasir Zaidi' which states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+      "cited_from": "Nasir Zaidi",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the capital of Pakistan?",
+      "original_query": "What is the capital of #1?",
+      "dependencies": {
+        "#1": "6f7474db"
+      },
+      "depends_on": [
+        "6f7474db"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

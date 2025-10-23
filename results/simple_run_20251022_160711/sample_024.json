@@ -1,0 +1,52 @@
+{
+  "example_id": 24,
+  "question": "What is the university that employed Penelope Schott an instance of?",
+  "initial_decomposition": [
+    "Who is Penelope Schott?",
+    "What is the employment history of [Penelope Schott]?"
+  ],
+  "gold_answer": "land-grant university",
+  "predicted_answer": "Penelope Schott was employed by Raritan Valley Community College and Rutgers University.",
+  "final_answer_reasoning": "The original question asks for the university that employed Penelope Schott. Sub-answer A1 states that Penelope Scambly Schott is a 'former professor of English at Raritan Valley Community College and Rutgers University.' Sub-answer A2 reiterates this, stating she 'previously worked as a professor of English at Raritan Valley Community College and Rutgers University.' Therefore, the universities that employed Penelope Schott are Raritan Valley Community College and Rutgers University.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.960685968399048,
+  "reasoning_steps": [
+    {
+      "query": "Who is Penelope Schott?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Penelope Scambly Schott is a feminist poet and former professor of English at Raritan Valley Community College and Rutgers University. She has published several books of poetry and taught poetry writing for Thomas Edison State College. She was part of the Guidance Research Group at Educational Testing Service in the 1980s, which developed the SIGI PLUS career information system. Schott has received awards such as the 2004 Turning Point Poetry Prize, the Orphic Prize, and a fellowship from the New Jersey State Council on the Arts. She currently lives in Portland, Oregon, and won the 2008 Oregon Book Award in poetry for \"A Is for Anne: Mistress Hutchinson Disturbs the Commonwealth\".",
+      "reasoning": "The provided context for Penelope Schott directly answers the question. The document details her profession as a poet and former professor, her publications, teaching experience, involvement in developing the SIGI PLUS system, and her awards and current residence. No other documents are needed as the information is self-contained within the 'Penelope Schott' document.",
+      "cited_from": [
+        "Penelope Schott"
+      ],
+      "retrieved_doc_ids": [
+        "Penelope Schott",
+        "Penelope Coelen",
+        "One Day at a Time (2017 TV series)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the employment history of [Penelope Schott]?",
+      "resolved_query": "What is the employment history of Penelope Scambly Schott?",
+      "dependencies": {},
+      "answer": "Penelope Scambly Schott has had a varied employment history. She previously worked as a professor of English at Raritan Valley Community College and Rutgers University. She also taught poetry writing for Thomas Edison State College. In the 1980s, she was part of the Guidance Research Group at Educational Testing Service, where she contributed to the development of the SIGI PLUS career information system.",
+      "reasoning": "The document 'Penelope Schott' directly details her past employment as a professor at Raritan Valley Community College and Rutgers University, and her teaching experience at Thomas Edison State College. It also mentions her role at Educational Testing Service in the 1980s, working on the SIGI PLUS career information system. This information directly answers the question about her employment history.",
+      "cited_from": [
+        "Penelope Schott"
+      ],
+      "retrieved_doc_ids": [
+        "Penelope Schott",
+        "One Day at a Time (2017 TV series)",
+        "Schott NYC"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

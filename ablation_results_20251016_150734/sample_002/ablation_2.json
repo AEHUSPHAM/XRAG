@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__129292_160863",
+  "question": "What year saw the creation of the region where the county of Hertfordshire is located?",
+  "removed_document_id": "East of England",
+  "removed_document_title": "East of England",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not state what year the East of England region, where the county of Hertfordshire is located, was created.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "In which region is the county of Hertfordshire located?",
+      "query": "In which region is the county of Hertfordshire located?",
+      "query_for_relevance": "In which region is the county of Hertfordshire located?",
+      "retrieved_docs": [
+        {
+          "id": "Hertfordshire",
+          "text": "Hertfordshire is the county immediately north of London and is part of the East of England region, a mainly statistical unit. A significant minority of the population across all districts are City of London commuters. To the east is Essex, to the west is Buckinghamshire and to the north are Bedfordshire and Cambridgeshire.",
+          "score": 0.70068359375
+        },
+        {
+          "id": "Watford Rural",
+          "text": "Watford Rural is a civil parish in the Three Rivers District of Hertfordshire, England. Located approximately northwest of central London and adjacent to the Greater London boundary, it is an urbanised parish characterised by suburban residential development. The local council is Watford Rural Parish Council. The parish covers South Oxhey and Carpenders Park, which although part of the Watford urban area, are outside the borough of Watford. The parish was created in 1894 when the ancient Watford parish was split into urban and rural parishes. At the 2001 census it had a population of 20,250.",
+          "score": 0.54541015625
+        },
+        {
+          "id": "Barkway",
+          "text": "Barkway is a long-established village and civil parish in the North Hertfordshire district of Hertfordshire, England, about five miles south-east of Royston, 35 miles from London and 15 miles from the centre of Cambridge. The Prime Meridian passes a mile or so to the west of Barkway.",
+          "score": 0.54443359375
+        }
+      ],
+      "answer": "The county of Hertfordshire is located in the East of England region."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What year was that region created?",
+      "query": "What year was that region created?\n\nPrevious context:  The county of Hertfordshire is located in the East of England region.",
+      "query_for_relevance": "What year was that region created?",
+      "retrieved_docs": [
+        {
+          "id": "Hertfordshire",
+          "text": "Hertfordshire is the county immediately north of London and is part of the East of England region, a mainly statistical unit. A significant minority of the population across all districts are City of London commuters. To the east is Essex, to the west is Buckinghamshire and to the north are Bedfordshire and Cambridgeshire.",
+          "score": 0.72314453125
+        },
+        {
+          "id": "Watford Rural",
+          "text": "Watford Rural is a civil parish in the Three Rivers District of Hertfordshire, England. Located approximately northwest of central London and adjacent to the Greater London boundary, it is an urbanised parish characterised by suburban residential development. The local council is Watford Rural Parish Council. The parish covers South Oxhey and Carpenders Park, which although part of the Watford urban area, are outside the borough of Watford. The parish was created in 1894 when the ancient Watford parish was split into urban and rural parishes. At the 2001 census it had a population of 20,250.",
+          "score": 0.5625
+        },
+        {
+          "id": "Wyddial",
+          "text": "Wyddial is a village and civil parish in the East Hertfordshire district of Hertfordshire, England. It is located around a mile and a half north-east of Buntingford (OS grid reference ), and lies due north of Greenwich on the Prime Meridian.",
+          "score": 0.50048828125
+        }
+      ],
+      "answer": "The provided context does not state what year the East of England region was created."
+    }
+  ],
+  "gct_score": 0.12437056222738867,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6350682179133097,
+      "p_entail": 0.9964380264282227,
+      "faithfulness_impact": 0.35498046875,
+      "link_score": 0.22463381371064894,
+      "query_used": "In which region is the county of Hertfordshire located?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.35897575815518695,
+      "p_entail": 0.984582245349884,
+      "faithfulness_impact": 0.19482421875,
+      "link_score": 0.0688588974796161,
+      "query_used": "What year was that region created?"
+    }
+  ]
+}

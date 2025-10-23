@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?
+
+├── ✓ Which region was conquered by Yellow Tiger in the mid-17th century?
+│      → Yellow Tiger conquered Sichuan in the middle of the 17th cen...
+└── ✓ Who was ordered to force a Tibetan assault into Sichuan?
+       → The Ming general Qu Neng, under the command of Lan Yu, was o...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

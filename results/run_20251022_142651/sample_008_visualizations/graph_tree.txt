@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?
+
+├── ✓ Which country released the performer of As Seen Through Windows?
+│      → Canada
+├── ✓ What is the nationality of the 48th Highlanders?
+│      → The 48th Highlanders of Canada are a Canadian Forces Primary...
+└── ✓ Where is the headquarters of the 48th Highlanders of Canada?
+       → The 48th Highlanders of Canada parades out of Moss Park Armo...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 4

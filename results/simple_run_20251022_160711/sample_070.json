@@ -1,0 +1,53 @@
+{
+  "example_id": 70,
+  "question": "Who is the author of the biography of the same name as the artist who played Eva Peron in Evita?",
+  "initial_decomposition": [
+    "Who played Eva Peron in Evita?",
+    "Who is the author of the biography of [the actress who played Eva Peron]?"
+  ],
+  "gold_answer": "Andrew Morton",
+  "predicted_answer": "Andrew Morton is the author of the biography of Madonna, who played Eva Peron in Evita.",
+  "final_answer_reasoning": "The original question asks for the author of a biography with the same name as the artist who played Eva Peron in Evita. The first step identified that Madonna played Eva Peron in Evita. The second step identified that Andrew Morton is the author of a biography of Madonna. Therefore, Andrew Morton is the author of the biography of the artist who played Eva Peron in Evita.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.578129053115845,
+  "reasoning_steps": [
+    {
+      "query": "Who played Eva Peron in Evita?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Madonna played the title role of Eva Per\u00f3n in the 1996 film \"Evita.\"",
+      "reasoning": "The document 'Evita (1996 film)' explicitly states that 'Evita stars Madonna as Eva'. The document 'Madonna (entertainer)' further confirms this by stating, 'In Evita (1996), Madonna played the title role of Eva Per\u00f3n.'",
+      "cited_from": [
+        "Evita (1996 film)",
+        "Madonna (entertainer)"
+      ],
+      "retrieved_doc_ids": [
+        "Evita (1996 film)",
+        "Madonna (entertainer)",
+        "Op zoek naar Evita"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the author of the biography of [the actress who played Eva Peron]?",
+      "resolved_query": "Who is the author of the biography of Madonna?",
+      "dependencies": {},
+      "answer": "The author of the biography of Madonna is Andrew Morton.",
+      "reasoning": "The document 'Madonna (book)' explicitly states that 'Madonna is a biography by English author Andrew Morton, chronicling the life of American recording artist Madonna.' This directly answers the question about the author of the biography.",
+      "cited_from": [
+        "Madonna (book)"
+      ],
+      "retrieved_doc_ids": [
+        "Madonna (book)",
+        "Evita (1996 film)",
+        "Madonna (entertainer)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

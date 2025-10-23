@@ -1,0 +1,25 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What city was the creator of the paintings named after the country Al Ahmadi is located born in?
+
+├── ✓ What country is Al Ahmadi located in?
+│      → Iraq
+├── ✗ What country is Iraq named after?
+│      → Not enough information
+├── ✗ What city is Iraq named after?
+│      → Not enough information
+└── ✓ What is the name of the creator of the paintings named after the city that Iraq is named after?
+       → Nabil Kanso
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 5
+leaf_nodes: 4
+failed_nodes: 2
+dependent_nodes: 3
+max_depth: 1
+total_edges: 7

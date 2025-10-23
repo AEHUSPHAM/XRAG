@@ -1,0 +1,58 @@
+{
+  "example_id": 81,
+  "question": "When did the civil war start in the country where Ana Maria is a citizen?",
+  "initial_decomposition": [
+    "What country is Ana Maria a citizen of?",
+    "When did the civil war start in [Ana Maria's country]?"
+  ],
+  "gold_answer": "October 15, 1979",
+  "predicted_answer": "It is not possible to determine when the civil war started in the country where Ana Maria is a citizen because there is not enough information to identify her country of citizenship.",
+  "final_answer_reasoning": "The first question, 'What country is Ana Maria a citizen of?', was answered with 'Not enough information'. The second question, 'When did the civil war start in [Ana Maria's country]?', could not be answered because the country of citizenship was unknown. Therefore, the original question, 'When did the civil war start in the country where Ana Maria is a citizen?', cannot be answered due to the lack of information regarding Ana Maria's nationality.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 9.766602039337158,
+  "reasoning_steps": [
+    {
+      "query": "What country is Ana Maria a citizen of?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention several individuals named Ana Mar\u00eda or variations thereof. Document 'Ana Mar\u00eda' refers to M\u00e9lida Anaya Montes, who was involved with a guerilla organization in El Salvador. Document 'Caso Cerrado' mentions Cuban-American lawyer Ana Mar\u00eda Polo. Document 'Paulina Ana Mar\u00eda Zapata Portillo' states she was born in Mexico. None of these documents explicitly state the citizenship of any Ana Mar\u00eda. Therefore, based on the provided context, it is not possible to determine the country of citizenship for 'Ana Maria'.",
+      "cited_from": [
+        "Ana Mar\u00eda",
+        "Caso Cerrado",
+        "Paulina Ana Mar\u00eda Zapata Portillo"
+      ],
+      "retrieved_doc_ids": [
+        "Ana Mar\u00eda",
+        "Ana Bel\u00e9n Palomo",
+        "Mar\u00eda Pel\u00e1ez",
+        "Caso Cerrado",
+        "Paulina Ana Mar\u00eda Zapata Portillo"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When did the civil war start in [Ana Maria's country]?",
+      "resolved_query": "When did the civil war start in Not enough information?",
+      "dependencies": {
+        "step_1": "What country is Ana Maria a citizen of?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The question asks about the start date of a civil war in 'Not enough information'. The provided documents discuss civil wars in Sierra Leone, Spain, and El Salvador, as well as the American Civil War. None of these documents mention a civil war in a place or context referred to as 'Not enough information'. Therefore, there is no information in the provided context to answer this question.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Sierra Leone Civil War",
+        "Spain",
+        "Salvadoran Civil War",
+        "Civil Rights Act of 1866",
+        "Reconstruction era"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

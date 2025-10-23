@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What county is Kevin Tapani's birthplace located?
+
+├── ✓ Where was Kevin Tapani born?
+│      → Kevin Ray Tapani was born in Des Moines, Iowa.
+└── ✓ What county is Des Moines, Iowa located in?
+       → Des Moines, Iowa is located in Warren County.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

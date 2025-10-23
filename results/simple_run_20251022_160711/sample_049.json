@@ -1,0 +1,52 @@
+{
+  "example_id": 49,
+  "question": "Who is the child of the president who ended the Emergency Energy Conservation Act?",
+  "initial_decomposition": [
+    "Which president ended the Emergency Energy Conservation Act?",
+    "Who is the child of [the president who ended the act]?"
+  ],
+  "gold_answer": "Chelsea Clinton",
+  "predicted_answer": "Chelsea Clinton is the child of Bill Clinton, who ended the Emergency Energy Conservation Act.",
+  "final_answer_reasoning": "The reasoning process first identified the president who ended the Emergency Energy Conservation Act by linking the act to the federal 55 mph speed limit and then identifying Bill Clinton as the president who ended this speed limit. Subsequently, it identified Chelsea Clinton as the child of Bill Clinton. By combining these two pieces of information, the final answer directly addresses the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.286059856414795,
+  "reasoning_steps": [
+    {
+      "query": "Which president ended the Emergency Energy Conservation Act?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Bill Clinton ended the federal 55 mph speed limit, which was imposed through the Emergency Highway Energy Conservation Act.",
+      "reasoning": "Document 1973 oil crisis states that the Emergency Highway Energy Conservation Act imposed a national maximum speed limit of 55 mph in 1974. It also states that on November 28, 1995, Bill Clinton signed the National Highway Designation Act, ending the federal 55 mph speed limit. Therefore, Bill Clinton ended the federal speed limit that was part of the Emergency Highway Energy Conservation Act.",
+      "cited_from": [
+        "1973 oil crisis"
+      ],
+      "retrieved_doc_ids": [
+        "1973 oil crisis",
+        "Dwight D. Eisenhower",
+        "Corporate average fuel economy"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the child of [the president who ended the act]?",
+      "resolved_query": "Who is the child of Bill Clinton?",
+      "dependencies": {},
+      "answer": "Chelsea Clinton is the child of Bill Clinton.",
+      "reasoning": "The document 'Godwin Chepkurgor' mentions that Godwin Chepkurgor made a marriage proposal to then U.S. Secretary of State Hillary Clinton, and Hillary Clinton replied, 'My daughter is her own person.' This implies that Hillary Clinton's daughter is Chelsea Clinton, and since Hillary Clinton was married to Bill Clinton at the time, Chelsea Clinton is their child.",
+      "cited_from": [
+        "Godwin Chepkurgor"
+      ],
+      "retrieved_doc_ids": [
+        "Godwin Chepkurgor",
+        "Child tax credit",
+        "America's Got Talent"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

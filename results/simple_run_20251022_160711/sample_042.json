@@ -1,0 +1,80 @@
+{
+  "example_id": 42,
+  "question": "What was the importance to the American Revolution of the battle named after the capital of the county where Princeton is also located?",
+  "initial_decomposition": [
+    "What is the capital of the county where Princeton is located?",
+    "What battle was named after [the capital of the county where Princeton is located]?",
+    "What was the importance of [the battle named after the capital of the county where Princeton is located] to the American Revolution?"
+  ],
+  "gold_answer": "significantly boosted the Continental Army's flagging morale, and inspired re-enlistments",
+  "predicted_answer": "The Battle of Trenton was of great importance to the American Revolution because it significantly boosted the morale of the Continental Army, leading to increased re-enlistments. This victory, coupled with the subsequent Battle of Princeton, inspired a surge of new recruits to join the army in the spring.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the sub-answers to directly address the original question. First, it identifies Trenton as the capital of the county where Princeton is located (A1). Then, it establishes that the battle named after this capital is the Battle of Trenton (A2). Finally, it explains the importance of the Battle of Trenton to the American Revolution by detailing its impact on troop morale, re-enlistments, and inspiring new recruits, as stated in A3.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.307586908340454,
+  "reasoning_steps": [
+    {
+      "query": "What is the capital of the county where Princeton is located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Trenton",
+      "reasoning": "The first document states that Princeton is a municipality in Mercer County, New Jersey. The fifth document lists the municipalities within New Jersey's 15th Legislative District, which includes Mercer County. Among the Mercer County municipalities listed is Trenton City. Therefore, Trenton is the capital of Mercer County.",
+      "cited_from": [
+        "Princeton, New Jersey",
+        "15th Legislative District (New Jersey)"
+      ],
+      "retrieved_doc_ids": [
+        "Princeton, New Jersey",
+        "Battle of Princeton",
+        "The Death of General Mercer at the Battle of Princeton, January 3, 1777",
+        "Kingston Powerhouse",
+        "15th Legislative District (New Jersey)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "What battle was named after [the capital of the county where Princeton is located]?",
+      "resolved_query": "What battle was named after Trenton?",
+      "dependencies": {
+        "step_1": "What is the capital of the county where Princeton is located?"
+      },
+      "answer": "The Battle of Trenton",
+      "reasoning": "The document titled 'Battle of Trenton' explicitly names the battle as such and describes its events. The document 'The Death of General Mercer at the Battle of Princeton, January 3, 1777' also mentions 'The Capture of the Hessians at Trenton, December 26, 1776', further confirming that a battle was named after Trenton.",
+      "cited_from": [
+        "Battle of Trenton",
+        "The Death of General Mercer at the Battle of Princeton, January 3, 1777"
+      ],
+      "retrieved_doc_ids": [
+        "Battle of Trenton",
+        "Battle of Princeton",
+        "The Death of General Mercer at the Battle of Princeton, January 3, 1777"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What was the importance of [the battle named after the capital of the county where Princeton is located] to the American Revolution?",
+      "resolved_query": "What was the importance of the Battle of Trenton to the American Revolution?",
+      "dependencies": {
+        "step_1": "What is the capital of the county where Princeton is located?",
+        "step_2": "What battle was named after [the capital of the county where Princeton is located]?"
+      },
+      "answer": "The Battle of Trenton was a significant event in the American Revolutionary War because it greatly improved the morale of the Continental Army, encouraging re-enlistments. This boost in morale, along with the subsequent Battle of Princeton, inspired many new recruits to join the Continental Army in the spring.",
+      "reasoning": "The \"Battle of Trenton\" document states that the battle \"significantly boosted the Continental Army's flagging morale, and inspired re-enlistments.\" The \"Battle of Princeton\" document further elaborates on the impact of both battles, mentioning that \"The battles of Trenton and Princeton were a boost to the morale of the Continental troops, leading many recruits to join the Continental Army in the spring.\" By combining these two pieces of information, I can provide a comprehensive answer about the importance of the Battle of Trenton.",
+      "cited_from": [
+        "Battle of Trenton",
+        "Battle of Princeton"
+      ],
+      "retrieved_doc_ids": [
+        "Battle of Trenton",
+        "Battle of Princeton",
+        "Boston"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

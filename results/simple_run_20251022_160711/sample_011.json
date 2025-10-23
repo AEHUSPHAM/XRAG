@@ -1,0 +1,54 @@
+{
+  "example_id": 11,
+  "question": "When did the torch arrive in the country where Drunken Master was filmed?",
+  "initial_decomposition": [
+    "In which country was the movie Drunken Master filmed?",
+    "When did the torch arrive in [the filming country]?"
+  ],
+  "gold_answer": "May 2",
+  "predicted_answer": "The torch arrived in Hong Kong, where Drunken Master was filmed, on May 2.",
+  "final_answer_reasoning": "The original question asks for the arrival date of the torch in the country where Drunken Master was filmed. The first sub-question established that Drunken Master was filmed in Hong Kong. The second sub-question directly answers when the torch arrived in Hong Kong, stating it was on May 2. By combining these two pieces of information, we can directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.476583957672119,
+  "reasoning_steps": [
+    {
+      "query": "In which country was the movie Drunken Master filmed?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Hong Kong",
+      "reasoning": "The document 'Drunken Master' states that the film is a '1978 Hong Kong action comedy martial arts film'. This directly answers the question about the country of filming.",
+      "cited_from": [
+        "Drunken Master"
+      ],
+      "retrieved_doc_ids": [
+        "Drunken Master",
+        "Drunken Master II",
+        "Yuen Siu-tien"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did the torch arrive in [the filming country]?",
+      "resolved_query": "When did the torch arrive in Hong Kong?",
+      "dependencies": {
+        "step_1": "In which country was the movie Drunken Master filmed?"
+      },
+      "answer": "The torch arrived in Hong Kong on May 2.",
+      "reasoning": "Document 2008 Summer Olympics torch relay: Hong Kong explicitly states that 'The event was held in Hong Kong on May 2.' This directly answers the question about when the torch arrived in Hong Kong.",
+      "cited_from": [
+        "2008 Summer Olympics torch relay: Hong Kong"
+      ],
+      "retrieved_doc_ids": [
+        "2008 Summer Olympics torch relay",
+        "2008 Summer Olympics torch relay",
+        "2008 Summer Olympics torch relay"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

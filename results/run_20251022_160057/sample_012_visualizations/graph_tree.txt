@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the mother of the singer of Catch You?
+
+├── ✓ Who sang the song 'Catch You'?
+│      → The song 'Catch You' was sung by Sophie Ellis-Bextor.
+└── ✓ Who is the mother of Sophie Ellis-Bextor?
+       → Sophie Ellis-Bextor's mother is Janet Ellis.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

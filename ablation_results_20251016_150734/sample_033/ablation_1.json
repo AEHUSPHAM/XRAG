@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__135799_442683",
+  "question": "What languages are spoken, written or signed by the person the Schiff test is named after?",
+  "removed_document_id": "Hugo Schiff",
+  "removed_document_title": "Hugo Schiff",
+  "num_docs_in_ablation": 17,
+  "final_answer": "The provided context does not contain information about what languages Hugo Schiff spoke, wrote, or signed.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the Schiff test named after?",
+      "query": "Who is the Schiff test named after?",
+      "query_for_relevance": "Who is the Schiff test named after?",
+      "retrieved_docs": [
+        {
+          "id": "Schiff test",
+          "text": "The Schiff test is an early organic chemistry name reaction developed by Hugo Schiff, and is a relatively general chemical test for detection of many organic aldehydes that has also found use in the staining of biological tissues. The Schiff reagent is the reaction product of a dye formulation such as fuchsin and sodium bisulfite; pararosaniline (which lacks an aromatic methyl group) and new fuchsin (which is uniformly mono-methylated \"ortho\" to the dye's amine functionalities) are not dye alternatives with comparable detection chemistry.",
+          "score": 0.61328125
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.505859375
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "The Baltic Sea was known in ancient Latin language sources as Mare Suebicum or Mare Germanicum. Older native names in languages that used to be spoken on the shores of the sea or near it usually indicate the geographical location of the sea (in Germanic languages), or its size in relation to smaller gulfs (in Old Latvian), or tribes associated with it (in Old Russian the sea was known as the Varanghian Sea). In modern languages it is known by the equivalents of ``East Sea '',`` West Sea'', or ``Baltic Sea ''in different languages:",
+          "score": 0.294677734375
+        }
+      ],
+      "answer": "The Schiff test is named after Hugo Schiff."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What languages did that person speak, write, or sign?",
+      "query": "What languages did that person speak, write, or sign?\n\nPrevious context:  The Schiff test is named after Hugo Schiff.",
+      "query_for_relevance": "What languages did that person speak, write, or sign?",
+      "retrieved_docs": [
+        {
+          "id": "Schiff test",
+          "text": "The Schiff test is an early organic chemistry name reaction developed by Hugo Schiff, and is a relatively general chemical test for detection of many organic aldehydes that has also found use in the staining of biological tissues. The Schiff reagent is the reaction product of a dye formulation such as fuchsin and sodium bisulfite; pararosaniline (which lacks an aromatic methyl group) and new fuchsin (which is uniformly mono-methylated \"ortho\" to the dye's amine functionalities) are not dye alternatives with comparable detection chemistry.",
+          "score": 0.6142578125
+        },
+        {
+          "id": "Mortimer L. Schiff",
+          "text": "Mortimer Loeb Schiff (June 5, 1877 \u2013 June 4, 1931), sometimes Mortimer Leo Schiff, was an American banker and notable early Boy Scouts of America (BSA) leader. His son John Mortimer Schiff was also involved with the BSA. He was also the father of Dorothy Schiff, who was the owner and publisher of the \"New York Post\" from 1939 to 1976.",
+          "score": 0.47900390625
+        },
+        {
+          "id": "Baltic Sea",
+          "text": "The Baltic Sea was known in ancient Latin language sources as Mare Suebicum or Mare Germanicum. Older native names in languages that used to be spoken on the shores of the sea or near it usually indicate the geographical location of the sea (in Germanic languages), or its size in relation to smaller gulfs (in Old Latvian), or tribes associated with it (in Old Russian the sea was known as the Varanghian Sea). In modern languages it is known by the equivalents of ``East Sea '',`` West Sea'', or ``Baltic Sea ''in different languages:",
+          "score": 0.418701171875
+        }
+      ],
+      "answer": "The provided context does not contain information about what languages Hugo Schiff spoke, wrote, or signed."
+    }
+  ],
+  "gct_score": 0.07801562869486638,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5238391160964966,
+      "p_entail": 0.3782712519168854,
+      "faithfulness_impact": 0.34375,
+      "link_score": 0.0681151893980444,
+      "query_used": "Who is the Schiff test named after?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.37080614765485126,
+      "p_entail": 0.9753304123878479,
+      "faithfulness_impact": 0.2470703125,
+      "link_score": 0.08935508180250322,
+      "query_used": "What languages did that person speak, write, or sign?"
+    }
+  ]
+}

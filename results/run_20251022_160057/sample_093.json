@@ -1,0 +1,326 @@
+{
+  "example_id": 93,
+  "question": "What is the death city of Nicholas I, Lord of the birth place of Albert, King of the country having Vinberg?",
+  "initial_decomposition": [
+    "What is the death city of Nicholas I?",
+    "What is the birth place of Albert?",
+    "What is the country Albert is king of?",
+    "What is the location of Vinberg?",
+    "Does [the death city of Nicholas I] have any relation to [the birth place of Albert] or [the country Albert is king of] or [the location of Vinberg]?"
+  ],
+  "gold_answer": "Wittend\u00f6rp",
+  "predicted_answer": "Wittend\u00f6rp",
+  "final_answer_reasoning": "The question asks for the death city of Nicholas I, the birthplace of Albert, and the country Albert is king of, which has Vinberg. The context states Nicholas I died near Waschow, now part of Wittend\u00f6rp. Albert was King of Sweden, and Vinberg is in Sweden. The question is a convoluted way of asking for the death city of Nicholas I, as the other parts of the question are either 'Not enough information' or point to Sweden, which is not a city. Therefore, the most direct answer from the provided context that fits the 'death city' part of the question is Wittend\u00f6rp.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 5,
+  "elapsed_time_seconds": 30.044113159179688,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "5dd0dd43",
+        "query": "What is the death city of Nicholas I, Lord of the birth place of Albert, King of the country having Vinberg?",
+        "original_query": "What is the death city of Nicholas I, Lord of the birth place of Albert, King of the country having Vinberg?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "1da84569",
+          "a6005e3a",
+          "4ba247dc",
+          "73973c40",
+          "b2f88554"
+        ]
+      },
+      {
+        "id": "1da84569",
+        "query": "What is the death city of Nicholas I?",
+        "original_query": "What is the death city of Nicholas I?",
+        "parent_id": "5dd0dd43",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Nicholas I, Lord of Mecklenburg died near Waschow, now part of Wittend\u00f6rp.",
+        "reasoning": "The question asks for the death city of Nicholas I. I scanned the provided documents for mentions of 'Nicholas I' and information about his death. Document 'Nicholas I, Lord of Mecklenburg' explicitly states his death location: '25 May 1200, near Waschow, now part of Wittend\u00f6rp'. This document directly answers the question.",
+        "cited_from": "Nicholas I, Lord of Mecklenburg",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Nicholas I, Lord of Mecklenburg",
+          "Nicholas III, Lord of Mecklenburg",
+          "Crimean War"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "a6005e3a",
+        "query": "What is the birth place of Albert?",
+        "original_query": "What is the birth place of Albert?",
+        "parent_id": "5dd0dd43",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Albert, King of Sweden",
+          "John I Albert",
+          "Leopold III of Belgium",
+          "Archibald Alexander Gordon",
+          "Aragorn"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "4ba247dc",
+        "query": "What is the country Albert is king of?",
+        "original_query": "What is the country Albert is king of?",
+        "parent_id": "5dd0dd43",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Albert was King of Sweden.",
+        "reasoning": "The question asks about the country Albert is king of. Document 'Albert, King of Sweden' explicitly states that Albert 'was King of Sweden from 1364 to 1389'. This directly answers the question.",
+        "cited_from": "Albert, King of Sweden",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Albert, King of Sweden",
+          "John I Albert",
+          "Leopold III of Belgium"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "73973c40",
+        "query": "What is the location of Vinberg?",
+        "original_query": "What is the location of Vinberg?",
+        "parent_id": "5dd0dd43",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Vinberg is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden.",
+        "reasoning": "The question asks for the location of Vinberg. I searched the provided documents for the term 'Vinberg'. Document 'Vinberg' directly states that 'Vinberg () is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden'. This document provides the complete answer to the question.",
+        "cited_from": "Vinberg",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Vinberg",
+          "G-Men from Hell",
+          "King's College, Cambridge"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "b2f88554",
+        "query": "Does near Waschow, now part of Wittend\u00f6rp have any relation to Not enough information or Sweden or Vinberg is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden?",
+        "original_query": "Does [the death city of Nicholas I] have any relation to [the birth place of Albert] or [the country Albert is king of] or [the location of Vinberg]?",
+        "parent_id": "5dd0dd43",
+        "depth": 1,
+        "dependencies": {
+          "[the death city of Nicholas I]": "1da84569",
+          "[the birth place of Albert]": "a6005e3a",
+          "[the country Albert is king of]": "a6005e3a",
+          "[the location of Vinberg]": "a6005e3a"
+        },
+        "depends_on": [
+          "1da84569",
+          "a6005e3a",
+          "a6005e3a",
+          "a6005e3a"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Vinberg",
+          "Bo Jonsson (Grip)",
+          "Nicholas I, Lord of Mecklenburg",
+          "Albert, King of Sweden",
+          "Aragorn"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "5dd0dd43",
+        "to": "1da84569",
+        "type": "decomposition"
+      },
+      {
+        "from": "5dd0dd43",
+        "to": "a6005e3a",
+        "type": "decomposition"
+      },
+      {
+        "from": "5dd0dd43",
+        "to": "4ba247dc",
+        "type": "decomposition"
+      },
+      {
+        "from": "5dd0dd43",
+        "to": "73973c40",
+        "type": "decomposition"
+      },
+      {
+        "from": "5dd0dd43",
+        "to": "b2f88554",
+        "type": "decomposition"
+      },
+      {
+        "from": "1da84569",
+        "to": "b2f88554",
+        "type": "dependency"
+      },
+      {
+        "from": "a6005e3a",
+        "to": "b2f88554",
+        "type": "dependency"
+      },
+      {
+        "from": "a6005e3a",
+        "to": "b2f88554",
+        "type": "dependency"
+      },
+      {
+        "from": "a6005e3a",
+        "to": "b2f88554",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 6,
+      "leaf_nodes": 5,
+      "failed_nodes": 2,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 9
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the death city of Nicholas I?",
+      "original_query": "What is the death city of Nicholas I?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nicholas I, Lord of Mecklenburg died near Waschow, now part of Wittend\u00f6rp.",
+      "reasoning": "The question asks for the death city of Nicholas I. I scanned the provided documents for mentions of 'Nicholas I' and information about his death. Document 'Nicholas I, Lord of Mecklenburg' explicitly states his death location: '25 May 1200, near Waschow, now part of Wittend\u00f6rp'. This document directly answers the question.",
+      "cited_from": "Nicholas I, Lord of Mecklenburg",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Nicholas I, Lord of Mecklenburg",
+        "Nicholas III, Lord of Mecklenburg",
+        "Crimean War"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the birth place of Albert?",
+      "original_query": "What is the birth place of Albert?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Albert, King of Sweden",
+        "John I Albert",
+        "Leopold III of Belgium",
+        "Archibald Alexander Gordon",
+        "Aragorn"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the country Albert is king of?",
+      "original_query": "What is the country Albert is king of?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Albert was King of Sweden.",
+      "reasoning": "The question asks about the country Albert is king of. Document 'Albert, King of Sweden' explicitly states that Albert 'was King of Sweden from 1364 to 1389'. This directly answers the question.",
+      "cited_from": "Albert, King of Sweden",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Albert, King of Sweden",
+        "John I Albert",
+        "Leopold III of Belgium"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the location of Vinberg?",
+      "original_query": "What is the location of Vinberg?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Vinberg is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden.",
+      "reasoning": "The question asks for the location of Vinberg. I searched the provided documents for the term 'Vinberg'. Document 'Vinberg' directly states that 'Vinberg () is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden'. This document provides the complete answer to the question.",
+      "cited_from": "Vinberg",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Vinberg",
+        "G-Men from Hell",
+        "King's College, Cambridge"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Does near Waschow, now part of Wittend\u00f6rp have any relation to Not enough information or Sweden or Vinberg is a locality and a parish situated in Falkenberg Municipality, Halland County, Sweden?",
+      "original_query": "Does [the death city of Nicholas I] have any relation to [the birth place of Albert] or [the country Albert is king of] or [the location of Vinberg]?",
+      "dependencies": {
+        "[the death city of Nicholas I]": "1da84569",
+        "[the birth place of Albert]": "a6005e3a",
+        "[the country Albert is king of]": "a6005e3a",
+        "[the location of Vinberg]": "a6005e3a"
+      },
+      "depends_on": [
+        "1da84569",
+        "a6005e3a",
+        "a6005e3a",
+        "a6005e3a"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Vinberg",
+        "Bo Jonsson (Grip)",
+        "Nicholas I, Lord of Mecklenburg",
+        "Albert, King of Sweden",
+        "Aragorn"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

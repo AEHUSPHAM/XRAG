@@ -1,0 +1,153 @@
+{
+  "example_id": 75,
+  "question": "Which episode of Doctor Who had the creator of La Mousm\u00e9?",
+  "initial_decomposition": [
+    "Who created La Mousm\u00e9?",
+    "Which episode of Doctor Who featured [the creator of La Mousm\u00e9]?"
+  ],
+  "gold_answer": "``Vincent and the Doctor ''",
+  "predicted_answer": "\"Vincent and the Doctor\"",
+  "final_answer_reasoning": "The question asks for the Doctor Who episode featuring the creator of La Mousm\u00e9. The context states Vincent van Gogh created La Mousm\u00e9 and that the episode featuring Vincent van Gogh was titled \"Vincent and the Doctor.\" Therefore, \"Vincent and the Doctor\" is the episode that had the creator of La Mousm\u00e9.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.912710905075073,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "a1a715e8",
+        "query": "Which episode of Doctor Who had the creator of La Mousm\u00e9?",
+        "original_query": "Which episode of Doctor Who had the creator of La Mousm\u00e9?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "18bcd3c1",
+          "def910ec"
+        ]
+      },
+      {
+        "id": "18bcd3c1",
+        "query": "Who created La Mousm\u00e9?",
+        "original_query": "Who created La Mousm\u00e9?",
+        "parent_id": "a1a715e8",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Vincent van Gogh created La Mousm\u00e9 in 1888.",
+        "reasoning": "The question asks who created La Mousm\u00e9. I looked for mentions of 'La Mousm\u00e9' and the creator. Document 'La Mousm\u00e9' explicitly states that 'La Mousm\u00e9... was painted by Vincent van Gogh in 1888'. This directly answers the question.",
+        "cited_from": "La Mousm\u00e9",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "La Mousm\u00e9",
+          "Mummy on the Orient Express",
+          "La dottoressa sotto il lenzuolo"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "def910ec",
+        "query": "Which episode of Doctor Who featured Vincent van Gogh?",
+        "original_query": "Which episode of Doctor Who featured [the creator of La Mousm\u00e9]?",
+        "parent_id": "a1a715e8",
+        "depth": 1,
+        "dependencies": {
+          "[the creator of La Mousm\u00e9]": "18bcd3c1"
+        },
+        "depends_on": [
+          "18bcd3c1"
+        ],
+        "answer": "The episode of Doctor Who that featured Vincent van Gogh was titled \"Vincent and the Doctor.\"",
+        "reasoning": "I looked for a document that mentioned 'Vincent van Gogh' in relation to a Doctor Who episode. The document 'Vincent and the Doctor' directly states that it is an episode of the television series Doctor Who and its title clearly includes 'Vincent'.",
+        "cited_from": "Vincent and the Doctor",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Vincent and the Doctor",
+          "Twice Upon a Time (Doctor Who)",
+          "Doctor Who (series 1)"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "a1a715e8",
+        "to": "18bcd3c1",
+        "type": "decomposition"
+      },
+      {
+        "from": "a1a715e8",
+        "to": "def910ec",
+        "type": "decomposition"
+      },
+      {
+        "from": "18bcd3c1",
+        "to": "def910ec",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who created La Mousm\u00e9?",
+      "original_query": "Who created La Mousm\u00e9?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Vincent van Gogh created La Mousm\u00e9 in 1888.",
+      "reasoning": "The question asks who created La Mousm\u00e9. I looked for mentions of 'La Mousm\u00e9' and the creator. Document 'La Mousm\u00e9' explicitly states that 'La Mousm\u00e9... was painted by Vincent van Gogh in 1888'. This directly answers the question.",
+      "cited_from": "La Mousm\u00e9",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "La Mousm\u00e9",
+        "Mummy on the Orient Express",
+        "La dottoressa sotto il lenzuolo"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Which episode of Doctor Who featured Vincent van Gogh?",
+      "original_query": "Which episode of Doctor Who featured [the creator of La Mousm\u00e9]?",
+      "dependencies": {
+        "[the creator of La Mousm\u00e9]": "18bcd3c1"
+      },
+      "depends_on": [
+        "18bcd3c1"
+      ],
+      "answer": "The episode of Doctor Who that featured Vincent van Gogh was titled \"Vincent and the Doctor.\"",
+      "reasoning": "I looked for a document that mentioned 'Vincent van Gogh' in relation to a Doctor Who episode. The document 'Vincent and the Doctor' directly states that it is an episode of the television series Doctor Who and its title clearly includes 'Vincent'.",
+      "cited_from": "Vincent and the Doctor",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Vincent and the Doctor",
+        "Twice Upon a Time (Doctor Who)",
+        "Doctor Who (series 1)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

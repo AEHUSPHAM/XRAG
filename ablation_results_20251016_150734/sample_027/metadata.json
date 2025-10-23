@@ -1,0 +1,20 @@
+{
+  "sample_index": 27,
+  "example_id": "2hop__35307_422900",
+  "question": "Who is the employer of the Iranian scientist who co-invented the first gas laser?",
+  "gold_answer": "M.I.T.",
+  "question_decomposition": [
+    {
+      "id": 35307,
+      "question": "Which Iranian scientist co-invented the first gas laser?",
+      "answer": "Ali Javan",
+      "paragraph_support_idx": 17
+    },
+    {
+      "id": 422900,
+      "question": "#1 >> employer",
+      "answer": "M.I.T.",
+      "paragraph_support_idx": 6
+    }
+  ]
+}

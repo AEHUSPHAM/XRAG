@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__125960_675104",
+  "question": "Where did the Baldevins bryllup director die?",
+  "removed_document_id": "George Schn\u00e9evoigt",
+  "removed_document_title": "George Schn\u00e9evoigt",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about where George Schn\u00e9evoigt died.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who directed Baldevins bryllup?",
+      "query": "Who directed Baldevins bryllup?",
+      "query_for_relevance": "Who directed Baldevins bryllup?",
+      "retrieved_docs": [
+        {
+          "id": "Baldevins bryllup",
+          "text": "Baldevins bryllup () is a 1926 Norwegian comedy film directed by George Schn\u00e9evoigt, starring Einar Sissener and Victor Bernau. The film is based on a play by Vilhelm Krag, and tells the story of how Simen S\u00f8rensen (Bernau) manages to get his friend Baldevin Jonassen (Sissener) married to the lady next door. The film was renovated in 2006, for the 100-years anniversary of Kristiansand Cinema.",
+          "score": 0.65185546875
+        },
+        {
+          "id": "Sartana in the Valley of Death",
+          "text": "Sartana in the Valley of Death (, also known as \"Ballad of Death Valley\") is a 1970 Italian Spaghetti Western film written and directed by Roberto Mauri and starring William Berger.",
+          "score": 0.360107421875
+        },
+        {
+          "id": "Coast of Skeletons",
+          "text": "Coast of Skeletons is a 1965 British-South African adventure film, directed by Robert Lynn and starring Richard Todd and Dale Robertson. It is a sequel to the 1963 film \"Death Drums Along the River\", and just as that film, it uses the characters from Edgar Wallace's 1911 novel \"Sanders of the River\" and Zolt\u00e1n Korda's 1935 film based on the novel, but placed in a totally different story. \"Coast of Skeletons\" was released in Germany as \"Sanders und das Schiff des Todes\"/ \"Sanders and the Ship of Death\".",
+          "score": 0.325927734375
+        }
+      ],
+      "answer": "George Schn\u00e9evoigt directed Baldevins bryllup."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Where did that director die?",
+      "query": "Where did that director die?\n\nPrevious context:  George Schn\u00e9evoigt directed Baldevins bryllup.",
+      "query_for_relevance": "Where did that director die?",
+      "retrieved_docs": [
+        {
+          "id": "Baldevins bryllup",
+          "text": "Baldevins bryllup () is a 1926 Norwegian comedy film directed by George Schn\u00e9evoigt, starring Einar Sissener and Victor Bernau. The film is based on a play by Vilhelm Krag, and tells the story of how Simen S\u00f8rensen (Bernau) manages to get his friend Baldevin Jonassen (Sissener) married to the lady next door. The film was renovated in 2006, for the 100-years anniversary of Kristiansand Cinema.",
+          "score": 0.5693359375
+        },
+        {
+          "id": "The Death of a Lumberjack",
+          "text": "The Death of a Lumberjack () is a 1973 Canadian drama film directed by Gilles Carle. The film was entered into the 1973 Cannes Film Festival.",
+          "score": 0.363525390625
+        },
+        {
+          "id": "Sartana in the Valley of Death",
+          "text": "Sartana in the Valley of Death (, also known as \"Ballad of Death Valley\") is a 1970 Italian Spaghetti Western film written and directed by Roberto Mauri and starring William Berger.",
+          "score": 0.357177734375
+        }
+      ],
+      "answer": "The provided context does not contain information about where George Schn\u00e9evoigt died."
+    }
+  ],
+  "gct_score": 0.1572585950423874,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5162627498308817,
+      "p_entail": 0.9991670846939087,
+      "faithfulness_impact": 0.2861328125,
+      "link_score": 0.14759667458845974,
+      "query_used": "Who directed Baldevins bryllup?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.6121039787928263,
+      "p_entail": 0.9835175275802612,
+      "faithfulness_impact": 0.2783203125,
+      "link_score": 0.16755300065980755,
+      "query_used": "Where did that director die?"
+    }
+  ]
+}

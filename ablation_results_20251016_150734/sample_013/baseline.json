@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__121758_211071",
+  "question": "What is the college Francis Walsingham attended an instance of?",
+  "final_answer": "The college Francis Walsingham attended is an instance of a constituent college of the University of Cambridge.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What college did Francis Walsingham attend?",
+      "query": "What college did Francis Walsingham attend?",
+      "query_for_relevance": "What college did Francis Walsingham attend?",
+      "retrieved_docs": [
+        {
+          "id": "Francis Walsingham",
+          "text": "Francis Walsingham matriculated at King's College, Cambridge, in 1548 with many other Protestants but as an undergraduate of high social status did not sit for a degree. From 1550 or 1551, he travelled in continental Europe, returning to England by 1552 to enrol at Gray's Inn, one of the qualifying bodies for English lawyers.",
+          "score": 0.65087890625
+        },
+        {
+          "id": "William Walsingham Jr.",
+          "text": "William Walsingham Jr. (Ca. 1909 \u2013 April 13, 1969) was an American front office executive in Major League Baseball. He spent the bulk of his 30-year career with the St. Louis Cardinals, owned by his uncle, Sam Breadon, from 1920 through 1947.",
+          "score": 0.486572265625
+        },
+        {
+          "id": "Francis Richard Fraser",
+          "text": "Sir Francis Richard Fraser (14 February 1885 \u2013 2 October 1964) was born in Edinburgh, Scotland, to Sir Thomas Richard Fraser, the Professor of Materia Medica at the University of Edinburgh and member of the Royal Society, and Susanna Margaret Duncan. After attending Edinburgh Academy and Christ's College at Cambridge University, Fraser received his medical training from the University of Edinburgh, graduating in 1910 with M.B., Ch.B. He interned at the Royal Infirmary and the Hospital for Sick Children, both in Edinburgh. In 1922, he received his M.D. from the University of Edinburgh Medical School. By chance, due to an illness of his father's, Fraser was asked to host a dinner in honor of Abraham Flexner. Flexner convinced Fraser to go to the Rockefeller Institute for Medical Research in the United States for his postgraduate work.",
+          "score": 0.419189453125
+        }
+      ],
+      "answer": "Francis Walsingham matriculated at King's College, Cambridge."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What type of institution is that college an instance of?",
+      "query": "What type of institution is that college an instance of?\n\nPrevious context:  Francis Walsingham matriculated at King's College, Cambridge.",
+      "query_for_relevance": "What type of institution is that college an instance of?",
+      "retrieved_docs": [
+        {
+          "id": "Francis Walsingham",
+          "text": "Francis Walsingham matriculated at King's College, Cambridge, in 1548 with many other Protestants but as an undergraduate of high social status did not sit for a degree. From 1550 or 1551, he travelled in continental Europe, returning to England by 1552 to enrol at Gray's Inn, one of the qualifying bodies for English lawyers.",
+          "score": 0.73486328125
+        },
+        {
+          "id": "King's College, Cambridge",
+          "text": "King's College is a constituent college of the University of Cambridge in Cambridge, England. Formally The King's College of Our Lady and Saint Nicholas in Cambridge, the college lies beside the River Cam and faces out onto King's Parade in the centre of the city.",
+          "score": 0.65625
+        },
+        {
+          "id": "Philip Carr-Gomm",
+          "text": "Philip Carr-Gomm was born in London, raised in Notting Hill Gate, and educated at Westminster School and University College London. His father was Francis Eardley Carr-Gomm, brother of humanitarian Richard Carr-Gomm.",
+          "score": 0.458740234375
+        }
+      ],
+      "answer": "King's College is a constituent college of the University of Cambridge."
+    }
+  ],
+  "gct_score": 0.21765596298250942,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5817733009656271,
+      "p_entail": 0.9884397983551025,
+      "faithfulness_impact": 0.36962890625,
+      "link_score": 0.21255432051328077,
+      "query_used": "What college did Francis Walsingham attend?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4583128293355306,
+      "p_entail": 0.9959536790847778,
+      "faithfulness_impact": 0.48828125,
+      "link_score": 0.22288005300218533,
+      "query_used": "What type of institution is that college an instance of?"
+    }
+  ]
+}

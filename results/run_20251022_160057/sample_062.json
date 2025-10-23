@@ -1,0 +1,258 @@
+{
+  "example_id": 62,
+  "question": "Who was president when the state where the 49ers quarterback went to college became a state?",
+  "initial_decomposition": [
+    "Which state is the 49ers quarterback's college located in?",
+    "When did [the state where the 49ers quarterback's college is located] become a state?",
+    "Who was president when [the state became a state]?",
+    "Who is the 49ers quarterback?"
+  ],
+  "gold_answer": "President James K. Polk",
+  "predicted_answer": "James K. Polk",
+  "final_answer_reasoning": "The 49ers quarterback went to college in Iowa. Iowa became a state in 1846. James K. Polk was president in 1846.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 7.802254915237427,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "85d7cf16",
+        "query": "Who was president when the state where the 49ers quarterback went to college became a state?",
+        "original_query": "Who was president when the state where the 49ers quarterback went to college became a state?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "6c96eef5",
+          "80aa6466",
+          "515c1d24",
+          "f8469785"
+        ]
+      },
+      {
+        "id": "6c96eef5",
+        "query": "Which state is the 49ers quarterback's college located in?",
+        "original_query": "Which state is the 49ers quarterback's college located in?",
+        "parent_id": "85d7cf16",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The 49ers quarterback's college, Iowa, is located in the state of Iowa.",
+        "reasoning": "The question asks for the state of the 49ers quarterback's college. I searched the documents for information about the 49ers quarterback and their college. Document C. J. Beathard mentions that C.J. Beathard played college football at 'Iowa'. Therefore, the college is Iowa, and the state is Iowa.",
+        "cited_from": "C. J. Beathard",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "C. J. Beathard",
+          "Kellen Moore",
+          "Seneca Wallace"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "80aa6466",
+        "query": "When did Iowa become a state?",
+        "original_query": "When did [the state where the 49ers quarterback's college is located] become a state?",
+        "parent_id": "85d7cf16",
+        "depth": 1,
+        "dependencies": {
+          "[the state where the 49ers quarterback's college is located]": "6c96eef5"
+        },
+        "depends_on": [
+          "6c96eef5"
+        ],
+        "answer": "Iowa became the 29th state in the Union on December 28, 1846.",
+        "reasoning": "The question asks for the date Iowa became a state. Document Iowa explicitly states, \"On December 28, 1846, Iowa became the 29th state in the Union.\"",
+        "cited_from": "Document Iowa",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Iowa",
+          "Seneca Wallace",
+          "U.S. national anthem protests (2016\u2013present)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "515c1d24",
+        "query": "Who was president when Iowa became a state?",
+        "original_query": "Who was president when [the state became a state]?",
+        "parent_id": "85d7cf16",
+        "depth": 1,
+        "dependencies": {
+          "[the state became a state]": "6c96eef5"
+        },
+        "depends_on": [
+          "6c96eef5"
+        ],
+        "answer": "President James K. Polk signed Iowa's admission bill into law when Iowa became a state.",
+        "reasoning": "The question asks about the president when Iowa became a state. Document Iowa explicitly states, \"On December 28, 1846, Iowa became the 29th state in the Union when President James K. Polk signed Iowa's admission bill into law.\" This directly answers the question by naming the president at that time.",
+        "cited_from": "Document Iowa",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Iowa",
+          "President of Trinidad and Tobago",
+          "Yale University"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "f8469785",
+        "query": "Who is the 49ers quarterback?",
+        "original_query": "Who is the 49ers quarterback?",
+        "parent_id": "85d7cf16",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "C.J. Beathard is the 49ers quarterback.",
+        "reasoning": "The question asks to identify the 49ers quarterback. I scanned the provided documents for mentions of the \"49ers\" and \"quarterback\". Document C. J. Beathard explicitly states \"C.J. Beathard No. 3 -- San Francisco 49ers Position: Quarterback\". This directly answers the question.",
+        "cited_from": "C. J. Beathard",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Kellen Moore",
+          "List of New England Patriots starting quarterbacks",
+          "C. J. Beathard"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "85d7cf16",
+        "to": "6c96eef5",
+        "type": "decomposition"
+      },
+      {
+        "from": "85d7cf16",
+        "to": "80aa6466",
+        "type": "decomposition"
+      },
+      {
+        "from": "6c96eef5",
+        "to": "80aa6466",
+        "type": "dependency"
+      },
+      {
+        "from": "85d7cf16",
+        "to": "515c1d24",
+        "type": "decomposition"
+      },
+      {
+        "from": "6c96eef5",
+        "to": "515c1d24",
+        "type": "dependency"
+      },
+      {
+        "from": "85d7cf16",
+        "to": "f8469785",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 5,
+      "leaf_nodes": 4,
+      "failed_nodes": 0,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 6
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which state is the 49ers quarterback's college located in?",
+      "original_query": "Which state is the 49ers quarterback's college located in?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The 49ers quarterback's college, Iowa, is located in the state of Iowa.",
+      "reasoning": "The question asks for the state of the 49ers quarterback's college. I searched the documents for information about the 49ers quarterback and their college. Document C. J. Beathard mentions that C.J. Beathard played college football at 'Iowa'. Therefore, the college is Iowa, and the state is Iowa.",
+      "cited_from": "C. J. Beathard",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "C. J. Beathard",
+        "Kellen Moore",
+        "Seneca Wallace"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Iowa become a state?",
+      "original_query": "When did [the state where the 49ers quarterback's college is located] become a state?",
+      "dependencies": {
+        "[the state where the 49ers quarterback's college is located]": "6c96eef5"
+      },
+      "depends_on": [
+        "6c96eef5"
+      ],
+      "answer": "Iowa became the 29th state in the Union on December 28, 1846.",
+      "reasoning": "The question asks for the date Iowa became a state. Document Iowa explicitly states, \"On December 28, 1846, Iowa became the 29th state in the Union.\"",
+      "cited_from": "Document Iowa",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Iowa",
+        "Seneca Wallace",
+        "U.S. national anthem protests (2016\u2013present)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was president when Iowa became a state?",
+      "original_query": "Who was president when [the state became a state]?",
+      "dependencies": {
+        "[the state became a state]": "6c96eef5"
+      },
+      "depends_on": [
+        "6c96eef5"
+      ],
+      "answer": "President James K. Polk signed Iowa's admission bill into law when Iowa became a state.",
+      "reasoning": "The question asks about the president when Iowa became a state. Document Iowa explicitly states, \"On December 28, 1846, Iowa became the 29th state in the Union when President James K. Polk signed Iowa's admission bill into law.\" This directly answers the question by naming the president at that time.",
+      "cited_from": "Document Iowa",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Iowa",
+        "President of Trinidad and Tobago",
+        "Yale University"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the 49ers quarterback?",
+      "original_query": "Who is the 49ers quarterback?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "C.J. Beathard is the 49ers quarterback.",
+      "reasoning": "The question asks to identify the 49ers quarterback. I scanned the provided documents for mentions of the \"49ers\" and \"quarterback\". Document C. J. Beathard explicitly states \"C.J. Beathard No. 3 -- San Francisco 49ers Position: Quarterback\". This directly answers the question.",
+      "cited_from": "C. J. Beathard",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Kellen Moore",
+        "List of New England Patriots starting quarterbacks",
+        "C. J. Beathard"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

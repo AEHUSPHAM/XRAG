@@ -1,0 +1,137 @@
+{
+  "nodes": [
+    {
+      "id": "787a5bb1",
+      "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "d359dc42",
+        "6fcc801f",
+        "75fc1416",
+        "82d436ce"
+      ]
+    },
+    {
+      "id": "d359dc42",
+      "query": "Who released the performer of As Seen Through Windows?",
+      "original_query": "Who released the performer of As Seen Through Windows?",
+      "parent_id": "787a5bb1",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The performer of As Seen Through Windows is Canadian band Bell Orchestre.",
+      "reasoning": "The question asks about the performer of 'As Seen Through Windows'. Document 'As Seen Through Windows' directly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' This document provides the performer's name.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "6fcc801f",
+      "query": "In which country is the 48th Highlanders headquartered?",
+      "original_query": "In which country is the 48th Highlanders headquartered?",
+      "parent_id": "787a5bb1",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The 48th Highlanders of Canada is headquartered in Toronto, Canada.",
+      "reasoning": "The question asks about the country where the 48th Highlanders is headquartered. Document 48th Highlanders of Canada explicitly states that the regiment is a 'Canadian Forces Primary Reserve' and is 'based in Toronto'. This directly answers the question.",
+      "cited_from": "48th Highlanders of Canada",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "75fc1416",
+      "query": "What is the country Canada?",
+      "original_query": "What is the country #1?",
+      "parent_id": "787a5bb1",
+      "depth": 1,
+      "dependencies": {
+        "#1": "d359dc42"
+      },
+      "depends_on": [
+        "d359dc42"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    },
+    {
+      "id": "82d436ce",
+      "query": "Where is the headquarters of the 48th Highlanders located in Canada?",
+      "original_query": "Where is the headquarters of the 48th Highlanders located in #3?",
+      "parent_id": "787a5bb1",
+      "depth": 1,
+      "dependencies": {
+        "#3": "75fc1416"
+      },
+      "depends_on": [
+        "75fc1416"
+      ],
+      "answer": "The 48th Highlanders of Canada is based in Toronto.",
+      "reasoning": "The question asks for the location of the 48th Highlanders' headquarters in Canada. Document 48th Highlanders of Canada explicitly states that the regiment is 'based in Toronto'. This directly answers the question.",
+      "cited_from": "48th Highlanders of Canada",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "787a5bb1",
+      "to": "d359dc42",
+      "type": "decomposition"
+    },
+    {
+      "from": "787a5bb1",
+      "to": "6fcc801f",
+      "type": "decomposition"
+    },
+    {
+      "from": "787a5bb1",
+      "to": "75fc1416",
+      "type": "decomposition"
+    },
+    {
+      "from": "d359dc42",
+      "to": "75fc1416",
+      "type": "dependency"
+    },
+    {
+      "from": "787a5bb1",
+      "to": "82d436ce",
+      "type": "decomposition"
+    },
+    {
+      "from": "75fc1416",
+      "to": "82d436ce",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 5,
+    "leaf_nodes": 4,
+    "failed_nodes": 1,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 6
+  }
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What title did the resident of Sandringham House hold?
+
+├── ✓ What is Sandringham House?
+│      → Sandringham House is a royal estate in Norfolk, England. The...
+└── ✓ What title did the resident of Sandringham House hold?
+       → George V was King of the United Kingdom and the British Domi...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

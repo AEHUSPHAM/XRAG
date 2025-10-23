@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "98936c80",
+      "query": "The Glendale is found in what county of the largest wheat producing state?",
+      "original_query": "The Glendale is found in what county of the largest wheat producing state?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "a88e7503",
+        "e3e002b8",
+        "4ee9b0d0"
+      ]
+    },
+    {
+      "id": "a88e7503",
+      "query": "What is the largest wheat producing state in the US?",
+      "original_query": "What is the largest wheat producing state in the US?",
+      "parent_id": "98936c80",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Kansas is the largest wheat producing state in the U.S., producing 10.8 million tons.",
+      "reasoning": "I searched for information about wheat production in the United States and the largest producing states. Document 'Wheat production in the United States' explicitly states that Kansas produced 10.8 million tons of wheat, which is the largest amount mentioned for any state.",
+      "cited_from": "Wheat production in the United States",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Wheat production in the United States",
+        "M. S. Swaminathan",
+        "Greater Hesse"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "e3e002b8",
+      "query": "In which county is Glendale located?",
+      "original_query": "In which county is Glendale located?",
+      "parent_id": "98936c80",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Glendale is located in Saline County, Kansas.",
+      "reasoning": "The question asks for the county in which Glendale is located. I scanned the documents for mentions of 'Glendale' and its location. Document 'Glendale, Kansas' explicitly states that Glendale is 'an unincorporated community in northwestern Saline County, Kansas'. This directly answers the question.",
+      "cited_from": "Glendale, Kansas",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Glendale, Kansas",
+        "Glendale, Humboldt County, California",
+        "Glendale High School (Missouri)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "4ee9b0d0",
+      "query": "Does Saline County, Kansas belong to Kansas?",
+      "original_query": "Does [the county where Glendale is located] belong to [the largest wheat producing state]?",
+      "parent_id": "98936c80",
+      "depth": 1,
+      "dependencies": {
+        "[the county where Glendale is located]": "e3e002b8",
+        "[the largest wheat producing state]": "a88e7503"
+      },
+      "depends_on": [
+        "e3e002b8",
+        "a88e7503"
+      ],
+      "answer": "Yes, Saline County is located in Kansas.",
+      "reasoning": "The document 'Glendale, Kansas' explicitly states that Glendale is an unincorporated community in northwestern Saline County, Kansas. This directly confirms that Saline County is part of Kansas.",
+      "cited_from": "Glendale, Kansas",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Glendale, Kansas",
+        "Wheat production in the United States",
+        "States of Germany"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "98936c80",
+      "to": "a88e7503",
+      "type": "decomposition"
+    },
+    {
+      "from": "98936c80",
+      "to": "e3e002b8",
+      "type": "decomposition"
+    },
+    {
+      "from": "98936c80",
+      "to": "4ee9b0d0",
+      "type": "decomposition"
+    },
+    {
+      "from": "e3e002b8",
+      "to": "4ee9b0d0",
+      "type": "dependency"
+    },
+    {
+      "from": "a88e7503",
+      "to": "4ee9b0d0",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

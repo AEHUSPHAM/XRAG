@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__56206_271788",
+  "question": "What is the record label for the person who sang Beauty and the Beast with Celine Dion?",
+  "removed_document_id": "Beauty and the Beast (Disney song)",
+  "removed_document_title": "Beauty and the Beast (Disney song)",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The record label for the person who sang \"Beauty and the Beast\" with Celine Dion is not specified in the provided context.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who sang \"Beauty and the Beast\" with Celine Dion?",
+      "query": "Who sang \"Beauty and the Beast\" with Celine Dion?",
+      "query_for_relevance": "Who sang \"Beauty and the Beast\" with Celine Dion?",
+      "retrieved_docs": [
+        {
+          "id": "Beauty and the Beast (1991 soundtrack)",
+          "text": "Beauty and the Beast: Original Motion Picture Soundtrack is the official soundtrack album to the 1991 Disney animated feature film, Beauty and the Beast. Originally released on October 24, 1991, by Walt Disney Records, the album's first half -- tracks 2 to 9 -- generally contains the film's musical number s, all of which were written by composer Alan Menken and lyricist Howard Ashman, while its latter half -- tracks 10 to 14 -- features its musical score, composed solely by Menken. While the majority of the album's content remains within the musical theatre genre, its songs have also been influenced by French, classical, pop and Broadway music. Credited to Various Artists, Beauty and the Beast: Original Motion Picture Soundtrack features performances by the film's main cast -- Paige O'Hara, Richard White, Jesse Corti, Jerry Orbach, Angela Lansbury and Robby Benson -- in order of appearance. Additionally, the album features recording artists Celine Dion and Peabo Bryson, who perform a pop rendition of the film's title and theme song, ``Beauty and the Beast '', which simultaneously serves as the soundtrack's only single.",
+          "score": 0.6865234375
+        },
+        {
+          "id": "Beauty and the Beast (1991 soundtrack)",
+          "text": "Beauty and the Beast: Original Motion Picture Soundtrack is the official soundtrack album to the 1991 Disney animated feature film, Beauty and the Beast. Originally released on October 29, 1991, by Walt Disney Records, the album's first half -- tracks 2 to 9 -- generally contains the film's musical number s, all of which were written by composer Alan Menken and lyricist Howard Ashman, while its latter half -- tracks 10 to 14 -- features its musical score, composed solely by Menken. While the majority of the album's content remains within the musical theatre genre, its songs have also been influenced by French, classical, pop and Broadway music. Credited to Various Artists, Beauty and the Beast: Original Motion Picture Soundtrack features performances by the film's main cast -- Paige O'Hara, Richard White, Jesse Corti, Jerry Orbach, Angela Lansbury and Robby Benson -- in order of appearance. Additionally, the album features recording artists Celine Dion and Peabo Bryson, who perform a pop rendition of the film's title and theme song, ``Beauty and the Beast '', which simultaneously serves as the soundtrack's only single.",
+          "score": 0.6845703125
+        },
+        {
+          "id": "Belle (Disney song)",
+          "text": "\"Belle\" is a song written by composer Alan Menken and lyricist Howard Ashman for Walt Disney Pictures' 30th animated feature film \"Beauty and the Beast\" (1991). Originally recorded by American actress and singer Paige O'Hara and American actor Richard White, \"Belle\", a mid-tempo French and classical music-inspired song, incorporates both Broadway and musical theatre elements. The film's first song and opening number, \"Belle\" appears during \"Beauty and the Beast \"as a large scale operetta-style production number that introduces the film's heroine Belle, considered a book-loving nonconformist by the townspeople of the village, who has grown weary of the provincial life in which she is supposed to live, and Gaston, the film's narcissistic villain who wishes to desire her hand in marriage despite Belle's rejections.",
+          "score": 0.63232421875
+        }
+      ],
+      "answer": "Peabo Bryson sang \"Beauty and the Beast\" with Celine Dion."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the record label for that person?",
+      "query": "What is the record label for that person?\n\nPrevious context:  Peabo Bryson sang \"Beauty and the Beast\" with Celine Dion.",
+      "query_for_relevance": "What is the record label for that person?",
+      "retrieved_docs": [
+        {
+          "id": "Beauty and the Beast (1991 soundtrack)",
+          "text": "Beauty and the Beast: Original Motion Picture Soundtrack is the official soundtrack album to the 1991 Disney animated feature film, Beauty and the Beast. Originally released on October 24, 1991, by Walt Disney Records, the album's first half -- tracks 2 to 9 -- generally contains the film's musical number s, all of which were written by composer Alan Menken and lyricist Howard Ashman, while its latter half -- tracks 10 to 14 -- features its musical score, composed solely by Menken. While the majority of the album's content remains within the musical theatre genre, its songs have also been influenced by French, classical, pop and Broadway music. Credited to Various Artists, Beauty and the Beast: Original Motion Picture Soundtrack features performances by the film's main cast -- Paige O'Hara, Richard White, Jesse Corti, Jerry Orbach, Angela Lansbury and Robby Benson -- in order of appearance. Additionally, the album features recording artists Celine Dion and Peabo Bryson, who perform a pop rendition of the film's title and theme song, ``Beauty and the Beast '', which simultaneously serves as the soundtrack's only single.",
+          "score": 0.611328125
+        },
+        {
+          "id": "Beauty and the Beast (1991 soundtrack)",
+          "text": "Beauty and the Beast: Original Motion Picture Soundtrack is the official soundtrack album to the 1991 Disney animated feature film, Beauty and the Beast. Originally released on October 29, 1991, by Walt Disney Records, the album's first half -- tracks 2 to 9 -- generally contains the film's musical number s, all of which were written by composer Alan Menken and lyricist Howard Ashman, while its latter half -- tracks 10 to 14 -- features its musical score, composed solely by Menken. While the majority of the album's content remains within the musical theatre genre, its songs have also been influenced by French, classical, pop and Broadway music. Credited to Various Artists, Beauty and the Beast: Original Motion Picture Soundtrack features performances by the film's main cast -- Paige O'Hara, Richard White, Jesse Corti, Jerry Orbach, Angela Lansbury and Robby Benson -- in order of appearance. Additionally, the album features recording artists Celine Dion and Peabo Bryson, who perform a pop rendition of the film's title and theme song, ``Beauty and the Beast '', which simultaneously serves as the soundtrack's only single.",
+          "score": 0.60791015625
+        },
+        {
+          "id": "Beauty and the Beast (1991 soundtrack)",
+          "text": "No. Title Recording artist (s) Length 1. ``Prologue ''(Score) David Ogden Stiers (speaking) 2: 26 2.`` Belle'' () Jesse Corti, Paige O'Hara, Richard White, Chorus 5: 09 3. ``Belle ''(Reprise) O'Hara 1: 05 4.`` Gaston'' Corti, White, Chorus 3: 40 5. ``Gaston ''(Reprise) Corti, White, Chorus 2: 04 6.`` Be Our Guest'' () Angela Lansbury, Jerry Orbach, Chorus 3: 44 7. ``Something There ''Lansbury, Stiers, Orbach, O'Hara, Robby Benson 2: 19 8.`` The Mob Song'' Lansbury (speaking) Stiers (speaking) Orbach (speaking) Kimmy Robertson (speaking) O'Hara (speaking) Rex Everhart (speaking) White Benson (speaking) Chorus 3: 30 9. ``Beauty and the Beast ''() Lansbury 2: 46 10.`` To the Fair'' (Score) 1: 58 11. ``West Wing ''(Score) 3: 42 12.`` The Beast Lets Belle Go'' (Score) 2: 22 13. ``Battle on the Tower ''(Score) 5: 29 14.`` Transformation'' (Score) 5: 47 15. ``Beauty and the Beast ''(Duet) () C\u00e9line Dion & Peabo Bryson 5: 33 Total length: 50: 12",
+          "score": 0.5234375
+        }
+      ],
+      "answer": "The context does not specify the record label for Peabo Bryson."
+    }
+  ],
+  "gct_score": 0.03760714554700142,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.7095854679743449,
+      "p_entail": 0.08582929521799088,
+      "faithfulness_impact": 0.31298828125,
+      "link_score": 0.01906199434230448,
+      "query_used": "Who sang \"Beauty and the Beast\" with Celine Dion?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.41184480985005695,
+      "p_entail": 0.9223776459693909,
+      "faithfulness_impact": 0.1953125,
+      "link_score": 0.07419461840121229,
+      "query_used": "What is the record label for that person?"
+    }
+  ]
+}

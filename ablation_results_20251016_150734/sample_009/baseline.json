@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__86989_14904",
+  "question": "Who was thee first president of the association that wrote the code of ethics for psychology?",
+  "final_answer": "The provided context does not contain information about the first president of the association that wrote the code of ethics for psychology.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the primary code of ethics for psychology?",
+      "query": "What is the primary code of ethics for psychology?",
+      "query_for_relevance": "What is the primary code of ethics for psychology?",
+      "retrieved_docs": [
+        {
+          "id": "APA Ethics Code",
+          "text": "The American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct (for short, the Ethics Code, as referred to by the APA) includes an introduction, preamble, a list of five aspirational principles and a list of ten enforceable standards that psychologists use to guide ethical decisions in practice, research, and education. The principles and standards are written, revised, and enforced by the APA. The code of conduct is applicable to psychologists in a variety of areas across a variety of contexts. In the event of a violation of the code of conduct, the APA may take action ranging from termination of the APA membership to the loss of licensure, depending on the violation. Other professional organizations and licensing boards may adopt and enforce the code.",
+          "score": 0.64111328125
+        },
+        {
+          "id": "American Sociological Association",
+          "text": "The American Sociological Association is governed by a code of ethics and ethical standards. In 1970, the first ASA code of ethics was written. Since 1970, the code of ethics has been revised. The Committee on Professional Ethics worked to write this code and upon completing and approving it in 1997, the code focused on three goals. These three goals were to make the code more educative, accessible, easier to use, and more helpful for sociologists to understand ethical issues.",
+          "score": 0.5869140625
+        },
+        {
+          "id": "Programming ethics",
+          "text": "In the early 1990s, Donald Gotterbarn claimed that computer ethics should be considered as professional ethics that could have the power to lead towards the development and advancement of standards of good practice and codes of conduct for computing professionals (Bynum). He worked with several professional - ethics advocates to write ethical guidelines for creating codes of Ethics. He formed part of the creation of Code of Ethics and Professional Conduct, adopted by the Association for Computing Machinery (ACM) in 1992, and Software Engineering Code of Ethics and Professional Practice, adopted by the Institute of Electrical and Electronics Engineers (IEEE) and the ACM as well. These codes also include Programming Ethics principles.",
+          "score": 0.5302734375
+        }
+      ],
+      "answer": "The primary code of ethics for psychology is the American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which association wrote this code of ethics?",
+      "query": "Which association wrote this code of ethics?\n\nPrevious context:  The primary code of ethics for psychology is the American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct.",
+      "query_for_relevance": "Which association wrote this code of ethics?",
+      "retrieved_docs": [
+        {
+          "id": "APA Ethics Code",
+          "text": "The American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct (for short, the Ethics Code, as referred to by the APA) includes an introduction, preamble, a list of five aspirational principles and a list of ten enforceable standards that psychologists use to guide ethical decisions in practice, research, and education. The principles and standards are written, revised, and enforced by the APA. The code of conduct is applicable to psychologists in a variety of areas across a variety of contexts. In the event of a violation of the code of conduct, the APA may take action ranging from termination of the APA membership to the loss of licensure, depending on the violation. Other professional organizations and licensing boards may adopt and enforce the code.",
+          "score": 0.802734375
+        },
+        {
+          "id": "American Sociological Association",
+          "text": "The American Sociological Association is governed by a code of ethics and ethical standards. In 1970, the first ASA code of ethics was written. Since 1970, the code of ethics has been revised. The Committee on Professional Ethics worked to write this code and upon completing and approving it in 1997, the code focused on three goals. These three goals were to make the code more educative, accessible, easier to use, and more helpful for sociologists to understand ethical issues.",
+          "score": 0.70947265625
+        },
+        {
+          "id": "APA style",
+          "text": "The sixth edition of the Publication Manual of the American Psychological Association is the most current. It was released in July 2009 after four years of development. The Publication Manual Revision Task Force of the American Psychological Association established parameters for the revision based on published critique; user comments; commissioned reviews; and input from psychologists, nurses, librarians, business leaders, publishing professionals, and APA governance groups (APA, 2007a, 2007b). To accomplish these revisions, the Task Force appointed working groups of four to nine members in seven areas: bias - free language, ethics, graphics, Journal Article Reporting Standards, references, statistics, and writing style (APA, 2009, pp. XVII -- XVIII).",
+          "score": 0.61328125
+        }
+      ],
+      "answer": "The American Psychological Association (APA) wrote this code of ethics."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who was the first president of that association?",
+      "query": "Who was the first president of that association?\n\nPrevious context:  The primary code of ethics for psychology is the American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct. The American Psychological Association (APA) wrote this code of ethics.",
+      "query_for_relevance": "Who was the first president of that association?",
+      "retrieved_docs": [
+        {
+          "id": "APA Ethics Code",
+          "text": "The American Psychological Association (APA) Ethical Principles of Psychologists and Code of Conduct (for short, the Ethics Code, as referred to by the APA) includes an introduction, preamble, a list of five aspirational principles and a list of ten enforceable standards that psychologists use to guide ethical decisions in practice, research, and education. The principles and standards are written, revised, and enforced by the APA. The code of conduct is applicable to psychologists in a variety of areas across a variety of contexts. In the event of a violation of the code of conduct, the APA may take action ranging from termination of the APA membership to the loss of licensure, depending on the violation. Other professional organizations and licensing boards may adopt and enforce the code.",
+          "score": 0.82861328125
+        },
+        {
+          "id": "American Sociological Association",
+          "text": "The American Sociological Association is governed by a code of ethics and ethical standards. In 1970, the first ASA code of ethics was written. Since 1970, the code of ethics has been revised. The Committee on Professional Ethics worked to write this code and upon completing and approving it in 1997, the code focused on three goals. These three goals were to make the code more educative, accessible, easier to use, and more helpful for sociologists to understand ethical issues.",
+          "score": 0.73486328125
+        },
+        {
+          "id": "APA style",
+          "text": "The sixth edition of the Publication Manual of the American Psychological Association is the most current. It was released in July 2009 after four years of development. The Publication Manual Revision Task Force of the American Psychological Association established parameters for the revision based on published critique; user comments; commissioned reviews; and input from psychologists, nurses, librarians, business leaders, publishing professionals, and APA governance groups (APA, 2007a, 2007b). To accomplish these revisions, the Task Force appointed working groups of four to nine members in seven areas: bias - free language, ethics, graphics, Journal Article Reporting Standards, references, statistics, and writing style (APA, 2009, pp. XVII -- XVIII).",
+          "score": 0.6201171875
+        }
+      ],
+      "answer": "The provided context does not contain information about who the first president of the American Psychological Association (APA) was."
+    }
+  ],
+  "gct_score": 0.02395719405592858,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.617002546787262,
+      "p_entail": 0.0034774779342114925,
+      "faithfulness_impact": 0.3349609375,
+      "link_score": 0.0007186964555069474,
+      "query_used": "What is the primary code of ethics for psychology?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.612599790096283,
+      "p_entail": 0.9784729480743408,
+      "faithfulness_impact": 0.4375,
+      "link_score": 0.26224289113978916,
+      "query_used": "Which association wrote this code of ethics?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.377919465303421,
+      "p_entail": 0.9933590292930603,
+      "faithfulness_impact": 0.1943359375,
+      "link_score": 0.07295559856225291,
+      "query_used": "Who was the first president of that association?"
+    }
+  ]
+}

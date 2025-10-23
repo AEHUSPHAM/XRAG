@@ -1,0 +1,153 @@
+{
+  "example_id": 12,
+  "question": "Who is the mother of the singer of Catch You?",
+  "initial_decomposition": [
+    "Who sang the song 'Catch You'?",
+    "Who is the mother of [the singer of 'Catch You']?"
+  ],
+  "gold_answer": "Janet Ellis",
+  "predicted_answer": "Janet Ellis",
+  "final_answer_reasoning": "The original question asks for the mother of the singer of 'Catch You'. The context states that Sophie Ellis-Bextor sang 'Catch You'. It also states that Sophie Ellis-Bextor's mother is Janet Ellis. Therefore, Janet Ellis is the mother of the singer of 'Catch You'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.825274705886841,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "69958469",
+        "query": "Who is the mother of the singer of Catch You?",
+        "original_query": "Who is the mother of the singer of Catch You?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "9744f3ed",
+          "a173df85"
+        ]
+      },
+      {
+        "id": "9744f3ed",
+        "query": "Who sang the song 'Catch You'?",
+        "original_query": "Who sang the song 'Catch You'?",
+        "parent_id": "69958469",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The song 'Catch You' was sung by Sophie Ellis-Bextor.",
+        "reasoning": "The question asks who sang the song 'Catch You'. I searched the documents for mentions of the song title 'Catch You' and found a document titled 'Catch You' which explicitly states that it is a song by the British recording artist Sophie Ellis-Bextor. Therefore, this document directly answers the question.",
+        "cited_from": "Catch You",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Catch You",
+          "When the Thought of You Catches Up with Me",
+          "Stefan Andersson (singer)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "a173df85",
+        "query": "Who is the mother of Sophie Ellis-Bextor?",
+        "original_query": "Who is the mother of [the singer of 'Catch You']?",
+        "parent_id": "69958469",
+        "depth": 1,
+        "dependencies": {
+          "[the singer of 'Catch You']": "9744f3ed"
+        },
+        "depends_on": [
+          "9744f3ed"
+        ],
+        "answer": "Sophie Ellis-Bextor's mother is Janet Ellis.",
+        "reasoning": "I looked for information about Sophie Ellis-Bextor's family. The document 'Sophie Ellis-Bextor' explicitly states that she was born to Janet Ellis, who was a presenter on BBC's children's television programmes.",
+        "cited_from": "Sophie Ellis-Bextor",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Sophie Ellis-Bextor",
+          "Catch You",
+          "Stephen \"tWitch\" Boss"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "69958469",
+        "to": "9744f3ed",
+        "type": "decomposition"
+      },
+      {
+        "from": "69958469",
+        "to": "a173df85",
+        "type": "decomposition"
+      },
+      {
+        "from": "9744f3ed",
+        "to": "a173df85",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who sang the song 'Catch You'?",
+      "original_query": "Who sang the song 'Catch You'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The song 'Catch You' was sung by Sophie Ellis-Bextor.",
+      "reasoning": "The question asks who sang the song 'Catch You'. I searched the documents for mentions of the song title 'Catch You' and found a document titled 'Catch You' which explicitly states that it is a song by the British recording artist Sophie Ellis-Bextor. Therefore, this document directly answers the question.",
+      "cited_from": "Catch You",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Catch You",
+        "When the Thought of You Catches Up with Me",
+        "Stefan Andersson (singer)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the mother of Sophie Ellis-Bextor?",
+      "original_query": "Who is the mother of [the singer of 'Catch You']?",
+      "dependencies": {
+        "[the singer of 'Catch You']": "9744f3ed"
+      },
+      "depends_on": [
+        "9744f3ed"
+      ],
+      "answer": "Sophie Ellis-Bextor's mother is Janet Ellis.",
+      "reasoning": "I looked for information about Sophie Ellis-Bextor's family. The document 'Sophie Ellis-Bextor' explicitly states that she was born to Janet Ellis, who was a presenter on BBC's children's television programmes.",
+      "cited_from": "Sophie Ellis-Bextor",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Sophie Ellis-Bextor",
+        "Catch You",
+        "Stephen \"tWitch\" Boss"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sample_index": 37,
+  "example_id": "2hop__35893_798003",
+  "question": "What is the language for the person who translated Plato's work to Latin?",
+  "gold_answer": "Italian",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.17393144142365793,
+  "baseline_answer": "The provided context does not state the native language of Marsilio Ficino, who translated Plato's work into Latin.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Translation",
+      "num_docs_in_ablation": 17,
+      "gct_score": 0.1189553938833952,
+      "gct_drop": 0.05497604754026274,
+      "answer": "The provided context does not contain information about the native language of Calcidius, who translated Plato's \"Timaeus\" into Latin."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Giovanni Cavalcanti (poet)",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.1575166577983941,
+      "gct_drop": 0.01641478362526383,
+      "answer": "The provided context does not contain information about the native language of Marsilio Ficino, who translated Plato's work into Latin."
+    }
+  ]
+}

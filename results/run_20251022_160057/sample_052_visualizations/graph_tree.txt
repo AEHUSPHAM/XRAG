@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the country Luis Villafane is from become independent from Spain?
+
+├── ✓ Which country is Luis Villafane from?
+│      → Luis Villafañe is from Puerto Rico.
+└── ✗ When did Puerto Rico become independent from Spain?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

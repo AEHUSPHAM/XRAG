@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the publisher of Tetrisphere unveil their new systems?
+
+├── ✓ Who is the publisher of Tetrisphere?
+│      → Nintendo obtained the publishing rights for Tetrisphere.
+└── ✓ When did Nintendo unveil their new systems?
+       → At June 1985's Consumer Electronics Show (CES), Nintendo unv...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

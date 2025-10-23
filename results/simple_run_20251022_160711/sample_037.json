@@ -1,0 +1,54 @@
+{
+  "example_id": 37,
+  "question": "How many records has the performer of Rust in Peace Live sold worldwide?",
+  "initial_decomposition": [
+    "Who is the performer of Rust in Peace Live?",
+    "How many records has [the performer of Rust in Peace Live] sold worldwide?"
+  ],
+  "gold_answer": "38 million",
+  "predicted_answer": "Megadeth has sold over 38 million records worldwide.",
+  "final_answer_reasoning": "The original question asked about the record sales of the performer of 'Rust in Peace Live'. The first sub-question identified the performer as Megadeth. The second sub-question directly answered how many records Megadeth has sold worldwide, which is over 38 million. Therefore, the final answer combines these pieces of information to directly address the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.42270302772522,
+  "reasoning_steps": [
+    {
+      "query": "Who is the performer of Rust in Peace Live?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Megadeth",
+      "reasoning": "The document 'Rust in Peace Live: Rust in Peace \u2022Live\u2022' explicitly states that 'Rust in Peace Live' is a live album by American heavy metal band Megadeth.",
+      "cited_from": [
+        "Rust in Peace Live: Rust in Peace \u2022Live\u2022"
+      ],
+      "retrieved_doc_ids": [
+        "Rust in Peace Live",
+        "Rust Never Sleeps",
+        "Rage Against the Machine"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "How many records has [the performer of Rust in Peace Live] sold worldwide?",
+      "resolved_query": "How many records has Megadeth sold worldwide?",
+      "dependencies": {
+        "step_1": "Who is the performer of Rust in Peace Live?"
+      },
+      "answer": "Megadeth has sold over 38 million records worldwide.",
+      "reasoning": "The document 'Megadeth' explicitly states the number of records sold worldwide by the band.",
+      "cited_from": [
+        "Megadeth"
+      ],
+      "retrieved_doc_ids": [
+        "Megadeth",
+        "Rust in Peace Live",
+        "Prince albums discography"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

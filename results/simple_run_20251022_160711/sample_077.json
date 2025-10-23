@@ -1,0 +1,52 @@
+{
+  "example_id": 77,
+  "question": "In which country did the performer of Burning hold citizenship?",
+  "initial_decomposition": [
+    "Who is the performer of Burning?",
+    "In which country did [the performer of Burning] hold citizenship?"
+  ],
+  "gold_answer": "Norway",
+  "predicted_answer": "Maria Arredondo, the performer of the song \"Burning\", held citizenship in Norway.",
+  "final_answer_reasoning": "The reasoning first identified the performer of \"Burning\" as Maria Arredondo. Subsequently, it determined that Maria Arredondo held citizenship in Norway. By combining these two pieces of information, the direct answer to the original question was formulated.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.735059022903442,
+  "reasoning_steps": [
+    {
+      "query": "Who is the performer of Burning?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The performer of the song \"Burning\" is Maria Arredondo.",
+      "reasoning": "The document titled \"Burning (Maria Arredondo song)\" explicitly states that \"Burning\" is a song by Maria Arredondo. Therefore, Maria Arredondo is the performer.",
+      "cited_from": [
+        "Burning (Maria Arredondo song)"
+      ],
+      "retrieved_doc_ids": [
+        "Burning (Maria Arredondo song)",
+        "Karla Burns",
+        "Burn One Down"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "In which country did [the performer of Burning] hold citizenship?",
+      "resolved_query": "In which country did Maria Arredondo hold citizenship?",
+      "dependencies": {},
+      "answer": "Norway",
+      "reasoning": "The document 'Maria Arredondo (album)' states that Maria Arredondo is a Norwegian singer and that her first album was released in Norway. This strongly implies her citizenship is Norwegian.",
+      "cited_from": [
+        "Maria Arredondo (album)"
+      ],
+      "retrieved_doc_ids": [
+        "Maria Arredondo (album)",
+        "Burning (Maria Arredondo song)",
+        "Myanmar"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

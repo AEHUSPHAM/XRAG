@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How old do you have to be to buy a handgun in the state where the majority of sweet corn is grown?
+
+├── ✓ "Which U.S. state grows the majority of sweet corn?"
+│      → Iowa, the largest producer of corn in the US, harvested 3,54...
+└── ✓ What is the minimum age to purchase a handgun in Iowa?
+       → In Iowa, individuals must be 21 years or older to be issued ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

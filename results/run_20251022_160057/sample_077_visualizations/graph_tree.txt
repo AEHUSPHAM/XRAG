@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: In which country did the performer of Burning hold citizenship?
+
+├── ✓ Who is the performer of Burning?
+│      → The performer of the song "Burning" is Maria Arredondo.
+└── ✗ In which country does Maria Arredondo hold citizenship?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

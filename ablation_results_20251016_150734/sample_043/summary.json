@@ -1,0 +1,28 @@
+{
+  "sample_index": 43,
+  "example_id": "2hop__704076_119680",
+  "question": "In which year did the publisher of Roald Dahl's Guide to Railway Safety cease to exist?",
+  "gold_answer": "2001",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.20095196645147548,
+  "baseline_answer": "The publisher of Roald Dahl's Guide to Railway Safety, the British Railways Board, ceased to exist in 2001.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Roald Dahl's Guide to Railway Safety",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.0,
+      "gct_drop": 0.20095196645147548,
+      "answer": "The provided context does not contain information about the publisher of \"Roald Dahl's Guide to Railway Safety,\" and therefore it is not possible to determine if or when that publisher ceased to exist."
+    },
+    {
+      "index": 2,
+      "removed_doc": "British Railways Board",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.2599808790174863,
+      "gct_drop": -0.05902891256601081,
+      "answer": "The provided reasoning does not contain information about the year in which the British Railways Board ceased to exist, and therefore cannot answer the question."
+    }
+  ]
+}

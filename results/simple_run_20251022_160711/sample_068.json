@@ -1,0 +1,52 @@
+{
+  "example_id": 68,
+  "question": "What war was the Battle of Jackson, in the state where the film O Brother, Where Art Thou is set, a part of?",
+  "initial_decomposition": [
+    "In which U.S. state is the film O Brother, Where Art Thou set?",
+    "What war was the Battle of Jackson, in [the state where O Brother, Where Art Thou is set], a part of?"
+  ],
+  "gold_answer": "American Civil War",
+  "predicted_answer": "The Battle of Jackson, in Mississippi (the state where the film O Brother, Where Art Thou is set), was a part of the American Civil War, specifically the Vicksburg Campaign.",
+  "final_answer_reasoning": "The reasoning process first identified the state where the film 'O Brother, Where Art Thou?' is set, which is Mississippi (A1). Then, it determined which war the Battle of Jackson, located in that identified state, was a part of, concluding it was the American Civil War, as part of the Vicksburg Campaign (A2). By combining these two pieces of information, the final answer directly addresses the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.971121072769165,
+  "reasoning_steps": [
+    {
+      "query": "In which U.S. state is the film O Brother, Where Art Thou set?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The film O Brother, Where Art Thou? is set in rural Mississippi.",
+      "reasoning": "Document O Brother, Where Art Thou? explicitly states that 'The film is set in 1937 rural Mississippi during the Great Depression'. This directly answers the question about the U.S. state where the film is set.",
+      "cited_from": [
+        "O Brother, Where Art Thou?"
+      ],
+      "retrieved_doc_ids": [
+        "O Brother, Where Art Thou?",
+        "O Brother, Where Art Thou? (soundtrack)",
+        "Man of Constant Sorrow"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What war was the Battle of Jackson, in [the state where O Brother, Where Art Thou is set], a part of?",
+      "resolved_query": "What war was the Battle of Jackson, in Mississippi, a part of?",
+      "dependencies": {},
+      "answer": "The Battle of Jackson, Mississippi, was part of the Vicksburg Campaign in the American Civil War.",
+      "reasoning": "The document 'Battle of Jackson, Mississippi' explicitly states that the battle was 'part of the Vicksburg Campaign in the American Civil War'.",
+      "cited_from": [
+        "Battle of Jackson, Mississippi"
+      ],
+      "retrieved_doc_ids": [
+        "Battle of Jackson, Mississippi",
+        "Battle of Antietam",
+        "Battle of Antietam"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

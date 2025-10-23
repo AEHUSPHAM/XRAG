@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "5a7e9cc2",
+      "query": "When was the country where the groups not from the United States originated from in The Sing-Off annexed by the United States?",
+      "original_query": "When was the country where the groups not from the United States originated from in The Sing-Off annexed by the United States?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "f80e3949",
+        "04d2877d"
+      ]
+    },
+    {
+      "id": "f80e3949",
+      "query": "Which countries were represented by groups not from the United States in The Sing-Off?",
+      "original_query": "Which countries were represented by groups not from the United States in The Sing-Off?",
+      "parent_id": "5a7e9cc2",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Sing-Off featured eight a cappella groups from the United States and Puerto Rico.",
+      "reasoning": "The question asks about groups not from the United States. Document A mentions that The Sing-Off featured eight a cappella groups from the United States and Puerto Rico. This directly answers which countries were represented by groups not from the United States, as Puerto Rico is mentioned as a location distinct from the United States in this context.",
+      "cited_from": "Document A",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "A cappella",
+        "Group of Eight",
+        "Group of Eight"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "04d2877d",
+      "query": "When was Puerto Rico annexed by the United States?",
+      "original_query": "When was [each represented country] annexed by the United States?",
+      "parent_id": "5a7e9cc2",
+      "depth": 1,
+      "dependencies": {
+        "[each represented country]": "f80e3949"
+      },
+      "depends_on": [
+        "f80e3949"
+      ],
+      "answer": "Puerto Rico was invaded and became a possession of the United States in 1898.",
+      "reasoning": "The question asks when Puerto Rico was annexed by the United States. I searched the provided documents for information related to Puerto Rico and its relationship with the United States. The document 'History of Puerto Rico' explicitly states that in 1898, during the Spanish-American War, Puerto Rico was invaded and subsequently became a possession of the United States. This directly answers the question.",
+      "cited_from": "History of Puerto Rico",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "History of Puerto Rico",
+        "Texas annexation",
+        "History of Texas (1845\u20131860)"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "5a7e9cc2",
+      "to": "f80e3949",
+      "type": "decomposition"
+    },
+    {
+      "from": "5a7e9cc2",
+      "to": "04d2877d",
+      "type": "decomposition"
+    },
+    {
+      "from": "f80e3949",
+      "to": "04d2877d",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

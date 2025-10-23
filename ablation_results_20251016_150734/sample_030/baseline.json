@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__143789_699083",
+  "question": "What instrument did the artiste for Vi skall fara bortom m\u00e5nen play?",
+  "final_answer": "The artiste for Vi skall fara bortom m\u00e5nen played the violin and guitar.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the artiste for Vi skall fara bortom m\u00e5nen?",
+      "query": "Who is the artiste for Vi skall fara bortom m\u00e5nen?",
+      "query_for_relevance": "Who is the artiste for Vi skall fara bortom m\u00e5nen?",
+      "retrieved_docs": [
+        {
+          "id": "Vi skall fara bortom m\u00e5nen",
+          "text": "Vi skall fara bortom m\u00e5nen is a s Christian song written by Carl \u00d6st, describing the importance of faith with references to the Space Race between the United States and the USSR. The song was recorded by him on the EP record \"Carl \u00d6st sjunger till gitarr\", released 1966.",
+          "score": 0.62841796875
+        },
+        {
+          "id": "Vi g\u00f6r s\u00e5 gott vi kan",
+          "text": "Vi g\u00f6r s\u00e5 gott vi kan is a song written by Lasse Holm and Gert Lengstrand as a fight song for the Sweden national football team for the 1978 FIFA World Cup in Argentina.",
+          "score": 0.400146484375
+        },
+        {
+          "id": "Diw\u00e2n",
+          "text": "Diw\u00e2n is a studio album released in 1998 by Franco-Algerian ra\u00ef artist Rachid Taha. In contrast to his earlier releases, Diw\u00e2n contains less rock and punk music, and features more traditional Arabic instruments. Many of the songs are about the founding fathers of ra\u00ef music, and the lyrics are in Arabic and French.",
+          "score": 0.37890625
+        }
+      ],
+      "answer": "The artiste for Vi skall fara bortom m\u00e5nen is Carl \u00d6st."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What instrument did that artiste play?",
+      "query": "What instrument did that artiste play?\n\nPrevious context:  The artiste for Vi skall fara bortom m\u00e5nen is Carl \u00d6st.",
+      "query_for_relevance": "What instrument did that artiste play?",
+      "retrieved_docs": [
+        {
+          "id": "Vi skall fara bortom m\u00e5nen",
+          "text": "Vi skall fara bortom m\u00e5nen is a s Christian song written by Carl \u00d6st, describing the importance of faith with references to the Space Race between the United States and the USSR. The song was recorded by him on the EP record \"Carl \u00d6st sjunger till gitarr\", released 1966.",
+          "score": 0.68896484375
+        },
+        {
+          "id": "Carl \u00d6st",
+          "text": "Carl \u00d6st, (19 January 1908 in Alfta Parish \u2013 13 February 1988 in Ovan\u00e5ker Parish) was a Swedish singer and musician playing the violin and guitar. Originally playing folk music, he later switched to Christian music.",
+          "score": 0.646484375
+        },
+        {
+          "id": "Susan Nigro",
+          "text": "Susan L. Nigro (born 1951) is an American contrabassoonist. Unlike most players of the instrument, Nigro's career is primarily as a solo recitalist and recording artist rather than an orchestral player.",
+          "score": 0.369873046875
+        }
+      ],
+      "answer": "Carl \u00d6st played the violin and guitar."
+    }
+  ],
+  "gct_score": 0.02722051623382674,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4789350628852844,
+      "p_entail": 0.01858268678188324,
+      "faithfulness_impact": 0.29443359375,
+      "link_score": 0.0026204296182923107,
+      "query_used": "Who is the artiste for Vi skall fara bortom m\u00e5nen?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4949228564898173,
+      "p_entail": 0.9992076754570007,
+      "faithfulness_impact": 0.57177734375,
+      "link_score": 0.28276145974830413,
+      "query_used": "What instrument did that artiste play?"
+    }
+  ]
+}

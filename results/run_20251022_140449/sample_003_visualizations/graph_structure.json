@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "765ee89d",
+      "query": "When did the publisher of Tetrisphere unveil their new systems?",
+      "original_query": "When did the publisher of Tetrisphere unveil their new systems?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "0dac4cf3",
+        "759bf004"
+      ]
+    },
+    {
+      "id": "0dac4cf3",
+      "query": "Who published Tetrisphere?",
+      "original_query": "Who published Tetrisphere?",
+      "parent_id": "765ee89d",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    },
+    {
+      "id": "759bf004",
+      "query": "When did Tetrisphere unveil their new systems?",
+      "original_query": "When did #1 unveil their new systems?",
+      "parent_id": "765ee89d",
+      "depth": 1,
+      "dependencies": {
+        "#1": "0dac4cf3"
+      },
+      "depends_on": [
+        "0dac4cf3"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "765ee89d",
+      "to": "0dac4cf3",
+      "type": "decomposition"
+    },
+    {
+      "from": "765ee89d",
+      "to": "759bf004",
+      "type": "decomposition"
+    },
+    {
+      "from": "0dac4cf3",
+      "to": "759bf004",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 2,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

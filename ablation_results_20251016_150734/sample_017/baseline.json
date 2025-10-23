@@ -1,0 +1,140 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__2946_2741",
+  "question": "What's the meaning of the name of the school that does not include the Mahayava scriptures in its canon?",
+  "final_answer": "The provided context does not specify the meaning of the name of the Theravada school, which is the school that does not include the Mahayava scriptures in its canon.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What are the Mahayava scriptures?",
+      "query": "What are the Mahayava scriptures?",
+      "query_for_relevance": "What are the Mahayava scriptures?",
+      "retrieved_docs": [
+        {
+          "id": "Buddhism",
+          "text": "Only the Theravada school does not include the Mahayana scriptures in its canon. As the modern Theravada school is descended from a branch of Buddhism that diverged and established itself in Sri Lanka prior to the emergence of the Mahayana texts, debate exists as to whether the Theravada were historically included in the hinayana designation; in the modern era, this label is seen as derogatory, and is generally avoided.",
+          "score": 0.48583984375
+        },
+        {
+          "id": "Buddhism",
+          "text": "Two major extant branches of Buddhism are generally recognized by scholars: Theravada (\"The School of the Elders\") and Mahayana (\"The Great Vehicle\"). Vajrayana, a body of teachings attributed to Indian siddhas, may be viewed as a third branch or merely a part of Mahayana. Theravada has a widespread following in Sri Lanka and Southeast Asia. Mahayana which includes the traditions of Pure Land, Zen, Nichiren Buddhism, Shingon, and Tiantai (Tendai) is found throughout East Asia. Tibetan Buddhism, which preserves the Vajrayana teachings of eighth century India, is practiced in regions surrounding the Himalayas, Mongolia and Kalmykia. Buddhists number between an estimated 488 million[web 1] and 535 million, making it one of the world's major religions.",
+          "score": 0.43359375
+        },
+        {
+          "id": "Buddhism",
+          "text": "Buddhist schools vary on the exact nature of the path to liberation, the importance and canonicity of various teachings and scriptures, and especially their respective practices. Buddhism denies a creator deity and posits that mundane deities such as Mahabrahma are misperceived to be a creator. The foundations of Buddhist tradition and practice are the Three Jewels: the Buddha, the Dharma (the teachings), and the Sangha (the community). Taking \"refuge in the triple gem\" has traditionally been a declaration and commitment to being on the Buddhist path, and in general distinguishes a Buddhist from a non-Buddhist. Other practices are Ten Meritorious Deeds including, giving charity to reduce the greediness; following ethical precepts; renouncing conventional living and becoming a monastic; the development of mindfulness and practice of meditation; cultivation of higher wisdom and discernment; study of scriptures; devotional practices; ceremonies; and in the Mahayana tradition, invocation of buddhas and bodhisattvas.",
+          "score": 0.409912109375
+        }
+      ],
+      "answer": "The provided context does not specify what the Mahayana scriptures are."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which school's canon does not include the Mahayava scriptures?",
+      "query": "Which school's canon does not include the Mahayava scriptures?\n\nPrevious context:  The provided context does not specify what the Mahayana scriptures are.",
+      "query_for_relevance": "Which school's canon does not include the Mahayava scriptures?",
+      "retrieved_docs": [
+        {
+          "id": "Buddhism",
+          "text": "Only the Theravada school does not include the Mahayana scriptures in its canon. As the modern Theravada school is descended from a branch of Buddhism that diverged and established itself in Sri Lanka prior to the emergence of the Mahayana texts, debate exists as to whether the Theravada were historically included in the hinayana designation; in the modern era, this label is seen as derogatory, and is generally avoided.",
+          "score": 0.58984375
+        },
+        {
+          "id": "Buddhism",
+          "text": "Buddhist schools vary on the exact nature of the path to liberation, the importance and canonicity of various teachings and scriptures, and especially their respective practices. Buddhism denies a creator deity and posits that mundane deities such as Mahabrahma are misperceived to be a creator. The foundations of Buddhist tradition and practice are the Three Jewels: the Buddha, the Dharma (the teachings), and the Sangha (the community). Taking \"refuge in the triple gem\" has traditionally been a declaration and commitment to being on the Buddhist path, and in general distinguishes a Buddhist from a non-Buddhist. Other practices are Ten Meritorious Deeds including, giving charity to reduce the greediness; following ethical precepts; renouncing conventional living and becoming a monastic; the development of mindfulness and practice of meditation; cultivation of higher wisdom and discernment; study of scriptures; devotional practices; ceremonies; and in the Mahayana tradition, invocation of buddhas and bodhisattvas.",
+          "score": 0.41796875
+        },
+        {
+          "id": "Hindu philosophy",
+          "text": "The M\u012bm\u0101\u1e43s\u0101 school has several subschools defined by epistemology. The Pr\u0101bh\u0101kara subschool of M\u012bm\u0101\u1e43s\u0101 considered five epistemically reliable means to gaining knowledge: pratyak\u1e63a (perception), anum\u0101\u1e47a (inference), upam\u0101\u1e47a (comparison and analogy), arth\u0101patti (postulation, derivation from circumstances), and \u015babda (word, testimony of past or present reliable experts). The Kum\u0101rila Bha\u1e6d\u1e6da sub-school of M\u012bm\u0101\u1e43s\u0101 added sixth to its canon of reliable epistemology - anupalabdi (non-perception, negative/cognitive proof).",
+          "score": 0.396484375
+        }
+      ],
+      "answer": "The Theravada school's canon does not include the Mahayana scriptures."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the name of that school?",
+      "query": "What is the name of that school?\n\nPrevious context:  The provided context does not specify what the Mahayana scriptures are. The Theravada school's canon does not include the Mahayana scriptures.",
+      "query_for_relevance": "What is the name of that school?",
+      "retrieved_docs": [
+        {
+          "id": "Buddhism",
+          "text": "Only the Theravada school does not include the Mahayana scriptures in its canon. As the modern Theravada school is descended from a branch of Buddhism that diverged and established itself in Sri Lanka prior to the emergence of the Mahayana texts, debate exists as to whether the Theravada were historically included in the hinayana designation; in the modern era, this label is seen as derogatory, and is generally avoided.",
+          "score": 0.68017578125
+        },
+        {
+          "id": "Buddhism",
+          "text": "Buddhist schools vary on the exact nature of the path to liberation, the importance and canonicity of various teachings and scriptures, and especially their respective practices. Buddhism denies a creator deity and posits that mundane deities such as Mahabrahma are misperceived to be a creator. The foundations of Buddhist tradition and practice are the Three Jewels: the Buddha, the Dharma (the teachings), and the Sangha (the community). Taking \"refuge in the triple gem\" has traditionally been a declaration and commitment to being on the Buddhist path, and in general distinguishes a Buddhist from a non-Buddhist. Other practices are Ten Meritorious Deeds including, giving charity to reduce the greediness; following ethical precepts; renouncing conventional living and becoming a monastic; the development of mindfulness and practice of meditation; cultivation of higher wisdom and discernment; study of scriptures; devotional practices; ceremonies; and in the Mahayana tradition, invocation of buddhas and bodhisattvas.",
+          "score": 0.4501953125
+        },
+        {
+          "id": "Hindu philosophy",
+          "text": "The M\u012bm\u0101\u1e43s\u0101 school has several subschools defined by epistemology. The Pr\u0101bh\u0101kara subschool of M\u012bm\u0101\u1e43s\u0101 considered five epistemically reliable means to gaining knowledge: pratyak\u1e63a (perception), anum\u0101\u1e47a (inference), upam\u0101\u1e47a (comparison and analogy), arth\u0101patti (postulation, derivation from circumstances), and \u015babda (word, testimony of past or present reliable experts). The Kum\u0101rila Bha\u1e6d\u1e6da sub-school of M\u012bm\u0101\u1e43s\u0101 added sixth to its canon of reliable epistemology - anupalabdi (non-perception, negative/cognitive proof).",
+          "score": 0.43505859375
+        }
+      ],
+      "answer": "The name of that school is the Theravada school."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What is the meaning of that school's name?",
+      "query": "What is the meaning of that school's name?\n\nPrevious context:  The provided context does not specify what the Mahayana scriptures are. The Theravada school's canon does not include the Mahayana scriptures. The name of that school is the Theravada school.",
+      "query_for_relevance": "What is the meaning of that school's name?",
+      "retrieved_docs": [
+        {
+          "id": "Buddhism",
+          "text": "Only the Theravada school does not include the Mahayana scriptures in its canon. As the modern Theravada school is descended from a branch of Buddhism that diverged and established itself in Sri Lanka prior to the emergence of the Mahayana texts, debate exists as to whether the Theravada were historically included in the hinayana designation; in the modern era, this label is seen as derogatory, and is generally avoided.",
+          "score": 0.6640625
+        },
+        {
+          "id": "Private school",
+          "text": "Religiously affiliated and denominational schools form a subcategory of private schools. Some such schools teach religious education, together with the usual academic subjects to impress their particular faith's beliefs and traditions in the students who attend. Others use the denomination as more of a general label to describe on what the founders based their belief, while still maintaining a fine distinction between academics and religion. They include parochial schools, a term which is often used to denote Roman Catholic schools. Other religious groups represented in the K-12 private education sector include Protestants, Jews, Muslims and the Orthodox Christians.",
+          "score": 0.467041015625
+        },
+        {
+          "id": "Buddhism",
+          "text": "Buddhist schools vary on the exact nature of the path to liberation, the importance and canonicity of various teachings and scriptures, and especially their respective practices. Buddhism denies a creator deity and posits that mundane deities such as Mahabrahma are misperceived to be a creator. The foundations of Buddhist tradition and practice are the Three Jewels: the Buddha, the Dharma (the teachings), and the Sangha (the community). Taking \"refuge in the triple gem\" has traditionally been a declaration and commitment to being on the Buddhist path, and in general distinguishes a Buddhist from a non-Buddhist. Other practices are Ten Meritorious Deeds including, giving charity to reduce the greediness; following ethical precepts; renouncing conventional living and becoming a monastic; the development of mindfulness and practice of meditation; cultivation of higher wisdom and discernment; study of scriptures; devotional practices; ceremonies; and in the Mahayana tradition, invocation of buddhas and bodhisattvas.",
+          "score": 0.4619140625
+        }
+      ],
+      "answer": "The provided context does not specify the meaning of the Theravada school's name."
+    }
+  ],
+  "gct_score": 0.09067224522919821,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5147819916407267,
+      "p_entail": 0.9905051589012146,
+      "faithfulness_impact": 0.12939453125,
+      "link_score": 0.06597752338078083,
+      "query_used": "What are the Mahayava scriptures?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5166889131069183,
+      "p_entail": 0.9969762563705444,
+      "faithfulness_impact": 0.19482421875,
+      "link_score": 0.10035913317417133,
+      "query_used": "Which school's canon does not include the Mahayava scriptures?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.4129512806733449,
+      "p_entail": 0.8705309629440308,
+      "faithfulness_impact": 0.42626953125,
+      "link_score": 0.1532383021288176,
+      "query_used": "What is the name of that school?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.41604698697725934,
+      "p_entail": 0.987703800201416,
+      "faithfulness_impact": 0.162109375,
+      "link_score": 0.06661579839508283,
+      "query_used": "What is the meaning of that school's name?"
+    }
+  ]
+}

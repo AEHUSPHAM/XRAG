@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "588ab631",
+      "query": "When did the singer of I Wanna Dance with Somebody record The Greatest Love of All?",
+      "original_query": "When did the singer of I Wanna Dance with Somebody record The Greatest Love of All?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "8650f34c",
+        "40e59bd8"
+      ]
+    },
+    {
+      "id": "8650f34c",
+      "query": "Who sang 'I Wanna Dance with Somebody'?",
+      "original_query": "Who sang 'I Wanna Dance with Somebody'?",
+      "parent_id": "588ab631",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Whitney Houston sang 'I Wanna Dance with Somebody'.",
+      "reasoning": "The document 'I Wanna Dance with Somebody (Who Loves Me)' explicitly states that 'I Wanna Dance with Somebody (Who Loves Me)' is a single by Whitney Houston. This directly answers the question about who sang the song.",
+      "cited_from": "I Wanna Dance with Somebody (Who Loves Me)",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "I Wanna Dance with Somebody (Who Loves Me)",
+        "I Wanna Dance with Somebody (Who Loves Me)",
+        "Everybody Needs Somebody to Love"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "40e59bd8",
+      "query": "When was 'The Greatest Love of All' recorded by Whitney Houston?",
+      "original_query": "When was 'The Greatest Love of All' recorded by [the singer of 'I Wanna Dance with Somebody']?",
+      "parent_id": "588ab631",
+      "depth": 1,
+      "dependencies": {
+        "[the singer of 'I Wanna Dance with Somebody']": "8650f34c"
+      },
+      "depends_on": [
+        "8650f34c"
+      ],
+      "answer": "Whitney Houston's version of \"Greatest Love of All\" was released in 1986.",
+      "reasoning": "The question asks when Whitney Houston recorded 'The Greatest Love of All'. Document 'How Will I Know' lists Whitney Houston's singles chronology and shows 'The Greatest Love of All' released in 1986. Document 'I Wanna Dance with Somebody (Who Loves Me)' also lists 'The Greatest Love of All' as released in 1986 in its singles chronology. Both documents provide the same information regarding the release year.",
+      "cited_from": "How Will I Know",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Greatest Love of All",
+        "How Will I Know",
+        "I Wanna Dance with Somebody (Who Loves Me)"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "588ab631",
+      "to": "8650f34c",
+      "type": "decomposition"
+    },
+    {
+      "from": "588ab631",
+      "to": "40e59bd8",
+      "type": "decomposition"
+    },
+    {
+      "from": "8650f34c",
+      "to": "40e59bd8",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

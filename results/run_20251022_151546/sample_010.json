@@ -1,0 +1,132 @@
+{
+  "example_id": 10,
+  "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+  "initial_decomposition": [
+    "In which country did leeches first begin to be used for blood-letting?",
+    "What is the current national debt of [the country where leeches began being used for blood-letting]?"
+  ],
+  "gold_answer": "about $1.18 trillion",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that leeches were first used for blood-letting in China. However, it also states that there is 'Not enough information' regarding China's current national debt. Therefore, the debt cannot be determined.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.820266008377075,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "f3c29465",
+        "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "bc74f47e",
+          "0a21ea25"
+        ]
+      },
+      {
+        "id": "bc74f47e",
+        "query": "In which country did leeches first begin to be used for blood-letting?",
+        "original_query": "In which country did leeches first begin to be used for blood-letting?",
+        "parent_id": "f3c29465",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Accounts of the use of leeches for blood-letting originate from China around 30 AD.",
+        "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document 'Annelid' explicitly states, 'Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.' This sentence directly answers the question by providing the earliest recorded instance and location.",
+        "cited_from": "Annelid",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "0a21ea25",
+        "query": "What is the current national debt of China?",
+        "original_query": "What is the current national debt of [the country where leeches began being used for blood-letting]?",
+        "parent_id": "f3c29465",
+        "depth": 1,
+        "dependencies": {
+          "[the country where leeches began being used for blood-letting]": "bc74f47e"
+        },
+        "depends_on": [
+          "bc74f47e"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "f3c29465",
+        "to": "bc74f47e",
+        "type": "decomposition"
+      },
+      {
+        "from": "f3c29465",
+        "to": "0a21ea25",
+        "type": "decomposition"
+      },
+      {
+        "from": "bc74f47e",
+        "to": "0a21ea25",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which country did leeches first begin to be used for blood-letting?",
+      "original_query": "In which country did leeches first begin to be used for blood-letting?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Accounts of the use of leeches for blood-letting originate from China around 30 AD.",
+      "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document 'Annelid' explicitly states, 'Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.' This sentence directly answers the question by providing the earliest recorded instance and location.",
+      "cited_from": "Annelid",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the current national debt of China?",
+      "original_query": "What is the current national debt of [the country where leeches began being used for blood-letting]?",
+      "dependencies": {
+        "[the country where leeches began being used for blood-letting]": "bc74f47e"
+      },
+      "depends_on": [
+        "bc74f47e"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

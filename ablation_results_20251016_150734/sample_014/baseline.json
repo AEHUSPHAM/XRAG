@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__121445_444063",
+  "question": "What type of university is the college Kyeon Mi-ri attended?",
+  "final_answer": "The college Kyeon Mi-ri attended, Sejong University, is a private university.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What college or university did Kyeon Mi-ri attend?",
+      "query": "What college or university did Kyeon Mi-ri attend?",
+      "query_for_relevance": "What college or university did Kyeon Mi-ri attend?",
+      "retrieved_docs": [
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.6318359375
+        },
+        {
+          "id": "Sejong University",
+          "text": "Sejong University (\uc138\uc885\ub300\ud559\uad50, \u4e16\u5b97\u5927\u5b78\u6821) is a private university located in Seoul, South Korea. The history of Sejong University dates to 1940 when a trust established the Kyung Sung Humanities Institute. In 1978, the academy was named Sejong University in honor of Sejong the Great, the fourth king of the Chosun Dynasty and overseer of the Korean alphabet Hangeul.",
+          "score": 0.410400390625
+        },
+        {
+          "id": "Chung Il-mi",
+          "text": "Chung Il-mi, or Il-Mi Chung (Korean: \uc815\uc77c\ubbf8; born 15 January 1972 in Busan) is a South Korean professional golfer. She attended Ewha Womans University and turned professional in 1995 and joined the LPGA of Korea Tour where she has eight wins. She qualified for the LPGA Tour via the 2003 LPGA Final Qualifying Tournament.",
+          "score": 0.38818359375
+        }
+      ],
+      "answer": "Kyeon Mi-ri studied Dance at Sejong University."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What are the key characteristics or affiliations of that specific university?",
+      "query": "What are the key characteristics or affiliations of that specific university?\n\nPrevious context:  Kyeon Mi-ri studied Dance at Sejong University.",
+      "query_for_relevance": "What are the key characteristics or affiliations of that specific university?",
+      "retrieved_docs": [
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.603515625
+        },
+        {
+          "id": "Sejong University",
+          "text": "Sejong University (\uc138\uc885\ub300\ud559\uad50, \u4e16\u5b97\u5927\u5b78\u6821) is a private university located in Seoul, South Korea. The history of Sejong University dates to 1940 when a trust established the Kyung Sung Humanities Institute. In 1978, the academy was named Sejong University in honor of Sejong the Great, the fourth king of the Chosun Dynasty and overseer of the Korean alphabet Hangeul.",
+          "score": 0.564453125
+        },
+        {
+          "id": "Class reunion",
+          "text": "A class reunion is a meeting of former classmates, often organized at or near their former school or college by one or more class members. It is scheduled near an anniversary of their graduation, e.g. every 5 years. Their teachers and administrators may be invited. Those attending reminisce about their student days and bring each other up to date on what has happened since they last meet.",
+          "score": 0.382568359375
+        }
+      ],
+      "answer": "Sejong University is a private university located in Seoul, South Korea, whose history dates back to 1940 and was named in 1978 in honor of Sejong the Great."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Based on these characteristics, what type of university is it?",
+      "query": "Based on these characteristics, what type of university is it?\n\nPrevious context:  Kyeon Mi-ri studied Dance at Sejong University. Sejong University is a private university located in Seoul, South Korea, whose history dates back to 1940 and was named in 1978 in honor of Sejong the Great.",
+      "query_for_relevance": "Based on these characteristics, what type of university is it?",
+      "retrieved_docs": [
+        {
+          "id": "Sejong University",
+          "text": "Sejong University (\uc138\uc885\ub300\ud559\uad50, \u4e16\u5b97\u5927\u5b78\u6821) is a private university located in Seoul, South Korea. The history of Sejong University dates to 1940 when a trust established the Kyung Sung Humanities Institute. In 1978, the academy was named Sejong University in honor of Sejong the Great, the fourth king of the Chosun Dynasty and overseer of the Korean alphabet Hangeul.",
+          "score": 0.783203125
+        },
+        {
+          "id": "Kyeon Mi-ri",
+          "text": "Kyeon Mi-ri graduated from Seoul Traditional Arts High School in 1983, then studied Dance at Sejong University. She made her acting debut in 1984, and has since become active in television dramas, most notably as the arrogant and ambitious Lady Choi in the 2003 period drama \"Dae Jang Geum\" (or \"Jewel in the Palace\"), which was a hit not only in Korea but throughout Asia.",
+          "score": 0.59130859375
+        },
+        {
+          "id": "Chung Il-mi",
+          "text": "Chung Il-mi, or Il-Mi Chung (Korean: \uc815\uc77c\ubbf8; born 15 January 1972 in Busan) is a South Korean professional golfer. She attended Ewha Womans University and turned professional in 1995 and joined the LPGA of Korea Tour where she has eight wins. She qualified for the LPGA Tour via the 2003 LPGA Final Qualifying Tournament.",
+          "score": 0.446044921875
+        }
+      ],
+      "answer": "Sejong University is a private university."
+    }
+  ],
+  "gct_score": 0.21069122933865927,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5243355929851532,
+      "p_entail": 0.9986605644226074,
+      "faithfulness_impact": 0.390625,
+      "link_score": 0.2045442497021155,
+      "query_used": "What college or university did Kyeon Mi-ri attend?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.37632336219151813,
+      "p_entail": 0.9945506453514099,
+      "faithfulness_impact": 0.626953125,
+      "link_score": 0.23465140296057058,
+      "query_used": "What are the key characteristics or affiliations of that specific university?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.40199512243270874,
+      "p_entail": 0.9987383484840393,
+      "faithfulness_impact": 0.4853515625,
+      "link_score": 0.19486280127393565,
+      "query_used": "Based on these characteristics, what type of university is it?"
+    }
+  ]
+}

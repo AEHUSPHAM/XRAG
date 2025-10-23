@@ -1,0 +1,28 @@
+{
+  "sample_index": 46,
+  "example_id": "2hop__88376_84230",
+  "question": "What is the source of the river where Southern California gets most of its water?",
+  "gold_answer": "La Poudre Pass",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.15925300907973566,
+  "baseline_answer": "The source of the Colorado River, which supplies most of Southern California's water, is La Poudre Pass in the Rocky Mountains, Colorado, United States.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Colorado River",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.22823766492221748,
+      "gct_drop": -0.06898465584248181,
+      "answer": "The river from which Southern California gets most of its water, the Colorado River, originates in the Rocky Mountains of Colorado and Wyoming."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Water in California",
+      "num_docs_in_ablation": 18,
+      "gct_score": 0.031093760154686005,
+      "gct_drop": 0.12815924892504965,
+      "answer": "The context does not provide information on the source of the river from which Southern California gets most of its water, as it does not specify which river that is."
+    }
+  ]
+}

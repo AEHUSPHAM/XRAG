@@ -1,0 +1,80 @@
+{
+  "example_id": 79,
+  "question": "When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?",
+  "initial_decomposition": [
+    "Which country signed a non-aggression pact with Germany in 1939?",
+    "What was the largest troop contributor to the group in which [the country signing a non-aggression pact with Germany in 1939] and the US became important members?",
+    "When was Eritrea annexed by [the largest troop contributor to the group]?"
+  ],
+  "gold_answer": "1953",
+  "predicted_answer": "The provided reasoning does not contain enough information to determine when Eritrea was annexed by the largest troop contributor to the group in which the Soviet Union and the US became important members.",
+  "final_answer_reasoning": "The reasoning successfully identified the Soviet Union as the country that signed a non-aggression pact with Germany in 1939. However, it then states that there is 'Not enough information' to identify the 'group in which the Soviet Union and the US became important members' or the 'largest troop contributor' to that group. Consequently, it also concludes that there is 'Not enough information' to answer the final question about the annexation of Eritrea. Therefore, the reasoning cannot synthesize the information to provide a direct answer to the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 13.38378620147705,
+  "reasoning_steps": [
+    {
+      "query": "Which country signed a non-aggression pact with Germany in 1939?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The Soviet Union signed a non-aggression pact with Germany in 1939.",
+      "reasoning": "The first document explicitly states that the Molotov-Ribbentrop Pact, also known as the Nazi-Soviet Pact or the German-Soviet Non-aggression Pact, was a neutrality pact between Nazi Germany and the Soviet Union signed on August 23, 1939. The second document also refers to it as the Nazi-Soviet non-aggression pact. The third document confirms that Stalin received assurance that Germany would approve secret protocols to the proposed non-aggression pact, and that the Soviets were willing to sign the pact.",
+      "cited_from": [
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "retrieved_doc_ids": [
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What was the largest troop contributor to the group in which [the country signing a non-aggression pact with Germany in 1939] and the US became important members?",
+      "resolved_query": "What was the largest troop contributor to the group in which the Soviet Union and the US became important members?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The question asks about the largest troop contributor to a group in which the Soviet Union and the US became important members. The provided documents mention the Soviet Union and the US as part of the 'Big Four' Allied powers in World War II, which later became the foundation of the United Nations Security Council. However, none of the documents provide information about troop contributions to this group or any other group involving the Soviet Union and the US.",
+      "cited_from": [
+        "Soviet Union"
+      ],
+      "retrieved_doc_ids": [
+        "Soviet Union",
+        "Member states of NATO",
+        "League of Nations",
+        "Warsaw Pact",
+        "Aftermath of World War II"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When was Eritrea annexed by [the largest troop contributor to the group]?",
+      "resolved_query": "When was Eritrea annexed by the Soviet Union?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss the history of Eritrea, including its annexation by Ethiopia and its eventual independence. They also detail the Molotov-Ribbentrop Pact and the Soviet Union's involvement in World War II and its post-war status. However, none of the documents mention Eritrea being annexed by the Soviet Union.",
+      "cited_from": [
+        "Eritrea",
+        "Eritrea",
+        "Molotov\u2013Ribbentrop Pact",
+        "Soviet Union",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "retrieved_doc_ids": [
+        "Eritrea",
+        "Eritrea",
+        "Molotov\u2013Ribbentrop Pact",
+        "Soviet Union",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

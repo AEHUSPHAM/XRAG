@@ -1,0 +1,20 @@
+{
+  "sample_index": 19,
+  "example_id": "2hop__46304_83854",
+  "question": "When did the country formerly known as Zaire become independent?",
+  "gold_answer": "1960",
+  "question_decomposition": [
+    {
+      "id": 46304,
+      "question": "zaire is the former name of which african nation",
+      "answer": "the Democratic Republic of the Congo",
+      "paragraph_support_idx": 14
+    },
+    {
+      "id": 83854,
+      "question": "when did #1 become independent",
+      "answer": "1960",
+      "paragraph_support_idx": 8
+    }
+  ]
+}

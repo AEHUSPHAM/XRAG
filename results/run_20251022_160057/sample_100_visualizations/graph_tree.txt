@@ -1,0 +1,25 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Nasser is a leader of a country that in the 1st century BC became a colony of an empire. Who is the mother of the emperor under who the empire reached it's greatest extent?
+
+├── ✓ Which country did Nasser lead?
+│      → Gamal Abdel Nasser led Egypt.
+├── ✓ Which empire conquered Egypt in the 1st century BC?
+│      → The Roman Empire annexed Egypt, ending its nominal independe...
+├── ✓ Who was the emperor of the Roman Empire when it reached its greatest extent?
+│      → The Roman Empire reached its greatest extent under Trajan.
+└── ✓ Who was the mother of Trajan?
+       → Trajan's mother was from the Gens Marcia, an Italic family o...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 5
+leaf_nodes: 4
+failed_nodes: 0
+dependent_nodes: 3
+max_depth: 1
+total_edges: 7

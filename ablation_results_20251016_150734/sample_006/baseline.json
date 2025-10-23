@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__63119_153058",
+  "question": "What city is the person who broadened the doctrine of philosophy of language from?",
+  "final_answer": "The person who broadened the doctrine of philosophy of language is from Copenhagen.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who broadened the doctrine of philosophy of language?",
+      "query": "Who broadened the doctrine of philosophy of language?",
+      "query_for_relevance": "Who broadened the doctrine of philosophy of language?",
+      "retrieved_docs": [
+        {
+          "id": "Philosophy of language",
+          "text": "In the early 19th century, the Danish philosopher S\u00f8ren Kierkegaard insisted that language ought to play a larger role in Western philosophy. He argues that philosophy has not sufficiently focused on the role language plays in cognition and that future philosophy ought to proceed with a conscious focus on language:",
+          "score": 0.5947265625
+        },
+        {
+          "id": "Kenneth Allen Taylor",
+          "text": "Kenneth Allen Taylor (born 1954) is an American philosopher. He was the chair of the department of philosophy at Stanford University from 2001 to 2009. Professor Taylor specializes in philosophy of language and philosophy of mind. His interests include semantics, reference, naturalism, and relativism. He is the author of numerous articles, which have appeared in journals such as \"No\u00fbs\", \"Philosophical Studies\", and \"Philosophy and Phenomenological Research\", and three books, \"Truth and Meaning: An Introduction to the Philosophy of Language\" (Blackwell Publishers), \"Reference and the Rational Mind\" (CSLI Publications) \"Meaning Diminished: Toward Metaphysically Modest Semantics.\" (Oxford University Press)",
+          "score": 0.5087890625
+        },
+        {
+          "id": "Gabriel Nuchelmans",
+          "text": "Gabriel Nuchelmans (15 May 1922, Oud Gastel \u2013 6 August 1996, Wassenaar) was a Dutch philosopher, focusing on the history of philosophy, especially philosophy of the Middle Ages, as well as logic and philosophy of language.",
+          "score": 0.49658203125
+        }
+      ],
+      "answer": "S\u00f8ren Kierkegaard broadened the doctrine of philosophy of language by insisting that language ought to play a larger role in Western philosophy."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What city is that person from?",
+      "query": "What city is that person from?\n\nPrevious context:  S\u00f8ren Kierkegaard broadened the doctrine of philosophy of language by insisting that language ought to play a larger role in Western philosophy.",
+      "query_for_relevance": "What city is that person from?",
+      "retrieved_docs": [
+        {
+          "id": "Philosophy of language",
+          "text": "In the early 19th century, the Danish philosopher S\u00f8ren Kierkegaard insisted that language ought to play a larger role in Western philosophy. He argues that philosophy has not sufficiently focused on the role language plays in cognition and that future philosophy ought to proceed with a conscious focus on language:",
+          "score": 0.79443359375
+        },
+        {
+          "id": "S\u00f8ren Kierkegaard",
+          "text": "Kierkegaard was born to an affluent family in Copenhagen. His mother, Ane S\u00f8rensdatter Lund Kierkegaard, had served as a maid in the household before marrying his father, Michael Pedersen Kierkegaard. She was an unassuming figure: quiet, plain, and not formally educated, but Henriette Lund, her granddaughter, wrote that she \"wielded the sceptre with joy and protected [S\u00f8ren and Peter] like a hen protecting her chicks\". She also wielded influence on her children so that later Peter said that his brother preserved many of their mother's words in his writings. His father, on the other hand, was a well-to-do wool merchant from Jutland. He was a \"very stern man, to all appearances dry and prosaic, but under his 'rustic cloak' demeanor he concealed an active imagination which not even his great age could blunt\". He was also interested in philosophy and often hosted intellectuals at his home. The young Kierkegaard read the philosophy of Christian Wolff. He also preferred the comedies of Ludvig Holberg, the writings of Georg Johann Hamann, Gotthold Ephraim Lessing, Edward Young, and Plato, especially those referring to Socrates.",
+          "score": 0.60400390625
+        },
+        {
+          "id": "Volker Halbach",
+          "text": "Volker Halbach (born 21 October 1965 in Ingolstadt, Germany) is a German logician and philosopher. His main research interests are in philosophical logic, philosophy of mathematics, philosophy of language, and epistemology, with a focus on formal theories of truth. He is Professor of Philosophy at the University of Oxford, Tutorial Fellow of New College, Oxford.",
+          "score": 0.52392578125
+        }
+      ],
+      "answer": "S\u00f8ren Kierkegaard was born in Copenhagen."
+    }
+  ],
+  "gct_score": 0.24327389705153438,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5603386759757996,
+      "p_entail": 0.8319464921951294,
+      "faithfulness_impact": 0.45556640625,
+      "link_score": 0.21237220976207744,
+      "query_used": "Who broadened the doctrine of philosophy of language?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.44094108541806537,
+      "p_entail": 0.9948679208755493,
+      "faithfulness_impact": 0.63525390625,
+      "link_score": 0.2786720025795414,
+      "query_used": "What city is that person from?"
+    }
+  ]
+}

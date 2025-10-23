@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "119e4e94",
+      "query": "During the Blitz, what did Goring believe the operator of the F class escort ships would gain with further support?",
+      "original_query": "During the Blitz, what did Goring believe the operator of the F class escort ships would gain with further support?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "501436f8",
+        "9afc9cd7"
+      ]
+    },
+    {
+      "id": "501436f8",
+      "query": "What was Goring's belief regarding support for the operator of F class escort ships during the Blitz?",
+      "original_query": "What was Goring's belief regarding support for the operator of F class escort ships during the Blitz?",
+      "parent_id": "119e4e94",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "The Blitz",
+        "F-class escort ship",
+        "Lockheed P-38 Lightning",
+        "List of aircraft carriers of the United States Navy",
+        "Castle Goring"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "9afc9cd7",
+      "query": "What did Goring believe the operator of the F class escort ships would gain with further support during the Blitz?",
+      "original_query": "What did Goring believe the operator of the F class escort ships would gain with further support during the Blitz?",
+      "parent_id": "119e4e94",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "F-class escort ship",
+        "The Blitz",
+        "Lockheed P-38 Lightning",
+        "List of aircraft carriers of the United States Navy",
+        "Castle Goring"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "119e4e94",
+      "to": "501436f8",
+      "type": "decomposition"
+    },
+    {
+      "from": "119e4e94",
+      "to": "9afc9cd7",
+      "type": "decomposition"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 2,
+    "dependent_nodes": 0,
+    "max_depth": 1,
+    "total_edges": 2
+  }
+}

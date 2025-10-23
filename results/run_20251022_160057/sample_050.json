@@ -1,0 +1,254 @@
+{
+  "example_id": 50,
+  "question": "When did birth control become legal in the country compared to a stringed agent as a lion is compared to the country Queen Margaret and her son travel to?",
+  "initial_decomposition": [
+    "When did birth control become legal in the country?",
+    "What is the stringed agent that is compared to a lion?",
+    "Who are Queen Margaret and her son?",
+    "Where did [Queen Margaret] and [her son] travel to?"
+  ],
+  "gold_answer": "1980",
+  "predicted_answer": "1980; harp; Scotland",
+  "final_answer_reasoning": "The question asks for three pieces of information: when birth control became legal, the stringed agent compared to a lion, and where Queen Margaret and her son traveled. I extracted the answer for each part from the provided context: '1980' for birth control legality, 'harp' for the stringed agent, and 'Scotland' for their travel destination. I then combined these into the shortest possible answer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 8.375638961791992,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "4255e9f9",
+        "query": "When did birth control become legal in the country compared to a stringed agent as a lion is compared to the country Queen Margaret and her son travel to?",
+        "original_query": "When did birth control become legal in the country compared to a stringed agent as a lion is compared to the country Queen Margaret and her son travel to?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "a22ce717",
+          "96bd94eb",
+          "dacecac7",
+          "dd92f9fc"
+        ]
+      },
+      {
+        "id": "a22ce717",
+        "query": "When did birth control become legal in the country?",
+        "original_query": "When did birth control become legal in the country?",
+        "parent_id": "4255e9f9",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Contraception was illegal in Ireland from 1935 until 1980, when it was legalized with strong restrictions that were later loosened.",
+        "reasoning": "The question asks about when birth control became legal in a specific country. Document 'Contraception in the Republic of Ireland' directly addresses the legality of contraception in Ireland and provides the relevant dates. Therefore, this document was chosen to answer the question.",
+        "cited_from": "Contraception in the Republic of Ireland",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Birth control movement in the United States",
+          "Birth control in the United States",
+          "Contraception in the Republic of Ireland"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "96bd94eb",
+        "query": "What is the stringed agent that is compared to a lion?",
+        "original_query": "What is the stringed agent that is compared to a lion?",
+        "parent_id": "4255e9f9",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The stringed agent that is compared to a lion is a harp.",
+        "reasoning": "The question asks about a stringed agent compared to a lion. Document Monarchy of the United Kingdom describes the Royal coat of arms, which includes \"Azure a harp Or stringed Argent [for Ireland]\". It also mentions the supporters being the Lion and the Unicorn. This document directly links a stringed instrument (harp) with the heraldic representation that includes a lion.",
+        "cited_from": "Monarchy of the United Kingdom",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Two for the Lions",
+          "Monarchy of the United Kingdom",
+          "The Lions (peaks)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "dacecac7",
+        "query": "Who are Queen Margaret and her son?",
+        "original_query": "Who are Queen Margaret and her son?",
+        "parent_id": "4255e9f9",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Queen Margaret and her son had fled to north Wales, parts of which were still in Lancastrian hands. They later travelled by sea to Scotland to negotiate for Scottish assistance.",
+        "reasoning": "The question asks to identify Queen Margaret and her son. The document 'Wars of the Roses' directly mentions Queen Margaret and her son in the first sentence, describing their actions and location. This information is sufficient to answer the question.",
+        "cited_from": "Wars of the Roses",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Wars of the Roses",
+          "Monarchy of the United Kingdom",
+          "Hellenistic period"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "dd92f9fc",
+        "query": "Where did Queen Margaret and her son travel to?",
+        "original_query": "Where did [Queen Margaret] and [her son] travel to?",
+        "parent_id": "4255e9f9",
+        "depth": 1,
+        "dependencies": {
+          "[Queen Margaret]": "dacecac7",
+          "[her son]": "dacecac7"
+        },
+        "depends_on": [
+          "dacecac7",
+          "dacecac7"
+        ],
+        "answer": "Queen Margaret and her son travelled by sea to Scotland to negotiate for Scottish assistance.",
+        "reasoning": "The question asks about the travel destinations of Queen Margaret and her son. I scanned the provided documents for mentions of Queen Margaret and her son. Document 'Wars of the Roses' explicitly states: 'They later travelled by sea to Scotland to negotiate for Scottish assistance.' This directly answers the question.",
+        "cited_from": "Wars of the Roses",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Wars of the Roses",
+          "Monarchy of the United Kingdom",
+          "Yonec"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "4255e9f9",
+        "to": "a22ce717",
+        "type": "decomposition"
+      },
+      {
+        "from": "4255e9f9",
+        "to": "96bd94eb",
+        "type": "decomposition"
+      },
+      {
+        "from": "4255e9f9",
+        "to": "dacecac7",
+        "type": "decomposition"
+      },
+      {
+        "from": "4255e9f9",
+        "to": "dd92f9fc",
+        "type": "decomposition"
+      },
+      {
+        "from": "dacecac7",
+        "to": "dd92f9fc",
+        "type": "dependency"
+      },
+      {
+        "from": "dacecac7",
+        "to": "dd92f9fc",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 5,
+      "leaf_nodes": 4,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 6
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "When did birth control become legal in the country?",
+      "original_query": "When did birth control become legal in the country?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Contraception was illegal in Ireland from 1935 until 1980, when it was legalized with strong restrictions that were later loosened.",
+      "reasoning": "The question asks about when birth control became legal in a specific country. Document 'Contraception in the Republic of Ireland' directly addresses the legality of contraception in Ireland and provides the relevant dates. Therefore, this document was chosen to answer the question.",
+      "cited_from": "Contraception in the Republic of Ireland",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Birth control movement in the United States",
+        "Birth control in the United States",
+        "Contraception in the Republic of Ireland"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the stringed agent that is compared to a lion?",
+      "original_query": "What is the stringed agent that is compared to a lion?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The stringed agent that is compared to a lion is a harp.",
+      "reasoning": "The question asks about a stringed agent compared to a lion. Document Monarchy of the United Kingdom describes the Royal coat of arms, which includes \"Azure a harp Or stringed Argent [for Ireland]\". It also mentions the supporters being the Lion and the Unicorn. This document directly links a stringed instrument (harp) with the heraldic representation that includes a lion.",
+      "cited_from": "Monarchy of the United Kingdom",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Two for the Lions",
+        "Monarchy of the United Kingdom",
+        "The Lions (peaks)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who are Queen Margaret and her son?",
+      "original_query": "Who are Queen Margaret and her son?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Queen Margaret and her son had fled to north Wales, parts of which were still in Lancastrian hands. They later travelled by sea to Scotland to negotiate for Scottish assistance.",
+      "reasoning": "The question asks to identify Queen Margaret and her son. The document 'Wars of the Roses' directly mentions Queen Margaret and her son in the first sentence, describing their actions and location. This information is sufficient to answer the question.",
+      "cited_from": "Wars of the Roses",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Wars of the Roses",
+        "Monarchy of the United Kingdom",
+        "Hellenistic period"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Where did Queen Margaret and her son travel to?",
+      "original_query": "Where did [Queen Margaret] and [her son] travel to?",
+      "dependencies": {
+        "[Queen Margaret]": "dacecac7",
+        "[her son]": "dacecac7"
+      },
+      "depends_on": [
+        "dacecac7",
+        "dacecac7"
+      ],
+      "answer": "Queen Margaret and her son travelled by sea to Scotland to negotiate for Scottish assistance.",
+      "reasoning": "The question asks about the travel destinations of Queen Margaret and her son. I scanned the provided documents for mentions of Queen Margaret and her son. Document 'Wars of the Roses' explicitly states: 'They later travelled by sea to Scotland to negotiate for Scottish assistance.' This directly answers the question.",
+      "cited_from": "Wars of the Roses",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Wars of the Roses",
+        "Monarchy of the United Kingdom",
+        "Yonec"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "example_id": 29,
+  "question": "Who is the child of the singer of It's Late in the Evening?",
+  "initial_decomposition": [
+    "Who is the singer of 'It's Late'?",
+    "Who is the child of [the singer of 'It's Late']?"
+  ],
+  "gold_answer": "Harper Simon",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that there is 'Not enough information' to identify the singer of 'It's Late'. Consequently, there is also 'Not enough information' to identify the child of that singer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 20.93336009979248,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "49fa918b",
+        "query": "Who is the child of the singer of It's Late in the Evening?",
+        "original_query": "Who is the child of the singer of It's Late in the Evening?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "68734e18",
+          "267c50a1"
+        ]
+      },
+      {
+        "id": "68734e18",
+        "query": "Who is the singer of 'It's Late'?",
+        "original_query": "Who is the singer of 'It's Late'?",
+        "parent_id": "49fa918b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Late in the Evening",
+          "Beyonc\u00e9",
+          "Maxi, Dick and Twink",
+          "I'll Cry Tomorrow",
+          "Moon River"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "267c50a1",
+        "query": "Who is the child of Not enough information?",
+        "original_query": "Who is the child of [the singer of 'It's Late']?",
+        "parent_id": "49fa918b",
+        "depth": 1,
+        "dependencies": {
+          "[the singer of 'It's Late']": "68734e18"
+        },
+        "depends_on": [
+          "68734e18"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Beyonc\u00e9",
+          "Maxi, Dick and Twink",
+          "Implicit memory",
+          "Menlo Park (band)",
+          "Angela Martin"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "49fa918b",
+        "to": "68734e18",
+        "type": "decomposition"
+      },
+      {
+        "from": "49fa918b",
+        "to": "267c50a1",
+        "type": "decomposition"
+      },
+      {
+        "from": "68734e18",
+        "to": "267c50a1",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 2,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the singer of 'It's Late'?",
+      "original_query": "Who is the singer of 'It's Late'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Late in the Evening",
+        "Beyonc\u00e9",
+        "Maxi, Dick and Twink",
+        "I'll Cry Tomorrow",
+        "Moon River"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the child of Not enough information?",
+      "original_query": "Who is the child of [the singer of 'It's Late']?",
+      "dependencies": {
+        "[the singer of 'It's Late']": "68734e18"
+      },
+      "depends_on": [
+        "68734e18"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Beyonc\u00e9",
+        "Maxi, Dick and Twink",
+        "Implicit memory",
+        "Menlo Park (band)",
+        "Angela Martin"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the original broadcaster of Benson and NHL?
+
+├── ✓ Who is the original broadcaster of Benson?
+│      → The original broadcaster of the TV series Benson was ABC.
+└── ✓ Who is the original broadcaster of NHL?
+       → CBS became the first American television network to broadcas...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 0
+max_depth: 1
+total_edges: 2

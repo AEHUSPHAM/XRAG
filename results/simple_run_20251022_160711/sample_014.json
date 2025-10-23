@@ -1,0 +1,53 @@
+{
+  "example_id": 14,
+  "question": "In which body of water is Mantzavinata?",
+  "initial_decomposition": [
+    "What is Mantzavinata?",
+    "What body of water is [the location of Mantzavinata]?"
+  ],
+  "gold_answer": "Ionian Sea",
+  "predicted_answer": "Mantzavinata is located in the Ionian Sea.",
+  "final_answer_reasoning": "The reasoning establishes that Mantzavinata is a village on the island of Kefalonia (A1). It further states that Kefalonia is bordered by the Ionian Sea (A2). Therefore, Mantzavinata is situated within the Ionian Sea.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.085935115814209,
+  "reasoning_steps": [
+    {
+      "query": "What is Mantzavinata?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Mantzavinata is a village located in the southwest of Kefalonia island, Greece, on the Paliki peninsula. It is situated 4 km southwest of Lixouri and is known for the Mantzavino Wine, a wine festival held annually in August, three churches, and a small square called Lemonata. Xi Beach is also part of the district of Mantzavinata.",
+      "reasoning": "I combined information from the 'Mantzavinata' document, which provides a detailed description of the village, its location, and its features, with information from the 'Xi Beach' document, which places Xi Beach within the district of Mantzavinata. This allowed me to provide a comprehensive answer about what Mantzavinata is.",
+      "cited_from": [
+        "Mantzavinata",
+        "Xi Beach"
+      ],
+      "retrieved_doc_ids": [
+        "Mantzavinata",
+        "Xi Beach",
+        "Three Bronze Discs"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What body of water is [the location of Mantzavinata]?",
+      "resolved_query": "What body of water is the island of Kefalonia?",
+      "dependencies": {},
+      "answer": "The island of Kefalonia is bordered by the Ionian Sea.",
+      "reasoning": "The document 'Gulf of Argostoli' states that the Gulf of Argostoli is a gulf of the Ionian Sea on the island of Cephalonia. This directly indicates that the Ionian Sea is the body of water surrounding or adjacent to Kefalonia.",
+      "cited_from": [
+        "Gulf of Argostoli"
+      ],
+      "retrieved_doc_ids": [
+        "Gulf of Argostoli",
+        "Xi Beach",
+        "Mantzavinata"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

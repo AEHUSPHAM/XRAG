@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who does the cast member of Michael Collins play in Star Wars I?
+
+├── ✓ Who is a cast member of Michael Collins?
+│      → Liam Neeson starred as Michael Collins in the 1996 historica...
+└── ✓ What role did Liam Neeson play in Star Wars I?
+       → Liam Neeson portrayed Qui-Gon Jinn, one of the main protagon...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the son of the painter of The Last Sleep of Arthur in Avalon?
+
+├── ✓ Who is the painter of The Last Sleep of Arthur in Avalon?
+│      → The painter of The Last Sleep of Arthur in Avalon is Edward ...
+└── ✓ Who is the son of Edward Burne-Jones?
+       → Philip Burne-Jones was the son of Edward Burne-Jones.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

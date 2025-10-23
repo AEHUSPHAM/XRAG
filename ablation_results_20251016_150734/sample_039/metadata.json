@@ -1,0 +1,20 @@
+{
+  "sample_index": 39,
+  "example_id": "2hop__80262_77732",
+  "question": "Who was the president of the body that petitioned the king of England to recognize the rights of colonists when the declaration of independence was adopted?",
+  "gold_answer": "President John Hancock",
+  "question_decomposition": [
+    {
+      "id": 80262,
+      "question": "who petitioned the king of england to recognize the rights of colonists",
+      "answer": "Continental Congress",
+      "paragraph_support_idx": 12
+    },
+    {
+      "id": 77732,
+      "question": "who was the president of #1 when the declaration of independence was adopted",
+      "answer": "President John Hancock",
+      "paragraph_support_idx": 3
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "example_id": 3,
+  "question": "When did the publisher of Tetrisphere unveil their new systems?",
+  "initial_decomposition": [
+    "Who is the publisher of Tetrisphere?",
+    "When did #1 unveil their new systems?"
+  ],
+  "gold_answer": "October 18, 1985",
+  "predicted_answer": "June 1985",
+  "final_answer_reasoning": "The publisher of Tetrisphere is Nintendo. The context states Nintendo unveiled its new systems in June 1985. Therefore, the publisher of Tetrisphere unveiled their new systems in June 1985.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.231990098953247,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "72d6570b",
+        "query": "When did the publisher of Tetrisphere unveil their new systems?",
+        "original_query": "When did the publisher of Tetrisphere unveil their new systems?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "42fd1cca",
+          "587e102a"
+        ]
+      },
+      {
+        "id": "42fd1cca",
+        "query": "Who is the publisher of Tetrisphere?",
+        "original_query": "Who is the publisher of Tetrisphere?",
+        "parent_id": "72d6570b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Nintendo obtained the publishing rights for Tetrisphere.",
+        "reasoning": "The question asks about the publisher of Tetrisphere. I scanned the provided documents for mentions of 'Tetrisphere' and its publisher. Document 'Tetrisphere' explicitly states, 'After Nintendo obtained its publishing rights, \"Tetrisphere\" was reworked for the N64 and released on the platform...'. This directly answers the question by identifying Nintendo as the entity that obtained the publishing rights.",
+        "cited_from": "Tetrisphere",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "587e102a",
+        "query": "When did Nintendo unveil their new systems?",
+        "original_query": "When did #1 unveil their new systems?",
+        "parent_id": "72d6570b",
+        "depth": 1,
+        "dependencies": {
+          "#1": "42fd1cca"
+        },
+        "depends_on": [
+          "42fd1cca"
+        ],
+        "answer": "Nintendo unveiled the American version of its Famicom at June 1985's Consumer Electronics Show (CES).",
+        "reasoning": "The question asks when Nintendo unveiled their new systems. I looked for information about Nintendo unveiling systems. Document 'Nintendo Entertainment System' mentions that 'Nintendo unveiled the American version of its Famicom' at 'June 1985's Consumer Electronics Show (CES)'. This directly answers the question.",
+        "cited_from": "Nintendo Entertainment System",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "72d6570b",
+        "to": "42fd1cca",
+        "type": "decomposition"
+      },
+      {
+        "from": "72d6570b",
+        "to": "587e102a",
+        "type": "decomposition"
+      },
+      {
+        "from": "42fd1cca",
+        "to": "587e102a",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the publisher of Tetrisphere?",
+      "original_query": "Who is the publisher of Tetrisphere?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nintendo obtained the publishing rights for Tetrisphere.",
+      "reasoning": "The question asks about the publisher of Tetrisphere. I scanned the provided documents for mentions of 'Tetrisphere' and its publisher. Document 'Tetrisphere' explicitly states, 'After Nintendo obtained its publishing rights, \"Tetrisphere\" was reworked for the N64 and released on the platform...'. This directly answers the question by identifying Nintendo as the entity that obtained the publishing rights.",
+      "cited_from": "Tetrisphere",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Nintendo unveil their new systems?",
+      "original_query": "When did #1 unveil their new systems?",
+      "dependencies": {
+        "#1": "42fd1cca"
+      },
+      "depends_on": [
+        "42fd1cca"
+      ],
+      "answer": "Nintendo unveiled the American version of its Famicom at June 1985's Consumer Electronics Show (CES).",
+      "reasoning": "The question asks when Nintendo unveiled their new systems. I looked for information about Nintendo unveiling systems. Document 'Nintendo Entertainment System' mentions that 'Nintendo unveiled the American version of its Famicom' at 'June 1985's Consumer Electronics Show (CES)'. This directly answers the question.",
+      "cited_from": "Nintendo Entertainment System",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "4aa0139d",
+      "query": "What is the only trade union on the country in which Vasafua is located?",
+      "original_query": "What is the only trade union on the country in which Vasafua is located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "f613c2ea",
+        "7681faaa"
+      ]
+    },
+    {
+      "id": "f613c2ea",
+      "query": "In which country is Vasafua located?",
+      "original_query": "In which country is Vasafua located?",
+      "parent_id": "4aa0139d",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Vasafua is an islet of Funafuti, Tuvalu.",
+      "reasoning": "The question asks for the country where Vasafua is located. I searched the documents for 'Vasafua' and found it in the 'Vasafua' document. This document explicitly states that Vasafua is an islet of Funafuti, Tuvalu.",
+      "cited_from": "Vasafua",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Vasafua",
+        "Tuvalu",
+        "Tuvalu"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "7681faaa",
+      "query": "What is the only trade union in Tuvalu?",
+      "original_query": "What is the only trade union in [the country Vasafua is located in]?",
+      "parent_id": "4aa0139d",
+      "depth": 1,
+      "dependencies": {
+        "[the country Vasafua is located in]": "f613c2ea"
+      },
+      "depends_on": [
+        "f613c2ea"
+      ],
+      "answer": "The Tuvalu Overseas Seamen's Union (TOSU) is the only registered trade union in Tuvalu.",
+      "reasoning": "I searched the documents for information about trade unions in Tuvalu. Document 'Tuvalu' explicitly states that 'The Tuvalu Overseas Seamen's Union (TOSU) is the only registered trade union in Tuvalu.'",
+      "cited_from": "Tuvalu",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Tuvalu",
+        "Solidarity (Polish trade union)",
+        "Tuvalu"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "4aa0139d",
+      "to": "f613c2ea",
+      "type": "decomposition"
+    },
+    {
+      "from": "4aa0139d",
+      "to": "7681faaa",
+      "type": "decomposition"
+    },
+    {
+      "from": "f613c2ea",
+      "to": "7681faaa",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

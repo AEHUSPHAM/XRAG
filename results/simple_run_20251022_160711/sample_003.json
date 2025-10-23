@@ -1,0 +1,52 @@
+{
+  "example_id": 3,
+  "question": "When did the publisher of Tetrisphere unveil their new systems?",
+  "initial_decomposition": [
+    "Who is the publisher of Tetrisphere?",
+    "When did [the publisher of Tetrisphere] unveil their new systems?"
+  ],
+  "gold_answer": "October 18, 1985",
+  "predicted_answer": "Nintendo unveiled the American version of its Famicom, which would become the Nintendo Entertainment System (NES), in June 1985.",
+  "final_answer_reasoning": "The original question asks when the publisher of Tetrisphere unveiled their new systems. Sub-answer 1 identified Nintendo as the publisher of Tetrisphere. Sub-answer 2 states that Nintendo unveiled the American version of its Famicom, which became the NES, in June 1985. Therefore, by synthesizing these two pieces of information, we can conclude that Nintendo unveiled their new systems in June 1985.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.974421977996826,
+  "reasoning_steps": [
+    {
+      "query": "Who is the publisher of Tetrisphere?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Nintendo obtained the publishing rights for Tetrisphere and released it on the N64.",
+      "reasoning": "The document 'Tetrisphere' states that Nintendo obtained the publishing rights for the game and subsequently reworked and released it for the N64. Therefore, Nintendo is the publisher.",
+      "cited_from": [
+        "Tetrisphere"
+      ],
+      "retrieved_doc_ids": [
+        "Tetrisphere",
+        "The Wall Street Journal",
+        "Seven Days in New Crete"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [the publisher of Tetrisphere] unveil their new systems?",
+      "resolved_query": "When did Nintendo unveil their new systems?",
+      "dependencies": {},
+      "answer": "Nintendo unveiled the American version of its Famicom, which would become the Nintendo Entertainment System (NES), at the Consumer Electronics Show (CES) in June 1985.",
+      "reasoning": "The document 'Nintendo Entertainment System' explicitly states that Nintendo unveiled the American version of its Famicom at the June 1985 Consumer Electronics Show (CES). This system was later officially deployed as the Nintendo Entertainment System (NES).",
+      "cited_from": [
+        "Nintendo Entertainment System"
+      ],
+      "retrieved_doc_ids": [
+        "Nintendo Entertainment System",
+        "Tetrisphere",
+        "Samsung Galaxy Alpha"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

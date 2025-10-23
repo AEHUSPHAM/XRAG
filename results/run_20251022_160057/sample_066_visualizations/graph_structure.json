@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "953ab22d",
+      "query": "The band that composed Seek and Destroy collaborated with what symphony?",
+      "original_query": "The band that composed Seek and Destroy collaborated with what symphony?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "c6d8af18",
+        "cd5fc0cb"
+      ]
+    },
+    {
+      "id": "c6d8af18",
+      "query": "What band composed 'Seek and Destroy'?",
+      "original_query": "What band composed 'Seek and Destroy'?",
+      "parent_id": "953ab22d",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The song 'Seek & Destroy' was composed by the American heavy metal band Metallica.",
+      "reasoning": "The document 'Seek & Destroy' explicitly states that 'Seek & Destroy' is a song by the American heavy metal band Metallica. This directly answers the question.",
+      "cited_from": "Seek & Destroy",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Seek & Destroy",
+        "Gustav-Siegle-Haus",
+        "Scorpions (band)"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "cd5fc0cb",
+      "query": "What symphony collaborated with Metallica?",
+      "original_query": "What symphony collaborated with [the band that composed 'Seek and Destroy']?",
+      "parent_id": "953ab22d",
+      "depth": 1,
+      "dependencies": {
+        "[the band that composed 'Seek and Destroy']": "c6d8af18"
+      },
+      "depends_on": [
+        "c6d8af18"
+      ],
+      "answer": "The San Francisco Symphony collaborated with Metallica.",
+      "reasoning": "The question asks about a symphony that collaborated with Metallica. I scanned the documents for mentions of Metallica and collaborations. Document 'Scorpions (band)' mentions Metallica's collaboration with the 'San Francisco Symphony'. This directly answers the question.",
+      "cited_from": "Scorpions (band)",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Scorpions (band)",
+        "Collaboration (Modern Jazz Quartet and Laurindo Almeida album)",
+        "Seek & Destroy"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "953ab22d",
+      "to": "c6d8af18",
+      "type": "decomposition"
+    },
+    {
+      "from": "953ab22d",
+      "to": "cd5fc0cb",
+      "type": "decomposition"
+    },
+    {
+      "from": "c6d8af18",
+      "to": "cd5fc0cb",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

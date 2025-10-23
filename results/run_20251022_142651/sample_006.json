@@ -1,0 +1,132 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "Where was Nasir Zaidi born?",
+    "What is the capital of #1?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The provided context explicitly states 'Not enough information' for both questions related to Nasir Zaidi's birthplace and the capital of Nasir Zaidi. Therefore, the birthplace's capital cannot be determined.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 21.05747699737549,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "2e4fc3de",
+        "query": "What is Nasir Zaidi's birthplace the capital of?",
+        "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "b4085283",
+          "c13b1c32"
+        ]
+      },
+      {
+        "id": "b4085283",
+        "query": "Where was Nasir Zaidi born?",
+        "original_query": "Where was Nasir Zaidi born?",
+        "parent_id": "2e4fc3de",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      },
+      {
+        "id": "c13b1c32",
+        "query": "What is the capital of Nasir Zaidi?",
+        "original_query": "What is the capital of #1?",
+        "parent_id": "2e4fc3de",
+        "depth": 1,
+        "dependencies": {
+          "#1": "b4085283"
+        },
+        "depends_on": [
+          "b4085283"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "2e4fc3de",
+        "to": "b4085283",
+        "type": "decomposition"
+      },
+      {
+        "from": "2e4fc3de",
+        "to": "c13b1c32",
+        "type": "decomposition"
+      },
+      {
+        "from": "b4085283",
+        "to": "c13b1c32",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 2,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Where was Nasir Zaidi born?",
+      "original_query": "Where was Nasir Zaidi born?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the capital of Nasir Zaidi?",
+      "original_query": "What is the capital of #1?",
+      "dependencies": {
+        "#1": "b4085283"
+      },
+      "depends_on": [
+        "b4085283"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

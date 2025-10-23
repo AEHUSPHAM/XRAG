@@ -1,0 +1,28 @@
+{
+  "sample_index": 44,
+  "example_id": "2hop__120751_127300",
+  "question": "When was the inception of the company that released Poptropica?",
+  "gold_answer": "1998",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.2505004604018365,
+  "baseline_answer": "The company that released Poptropica, Pearson Education, was created in July 1998.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Poptropica",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.04390775751167646,
+      "gct_drop": 0.20659270289016002,
+      "answer": "The provided context does not contain information about the inception of the company that released Poptropica."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Pearson Education",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.13800819688061675,
+      "gct_drop": 0.11249226352121974,
+      "answer": "The provided context does not contain information about when Pearson Education's Family Education Network was founded."
+    }
+  ]
+}

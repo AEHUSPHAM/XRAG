@@ -1,0 +1,28 @@
+{
+  "sample_index": 28,
+  "example_id": "2hop__52582_47867",
+  "question": "How many championships in a row were won by the person who played in the most NBA finals games?",
+  "gold_answer": "eight",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.12930310092223996,
+  "baseline_answer": "The person who played in the most NBA finals games won 8 championships in a row.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "List of NBA players with most championships",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.15445030893773248,
+      "gct_drop": -0.025147208015492528,
+      "answer": "Bill Russell, who played in the most NBA Finals games, won eight championships in a row as part of the Boston Celtics."
+    },
+    {
+      "index": 2,
+      "removed_doc": "NBA Finals",
+      "num_docs_in_ablation": 18,
+      "gct_score": 0.05107277043894232,
+      "gct_drop": 0.07823033048329764,
+      "answer": "The provided context does not contain the necessary information to determine who played in the most NBA finals games, and therefore cannot answer how many championships in a row that person won."
+    }
+  ]
+}

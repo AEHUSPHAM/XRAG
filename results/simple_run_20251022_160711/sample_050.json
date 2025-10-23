@@ -1,0 +1,113 @@
+{
+  "example_id": 50,
+  "question": "When did birth control become legal in the country compared to a stringed agent as a lion is compared to the country Queen Margaret and her son travel to?",
+  "initial_decomposition": [
+    "When did birth control become legal in the country?",
+    "What is a stringed agent?",
+    "Who is Queen Margaret?",
+    "Who is Queen Margaret's son?",
+    "Where did [Queen Margaret and her son] travel to?"
+  ],
+  "gold_answer": "1980",
+  "predicted_answer": "Birth control became legal in Ireland in 1980, after being illegal since 1935. This is in contrast to a stringed agent, which refers to a harp strung with silver, as seen in the Royal coat of arms. Queen Margaret, whose son is Prince Edward, traveled to north Wales and then Scotland.",
+  "final_answer_reasoning": "The original question asks for two distinct pieces of information: the legality of birth control and a comparison to a stringed agent in the context of Queen Margaret and her son's travels.  The reasoning process first addresses the legality of birth control by synthesizing information from 'Birth control movement in the United States' and 'Contraception in the Republic of Ireland' to establish the timeline of its legality in Ireland (1935-1980).  Next, it defines 'stringed agent' by referencing 'Monarchy of the United Kingdom' to explain it as a silver-strung harp.  Finally, it identifies Queen Margaret's son as Prince Edward using 'Wars of the Roses' and states their travel destinations (north Wales and Scotland) also from 'Wars of the Roses'. The 'final_answer' then combines these distinct pieces of information into a coherent response, acknowledging the contrast between the two parts of the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 5,
+  "elapsed_time_seconds": 11.431005001068115,
+  "reasoning_steps": [
+    {
+      "query": "When did birth control become legal in the country?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Birth control was illegal in Ireland from 1935 until 1980, when it was legalized with initial strong restrictions.",
+      "reasoning": "The question asks when birth control became legal in 'the country'. The context mentions that birth control began to find acceptance in most Western European countries, 'except Catholic Ireland, Spain, and France'. Document 'Contraception in the Republic of Ireland' directly addresses this by stating, 'Contraception was illegal in Ireland from 1935 until 1980, when it was legalised with strong restrictions, later loosened.' This document provides the specific dates for Ireland.",
+      "cited_from": [
+        "Birth control movement in the United States",
+        "Contraception in the Republic of Ireland"
+      ],
+      "retrieved_doc_ids": [
+        "Birth control movement in the United States",
+        "Birth control in the United States",
+        "Contraception in the Republic of Ireland"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is a stringed agent?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "A stringed argent refers to a harp that is strung with silver, as described in the Royal coat of arms of the United Kingdom.",
+      "reasoning": "The term 'stringed argent' appears in the description of the Royal coat of arms of the United Kingdom. The document states that the Irish portion of the coat of arms includes 'a harp Or stringed Argent'. 'Argent' is a heraldic term for silver. Therefore, 'stringed argent' describes a harp that is strung with silver.",
+      "cited_from": [
+        "Monarchy of the United Kingdom"
+      ],
+      "retrieved_doc_ids": [
+        "Restricted free agent",
+        "Margaret Sanger",
+        "Monarchy of the United Kingdom"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is Queen Margaret?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "I have reviewed all the provided documents. None of them mention a 'Queen Margaret'. The documents discuss the Monarchy of the United Kingdom, the birth control movement, a story called 'Yonec', and the Hellenistic period. Therefore, there is no information available to answer the question about Queen Margaret.",
+      "cited_from": [
+        "Monarchy of the United Kingdom",
+        "Birth control movement in the United States",
+        "Yonec",
+        "Birth control in the United States",
+        "Hellenistic period"
+      ],
+      "retrieved_doc_ids": [
+        "Monarchy of the United Kingdom",
+        "Birth control movement in the United States",
+        "Yonec",
+        "Birth control in the United States",
+        "Hellenistic period"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "Who is Queen Margaret's son?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Queen Margaret's son is Prince Edward.",
+      "reasoning": "The document 'Wars of the Roses' states that Queen Margaret and her son had fled to north Wales. It also mentions that Mary of Gueldres agreed to give Margaret an army on the condition that her daughter be betrothed to Prince Edward. This implies that Prince Edward is Queen Margaret's son.",
+      "cited_from": [
+        "Wars of the Roses"
+      ],
+      "retrieved_doc_ids": [
+        "Wars of the Roses",
+        "Hellenistic period",
+        "Monarchy of the United Kingdom"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Where did [Queen Margaret and her son] travel to?",
+      "resolved_query": "Where did Queen Margaret and Prince Edward travel to?",
+      "dependencies": {},
+      "answer": "Queen Margaret and Prince Edward fled to north Wales and later travelled by sea to Scotland.",
+      "reasoning": "The document 'Wars of the Roses' explicitly states that \"Queen Margaret and her son had fled to north Wales... They later travelled by sea to Scotland\". This directly answers the question about their travel destinations.",
+      "cited_from": [
+        "Wars of the Roses"
+      ],
+      "retrieved_doc_ids": [
+        "Wars of the Roses",
+        "Monarchy of the United Kingdom",
+        "Jasper More"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

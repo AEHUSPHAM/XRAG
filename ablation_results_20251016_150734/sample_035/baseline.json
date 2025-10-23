@@ -1,0 +1,140 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__11598_11596",
+  "question": "When did the majority of the patents held by the company the Italian patents firm was representing expire?",
+  "final_answer": "The majority of the US patents administered by Sisvel expired in 2015.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What company was the Italian patents firm representing?",
+      "query": "What company was the Italian patents firm representing?",
+      "query_for_relevance": "What company was the Italian patents firm representing?",
+      "retrieved_docs": [
+        {
+          "id": "MP3",
+          "text": "In September 2006, German officials seized MP3 players from SanDisk's booth at the IFA show in Berlin after an Italian patents firm won an injunction on behalf of Sisvel against SanDisk in a dispute over licensing rights. The injunction was later reversed by a Berlin judge, but that reversal was in turn blocked the same day by another judge from the same court, \"bringing the Patent Wild West to Germany\" in the words of one commentator.",
+          "score": 0.50341796875
+        },
+        {
+          "id": "MP3",
+          "text": "Sisvel S.p.A. and its U.S. subsidiary Audio MPEG, Inc. previously sued Thomson for patent infringement on MP3 technology, but those disputes were resolved in November 2005 with Sisvel granting Thomson a license to their patents. Motorola followed soon after, and signed with Sisvel to license MP3-related patents in December 2005. Except for three patents, the US patents administered by Sisvel had all expired in 2015, however (the exceptions are: U.S. Patent 5,878,080, expires February 2017, U.S. Patent 5,850,456, expires February 2017 and U.S. Patent 5,960,037, expires 9. April 2017.",
+          "score": 0.460693359375
+        },
+        {
+          "id": "Asphalt",
+          "text": "In 1838, Claridge obtained patents in Scotland on 27 March, and Ireland on 23 April, and in 1851 extensions were sought for all three patents, by the trustees of a company previously formed by Claridge. This was Claridge's Patent Asphalte Company, formed in 1838 for the purpose of introducing to Britain \"Asphalte in its natural state from the mine at Pyrimont Seysell in France\", and \"laid one of the first asphalt pavements in Whitehall\". Trials were made of the pavement in 1838 on the footway in Whitehall, the stable at Knightsbridge Barracks, \"and subsequently on the space at the bottom of the steps leading from Waterloo Place to St. James Park\". \"The formation in 1838 of Claridge's Patent Asphalte Company (with a distinguished list of aristocratic patrons, and Marc and Isambard Brunel as, respectively, a trustee and consulting engineer), gave an enormous impetus to the development of a British asphalt industry\". \"By the end of 1838, at least two other companies, Robinson's and the Bastenne company, were in production\", with asphalt being laid as paving at Brighton, Herne Bay, Canterbury, Kensington, the Strand, and a large floor area in Bunhill-row, while meantime Claridge's Whitehall paving \"continue(d) in good order\".",
+          "score": 0.439697265625
+        }
+      ],
+      "answer": "The Italian patents firm was representing Sisvel."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What patents did that company hold?",
+      "query": "What patents did that company hold?\n\nPrevious context:  The Italian patents firm was representing Sisvel.",
+      "query_for_relevance": "What patents did that company hold?",
+      "retrieved_docs": [
+        {
+          "id": "MP3",
+          "text": "Sisvel S.p.A. and its U.S. subsidiary Audio MPEG, Inc. previously sued Thomson for patent infringement on MP3 technology, but those disputes were resolved in November 2005 with Sisvel granting Thomson a license to their patents. Motorola followed soon after, and signed with Sisvel to license MP3-related patents in December 2005. Except for three patents, the US patents administered by Sisvel had all expired in 2015, however (the exceptions are: U.S. Patent 5,878,080, expires February 2017, U.S. Patent 5,850,456, expires February 2017 and U.S. Patent 5,960,037, expires 9. April 2017.",
+          "score": 0.56298828125
+        },
+        {
+          "id": "MP3",
+          "text": "In September 2006, German officials seized MP3 players from SanDisk's booth at the IFA show in Berlin after an Italian patents firm won an injunction on behalf of Sisvel against SanDisk in a dispute over licensing rights. The injunction was later reversed by a Berlin judge, but that reversal was in turn blocked the same day by another judge from the same court, \"bringing the Patent Wild West to Germany\" in the words of one commentator.",
+          "score": 0.505859375
+        },
+        {
+          "id": "Alexander Graham Bell",
+          "text": "Bell's patent 174,465, was issued to Bell on March 7, 1876, by the U.S. Patent Office. Bell's patent covered \"the method of, and apparatus for, transmitting vocal or other sounds telegraphically ... by causing electrical undulations, similar in form to the vibrations of the air accompanying the said vocal or other sound\" [N 16] Bell returned to Boston the same day and the next day resumed work, drawing in his notebook a diagram similar to that in Gray's patent caveat.",
+          "score": 0.414794921875
+        }
+      ],
+      "answer": "The company held US patents related to MP3 technology, including U.S. Patent 5,878,080, U.S. Patent 5,850,456, and U.S. Patent 5,960,037, which were set to expire in 2017, while all other US patents administered by Sisvel had expired in 2015."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What are the expiration dates for each of those patents?",
+      "query": "What are the expiration dates for each of those patents?\n\nPrevious context:  The Italian patents firm was representing Sisvel. The company held US patents related to MP3 technology, including U.S. Patent 5,878,080, U.S. Patent 5,850,456, and U.S. Patent 5,960,037, which were set to expire in 2017, while all other US patents administered by Sisvel had expired in 2015.",
+      "query_for_relevance": "What are the expiration dates for each of those patents?",
+      "retrieved_docs": [
+        {
+          "id": "MP3",
+          "text": "Sisvel S.p.A. and its U.S. subsidiary Audio MPEG, Inc. previously sued Thomson for patent infringement on MP3 technology, but those disputes were resolved in November 2005 with Sisvel granting Thomson a license to their patents. Motorola followed soon after, and signed with Sisvel to license MP3-related patents in December 2005. Except for three patents, the US patents administered by Sisvel had all expired in 2015, however (the exceptions are: U.S. Patent 5,878,080, expires February 2017, U.S. Patent 5,850,456, expires February 2017 and U.S. Patent 5,960,037, expires 9. April 2017.",
+          "score": 0.81787109375
+        },
+        {
+          "id": "MP3",
+          "text": "An exception is the United States, where patents filed prior to 8 June 1995 expire 17 years after the publication date of the patent, but application extensions make it possible for a patent to issue much later than normally expected (see submarine patents). The various MP3-related patents expire on dates ranging from 2007 to 2017 in the U.S. Patents filed for anything disclosed in ISO CD 11172 a year or more after its publication are questionable. If only the known MP3 patents filed by December 1992 are considered, then MP3 decoding has been patent-free in the US since 22 September 2015 when U.S. Patent 5,812,672 expired which had a PCT filing in October 1992. If the longest-running patent mentioned in the aforementioned references is taken as a measure, then the MP3 technology will be patent-free in the United States on 30 December 2017 when U.S. Patent 5,703,999, held by the Fraunhofer-Gesellschaft and administered by Technicolor, expires.",
+          "score": 0.75732421875
+        },
+        {
+          "id": "MP3",
+          "text": "The basic MP3 decoding and encoding technology is patent-free in the European Union, all patents having expired there. In the United States, the technology will be substantially patent-free on 31 December 2017 (see below). The majority of MP3 patents expired in the US between 2007 and 2015.",
+          "score": 0.72802734375
+        }
+      ],
+      "answer": "U.S. Patent 5,878,080 expires in February 2017, U.S. Patent 5,850,456 expires in February 2017, and U.S. Patent 5,960,037 expires on April 9, 2017."
+    },
+    {
+      "hop": 4,
+      "subquestion": "When did the majority of those patents expire?",
+      "query": "When did the majority of those patents expire?\n\nPrevious context:  The Italian patents firm was representing Sisvel. The company held US patents related to MP3 technology, including U.S. Patent 5,878,080, U.S. Patent 5,850,456, and U.S. Patent 5,960,037, which were set to expire in 2017, while all other US patents administered by Sisvel had expired in 2015. U.S. Patent 5,878,080 expires in February 2017, U.S. Patent 5,850,456 expires in February 2017, and U.S. Patent 5,960,037 expires on April 9, 2017.",
+      "query_for_relevance": "When did the majority of those patents expire?",
+      "retrieved_docs": [
+        {
+          "id": "MP3",
+          "text": "Sisvel S.p.A. and its U.S. subsidiary Audio MPEG, Inc. previously sued Thomson for patent infringement on MP3 technology, but those disputes were resolved in November 2005 with Sisvel granting Thomson a license to their patents. Motorola followed soon after, and signed with Sisvel to license MP3-related patents in December 2005. Except for three patents, the US patents administered by Sisvel had all expired in 2015, however (the exceptions are: U.S. Patent 5,878,080, expires February 2017, U.S. Patent 5,850,456, expires February 2017 and U.S. Patent 5,960,037, expires 9. April 2017.",
+          "score": 0.80908203125
+        },
+        {
+          "id": "MP3",
+          "text": "An exception is the United States, where patents filed prior to 8 June 1995 expire 17 years after the publication date of the patent, but application extensions make it possible for a patent to issue much later than normally expected (see submarine patents). The various MP3-related patents expire on dates ranging from 2007 to 2017 in the U.S. Patents filed for anything disclosed in ISO CD 11172 a year or more after its publication are questionable. If only the known MP3 patents filed by December 1992 are considered, then MP3 decoding has been patent-free in the US since 22 September 2015 when U.S. Patent 5,812,672 expired which had a PCT filing in October 1992. If the longest-running patent mentioned in the aforementioned references is taken as a measure, then the MP3 technology will be patent-free in the United States on 30 December 2017 when U.S. Patent 5,703,999, held by the Fraunhofer-Gesellschaft and administered by Technicolor, expires.",
+          "score": 0.7490234375
+        },
+        {
+          "id": "MP3",
+          "text": "The basic MP3 decoding and encoding technology is patent-free in the European Union, all patents having expired there. In the United States, the technology will be substantially patent-free on 31 December 2017 (see below). The majority of MP3 patents expired in the US between 2007 and 2015.",
+          "score": 0.7255859375
+        }
+      ],
+      "answer": "The majority of the US patents administered by Sisvel expired in 2015."
+    }
+  ],
+  "gct_score": 0.24352433753147515,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5128236015637716,
+      "p_entail": 0.9840391278266907,
+      "faithfulness_impact": 0.36865234375,
+      "link_score": 0.18603616194183395,
+      "query_used": "What company was the Italian patents firm representing?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5102766752243042,
+      "p_entail": 0.9630707502365112,
+      "faithfulness_impact": 0.54638671875,
+      "link_score": 0.26851221325605584,
+      "query_used": "What patents did that company hold?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.5701826016108195,
+      "p_entail": 0.9374765753746033,
+      "faithfulness_impact": 0.4931640625,
+      "link_score": 0.2636123833121366,
+      "query_used": "What are the expiration dates for each of those patents?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.5915891726811727,
+      "p_entail": 0.973258912563324,
+      "faithfulness_impact": 0.4638671875,
+      "link_score": 0.26708054840992135,
+      "query_used": "When did the majority of those patents expire?"
+    }
+  ]
+}

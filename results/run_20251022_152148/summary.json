@@ -1,0 +1,1681 @@
+{
+  "metadata": {
+    "dataset": "/Users/aehus/ATMRI/CAG/musique/musique_train_100.json",
+    "num_examples": 10,
+    "timestamp": "20251022_152148",
+    "output_folder": "/Users/aehus/ATMRI/CAG/results/run_20251022_152148"
+  },
+  "examples": [
+    {
+      "example_id": 1,
+      "question": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+      "initial_decomposition": [
+        "Which region did Yellow Tiger conquer in the mid-17th century?",
+        "Who was ordered to force a Tibetan assault into [the region conquered by Yellow Tiger]?"
+      ],
+      "gold_answer": "Ming general Qu Neng",
+      "predicted_answer": "Qu Neng",
+      "final_answer_reasoning": "The original question asks who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger. The context states Yellow Tiger conquered Sichuan. The second Q&A pair states 'The Ming general Qu Neng was ordered to repel a Tibetan assault into Sichuan.' Repelling an assault implies forcing an assault back or preventing it, which aligns with the intent of the question. Therefore, Qu Neng is the direct answer.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 5.226836919784546,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "720a7c9f",
+            "query": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+            "original_query": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "cdb80368",
+              "c1b61e89"
+            ]
+          },
+          {
+            "id": "cdb80368",
+            "query": "Which region did Yellow Tiger conquer in the mid-17th century?",
+            "original_query": "Which region did Yellow Tiger conquer in the mid-17th century?",
+            "parent_id": "720a7c9f",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Yellow Tiger conquered Sichuan in the middle of the 17th century.",
+            "reasoning": "The question asks which region Yellow Tiger conquered in the mid-17th century. I searched the provided documents for mentions of 'Yellow Tiger' and the time period '17th century'. Document 'Sichuan' explicitly states that 'the peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, nicknamed Yellow Tiger... led his peasant troop from north China to the south, and conquered Sichuan.' This directly answers the question.",
+            "cited_from": "Sichuan",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Sichuan",
+              "Yuan dynasty",
+              "Dutch Republic"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "c1b61e89",
+            "query": "Who was ordered to force a Tibetan assault into Sichuan?",
+            "original_query": "Who was ordered to force a Tibetan assault into [the region conquered by Yellow Tiger]?",
+            "parent_id": "720a7c9f",
+            "depth": 1,
+            "dependencies": {
+              "[the region conquered by Yellow Tiger]": "cdb80368"
+            },
+            "depends_on": [
+              "cdb80368"
+            ],
+            "answer": "The Ming general Qu Neng was ordered to repel a Tibetan assault into Sichuan.",
+            "reasoning": "The question asks who was ordered to force a Tibetan assault into Sichuan. I searched the documents for mentions of Tibetan assaults into Sichuan and found a sentence in the 'Sino-Tibetan relations during the Ming dynasty' document that states, 'the Ming general Qu Neng, under the command of Lan Yu, was ordered to repel a Tibetan assault into Sichuan in 1390.' This directly answers the question.",
+            "cited_from": "Sino-Tibetan relations during the Ming dynasty",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Sino-Tibetan relations during the Ming dynasty",
+              "Sichuan",
+              "Qing dynasty"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "720a7c9f",
+            "to": "cdb80368",
+            "type": "decomposition"
+          },
+          {
+            "from": "720a7c9f",
+            "to": "c1b61e89",
+            "type": "decomposition"
+          },
+          {
+            "from": "cdb80368",
+            "to": "c1b61e89",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 0,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Which region did Yellow Tiger conquer in the mid-17th century?",
+          "original_query": "Which region did Yellow Tiger conquer in the mid-17th century?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Yellow Tiger conquered Sichuan in the middle of the 17th century.",
+          "reasoning": "The question asks which region Yellow Tiger conquered in the mid-17th century. I searched the provided documents for mentions of 'Yellow Tiger' and the time period '17th century'. Document 'Sichuan' explicitly states that 'the peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, nicknamed Yellow Tiger... led his peasant troop from north China to the south, and conquered Sichuan.' This directly answers the question.",
+          "cited_from": "Sichuan",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Sichuan",
+            "Yuan dynasty",
+            "Dutch Republic"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "Who was ordered to force a Tibetan assault into Sichuan?",
+          "original_query": "Who was ordered to force a Tibetan assault into [the region conquered by Yellow Tiger]?",
+          "dependencies": {
+            "[the region conquered by Yellow Tiger]": "cdb80368"
+          },
+          "depends_on": [
+            "cdb80368"
+          ],
+          "answer": "The Ming general Qu Neng was ordered to repel a Tibetan assault into Sichuan.",
+          "reasoning": "The question asks who was ordered to force a Tibetan assault into Sichuan. I searched the documents for mentions of Tibetan assaults into Sichuan and found a sentence in the 'Sino-Tibetan relations during the Ming dynasty' document that states, 'the Ming general Qu Neng, under the command of Lan Yu, was ordered to repel a Tibetan assault into Sichuan in 1390.' This directly answers the question.",
+          "cited_from": "Sino-Tibetan relations during the Ming dynasty",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Sino-Tibetan relations during the Ming dynasty",
+            "Sichuan",
+            "Qing dynasty"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 2,
+      "question": "What date was the start of the season of Grey's Anatomy where Eric died?",
+      "initial_decomposition": [
+        "In which season of Grey's Anatomy did Eric die?",
+        "What was the start date of [the season of Grey's Anatomy where Eric died]?"
+      ],
+      "gold_answer": "September 25, 2014",
+      "predicted_answer": "Not enough information",
+      "final_answer_reasoning": "The context states that Eric Dane (Mark Sloan) died in the eighth season finale. However, it explicitly states 'Not enough information' regarding the start date of the eighth season.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 14.30150818824768,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "5c2c6786",
+            "query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+            "original_query": "What date was the start of the season of Grey's Anatomy where Eric died?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "ddd0fb77",
+              "83d1be93"
+            ]
+          },
+          {
+            "id": "ddd0fb77",
+            "query": "In which season of Grey's Anatomy did Eric die?",
+            "original_query": "In which season of Grey's Anatomy did Eric die?",
+            "parent_id": "5c2c6786",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Eric Dane, who portrayed Mark Sloan, died in the eighth season finale of Grey's Anatomy.",
+            "reasoning": "The question asks about the season in which Eric Dane's character died. I searched the provided documents for information about Eric Dane and his character's death. Document 'Mark Sloan (Grey's Anatomy)' explicitly states that Mark Sloan, portrayed by Eric Dane, sustained life-threatening injuries in the eighth season finale which resulted in his death. Therefore, this document directly answers the question.",
+            "cited_from": "Mark Sloan (Grey's Anatomy)",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Derek Shepherd",
+              "Mark Sloan (Grey's Anatomy)",
+              "Grey's Anatomy (season 11)"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "83d1be93",
+            "query": "What was the start date of the eighth season of Grey's Anatomy?",
+            "original_query": "What was the start date of [the season of Grey's Anatomy where Eric died]?",
+            "parent_id": "5c2c6786",
+            "depth": 1,
+            "dependencies": {
+              "[the season of Grey's Anatomy where Eric died]": "ddd0fb77"
+            },
+            "depends_on": [
+              "ddd0fb77"
+            ],
+            "answer": "Not enough information",
+            "reasoning": "Max replans reached - insufficient information",
+            "cited_from": null,
+            "is_leaf": true,
+            "failed": true,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Grey's Anatomy (season 11)",
+              "Grey's Anatomy (season 5)",
+              "Grey's Anatomy",
+              "Grey's Anatomy (season 14)",
+              "Grey's Anatomy (season 4)"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "5c2c6786",
+            "to": "ddd0fb77",
+            "type": "decomposition"
+          },
+          {
+            "from": "5c2c6786",
+            "to": "83d1be93",
+            "type": "decomposition"
+          },
+          {
+            "from": "ddd0fb77",
+            "to": "83d1be93",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 1,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "In which season of Grey's Anatomy did Eric die?",
+          "original_query": "In which season of Grey's Anatomy did Eric die?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Eric Dane, who portrayed Mark Sloan, died in the eighth season finale of Grey's Anatomy.",
+          "reasoning": "The question asks about the season in which Eric Dane's character died. I searched the provided documents for information about Eric Dane and his character's death. Document 'Mark Sloan (Grey's Anatomy)' explicitly states that Mark Sloan, portrayed by Eric Dane, sustained life-threatening injuries in the eighth season finale which resulted in his death. Therefore, this document directly answers the question.",
+          "cited_from": "Mark Sloan (Grey's Anatomy)",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Derek Shepherd",
+            "Mark Sloan (Grey's Anatomy)",
+            "Grey's Anatomy (season 11)"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What was the start date of the eighth season of Grey's Anatomy?",
+          "original_query": "What was the start date of [the season of Grey's Anatomy where Eric died]?",
+          "dependencies": {
+            "[the season of Grey's Anatomy where Eric died]": "ddd0fb77"
+          },
+          "depends_on": [
+            "ddd0fb77"
+          ],
+          "answer": "Not enough information",
+          "reasoning": "Max replans reached - insufficient information",
+          "cited_from": null,
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Grey's Anatomy (season 11)",
+            "Grey's Anatomy (season 5)",
+            "Grey's Anatomy",
+            "Grey's Anatomy (season 14)",
+            "Grey's Anatomy (season 4)"
+          ],
+          "failed": true,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 3,
+      "question": "When did the publisher of Tetrisphere unveil their new systems?",
+      "initial_decomposition": [
+        "Who is the publisher of Tetrisphere?",
+        "When did [the publisher of Tetrisphere] unveil their new systems?"
+      ],
+      "gold_answer": "October 18, 1985",
+      "predicted_answer": "June 1985",
+      "final_answer_reasoning": "The original question asks when the publisher of Tetrisphere unveiled their new systems. The context states that Nintendo published Tetrisphere. The context also states that Nintendo unveiled their new systems in June 1985. Therefore, the publisher of Tetrisphere unveiled their new systems in June 1985.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 5.175273895263672,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "0d1fd3db",
+            "query": "When did the publisher of Tetrisphere unveil their new systems?",
+            "original_query": "When did the publisher of Tetrisphere unveil their new systems?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "e0a28c2d",
+              "23ac7dc0"
+            ]
+          },
+          {
+            "id": "e0a28c2d",
+            "query": "Who is the publisher of Tetrisphere?",
+            "original_query": "Who is the publisher of Tetrisphere?",
+            "parent_id": "0d1fd3db",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Nintendo obtained the publishing rights for Tetrisphere.",
+            "reasoning": "The question asks about the publisher of Tetrisphere. I looked for information related to the publishing of Tetrisphere. Document 'Tetrisphere' states that 'After Nintendo obtained its publishing rights, \"Tetrisphere\" was reworked for the N64 and released on the platform...'. This directly answers who obtained the publishing rights.",
+            "cited_from": "Tetrisphere",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Tetrisphere",
+              "The Wall Street Journal",
+              "Seven Days in New Crete"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "23ac7dc0",
+            "query": "When did Nintendo unveil their new systems?",
+            "original_query": "When did [the publisher of Tetrisphere] unveil their new systems?",
+            "parent_id": "0d1fd3db",
+            "depth": 1,
+            "dependencies": {
+              "[the publisher of Tetrisphere]": "e0a28c2d"
+            },
+            "depends_on": [
+              "e0a28c2d"
+            ],
+            "answer": "At June 1985's Consumer Electronics Show (CES), Nintendo unveiled the American version of its Famicom, which would eventually be officially deployed as the Nintendo Entertainment System.",
+            "reasoning": "The question asks when Nintendo unveiled their new systems. I looked for information about Nintendo unveiling systems. Document 'Nintendo Entertainment System' mentions that at June 1985's Consumer Electronics Show (CES), Nintendo unveiled the American version of its Famicom. This directly answers the question.",
+            "cited_from": "Nintendo Entertainment System",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Nintendo Entertainment System",
+              "Tetrisphere",
+              "Samsung Galaxy Alpha"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "0d1fd3db",
+            "to": "e0a28c2d",
+            "type": "decomposition"
+          },
+          {
+            "from": "0d1fd3db",
+            "to": "23ac7dc0",
+            "type": "decomposition"
+          },
+          {
+            "from": "e0a28c2d",
+            "to": "23ac7dc0",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 0,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Who is the publisher of Tetrisphere?",
+          "original_query": "Who is the publisher of Tetrisphere?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Nintendo obtained the publishing rights for Tetrisphere.",
+          "reasoning": "The question asks about the publisher of Tetrisphere. I looked for information related to the publishing of Tetrisphere. Document 'Tetrisphere' states that 'After Nintendo obtained its publishing rights, \"Tetrisphere\" was reworked for the N64 and released on the platform...'. This directly answers who obtained the publishing rights.",
+          "cited_from": "Tetrisphere",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Tetrisphere",
+            "The Wall Street Journal",
+            "Seven Days in New Crete"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "When did Nintendo unveil their new systems?",
+          "original_query": "When did [the publisher of Tetrisphere] unveil their new systems?",
+          "dependencies": {
+            "[the publisher of Tetrisphere]": "e0a28c2d"
+          },
+          "depends_on": [
+            "e0a28c2d"
+          ],
+          "answer": "At June 1985's Consumer Electronics Show (CES), Nintendo unveiled the American version of its Famicom, which would eventually be officially deployed as the Nintendo Entertainment System.",
+          "reasoning": "The question asks when Nintendo unveiled their new systems. I looked for information about Nintendo unveiling systems. Document 'Nintendo Entertainment System' mentions that at June 1985's Consumer Electronics Show (CES), Nintendo unveiled the American version of its Famicom. This directly answers the question.",
+          "cited_from": "Nintendo Entertainment System",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Nintendo Entertainment System",
+            "Tetrisphere",
+            "Samsung Galaxy Alpha"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 4,
+      "question": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+      "initial_decomposition": [
+        "Who is Alfred Seaman?",
+        "What county is [Alfred Seaman's birthplace]?",
+        "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?"
+      ],
+      "gold_answer": "Ralph Vaughan Williams",
+      "predicted_answer": "Ralph Vaughan Williams",
+      "final_answer_reasoning": "The question asks for the composer of Rhapsody No. 1, inspired by Norfolk. The context directly states: 'Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.' This directly answers the question.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 3,
+      "elapsed_time_seconds": 8.088815927505493,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "e8be2881",
+            "query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+            "original_query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "393a95d2",
+              "e1e7606a",
+              "3a127a4e"
+            ]
+          },
+          {
+            "id": "393a95d2",
+            "query": "Who is Alfred Seaman?",
+            "original_query": "Who is Alfred Seaman?",
+            "parent_id": "e8be2881",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+            "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+            "cited_from": "Alfred Seaman",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Seaman, Ohio",
+              "Johannes Alfred Hultman",
+              "Noblesville West Middle School shooting",
+              "Alfred Seaman",
+              "Norfolk Rhapsodies"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "e1e7606a",
+            "query": "What county is Norfolk?",
+            "original_query": "What county is [Alfred Seaman's birthplace]?",
+            "parent_id": "e8be2881",
+            "depth": 1,
+            "dependencies": {
+              "[Alfred Seaman's birthplace]": "393a95d2"
+            },
+            "depends_on": [
+              "393a95d2"
+            ],
+            "answer": "The context states that the Norfolk Rhapsodies were based on folk songs collected in the English county of Norfolk.",
+            "reasoning": "The question asks about the county of Norfolk. I searched the documents for mentions of 'Norfolk' and found a document that explicitly states 'the English county of Norfolk'. This document directly answers the question.",
+            "cited_from": "Norfolk Rhapsodies",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Norfolk Rhapsodies",
+              "Alfred Seaman",
+              "Seaman, Ohio"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "3a127a4e",
+            "query": "Who composed Rhapsody No. 1, named after and inspired by Norfolk?",
+            "original_query": "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?",
+            "parent_id": "e8be2881",
+            "depth": 1,
+            "dependencies": {
+              "[the county where Alfred Seaman was born]": "393a95d2"
+            },
+            "depends_on": [
+              "393a95d2"
+            ],
+            "answer": "Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.",
+            "reasoning": "The question asks about a composition named Rhapsody, inspired by Norfolk. The document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question by identifying the composer and the inspiration.",
+            "cited_from": "Norfolk Rhapsodies",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Norfolk Rhapsodies",
+              "Rhapsody (Ashton)",
+              "Zigeunerweisen"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "e8be2881",
+            "to": "393a95d2",
+            "type": "decomposition"
+          },
+          {
+            "from": "e8be2881",
+            "to": "e1e7606a",
+            "type": "decomposition"
+          },
+          {
+            "from": "393a95d2",
+            "to": "e1e7606a",
+            "type": "dependency"
+          },
+          {
+            "from": "e8be2881",
+            "to": "3a127a4e",
+            "type": "decomposition"
+          },
+          {
+            "from": "393a95d2",
+            "to": "3a127a4e",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 4,
+          "leaf_nodes": 3,
+          "failed_nodes": 0,
+          "dependent_nodes": 2,
+          "max_depth": 1,
+          "total_edges": 5
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Who is Alfred Seaman?",
+          "original_query": "Who is Alfred Seaman?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+          "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+          "cited_from": "Alfred Seaman",
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Seaman, Ohio",
+            "Johannes Alfred Hultman",
+            "Noblesville West Middle School shooting",
+            "Alfred Seaman",
+            "Norfolk Rhapsodies"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What county is Norfolk?",
+          "original_query": "What county is [Alfred Seaman's birthplace]?",
+          "dependencies": {
+            "[Alfred Seaman's birthplace]": "393a95d2"
+          },
+          "depends_on": [
+            "393a95d2"
+          ],
+          "answer": "The context states that the Norfolk Rhapsodies were based on folk songs collected in the English county of Norfolk.",
+          "reasoning": "The question asks about the county of Norfolk. I searched the documents for mentions of 'Norfolk' and found a document that explicitly states 'the English county of Norfolk'. This document directly answers the question.",
+          "cited_from": "Norfolk Rhapsodies",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Norfolk Rhapsodies",
+            "Alfred Seaman",
+            "Seaman, Ohio"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "Who composed Rhapsody No. 1, named after and inspired by Norfolk?",
+          "original_query": "Who composed Rhapsody No. 1, named after and inspired by [the county where Alfred Seaman was born]?",
+          "dependencies": {
+            "[the county where Alfred Seaman was born]": "393a95d2"
+          },
+          "depends_on": [
+            "393a95d2"
+          ],
+          "answer": "Ralph Vaughan Williams composed the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk.",
+          "reasoning": "The question asks about a composition named Rhapsody, inspired by Norfolk. The document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question by identifying the composer and the inspiration.",
+          "cited_from": "Norfolk Rhapsodies",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Norfolk Rhapsodies",
+            "Rhapsody (Ashton)",
+            "Zigeunerweisen"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 5,
+      "question": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "initial_decomposition": [
+        "What is the birth city of Mahdi Tajik?",
+        "What region is [the birth city of Mahdi Tajik] located in?"
+      ],
+      "gold_answer": "Qaleh Now Rural District",
+      "predicted_answer": "Iran",
+      "final_answer_reasoning": "The question asks for the region of Mahdi Tajik's birth city. The context states Mahdi Tajik was born in Tehran. The context also states Tehran is a province in Iran. Therefore, the region is Iran.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 4.485997915267944,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "9c5ac984",
+            "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+            "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "60a6e48a",
+              "c1ff4ee9"
+            ]
+          },
+          {
+            "id": "60a6e48a",
+            "query": "What is the birth city of Mahdi Tajik?",
+            "original_query": "What is the birth city of Mahdi Tajik?",
+            "parent_id": "9c5ac984",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Mahdi Tajik was born in Tehran.",
+            "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik and found a document that explicitly states his birth city. The document 'Mahdi Tajik' mentions 'Mahdi Tajik (born 1381, Tehran)'.",
+            "cited_from": "Mahdi Tajik",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Mahdi Tajik",
+              "Tajikistan",
+              "Istalif District"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "c1ff4ee9",
+            "query": "What region is Tehran located in?",
+            "original_query": "What region is [the birth city of Mahdi Tajik] located in?",
+            "parent_id": "9c5ac984",
+            "depth": 1,
+            "dependencies": {
+              "[the birth city of Mahdi Tajik]": "60a6e48a"
+            },
+            "depends_on": [
+              "60a6e48a"
+            ],
+            "answer": "Tehran is a province in Iran.",
+            "reasoning": "The question asks about the region Tehran is located in. Document Qaleh Now-e Khaleseh, Tehran states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly indicates that Tehran is a province within Iran.",
+            "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Qaleh Now-e Khaleseh, Tehran",
+              "Istalif District",
+              "Qeshlaq-e Qaleh Now-e Amlak"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "9c5ac984",
+            "to": "60a6e48a",
+            "type": "decomposition"
+          },
+          {
+            "from": "9c5ac984",
+            "to": "c1ff4ee9",
+            "type": "decomposition"
+          },
+          {
+            "from": "60a6e48a",
+            "to": "c1ff4ee9",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 0,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "What is the birth city of Mahdi Tajik?",
+          "original_query": "What is the birth city of Mahdi Tajik?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Mahdi Tajik was born in Tehran.",
+          "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik and found a document that explicitly states his birth city. The document 'Mahdi Tajik' mentions 'Mahdi Tajik (born 1381, Tehran)'.",
+          "cited_from": "Mahdi Tajik",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Mahdi Tajik",
+            "Tajikistan",
+            "Istalif District"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What region is Tehran located in?",
+          "original_query": "What region is [the birth city of Mahdi Tajik] located in?",
+          "dependencies": {
+            "[the birth city of Mahdi Tajik]": "60a6e48a"
+          },
+          "depends_on": [
+            "60a6e48a"
+          ],
+          "answer": "Tehran is a province in Iran.",
+          "reasoning": "The question asks about the region Tehran is located in. Document Qaleh Now-e Khaleseh, Tehran states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly indicates that Tehran is a province within Iran.",
+          "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Qaleh Now-e Khaleseh, Tehran",
+            "Istalif District",
+            "Qeshlaq-e Qaleh Now-e Amlak"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 6,
+      "question": "What is Nasir Zaidi's birthplace the capital of?",
+      "initial_decomposition": [
+        "Who is Nasir Zaidi?",
+        "What is the birthplace of [Nasir Zaidi]?"
+      ],
+      "gold_answer": "West Pakistan",
+      "predicted_answer": "Pakistan",
+      "final_answer_reasoning": "The question asks what Nasir Zaidi's birthplace is the capital of. The context states Nasir Zaidi was born in Karachi, Pakistan. Karachi is the capital of Pakistan.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 13.174247980117798,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "ada2c6ca",
+            "query": "What is Nasir Zaidi's birthplace the capital of?",
+            "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "3927832d",
+              "e21d4990"
+            ]
+          },
+          {
+            "id": "3927832d",
+            "query": "Who is Nasir Zaidi?",
+            "original_query": "Who is Nasir Zaidi?",
+            "parent_id": "ada2c6ca",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Not enough information",
+            "reasoning": "Max replans reached - insufficient information",
+            "cited_from": null,
+            "is_leaf": true,
+            "failed": true,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Khokhra Par, Karachi",
+              "Benidorm (TV series)",
+              "Mann Mayal",
+              "Al-Nasir",
+              "Haidar Nasir"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "e21d4990",
+            "query": "What is the birthplace of Nasir Zaidi?",
+            "original_query": "What is the birthplace of [Nasir Zaidi]?",
+            "parent_id": "ada2c6ca",
+            "depth": 1,
+            "dependencies": {
+              "[Nasir Zaidi]": "3927832d"
+            },
+            "depends_on": [
+              "3927832d"
+            ],
+            "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+            "reasoning": "The question asks for the birthplace of Nasir Zaidi. I looked for information related to Nasir Zaidi's birth and location. Document Nasir Zaidi explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+            "cited_from": "Nasir Zaidi",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Nasir Zaidi",
+              "Nasir Shafiq",
+              "Haidar Nasir"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "ada2c6ca",
+            "to": "3927832d",
+            "type": "decomposition"
+          },
+          {
+            "from": "ada2c6ca",
+            "to": "e21d4990",
+            "type": "decomposition"
+          },
+          {
+            "from": "3927832d",
+            "to": "e21d4990",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 1,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Who is Nasir Zaidi?",
+          "original_query": "Who is Nasir Zaidi?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Not enough information",
+          "reasoning": "Max replans reached - insufficient information",
+          "cited_from": null,
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Khokhra Par, Karachi",
+            "Benidorm (TV series)",
+            "Mann Mayal",
+            "Al-Nasir",
+            "Haidar Nasir"
+          ],
+          "failed": true,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What is the birthplace of Nasir Zaidi?",
+          "original_query": "What is the birthplace of [Nasir Zaidi]?",
+          "dependencies": {
+            "[Nasir Zaidi]": "3927832d"
+          },
+          "depends_on": [
+            "3927832d"
+          ],
+          "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+          "reasoning": "The question asks for the birthplace of Nasir Zaidi. I looked for information related to Nasir Zaidi's birth and location. Document Nasir Zaidi explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+          "cited_from": "Nasir Zaidi",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Nasir Zaidi",
+            "Nasir Shafiq",
+            "Haidar Nasir"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 7,
+      "question": "Who founded the publisher of Journal of Bisexuality?",
+      "initial_decomposition": [
+        "What is the publisher of the Journal of Bisexuality?",
+        "Who founded [the publisher of Journal of Bisexuality]?"
+      ],
+      "gold_answer": "George Routledge",
+      "predicted_answer": "Not enough information",
+      "final_answer_reasoning": "The context states that the publisher is Taylor & Francis Group. When asked who founded Taylor & Francis Group, the context explicitly states 'Not enough information'. Therefore, the founder cannot be identified from the provided text.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 12.926742792129517,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "ee2cd5e2",
+            "query": "Who founded the publisher of Journal of Bisexuality?",
+            "original_query": "Who founded the publisher of Journal of Bisexuality?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "d321aca4",
+              "ab6ce49d"
+            ]
+          },
+          {
+            "id": "d321aca4",
+            "query": "What is the publisher of the Journal of Bisexuality?",
+            "original_query": "What is the publisher of the Journal of Bisexuality?",
+            "parent_id": "ee2cd5e2",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "The Journal of Bisexuality is published by the Taylor & Francis Group under the Routledge imprint.",
+            "reasoning": "I looked for information about the publisher of the 'Journal of Bisexuality'. The document 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group under the Routledge imprint'.",
+            "cited_from": "Journal of Bisexuality",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Journal of Bisexuality",
+              "European Biophysics Journal",
+              "Journal of Infrared, Millimeter, and Terahertz Waves"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "ab6ce49d",
+            "query": "Who founded the Taylor & Francis Group?",
+            "original_query": "Who founded [the publisher of Journal of Bisexuality]?",
+            "parent_id": "ee2cd5e2",
+            "depth": 1,
+            "dependencies": {
+              "[the publisher of Journal of Bisexuality]": "d321aca4"
+            },
+            "depends_on": [
+              "d321aca4"
+            ],
+            "answer": "Not enough information",
+            "reasoning": "Max replans reached - insufficient information",
+            "cited_from": null,
+            "is_leaf": true,
+            "failed": true,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Journal of Bisexuality",
+              "Theoretical and Applied Climatology",
+              "The Journal of Finance",
+              "Calcified Tissue International",
+              "George Routledge"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "ee2cd5e2",
+            "to": "d321aca4",
+            "type": "decomposition"
+          },
+          {
+            "from": "ee2cd5e2",
+            "to": "ab6ce49d",
+            "type": "decomposition"
+          },
+          {
+            "from": "d321aca4",
+            "to": "ab6ce49d",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 1,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "What is the publisher of the Journal of Bisexuality?",
+          "original_query": "What is the publisher of the Journal of Bisexuality?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "The Journal of Bisexuality is published by the Taylor & Francis Group under the Routledge imprint.",
+          "reasoning": "I looked for information about the publisher of the 'Journal of Bisexuality'. The document 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group under the Routledge imprint'.",
+          "cited_from": "Journal of Bisexuality",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Journal of Bisexuality",
+            "European Biophysics Journal",
+            "Journal of Infrared, Millimeter, and Terahertz Waves"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "Who founded the Taylor & Francis Group?",
+          "original_query": "Who founded [the publisher of Journal of Bisexuality]?",
+          "dependencies": {
+            "[the publisher of Journal of Bisexuality]": "d321aca4"
+          },
+          "depends_on": [
+            "d321aca4"
+          ],
+          "answer": "Not enough information",
+          "reasoning": "Max replans reached - insufficient information",
+          "cited_from": null,
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Journal of Bisexuality",
+            "Theoretical and Applied Climatology",
+            "The Journal of Finance",
+            "Calcified Tissue International",
+            "George Routledge"
+          ],
+          "failed": true,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 8,
+      "question": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "initial_decomposition": [
+        "Which country released the performer of As Seen Through Windows?",
+        "What is the country of origin for the 48th Highlanders?",
+        "Where is the headquarters of [the country of origin for the 48th Highlanders] located?"
+      ],
+      "gold_answer": "Moss Park Armoury",
+      "predicted_answer": "Not enough information",
+      "final_answer_reasoning": "The performer of 'As Seen Through Windows' was released by Canada. The 48th Highlanders are also from Canada. However, the context states there is 'Not enough information' regarding the headquarters of Canada.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 3,
+      "elapsed_time_seconds": 14.267398834228516,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "df9ae90a",
+            "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+            "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "f87074e3",
+              "0119ab38",
+              "5230680b"
+            ]
+          },
+          {
+            "id": "f87074e3",
+            "query": "Which country released the performer of As Seen Through Windows?",
+            "original_query": "Which country released the performer of As Seen Through Windows?",
+            "parent_id": "df9ae90a",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Canada",
+            "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+            "cited_from": "As Seen Through Windows",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "As Seen Through Windows",
+              "Still in Saigon",
+              "Country of the Deaf"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "0119ab38",
+            "query": "What is the country of origin for the 48th Highlanders?",
+            "original_query": "What is the country of origin for the 48th Highlanders?",
+            "parent_id": "df9ae90a",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Canada",
+            "reasoning": "The question asks for the country of origin for the 48th Highlanders. Document 48th Highlanders of Canada explicitly states that 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve... infantry regiment based in Toronto'. This directly indicates that the regiment is from Canada.",
+            "cited_from": "48th Highlanders of Canada",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "48th Highlanders of Canada",
+              "48th Armored Medical Battalion",
+              "Nepal"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "5230680b",
+            "query": "Where is the headquarters of Canada located?",
+            "original_query": "Where is the headquarters of [the country of origin for the 48th Highlanders] located?",
+            "parent_id": "df9ae90a",
+            "depth": 1,
+            "dependencies": {
+              "[the country of origin for the 48th Highlanders]": "0119ab38"
+            },
+            "depends_on": [
+              "0119ab38"
+            ],
+            "answer": "Not enough information",
+            "reasoning": "Max replans reached - insufficient information",
+            "cited_from": null,
+            "is_leaf": true,
+            "failed": true,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Headquarters of the United Nations",
+              "Headquarters of the United Nations",
+              "Nepal",
+              "48th Highlanders of Canada",
+              "Bell Orchestre"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "df9ae90a",
+            "to": "f87074e3",
+            "type": "decomposition"
+          },
+          {
+            "from": "df9ae90a",
+            "to": "0119ab38",
+            "type": "decomposition"
+          },
+          {
+            "from": "df9ae90a",
+            "to": "5230680b",
+            "type": "decomposition"
+          },
+          {
+            "from": "0119ab38",
+            "to": "5230680b",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 4,
+          "leaf_nodes": 3,
+          "failed_nodes": 1,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 4
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Which country released the performer of As Seen Through Windows?",
+          "original_query": "Which country released the performer of As Seen Through Windows?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Canada",
+          "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+          "cited_from": "As Seen Through Windows",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "As Seen Through Windows",
+            "Still in Saigon",
+            "Country of the Deaf"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What is the country of origin for the 48th Highlanders?",
+          "original_query": "What is the country of origin for the 48th Highlanders?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Canada",
+          "reasoning": "The question asks for the country of origin for the 48th Highlanders. Document 48th Highlanders of Canada explicitly states that 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve... infantry regiment based in Toronto'. This directly indicates that the regiment is from Canada.",
+          "cited_from": "48th Highlanders of Canada",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "48th Highlanders of Canada",
+            "48th Armored Medical Battalion",
+            "Nepal"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "Where is the headquarters of Canada located?",
+          "original_query": "Where is the headquarters of [the country of origin for the 48th Highlanders] located?",
+          "dependencies": {
+            "[the country of origin for the 48th Highlanders]": "0119ab38"
+          },
+          "depends_on": [
+            "0119ab38"
+          ],
+          "answer": "Not enough information",
+          "reasoning": "Max replans reached - insufficient information",
+          "cited_from": null,
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Headquarters of the United Nations",
+            "Headquarters of the United Nations",
+            "Nepal",
+            "48th Highlanders of Canada",
+            "Bell Orchestre"
+          ],
+          "failed": true,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 9,
+      "question": "Who is the spouse of the director of The Yellow Ticket?",
+      "initial_decomposition": [
+        "Who directed The Yellow Ticket?",
+        "Who is the spouse of [the director of The Yellow Ticket]?"
+      ],
+      "gold_answer": "Miriam Cooper",
+      "predicted_answer": "Not enough information",
+      "final_answer_reasoning": "The context states that Raoul Walsh directed The Yellow Ticket. However, when asked about the spouse of Raoul Walsh, the context explicitly states 'Not enough information'. Therefore, the spouse of the director of The Yellow Ticket cannot be determined from the provided text.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 13.441102027893066,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "a39dddd9",
+            "query": "Who is the spouse of the director of The Yellow Ticket?",
+            "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "e5085b63",
+              "fc852459"
+            ]
+          },
+          {
+            "id": "e5085b63",
+            "query": "Who directed The Yellow Ticket?",
+            "original_query": "Who directed The Yellow Ticket?",
+            "parent_id": "a39dddd9",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Raoul Walsh directed The Yellow Ticket.",
+            "reasoning": "I searched for the document that mentioned 'The Yellow Ticket' and looked for information about its director. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+            "cited_from": "The Yellow Ticket",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "The Yellow Ticket",
+              "She Wore a Yellow Ribbon",
+              "Abel Tarride"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "fc852459",
+            "query": "Who is the spouse of Raoul Walsh?",
+            "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+            "parent_id": "a39dddd9",
+            "depth": 1,
+            "dependencies": {
+              "[the director of The Yellow Ticket]": "e5085b63"
+            },
+            "depends_on": [
+              "e5085b63"
+            ],
+            "answer": "Not enough information",
+            "reasoning": "Max replans reached - insufficient information",
+            "cited_from": null,
+            "is_leaf": true,
+            "failed": true,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "Betrayed (1917 film)",
+              "The Yellow Ticket",
+              "Kathleen Turner",
+              "How I Met Your Mother",
+              "2018 Commonwealth Games closing ceremony"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "a39dddd9",
+            "to": "e5085b63",
+            "type": "decomposition"
+          },
+          {
+            "from": "a39dddd9",
+            "to": "fc852459",
+            "type": "decomposition"
+          },
+          {
+            "from": "e5085b63",
+            "to": "fc852459",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 1,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "Who directed The Yellow Ticket?",
+          "original_query": "Who directed The Yellow Ticket?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Raoul Walsh directed The Yellow Ticket.",
+          "reasoning": "I searched for the document that mentioned 'The Yellow Ticket' and looked for information about its director. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+          "cited_from": "The Yellow Ticket",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "The Yellow Ticket",
+            "She Wore a Yellow Ribbon",
+            "Abel Tarride"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "Who is the spouse of Raoul Walsh?",
+          "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+          "dependencies": {
+            "[the director of The Yellow Ticket]": "e5085b63"
+          },
+          "depends_on": [
+            "e5085b63"
+          ],
+          "answer": "Not enough information",
+          "reasoning": "Max replans reached - insufficient information",
+          "cited_from": null,
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "Betrayed (1917 film)",
+            "The Yellow Ticket",
+            "Kathleen Turner",
+            "How I Met Your Mother",
+            "2018 Commonwealth Games closing ceremony"
+          ],
+          "failed": true,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    },
+    {
+      "example_id": 10,
+      "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+      "initial_decomposition": [
+        "In which country were leeches first used for blood-letting?",
+        "What is the current debt of [the country where leeches began being used for blood-letting] to [your country/entity]?"
+      ],
+      "gold_answer": "about $1.18 trillion",
+      "predicted_answer": "$1.18 trillion",
+      "final_answer_reasoning": "The question asks about debt with the country where leeches began being used for blood-letting. The context states leeches were first used in China. The context also states China owed the United States $1.18 trillion as of December 2017. Therefore, the debt is $1.18 trillion.",
+      "success": true,
+      "error": null,
+      "num_documents": 20,
+      "num_reasoning_steps": 2,
+      "elapsed_time_seconds": 5.566481828689575,
+      "graph_structure": {
+        "nodes": [
+          {
+            "id": "966e1fd8",
+            "query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+            "original_query": "How much debt do we have with the country where leeches began being used for blood-letting?",
+            "parent_id": null,
+            "depth": 0,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": null,
+            "reasoning": null,
+            "cited_from": null,
+            "is_leaf": false,
+            "failed": false,
+            "num_retrieved_docs": 0,
+            "retrieved_doc_ids": [],
+            "children_ids": [
+              "f0565f53",
+              "21e54b2b"
+            ]
+          },
+          {
+            "id": "f0565f53",
+            "query": "In which country were leeches first used for blood-letting?",
+            "original_query": "In which country were leeches first used for blood-letting?",
+            "parent_id": "966e1fd8",
+            "depth": 1,
+            "dependencies": {},
+            "depends_on": [],
+            "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+            "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence directly answers the question by identifying China as the earliest mentioned location for this practice.",
+            "cited_from": "Annelid",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 3,
+            "retrieved_doc_ids": [
+              "Annelid",
+              "Annelid",
+              "Leach Railroad Station, Kentucky"
+            ],
+            "children_ids": []
+          },
+          {
+            "id": "21e54b2b",
+            "query": "What is the current debt of China to your country/entity?",
+            "original_query": "What is the current debt of [the country where leeches began being used for blood-letting] to [your country/entity]?",
+            "parent_id": "966e1fd8",
+            "depth": 1,
+            "dependencies": {
+              "[the country where leeches began being used for blood-letting]": "f0565f53"
+            },
+            "depends_on": [
+              "f0565f53"
+            ],
+            "answer": "As of December 2017, China owned approximately $1.18 trillion of the debt held by the public in the United States.",
+            "reasoning": "The question asks about China's debt to 'your country/entity'. The provided context mentions China in relation to the national debt of the United States. Specifically, it states that as of December 2017, China was the largest foreign investor, owning about $1.18 trillion of the debt held by the public in the US. This directly answers the question by identifying the amount of US debt held by China.",
+            "cited_from": "National debt of the United States",
+            "is_leaf": true,
+            "failed": false,
+            "num_retrieved_docs": 5,
+            "retrieved_doc_ids": [
+              "National debt of the United States",
+              "European Central Bank",
+              "Christ Cathedral (Garden Grove, California)",
+              "Debtor-in-possession financing",
+              "Finances of The Church of Jesus Christ of Latter-day Saints"
+            ],
+            "children_ids": []
+          }
+        ],
+        "edges": [
+          {
+            "from": "966e1fd8",
+            "to": "f0565f53",
+            "type": "decomposition"
+          },
+          {
+            "from": "966e1fd8",
+            "to": "21e54b2b",
+            "type": "decomposition"
+          },
+          {
+            "from": "f0565f53",
+            "to": "21e54b2b",
+            "type": "dependency"
+          }
+        ],
+        "metrics": {
+          "total_nodes": 3,
+          "leaf_nodes": 2,
+          "failed_nodes": 0,
+          "dependent_nodes": 1,
+          "max_depth": 1,
+          "total_edges": 3
+        }
+      },
+      "reasoning_steps": [
+        {
+          "query": "In which country were leeches first used for blood-letting?",
+          "original_query": "In which country were leeches first used for blood-letting?",
+          "dependencies": {},
+          "depends_on": [],
+          "answer": "Accounts of the use of leeches for blood-letting have come from China around 30 AD.",
+          "reasoning": "The question asks about the country where leeches were first used for blood-letting. Document Annelid explicitly states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This sentence directly answers the question by identifying China as the earliest mentioned location for this practice.",
+          "cited_from": "Annelid",
+          "num_retrieved_docs": 3,
+          "retrieved_doc_ids": [
+            "Annelid",
+            "Annelid",
+            "Leach Railroad Station, Kentucky"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        },
+        {
+          "query": "What is the current debt of China to your country/entity?",
+          "original_query": "What is the current debt of [the country where leeches began being used for blood-letting] to [your country/entity]?",
+          "dependencies": {
+            "[the country where leeches began being used for blood-letting]": "f0565f53"
+          },
+          "depends_on": [
+            "f0565f53"
+          ],
+          "answer": "As of December 2017, China owned approximately $1.18 trillion of the debt held by the public in the United States.",
+          "reasoning": "The question asks about China's debt to 'your country/entity'. The provided context mentions China in relation to the national debt of the United States. Specifically, it states that as of December 2017, China was the largest foreign investor, owning about $1.18 trillion of the debt held by the public in the US. This directly answers the question by identifying the amount of US debt held by China.",
+          "cited_from": "National debt of the United States",
+          "num_retrieved_docs": 5,
+          "retrieved_doc_ids": [
+            "National debt of the United States",
+            "European Central Bank",
+            "Christ Cathedral (Garden Grove, California)",
+            "Debtor-in-possession financing",
+            "Finances of The Church of Jesus Christ of Latter-day Saints"
+          ],
+          "failed": false,
+          "depth": 1,
+          "is_leaf": true
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_examples": 10,
+    "successful": 10,
+    "failed": 0,
+    "avg_reasoning_steps": 2.2,
+    "avg_time_seconds": 9.66544063091278,
+    "total_time_seconds": 96.65440630912781
+  }
+}

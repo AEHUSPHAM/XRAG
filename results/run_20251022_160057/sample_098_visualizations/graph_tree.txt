@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the singer of I Wanna Dance with Somebody record The Greatest Love of All?
+
+├── ✓ Who sang 'I Wanna Dance with Somebody'?
+│      → Whitney Houston sang 'I Wanna Dance with Somebody'.
+└── ✓ When was 'The Greatest Love of All' recorded by Whitney Houston?
+       → Whitney Houston's version of "Greatest Love of All" was rele...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

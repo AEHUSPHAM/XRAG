@@ -1,0 +1,20 @@
+{
+  "sample_index": 28,
+  "example_id": "2hop__52582_47867",
+  "question": "How many championships in a row were won by the person who played in the most NBA finals games?",
+  "gold_answer": "eight",
+  "question_decomposition": [
+    {
+      "id": 52582,
+      "question": "who has played in the most nba finals games",
+      "answer": "Bill Russell",
+      "paragraph_support_idx": 18
+    },
+    {
+      "id": 47867,
+      "question": "how many championships in a row did #1 win",
+      "answer": "eight",
+      "paragraph_support_idx": 9
+    }
+  ]
+}

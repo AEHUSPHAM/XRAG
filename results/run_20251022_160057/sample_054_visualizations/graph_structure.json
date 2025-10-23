@@ -1,0 +1,131 @@
+{
+  "nodes": [
+    {
+      "id": "7062622a",
+      "query": "What is the county of the location of formation of A Different Breed of Killer?",
+      "original_query": "What is the county of the location of formation of A Different Breed of Killer?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "3e34dc9a",
+        "566cd4a6",
+        "206d4fbf"
+      ]
+    },
+    {
+      "id": "3e34dc9a",
+      "query": "What is 'A Different Breed of Killer'?",
+      "original_query": "What is 'A Different Breed of Killer'?",
+      "parent_id": "7062622a",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "A Different Breed of Killer is an American deathcore band from Knoxville, Tennessee, that released their debut album, \"I, Colossus\", on April 29, 2008.",
+      "reasoning": "The question asks for information about 'A Different Breed of Killer'. Document A directly provides this information, stating it is an American deathcore band from Knoxville, Tennessee, and mentions their debut album and release date.",
+      "cited_from": "Document A",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "A Different Breed of Killer",
+        "Mongrel",
+        "On the Origin of Species"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "566cd4a6",
+      "query": "What is the location of formation of A Different Breed of Killer?",
+      "original_query": "What is the location of formation of [the entity 'A Different Breed of Killer']?",
+      "parent_id": "7062622a",
+      "depth": 1,
+      "dependencies": {
+        "[the entity 'A Different Breed of Killer']": "3e34dc9a"
+      },
+      "depends_on": [
+        "3e34dc9a"
+      ],
+      "answer": "A Different Breed of Killer is an American deathcore band from Knoxville, Tennessee.",
+      "reasoning": "The question asks for the location of formation of 'A Different Breed of Killer'. Document A explicitly states that 'A Different Breed of Killer is an American deathcore band from Knoxville, Tennessee.' This directly answers the question.",
+      "cited_from": "Document A",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "A Different Breed of Killer",
+        "Breed (community), Wisconsin",
+        "Citizen James"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "206d4fbf",
+      "query": "What is the county of Knoxville, Tennessee?",
+      "original_query": "What is the county of [the location of formation of 'A Different Breed of Killer']?",
+      "parent_id": "7062622a",
+      "depth": 1,
+      "dependencies": {
+        "[the location of formation of 'A Different Breed of Killer']": "566cd4a6"
+      },
+      "depends_on": [
+        "566cd4a6"
+      ],
+      "answer": "The county of Knoxville, Tennessee is Knox County, Tennessee.",
+      "reasoning": "The question asks for the county of Knoxville, Tennessee. I looked for a document that mentions Knoxville and its associated county. Document 'Knoxville City-County Building' states that the building houses the offices of the city government of Knoxville and the county government of Knox County, Tennessee. This directly answers the question.",
+      "cited_from": "Knoxville City-County Building",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Knoxville City-County Building",
+        "A Different Breed of Killer",
+        "Breed (community), Wisconsin"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "7062622a",
+      "to": "3e34dc9a",
+      "type": "decomposition"
+    },
+    {
+      "from": "7062622a",
+      "to": "566cd4a6",
+      "type": "decomposition"
+    },
+    {
+      "from": "3e34dc9a",
+      "to": "566cd4a6",
+      "type": "dependency"
+    },
+    {
+      "from": "7062622a",
+      "to": "206d4fbf",
+      "type": "decomposition"
+    },
+    {
+      "from": "566cd4a6",
+      "to": "206d4fbf",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 0,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?
+
+├── ✓ Who is the actress that plays Annie and Hallie in Parent Trap?
+│      → Lindsay Lohan plays the roles of Annie James and Hallie Park...
+├── ✗ What city does Lindsay Lohan live in?
+│      → Not enough information
+└── ✗ When was the Great Plague in New York City?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 2
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

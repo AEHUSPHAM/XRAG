@@ -1,0 +1,220 @@
+{
+  "example_id": 46,
+  "question": "when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?",
+  "initial_decomposition": [
+    "Who is the actress that plays Annie and Hallie in Parent Trap?",
+    "What city does [the Parent Trap actress] live in?",
+    "When was the Great Plague in [the city where the actress lives]?"
+  ],
+  "gold_answer": "1665",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The original question asks about the Great Plague in the city where Lindsay Lohan lives. The context states that there is 'Not enough information' about what city Lindsay Lohan lives in. Therefore, it's impossible to determine when the Great Plague occurred in that specific city.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 20.57273507118225,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "ff076b64",
+        "query": "when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?",
+        "original_query": "when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "0f7424c0",
+          "1ad11ef6",
+          "1fa56e50"
+        ]
+      },
+      {
+        "id": "0f7424c0",
+        "query": "Who is the actress that plays Annie and Hallie in Parent Trap?",
+        "original_query": "Who is the actress that plays Annie and Hallie in Parent Trap?",
+        "parent_id": "ff076b64",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Lindsay Lohan plays the roles of Annie James and Hallie Parker in the film The Parent Trap (1998).",
+        "reasoning": "The question asks for the actress who plays Annie and Hallie in The Parent Trap. I looked for a document that mentions 'The Parent Trap' and the actresses involved. The document 'The Parent Trap (1998 film)' explicitly states that Lindsay Lohan plays 'Annie James and Hallie Parker'.",
+        "cited_from": "The Parent Trap (1998 film)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "The Parent Trap (1998 film)",
+          "Aileen Quinn",
+          "Annie (1999 film)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "1ad11ef6",
+        "query": "What city does Lindsay Lohan live in?",
+        "original_query": "What city does [the Parent Trap actress] live in?",
+        "parent_id": "ff076b64",
+        "depth": 1,
+        "dependencies": {
+          "[the Parent Trap actress]": "0f7424c0"
+        },
+        "depends_on": [
+          "0f7424c0"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "The Parent Trap (1998 film)",
+          "2006 World Music Awards",
+          "Annie (1999 film)",
+          "Annie (1982 film)",
+          "The Door in the Wall (novel)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "1fa56e50",
+        "query": "When was the Great Plague in New York City?",
+        "original_query": "When was the Great Plague in [the city where the actress lives]?",
+        "parent_id": "ff076b64",
+        "depth": 1,
+        "dependencies": {
+          "[the city where the actress lives]": "0f7424c0"
+        },
+        "depends_on": [
+          "0f7424c0"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Black Death",
+          "Great Plague of Vienna",
+          "Black Death",
+          "Plague doctor",
+          "Great Plague of London"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "ff076b64",
+        "to": "0f7424c0",
+        "type": "decomposition"
+      },
+      {
+        "from": "ff076b64",
+        "to": "1ad11ef6",
+        "type": "decomposition"
+      },
+      {
+        "from": "0f7424c0",
+        "to": "1ad11ef6",
+        "type": "dependency"
+      },
+      {
+        "from": "ff076b64",
+        "to": "1fa56e50",
+        "type": "decomposition"
+      },
+      {
+        "from": "0f7424c0",
+        "to": "1fa56e50",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 2,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the actress that plays Annie and Hallie in Parent Trap?",
+      "original_query": "Who is the actress that plays Annie and Hallie in Parent Trap?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Lindsay Lohan plays the roles of Annie James and Hallie Parker in the film The Parent Trap (1998).",
+      "reasoning": "The question asks for the actress who plays Annie and Hallie in The Parent Trap. I looked for a document that mentions 'The Parent Trap' and the actresses involved. The document 'The Parent Trap (1998 film)' explicitly states that Lindsay Lohan plays 'Annie James and Hallie Parker'.",
+      "cited_from": "The Parent Trap (1998 film)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Parent Trap (1998 film)",
+        "Aileen Quinn",
+        "Annie (1999 film)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What city does Lindsay Lohan live in?",
+      "original_query": "What city does [the Parent Trap actress] live in?",
+      "dependencies": {
+        "[the Parent Trap actress]": "0f7424c0"
+      },
+      "depends_on": [
+        "0f7424c0"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "The Parent Trap (1998 film)",
+        "2006 World Music Awards",
+        "Annie (1999 film)",
+        "Annie (1982 film)",
+        "The Door in the Wall (novel)"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When was the Great Plague in New York City?",
+      "original_query": "When was the Great Plague in [the city where the actress lives]?",
+      "dependencies": {
+        "[the city where the actress lives]": "0f7424c0"
+      },
+      "depends_on": [
+        "0f7424c0"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Black Death",
+        "Great Plague of Vienna",
+        "Black Death",
+        "Plague doctor",
+        "Great Plague of London"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

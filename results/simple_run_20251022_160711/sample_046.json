@@ -1,0 +1,74 @@
+{
+  "example_id": 46,
+  "question": "when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?",
+  "initial_decomposition": [
+    "Who plays Annie and Hallie in Parent Trap?",
+    "What city does [the actress who plays Annie and Hallie] live in?",
+    "When was the Great Plague in [the city the actress lives in]?"
+  ],
+  "gold_answer": "1665",
+  "predicted_answer": "The provided reasoning does not contain enough information to answer the original question. While it identifies Lindsay Lohan as the actress who plays Annie and Hallie in The Parent Trap and states that the Great Plague of London occurred in 1665, it does not establish that Lindsay Lohan lives in London.",
+  "final_answer_reasoning": "The reasoning successfully identified Lindsay Lohan as the actress who plays both Annie and Hallie in The Parent Trap (A1). However, when attempting to determine the city where she lives (A2), the provided documents were insufficient. Despite this lack of information, the reasoning proceeded to identify the Great Plague of London as occurring in 1665 (A3). Since the crucial link between Lindsay Lohan's residence and London was not established, the original question cannot be definitively answered based on this reasoning.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 9.224002122879028,
+  "reasoning_steps": [
+    {
+      "query": "Who plays Annie and Hallie in Parent Trap?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Lindsay Lohan plays both Annie James and Hallie Parker in The Parent Trap (1998 film).",
+      "reasoning": "The document 'The Parent Trap (1998 film)' explicitly states that Lindsay Lohan plays the roles of Annie James and Hallie Parker, who are twin sisters in the film.",
+      "cited_from": [
+        "The Parent Trap (1998 film)"
+      ],
+      "retrieved_doc_ids": [
+        "The Parent Trap (1998 film)",
+        "Annie (1999 film)",
+        "Annie (1982 film)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What city does [the actress who plays Annie and Hallie] live in?",
+      "resolved_query": "What city does Lindsay Lohan live in?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Lindsay Lohan hosting the 2006 World Music Awards in London, England, and playing twin sisters in 'The Parent Trap' (1998 film). However, none of the documents state which city Lindsay Lohan lives in.",
+      "cited_from": [
+        "Document 2006 World Music Awards",
+        "Document The Parent Trap (1998 film)"
+      ],
+      "retrieved_doc_ids": [
+        "The Parent Trap (1998 film)",
+        "2006 World Music Awards",
+        "Annie (1999 film)",
+        "Annie (1982 film)",
+        "The Door in the Wall (novel)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When was the Great Plague in [the city the actress lives in]?",
+      "resolved_query": "When was the Great Plague in London?",
+      "dependencies": {},
+      "answer": "The Great Plague of London occurred in 1665.",
+      "reasoning": "The document 'Black Death' lists the Great Plague of London as the end of general outbreaks in Tudor and Stuart England, which occurred in 1665. The document 'Great Plague of London' mentions Samuel Pepys' diary entries from April 30th, indicating alarm about the sickness, and Daniel Defoe's fictional account, 'A Journal of the Plague Year,' published in 1722, which was based on events when the plague struck.",
+      "cited_from": [
+        "Black Death",
+        "Great Plague of London"
+      ],
+      "retrieved_doc_ids": [
+        "Black Death",
+        "Black Death",
+        "Great Plague of London"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

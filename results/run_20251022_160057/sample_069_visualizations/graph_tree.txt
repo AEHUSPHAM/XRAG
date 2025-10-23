@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When was Greece accepted into the jurisdiction that the European Economic and Social Committee applies to?
+
+├── ✓ When was Greece accepted into the European Union?
+│      → Greece joined what is now the European Union in 1981.
+└── ✓ When did the jurisdiction that the European Economic and Social Committee applies to begin?
+       → The European Economic and Social Committee was established i...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 0
+max_depth: 1
+total_edges: 2

@@ -1,0 +1,71 @@
+{
+  "example_id": 28,
+  "question": "What do most consider to be the event that ended the country that Titus Lucretius Tricipitinus held a citizenship?",
+  "initial_decomposition": [
+    "Who was Titus Lucretius Tricipitinus?",
+    "What country did [Titus Lucretius Tricipitinus] hold citizenship in?",
+    "What event ended [the country Titus Lucretius Tricipitinus held citizenship in]?"
+  ],
+  "gold_answer": "Roman Senate's grant of extraordinary powers to Octavian",
+  "predicted_answer": "The provided information does not contain enough detail to determine the event that ended the country in which Titus Lucretius Tricipitinus held citizenship.",
+  "final_answer_reasoning": "The reasoning establishes that Titus Lucretius Tricipitinus was a Roman citizen (A2) and that he was a significant figure in early Roman history, serving as Consul twice and achieving military victories (A1). However, when asked about the event that ended the country of his citizenship (A3), the response explicitly states 'Not enough information'. Therefore, despite knowing his citizenship was in Rome, the specific event that ended Rome is not provided in the given reasoning.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.803147077560425,
+  "reasoning_steps": [
+    {
+      "query": "Who was Titus Lucretius Tricipitinus?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Titus Lucretius Tricipitinus was a Roman politician and military leader who served as Roman Consul twice, in 508 BC and 504 BC, alongside Publius Valerius Poplicola. He was victorious against Lars Porsena during his first consulship and, in 504 BC, led the Roman army with Valerius against the Sabines, earning a triumph.",
+      "reasoning": "The answer is directly found in the document 'Titus Lucretius Tricipitinus'. This document provides all the necessary information about his political and military career, including his consulships and victories.",
+      "cited_from": [
+        "Titus Lucretius Tricipitinus"
+      ],
+      "retrieved_doc_ids": [
+        "Titus Lucretius Tricipitinus",
+        "Siege of Jerusalem (70 CE)",
+        "Lydia Yeamans Titus"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What country did [Titus Lucretius Tricipitinus] hold citizenship in?",
+      "resolved_query": "What country did Titus Lucretius Tricipitinus hold citizenship in?",
+      "dependencies": {},
+      "answer": "Titus Lucretius Tricipitinus held citizenship in Rome.",
+      "reasoning": "The document 'Titus Lucretius Tricipitinus' explicitly states that he was a politician and military leader in the early days of the Roman Republic and was elected Roman Consul. The term 'Roman Consul' implies citizenship within Rome. The document 'Marcia Furnilla' also mentions a marriage to 'Titus' in Rome, further associating him with the city. Therefore, based on his political and military roles within the Roman Republic, he held Roman citizenship.",
+      "cited_from": [
+        "Titus Lucretius Tricipitinus",
+        "Marcia Furnilla"
+      ],
+      "retrieved_doc_ids": [
+        "Titus Lucretius Tricipitinus",
+        "Marcia Furnilla",
+        "Titus, Alabama"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What event ended [the country Titus Lucretius Tricipitinus held citizenship in]?",
+      "resolved_query": "What event ended Rome?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss events related to Rome, such as the Siege of Jerusalem in 70 CE and the Arch of Titus, but none of them mention an event that ended Rome. Therefore, the information to answer this question is not present in the given context.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "The Fox and the Child",
+        "Siege of Jerusalem (70 CE)",
+        "Titus Andronicus (band)",
+        "Albano Carrisi",
+        "Siege of Jerusalem (70 CE)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "example_id": 9,
+  "question": "Who is the spouse of the director of The Yellow Ticket?",
+  "initial_decomposition": [
+    "Who directed The Yellow Ticket?",
+    "Who is the spouse of [the director of The Yellow Ticket]?"
+  ],
+  "gold_answer": "Miriam Cooper",
+  "predicted_answer": "There is not enough information to determine the spouse of the director of The Yellow Ticket.",
+  "final_answer_reasoning": "The first sub-question identified Raoul Walsh as the director of The Yellow Ticket. The second sub-question asked for the spouse of this director. The answer to the second sub-question stated that there was not enough information to answer this, even though it referenced 'The Yellow Ticket' as a source. Therefore, based on the provided reasoning, the spouse of the director of The Yellow Ticket cannot be identified.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.8342790603637695,
+  "reasoning_steps": [
+    {
+      "query": "Who directed The Yellow Ticket?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": [
+        "The Yellow Ticket"
+      ],
+      "retrieved_doc_ids": [
+        "The Yellow Ticket",
+        "She Wore a Yellow Ribbon",
+        "Abel Tarride"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the spouse of [the director of The Yellow Ticket]?",
+      "resolved_query": "Who is the spouse of Raoul Walsh?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Raoul Walsh as a director for 'Betrayed (1917 film)' and 'The Yellow Ticket'. However, none of the documents contain any information about his personal life, including his spouse.",
+      "cited_from": [
+        "Betrayed (1917 film)",
+        "The Yellow Ticket"
+      ],
+      "retrieved_doc_ids": [
+        "Betrayed (1917 film)",
+        "The Yellow Ticket",
+        "Kathleen Turner",
+        "How I Met Your Mother",
+        "2018 Commonwealth Games closing ceremony"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

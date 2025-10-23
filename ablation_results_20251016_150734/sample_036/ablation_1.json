@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__136052_749201",
+  "question": "What language is used by the person after whom the Panizzi lectures are named?",
+  "removed_document_id": "Anthony Panizzi",
+  "removed_document_title": "Anthony Panizzi",
+  "num_docs_in_ablation": 16,
+  "final_answer": "The provided context does not contain information about the primary language of Anthony Panizzi.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who are the Panizzi lectures named after?",
+      "query": "Who are the Panizzi lectures named after?",
+      "query_for_relevance": "Who are the Panizzi lectures named after?",
+      "retrieved_docs": [
+        {
+          "id": "Panizzi Lectures",
+          "text": "The Panizzi Lectures are a series of annual lectures given at the British Library by \"eminent scholars of the book\" and named after the librarian Anthony Panizzi. They are considered one of the major British bibliographical lecture series alongside the Sandars Lectures at the University of Cambridge and the Lyell Lectures at Oxford University.",
+          "score": 0.65380859375
+        },
+        {
+          "id": "Olympic Games ceremony",
+          "text": "Each country's delegation is led by a sign with the name of their country and by their nation's flag. Traditionally, Greece always enters first and leads the parade because of its historical status as the progenitor of the Olympics, and the host nation enters last. All other participating teams enter after Greece and before the host nation, in order according to a language selected by the organizing committee for those games, which is usually the dominant language in the area of the host city. Announcers announce each country's name in English, French and the dominant language of the area of the host city, if neither English nor French is the dominant language.",
+          "score": 0.267578125
+        },
+        {
+          "id": "Southern Europe",
+          "text": "The most widely spoken family of languages in southern Europe are the Romance languages, the heirs of Latin, which have spread from the Italian peninsula, and are emblematic of Southwestern Europe. (See the Latin Arch.) By far the most common romance languages in Southern Europe are: Italian, which is spoken by over 50 million people in Italy, San Marino, and the Vatican; and Spanish, which is spoken by over 40 million people in Spain and Gibraltar. Other common romance languages include: Romanian, which is spoken in Romania and Moldova; Portuguese, which is spoken in Portugal; Catalan, which is spoken in eastern Spain; and Galician, which is spoken in northwestern Spain.",
+          "score": 0.2445068359375
+        }
+      ],
+      "answer": "The Panizzi lectures are named after the librarian Anthony Panizzi."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What was the primary language of that person?",
+      "query": "What was the primary language of that person?\n\nPrevious context:  The Panizzi lectures are named after the librarian Anthony Panizzi.",
+      "query_for_relevance": "What was the primary language of that person?",
+      "retrieved_docs": [
+        {
+          "id": "Panizzi Lectures",
+          "text": "The Panizzi Lectures are a series of annual lectures given at the British Library by \"eminent scholars of the book\" and named after the librarian Anthony Panizzi. They are considered one of the major British bibliographical lecture series alongside the Sandars Lectures at the University of Cambridge and the Lyell Lectures at Oxford University.",
+          "score": 0.74169921875
+        },
+        {
+          "id": "Ottoman Empire",
+          "text": "Ottoman Turkish was the official language of the Empire. It was an Oghuz Turkic language highly influenced by Persian and Arabic. The Ottomans had several influential languages: Turkish, spoken by the majority of the people in Anatolia and by the majority of Muslims of the Balkans except in Albania and Bosnia; Persian, only spoken by the educated; Arabic, spoken mainly in Arabia, North Africa, Iraq, Kuwait, the Levant and parts of the Horn of Africa; and Somali throughout the Horn of Africa. In the last two centuries, usage of these became limited, though, and specific: Persian served mainly as a literary language for the educated, while Arabic was used for religious rites.",
+          "score": 0.388916015625
+        },
+        {
+          "id": "Languages of South America",
+          "text": "Spanish is the majority language of South America, by a small margin. Portuguese, with slightly fewer speakers than Spanish, is the second most spoken language on the continent.",
+          "score": 0.3798828125
+        }
+      ],
+      "answer": "The provided context does not contain information about Anthony Panizzi's primary language."
+    }
+  ],
+  "gct_score": 0.10926806311782902,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4204641779263814,
+      "p_entail": 0.9972127079963684,
+      "faithfulness_impact": 0.3193359375,
+      "link_score": 0.1338950746345086,
+      "query_used": "Who are the Panizzi lectures named after?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4061600665251414,
+      "p_entail": 0.9925591945648193,
+      "faithfulness_impact": 0.22119140625,
+      "link_score": 0.0891706408926017,
+      "query_used": "What was the primary language of that person?"
+    }
+  ]
+}

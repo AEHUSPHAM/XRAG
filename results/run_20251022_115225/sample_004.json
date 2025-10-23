@@ -1,0 +1,204 @@
+{
+  "example_id": 4,
+  "question": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+  "initial_decomposition": [
+    "Who is Alfred Seaman?",
+    "What county was Alfred Seaman born in?",
+    "What is Rhapsody No. 1 named after and inspired by?",
+    "Who composed Rhapsody No. 1, which is named after and inspired by #2?"
+  ],
+  "gold_answer": "Ralph Vaughan Williams",
+  "predicted_answer": "Sir Frederick Ashton",
+  "final_answer_reasoning": "The original question asks for the composer of Rhapsody No. 1, which is named after and inspired by the county where Alfred Seaman was born. The context states that Alfred Seaman was born in Norfolk. However, another question clarifies that Rhapsody No. 1 is named after and inspired by Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\", and Sir Frederick Ashton composed Rhapsody. The question seems to conflate two different inspirations/namesakes for Rhapsody No. 1. Given the direct question about the composer of Rhapsody No. 1, and the context explicitly stating who composed it, Sir Frederick Ashton is the composer. The information about Alfred Seaman and Norfolk appears to be a distractor or a misunderstanding in the question's premise.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 8.572041988372803,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "8866fc51",
+        "query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+        "original_query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "d395d502",
+          "9b53409b",
+          "dc040390",
+          "26cfd912"
+        ]
+      },
+      {
+        "id": "d395d502",
+        "query": "Who is Alfred Seaman?",
+        "original_query": "Who is Alfred Seaman?",
+        "parent_id": "8866fc51",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in several other locations.",
+        "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. The document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+        "cited_from": "Alfred Seaman",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      },
+      {
+        "id": "9b53409b",
+        "query": "What county was Alfred Seaman born in?",
+        "original_query": "What county was Alfred Seaman born in?",
+        "parent_id": "8866fc51",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Alfred Seaman was born in Norfolk.",
+        "reasoning": "The question asks about the county Alfred Seaman was born in. I searched the provided documents for information about Alfred Seaman's birthplace. Document 'Alfred Seaman' explicitly states, 'Alfred Seaman was born in Norfolk in 1844.' This document directly answers the question.",
+        "cited_from": "Alfred Seaman",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "dc040390",
+        "query": "What is Rhapsody No. 1 named after and inspired by?",
+        "original_query": "What is Rhapsody No. 1 named after and inspired by?",
+        "parent_id": "8866fc51",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Rhapsody is named after and based on Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\".",
+        "reasoning": "The question asks what Rhapsody No. 1 is named after and inspired by. I looked for information about a composition titled \"Rhapsody\" and found Document Rhapsody (Ashton). This document explicitly states that \"Rhapsody is a one act ballet by Sir Frederick Ashton, based on Sergei Rachmaninoff's 'Rhapsody on a Theme of Paganini'.\" This directly answers the question about what it is based on and implies its naming.",
+        "cited_from": "Rhapsody (Ashton)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "26cfd912",
+        "query": "Who composed Rhapsody No. 1, which is named after and inspired by Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\"?",
+        "original_query": "Who composed Rhapsody No. 1, which is named after and inspired by #2?",
+        "parent_id": "8866fc51",
+        "depth": 1,
+        "dependencies": {
+          "#2": "9b53409b"
+        },
+        "depends_on": [
+          "9b53409b"
+        ],
+        "answer": "Sir Frederick Ashton composed Rhapsody.",
+        "reasoning": "The question asks who composed Rhapsody No. 1, which is named after and inspired by Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\". Document Rhapsody (Ashton) explicitly states that \"Rhapsody is a one act ballet by Sir Frederick Ashton, based on Sergei Rachmaninoff's 'Rhapsody on a Theme of Paganini'\". This directly answers the question by identifying the composer and the inspiration for the ballet.",
+        "cited_from": "Rhapsody (Ashton)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "8866fc51",
+        "to": "d395d502",
+        "type": "decomposition"
+      },
+      {
+        "from": "8866fc51",
+        "to": "9b53409b",
+        "type": "decomposition"
+      },
+      {
+        "from": "8866fc51",
+        "to": "dc040390",
+        "type": "decomposition"
+      },
+      {
+        "from": "8866fc51",
+        "to": "26cfd912",
+        "type": "decomposition"
+      },
+      {
+        "from": "9b53409b",
+        "to": "26cfd912",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 5,
+      "leaf_nodes": 4,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Alfred Seaman?",
+      "original_query": "Who is Alfred Seaman?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in several other locations.",
+      "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. The document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+      "cited_from": "Alfred Seaman",
+      "num_retrieved_docs": 5,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What county was Alfred Seaman born in?",
+      "original_query": "What county was Alfred Seaman born in?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Alfred Seaman was born in Norfolk.",
+      "reasoning": "The question asks about the county Alfred Seaman was born in. I searched the provided documents for information about Alfred Seaman's birthplace. Document 'Alfred Seaman' explicitly states, 'Alfred Seaman was born in Norfolk in 1844.' This document directly answers the question.",
+      "cited_from": "Alfred Seaman",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is Rhapsody No. 1 named after and inspired by?",
+      "original_query": "What is Rhapsody No. 1 named after and inspired by?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Rhapsody is named after and based on Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\".",
+      "reasoning": "The question asks what Rhapsody No. 1 is named after and inspired by. I looked for information about a composition titled \"Rhapsody\" and found Document Rhapsody (Ashton). This document explicitly states that \"Rhapsody is a one act ballet by Sir Frederick Ashton, based on Sergei Rachmaninoff's 'Rhapsody on a Theme of Paganini'.\" This directly answers the question about what it is based on and implies its naming.",
+      "cited_from": "Rhapsody (Ashton)",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who composed Rhapsody No. 1, which is named after and inspired by Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\"?",
+      "original_query": "Who composed Rhapsody No. 1, which is named after and inspired by #2?",
+      "dependencies": {
+        "#2": "9b53409b"
+      },
+      "depends_on": [
+        "9b53409b"
+      ],
+      "answer": "Sir Frederick Ashton composed Rhapsody.",
+      "reasoning": "The question asks who composed Rhapsody No. 1, which is named after and inspired by Sergei Rachmaninoff's \"Rhapsody on a Theme of Paganini\". Document Rhapsody (Ashton) explicitly states that \"Rhapsody is a one act ballet by Sir Frederick Ashton, based on Sergei Rachmaninoff's 'Rhapsody on a Theme of Paganini'\". This directly answers the question by identifying the composer and the inspiration for the ballet.",
+      "cited_from": "Rhapsody (Ashton)",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

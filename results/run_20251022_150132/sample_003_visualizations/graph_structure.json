@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "ec087337",
+      "query": "When did the publisher of Tetrisphere unveil their new systems?",
+      "original_query": "When did the publisher of Tetrisphere unveil their new systems?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "0ff5013c",
+        "9d805c4d"
+      ]
+    },
+    {
+      "id": "0ff5013c",
+      "query": "Who is the publisher of Tetrisphere?",
+      "original_query": "Who is the publisher of Tetrisphere?",
+      "parent_id": "ec087337",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nintendo obtained the publishing rights for Tetrisphere.",
+      "reasoning": "The question asks about the publisher of Tetrisphere. I looked for information related to the publishing of Tetrisphere. The document 'Tetrisphere' states that 'After Nintendo obtained its publishing rights, \"Tetrisphere\" was reworked for the N64 and released on the platform...'. This directly answers who obtained the publishing rights.",
+      "cited_from": "Tetrisphere",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "9d805c4d",
+      "query": "When did [the publisher of Tetrisphere] unveil their new systems?",
+      "original_query": "When did [the publisher of Tetrisphere] unveil their new systems?",
+      "parent_id": "ec087337",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nintendo unveiled the American version of its Famicom at the June 1985 Consumer Electronics Show (CES).",
+      "reasoning": "The previous answer established that Nintendo is the publisher of Tetrisphere. The sub-query asks when Nintendo unveiled their new systems. The document 'Nintendo Entertainment System' states that Nintendo unveiled the American version of its Famicom at the June 1985 Consumer Electronics Show (CES). This directly answers the question.",
+      "cited_from": "Nintendo Entertainment System",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "ec087337",
+      "to": "0ff5013c",
+      "type": "decomposition"
+    },
+    {
+      "from": "ec087337",
+      "to": "9d805c4d",
+      "type": "decomposition"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 0,
+    "max_depth": 1,
+    "total_edges": 2
+  }
+}

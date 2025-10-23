@@ -1,0 +1,132 @@
+{
+  "example_id": 9,
+  "question": "Who is the spouse of the director of The Yellow Ticket?",
+  "initial_decomposition": [
+    "Who directed The Yellow Ticket?",
+    "Who is the spouse of #1?"
+  ],
+  "gold_answer": "Miriam Cooper",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Raoul Walsh directed The Yellow Ticket. However, when asked about the spouse of Raoul Walsh, the provided information is 'Not enough information'. Therefore, the spouse of the director of The Yellow Ticket cannot be determined from the given context.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.341645002365112,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "86e27db6",
+        "query": "Who is the spouse of the director of The Yellow Ticket?",
+        "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "239d8f5c",
+          "9221ee2e"
+        ]
+      },
+      {
+        "id": "239d8f5c",
+        "query": "Who directed The Yellow Ticket?",
+        "original_query": "Who directed The Yellow Ticket?",
+        "parent_id": "86e27db6",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Raoul Walsh directed The Yellow Ticket.",
+        "reasoning": "I looked for the director of the film titled 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+        "cited_from": "The Yellow Ticket",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "9221ee2e",
+        "query": "Who is the spouse of Raoul Walsh?",
+        "original_query": "Who is the spouse of #1?",
+        "parent_id": "86e27db6",
+        "depth": 1,
+        "dependencies": {
+          "#1": "239d8f5c"
+        },
+        "depends_on": [
+          "239d8f5c"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "86e27db6",
+        "to": "239d8f5c",
+        "type": "decomposition"
+      },
+      {
+        "from": "86e27db6",
+        "to": "9221ee2e",
+        "type": "decomposition"
+      },
+      {
+        "from": "239d8f5c",
+        "to": "9221ee2e",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "I looked for the director of the film titled 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": "The Yellow Ticket",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the spouse of Raoul Walsh?",
+      "original_query": "Who is the spouse of #1?",
+      "dependencies": {
+        "#1": "239d8f5c"
+      },
+      "depends_on": [
+        "239d8f5c"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

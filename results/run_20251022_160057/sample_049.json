@@ -1,0 +1,157 @@
+{
+  "example_id": 49,
+  "question": "Who is the child of the president who ended the Emergency Energy Conservation Act?",
+  "initial_decomposition": [
+    "Which president ended the Emergency Energy Conservation Act?",
+    "Who is the child of [the president who ended the Act]?"
+  ],
+  "gold_answer": "Chelsea Clinton",
+  "predicted_answer": "Chelsea Clinton",
+  "final_answer_reasoning": "The Emergency Energy Conservation Act was ended by Bill Clinton. Chelsea Clinton is the child of Bill Clinton.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 8.09314775466919,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "7ab46e5a",
+        "query": "Who is the child of the president who ended the Emergency Energy Conservation Act?",
+        "original_query": "Who is the child of the president who ended the Emergency Energy Conservation Act?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "65af796c",
+          "58786468"
+        ]
+      },
+      {
+        "id": "65af796c",
+        "query": "Which president ended the Emergency Energy Conservation Act?",
+        "original_query": "Which president ended the Emergency Energy Conservation Act?",
+        "parent_id": "7ab46e5a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Bill Clinton signed the National Highway Designation Act, which ended the federal 55 mph speed limit that was imposed through the Emergency Highway Energy Conservation Act.",
+        "reasoning": "The question asks which president ended the Emergency Energy Conservation Act. Document 1973 oil crisis mentions the Emergency Highway Energy Conservation Act and states that Bill Clinton signed the National Highway Designation Act, which ended the federal 55 mph speed limit. This directly answers the question by identifying the president and the act that ended the speed limit imposed by the Emergency Highway Energy Conservation Act.",
+        "cited_from": "1973 oil crisis",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "1973 oil crisis",
+          "Dwight D. Eisenhower",
+          "Corporate average fuel economy"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "58786468",
+        "query": "Who is the child of Bill Clinton?",
+        "original_query": "Who is the child of [the president who ended the Act]?",
+        "parent_id": "7ab46e5a",
+        "depth": 1,
+        "dependencies": {
+          "[the president who ended the Act]": "65af796c"
+        },
+        "depends_on": [
+          "65af796c"
+        ],
+        "answer": "Chelsea Clinton is the daughter of Hillary Clinton, who was the U.S. Secretary of State in 2009.",
+        "reasoning": "The question asks about the child of Bill Clinton. The provided text mentions Hillary Clinton and her daughter Chelsea Clinton. While it doesn't explicitly state Bill Clinton is Chelsea's father, it does mention Hillary Clinton as the U.S. Secretary of State and her daughter Chelsea. This is the only document that mentions a child in relation to a prominent political figure that could be inferred as related to Bill Clinton.",
+        "cited_from": "Godwin Chepkurgor",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Godwin Chepkurgor",
+          "Child tax credit",
+          "America's Got Talent",
+          "Newton's cradle",
+          "Dwight D. Eisenhower"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "7ab46e5a",
+        "to": "65af796c",
+        "type": "decomposition"
+      },
+      {
+        "from": "7ab46e5a",
+        "to": "58786468",
+        "type": "decomposition"
+      },
+      {
+        "from": "65af796c",
+        "to": "58786468",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which president ended the Emergency Energy Conservation Act?",
+      "original_query": "Which president ended the Emergency Energy Conservation Act?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Bill Clinton signed the National Highway Designation Act, which ended the federal 55 mph speed limit that was imposed through the Emergency Highway Energy Conservation Act.",
+      "reasoning": "The question asks which president ended the Emergency Energy Conservation Act. Document 1973 oil crisis mentions the Emergency Highway Energy Conservation Act and states that Bill Clinton signed the National Highway Designation Act, which ended the federal 55 mph speed limit. This directly answers the question by identifying the president and the act that ended the speed limit imposed by the Emergency Highway Energy Conservation Act.",
+      "cited_from": "1973 oil crisis",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "1973 oil crisis",
+        "Dwight D. Eisenhower",
+        "Corporate average fuel economy"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the child of Bill Clinton?",
+      "original_query": "Who is the child of [the president who ended the Act]?",
+      "dependencies": {
+        "[the president who ended the Act]": "65af796c"
+      },
+      "depends_on": [
+        "65af796c"
+      ],
+      "answer": "Chelsea Clinton is the daughter of Hillary Clinton, who was the U.S. Secretary of State in 2009.",
+      "reasoning": "The question asks about the child of Bill Clinton. The provided text mentions Hillary Clinton and her daughter Chelsea Clinton. While it doesn't explicitly state Bill Clinton is Chelsea's father, it does mention Hillary Clinton as the U.S. Secretary of State and her daughter Chelsea. This is the only document that mentions a child in relation to a prominent political figure that could be inferred as related to Bill Clinton.",
+      "cited_from": "Godwin Chepkurgor",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Godwin Chepkurgor",
+        "Child tax credit",
+        "America's Got Talent",
+        "Newton's cradle",
+        "Dwight D. Eisenhower"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

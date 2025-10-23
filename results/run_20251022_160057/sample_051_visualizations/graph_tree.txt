@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Since what time has the creator of swift remained profitable?
+
+├── ✓ Who is the creator of Swift?
+│      → Apple intended Swift to support many core concepts associate...
+└── ✓ When did Apple start earning profits?
+       → Apple has remained profitable since Steve Jobs' return and t...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When was the city where Howdy Holmes was born founded?
+
+├── ✓ Where was Howdy Holmes born?
+│      → Howdy Holmes was born in Ann Arbor, Michigan.
+└── ✓ When was Ann Arbor, Michigan founded?
+       → Ann Arbor, Michigan was founded in 1824.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

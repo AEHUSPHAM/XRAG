@@ -1,0 +1,52 @@
+{
+  "example_id": 67,
+  "question": "What is the name of the castle in the city where Josef Lada resided when he died?",
+  "initial_decomposition": [
+    "In which city did Josef Lada reside when he died?",
+    "What is the name of the castle in [the city where Josef Lada died]?"
+  ],
+  "gold_answer": "Prague Castle",
+  "predicted_answer": "Prague Castle",
+  "final_answer_reasoning": "The original question asks for the name of the castle in the city where Josef Lada resided when he died. The first step identified that Josef Lada died in Prague. The second step then identified the castle in Prague as Prague Castle. Therefore, the name of the castle in the city where Josef Lada resided when he died is Prague Castle.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.043884038925171,
+  "reasoning_steps": [
+    {
+      "query": "In which city did Josef Lada reside when he died?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Josef Lada died in Prague.",
+      "reasoning": "The document 'Josef Lada' explicitly states that Josef Lada died in Prague. No other documents are needed to answer this question.",
+      "cited_from": [
+        "Josef Lada"
+      ],
+      "retrieved_doc_ids": [
+        "Josef Lada",
+        "Archduke Franz Josef of Austria, Prince of Tuscany",
+        "Josef Jungmann"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the name of the castle in [the city where Josef Lada died]?",
+      "resolved_query": "What is the name of the castle in Prague?",
+      "dependencies": {},
+      "answer": "Prague Castle",
+      "reasoning": "The document 'Prague Castle' explicitly states that 'Prague Castle' is located in Prague, Czech Republic. The question asks for the name of the castle in Prague. Therefore, the answer is Prague Castle.",
+      "cited_from": [
+        "Prague Castle"
+      ],
+      "retrieved_doc_ids": [
+        "Prague Castle",
+        "Peqin Castle",
+        "Mearns Castle"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "85d9c4e2",
+      "query": "What is the death place of Adolf Frederick of the country holding the 2014 football season having the sports team with Marcus M\u00e5rtensson as a member ?",
+      "original_query": "What is the death place of Adolf Frederick of the country holding the 2014 football season having the sports team with Marcus M\u00e5rtensson as a member ?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "626bafaa",
+        "8f167e3d",
+        "a68d2d3d",
+        "01b124b2"
+      ]
+    },
+    {
+      "id": "626bafaa",
+      "query": "Which country held the 2014 football season?",
+      "original_query": "Which country held the 2014 football season?",
+      "parent_id": "85d9c4e2",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Sweden held the 2014 football season.",
+      "reasoning": "The question asks about the country that held the 2014 football season. Document 2014 Superettan explicitly states that the 2014 Superettan was part of the 2014 Swedish football season and that Superettan is Sweden's second-tier football league. This directly answers the question.",
+      "cited_from": "2014 Superettan",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "2014 Superettan",
+        "Draft Day",
+        "Jarkko M\u00e4\u00e4tt\u00e4"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "8f167e3d",
+      "query": "Which sports team in Sweden had Marcus M\u00e5rtensson as a member?",
+      "original_query": "Which sports team in [the country holding the 2014 football season] had Marcus M\u00e5rtensson as a member?",
+      "parent_id": "85d9c4e2",
+      "depth": 1,
+      "dependencies": {
+        "[the country holding the 2014 football season]": "626bafaa"
+      },
+      "depends_on": [
+        "626bafaa"
+      ],
+      "answer": "Marcus M\u00e5rtensson plays for Stafsinge IF on loan from Falkenbergs FF.",
+      "reasoning": "The question asks about a sports team in Sweden that Marcus M\u00e5rtensson was a member of. The document 'Marcus M\u00e5rtensson' explicitly states that he plays for Stafsinge IF and is on loan from Falkenbergs FF. Both are football clubs, and the context mentions he is a Swedish footballer, implying these teams are in Sweden.",
+      "cited_from": "Marcus M\u00e5rtensson",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Marcus M\u00e5rtensson",
+        "Tobias Nilsson",
+        "Jarkko M\u00e4\u00e4tt\u00e4"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "a68d2d3d",
+      "query": "Who is Adolf Frederick of Stafsinge IF?",
+      "original_query": "Who is Adolf Frederick of [the sports team with Marcus M\u00e5rtensson as a member]?",
+      "parent_id": "85d9c4e2",
+      "depth": 1,
+      "dependencies": {
+        "[the sports team with Marcus M\u00e5rtensson as a member]": "8f167e3d"
+      },
+      "depends_on": [
+        "8f167e3d"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Prince Frederick Adolf, Duke of \u00d6sterg\u00f6tland",
+        "Marcus M\u00e5rtensson",
+        "Georg Haupt",
+        "University of Notre Dame",
+        "McCurdy Field"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "01b124b2",
+      "query": "What is the death place of Adolf Frederick of Stafsinge IF?",
+      "original_query": "What is the death place of [Adolf Frederick]?",
+      "parent_id": "85d9c4e2",
+      "depth": 1,
+      "dependencies": {
+        "[Adolf Frederick]": "a68d2d3d"
+      },
+      "depends_on": [
+        "a68d2d3d"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Prince Frederick Adolf, Duke of \u00d6sterg\u00f6tland",
+        "Marcus M\u00e5rtensson",
+        "McCurdy Field",
+        "Georg Haupt",
+        "Horseed FC"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "85d9c4e2",
+      "to": "626bafaa",
+      "type": "decomposition"
+    },
+    {
+      "from": "85d9c4e2",
+      "to": "8f167e3d",
+      "type": "decomposition"
+    },
+    {
+      "from": "626bafaa",
+      "to": "8f167e3d",
+      "type": "dependency"
+    },
+    {
+      "from": "85d9c4e2",
+      "to": "a68d2d3d",
+      "type": "decomposition"
+    },
+    {
+      "from": "8f167e3d",
+      "to": "a68d2d3d",
+      "type": "dependency"
+    },
+    {
+      "from": "85d9c4e2",
+      "to": "01b124b2",
+      "type": "decomposition"
+    },
+    {
+      "from": "a68d2d3d",
+      "to": "01b124b2",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 5,
+    "leaf_nodes": 4,
+    "failed_nodes": 2,
+    "dependent_nodes": 3,
+    "max_depth": 1,
+    "total_edges": 7
+  }
+}

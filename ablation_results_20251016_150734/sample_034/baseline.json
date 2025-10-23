@@ -1,0 +1,140 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__160187_350741",
+  "question": "What language did the leader of the least radicalized faction use?",
+  "final_answer": "The provided context does not contain information about what language Liu Shaoqi, the leader of the least radicalized faction, used.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What are the different factions?",
+      "query": "What are the different factions?",
+      "query_for_relevance": "What are the different factions?",
+      "retrieved_docs": [
+        {
+          "id": "Great Leap Forward",
+          "text": "Within the Party, there were major debates about redistribution. A moderate faction within the party and Politburo member Liu Shaoqi argued that change should be gradual and any collectivization of the peasantry should wait until industrialization, which could provide the agricultural machinery for mechanized farming. A more radical faction led by Mao Zedong argued that the best way to finance industrialization was for the government to take control of agriculture, thereby establishing a monopoly over grain distribution and supply. This would allow the state to buy at a low price and sell much higher, thus raising the capital necessary for the industrialization of the country.",
+          "score": 0.469970703125
+        },
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.412353515625
+        },
+        {
+          "id": "Dialect",
+          "text": "Unlike most languages that use alphabets to indicate the pronunciation, Chinese characters have developed from logograms that do not always give hints to its pronunciation. Although the written characters remained relatively consistent for the last two thousand years, the pronunciation and grammar in different regions has developed to an extent that the varieties of the spoken language are often mutually unintelligible. As a series of migration to the south throughout the history, the regional languages of the south, including Xiang, Wu, Gan, Min, Yue (Cantonese), and Hakka often show traces of Old Chinese or Middle Chinese. From the Ming dynasty onward, Beijing has been the capital of China and the dialect spoken in Beijing has had the most prestige among other varieties. With the founding of the Republic of China, Standard Mandarin was designated as the official language, based on the spoken language of Beijing. Since then, other spoken varieties are regarded as fangyan (dialects). Cantonese is still the most commonly used language in Hong Kong, Macau and among some overseas Chinese communities, whereas Southern Min has been accepted in Taiwan as an important local language along with Mandarin.",
+          "score": 0.392578125
+        }
+      ],
+      "answer": "The different factions mentioned in the context include a moderate faction and a radical faction within the Party, and the radicals and moderates within the Congress."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which of these factions is the least radicalized?",
+      "query": "Which of these factions is the least radicalized?\n\nPrevious context:  The different factions mentioned in the context include a moderate faction and a radical faction within the Party, and the radicals and moderates within the Congress.",
+      "query_for_relevance": "Which of these factions is the least radicalized?",
+      "retrieved_docs": [
+        {
+          "id": "Great Leap Forward",
+          "text": "Within the Party, there were major debates about redistribution. A moderate faction within the party and Politburo member Liu Shaoqi argued that change should be gradual and any collectivization of the peasantry should wait until industrialization, which could provide the agricultural machinery for mechanized farming. A more radical faction led by Mao Zedong argued that the best way to finance industrialization was for the government to take control of agriculture, thereby establishing a monopoly over grain distribution and supply. This would allow the state to buy at a low price and sell much higher, thus raising the capital necessary for the industrialization of the country.",
+          "score": 0.458984375
+        },
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.420166015625
+        },
+        {
+          "id": "Languages of South America",
+          "text": "Spanish is the majority language of South America, by a small margin. Portuguese, with slightly fewer speakers than Spanish, is the second most spoken language on the continent.",
+          "score": 0.36181640625
+        }
+      ],
+      "answer": "The moderate faction within the Party is the least radicalized, as they argued that change should be gradual and collectivization should wait until industrialization."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who is the leader of that faction?",
+      "query": "Who is the leader of that faction?\n\nPrevious context:  The different factions mentioned in the context include a moderate faction and a radical faction within the Party, and the radicals and moderates within the Congress. The moderate faction within the Party is the least radicalized, as they argued that change should be gradual and collectivization should wait until industrialization.",
+      "query_for_relevance": "Who is the leader of that faction?",
+      "retrieved_docs": [
+        {
+          "id": "Great Leap Forward",
+          "text": "Within the Party, there were major debates about redistribution. A moderate faction within the party and Politburo member Liu Shaoqi argued that change should be gradual and any collectivization of the peasantry should wait until industrialization, which could provide the agricultural machinery for mechanized farming. A more radical faction led by Mao Zedong argued that the best way to finance industrialization was for the government to take control of agriculture, thereby establishing a monopoly over grain distribution and supply. This would allow the state to buy at a low price and sell much higher, thus raising the capital necessary for the industrialization of the country.",
+          "score": 0.61083984375
+        },
+        {
+          "id": "1993 Russian constitutional crisis",
+          "text": "The ninth congress, which opened on March 26, began with an extraordinary session of the Congress of People's Deputies taking up discussions of emergency measures to defend the constitution, including impeachment of President Yeltsin. Yeltsin conceded that he had made mistakes and reached out to swing voters in parliament. Yeltsin narrowly survived an impeachment vote on March 28, votes for impeachment falling 72 short of the 689 votes needed for a 2/3 majority. The similar proposal to dismiss Ruslan Khasbulatov, the chairman of the Supreme Soviet was defeated by a wider margin (339 in favour of the motion), though 614 deputies had initially been in favour of including the re-election of the chairman in the agenda, a tell-tale sign of the weakness of Khasbulatov's own positions (517 votes for would have sufficed to dismiss the speaker).By the time of the ninth Congress, the legislative branch was dominated by the joint communist-nationalist Russian Unity bloc, which included representatives of the CPRF and the Fatherland faction (communists, retired military personnel, and other deputies of a socialist orientation), Agrarian Union, and the faction \"Russia\" led by Sergey Baburin. Together with more 'centrist' groups (e.g. 'Change' (\u0421\u043c\u0435\u043d\u0430)), the Yeltsin supporters ('Democratic Russia', 'Radical democrats') were clearly left in the minority.",
+          "score": 0.47314453125
+        },
+        {
+          "id": "History of India",
+          "text": "Bal Gangadhar Tilak, an Indian nationalist leader, declared Swaraj as the destiny of the nation. His popular sentence \"Swaraj is my birthright, and I shall have it\" became the source of inspiration for Indians. Tilak was backed by rising public leaders like Bipin Chandra Pal and Lala Lajpat Rai, who held the same point of view. Under them, India's three big provinces \u2013 Maharashtra, Bengal and Punjab, India shaped the demand of the people and India's nationalism. In 1907, the Congress was split into two factions: The radicals, led by Tilak, advocated civil agitation and direct revolution to overthrow the British Empire and the abandonment of all things British. The moderates, led by leaders like Dadabhai Naoroji and Gopal Krishna Gokhale, on the other hand wanted reform within the framework of British rule.",
+          "score": 0.370849609375
+        }
+      ],
+      "answer": "The leader of that faction is Politburo member Liu Shaoqi."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What language did that leader use?",
+      "query": "What language did that leader use?\n\nPrevious context:  The different factions mentioned in the context include a moderate faction and a radical faction within the Party, and the radicals and moderates within the Congress. The moderate faction within the Party is the least radicalized, as they argued that change should be gradual and collectivization should wait until industrialization. The leader of that faction is Politburo member Liu Shaoqi.",
+      "query_for_relevance": "What language did that leader use?",
+      "retrieved_docs": [
+        {
+          "id": "Great Leap Forward",
+          "text": "Within the Party, there were major debates about redistribution. A moderate faction within the party and Politburo member Liu Shaoqi argued that change should be gradual and any collectivization of the peasantry should wait until industrialization, which could provide the agricultural machinery for mechanized farming. A more radical faction led by Mao Zedong argued that the best way to finance industrialization was for the government to take control of agriculture, thereby establishing a monopoly over grain distribution and supply. This would allow the state to buy at a low price and sell much higher, thus raising the capital necessary for the industrialization of the country.",
+          "score": 0.693359375
+        },
+        {
+          "id": "Bombard the Headquarters",
+          "text": "It is commonly believed that this \"big-character poster\" directly targeted Chinese President Liu Shaoqi and senior leader Deng Xiaoping, who were then in charge of Chinese government's daily affairs and who tried to cool down the mass hysteria which had been coming into shape in several universities in Beijing since the May 16 Notice, through which Mao officially launched the Cultural Revolution, was issued.",
+          "score": 0.465087890625
+        },
+        {
+          "id": "Dialect",
+          "text": "Unlike most languages that use alphabets to indicate the pronunciation, Chinese characters have developed from logograms that do not always give hints to its pronunciation. Although the written characters remained relatively consistent for the last two thousand years, the pronunciation and grammar in different regions has developed to an extent that the varieties of the spoken language are often mutually unintelligible. As a series of migration to the south throughout the history, the regional languages of the south, including Xiang, Wu, Gan, Min, Yue (Cantonese), and Hakka often show traces of Old Chinese or Middle Chinese. From the Ming dynasty onward, Beijing has been the capital of China and the dialect spoken in Beijing has had the most prestige among other varieties. With the founding of the Republic of China, Standard Mandarin was designated as the official language, based on the spoken language of Beijing. Since then, other spoken varieties are regarded as fangyan (dialects). Cantonese is still the most commonly used language in Hong Kong, Macau and among some overseas Chinese communities, whereas Southern Min has been accepted in Taiwan as an important local language along with Mandarin.",
+          "score": 0.44775390625
+        }
+      ],
+      "answer": "The provided context does not contain information about what language Liu Shaoqi used."
+    }
+  ],
+  "gct_score": 0.03500252172084894,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4917856653531392,
+      "p_entail": 0.9248178005218506,
+      "faithfulness_impact": 0.4658203125,
+      "link_score": 0.21186073195385846,
+      "query_used": "What are the different factions?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.40648319323857623,
+      "p_entail": 0.033639077097177505,
+      "faithfulness_impact": 0.478515625,
+      "link_score": 0.006543088421161221,
+      "query_used": "Which of these factions is the least radicalized?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.5132794678211212,
+      "p_entail": 0.039871059358119965,
+      "faithfulness_impact": 0.48681640625,
+      "link_score": 0.00996269586934265,
+      "query_used": "Who is the leader of that faction?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.4284479320049286,
+      "p_entail": 0.9914888143539429,
+      "faithfulness_impact": 0.255859375,
+      "link_score": 0.10868940333435834,
+      "query_used": "What language did that leader use?"
+    }
+  ]
+}

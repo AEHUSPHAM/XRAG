@@ -1,0 +1,73 @@
+{
+  "example_id": 90,
+  "question": "What is a staple food in the place that had a lot of contacts during Yuan with the country of the person able to describe the process of evaporation?",
+  "initial_decomposition": [
+    "Which country is associated with the person able to describe the process of evaporation?",
+    "Which country had a lot of contacts during the Yuan dynasty?",
+    "What is a staple food in [the country that had a lot of contacts during the Yuan dynasty]?"
+  ],
+  "gold_answer": "yak meat",
+  "predicted_answer": "There is not enough information to determine a staple food in the place that had a lot of contacts during the Yuan dynasty with China, which is associated with the person able to describe evaporation.",
+  "final_answer_reasoning": "The reasoning chain establishes that China is associated with the person able to describe evaporation (Wang Chong, Han dynasty). It also states that China had extensive contacts with Tibet during the Yuan dynasty. However, when asked about a staple food in the country that had a lot of contacts during the Yuan dynasty (which, based on the previous steps, would be Tibet, or potentially China itself given its own contacts), the provided information states 'Not enough information'. Therefore, the final answer reflects this lack of specific detail regarding staple foods.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.46586799621582,
+  "reasoning_steps": [
+    {
+      "query": "Which country is associated with the person able to describe the process of evaporation?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "China is associated with the person able to describe the process of evaporation.",
+      "reasoning": "The 'Wang Chong' document states that Wang Chong accurately described the process of the water cycle, which includes evaporation. The 'Han dynasty' document further corroborates this by mentioning that Wang Chong accurately described the water cycle of the evaporation of water into clouds. Wang Chong is identified as a Chinese meteorologist, astronomer, and philosopher active during the Han Dynasty. Therefore, China is associated with this description of evaporation.",
+      "cited_from": [
+        "Wang Chong",
+        "Han dynasty"
+      ],
+      "retrieved_doc_ids": [
+        "John Augustus Just",
+        "Wang Chong",
+        "Han dynasty"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Which country had a lot of contacts during the Yuan dynasty?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "China had extensive contacts with Tibet during the Yuan dynasty.",
+      "reasoning": "The document 'Sino-Tibetan relations during the Ming dynasty' explicitly states that 'Tibet, which had extensive contacts with China during the Yuan, scarcely had diplomatic relations with the Ming.' This directly answers the question about which country had a lot of contacts during the Yuan dynasty, identifying China and Tibet as having these extensive contacts.",
+      "cited_from": [
+        "Sino-Tibetan relations during the Ming dynasty"
+      ],
+      "retrieved_doc_ids": [
+        "Yuan dynasty",
+        "Sino-Tibetan relations during the Ming dynasty",
+        "Sino-Tibetan relations during the Ming dynasty"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is a staple food in [the country that had a lot of contacts during the Yuan dynasty]?",
+      "resolved_query": "What is a staple food in China?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention sorghum being introduced to China during the Yuan dynasty, but do not explicitly state it as a staple food. The other documents discuss staple foods in different regions (Roman Republic, Tibet, United Arab Emirates, Central African Republic) but not China.",
+      "cited_from": [
+        "Yuan dynasty"
+      ],
+      "retrieved_doc_ids": [
+        "Roman Republic",
+        "Tibet",
+        "United Arab Emirates",
+        "Central African Republic",
+        "Yuan dynasty"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

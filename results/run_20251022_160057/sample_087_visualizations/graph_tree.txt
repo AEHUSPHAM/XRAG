@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who does the artist who popularized dance music as mainstream play in A League of Their Own?
+
+├── ✓ Who popularized dance music as mainstream?
+│      → House music quickly spread to other American cities such as ...
+└── ✗ What role did house music play in A League of Their Own?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,53 @@
+{
+  "example_id": 82,
+  "question": "Who does the cast member of Michael Collins play in Star Wars I?",
+  "initial_decomposition": [
+    "Who is the cast member of Michael Collins?",
+    "What role did [the cast member of Michael Collins] play in Star Wars I?"
+  ],
+  "gold_answer": "Qui - Gon Jinn",
+  "predicted_answer": "Liam Neeson, who starred as Michael Collins in the 1996 film of the same name, played Qui-Gon Jinn in Star Wars: Episode I -- The Phantom Menace.",
+  "final_answer_reasoning": "The reasoning process first identified the cast member of 'Michael Collins' by answering the question 'Who is the cast member of Michael Collins?'. The answer to this question was Liam Neeson. Then, the reasoning process identified the role this cast member played in 'Star Wars I' by answering the question 'What role did [the cast member of Michael Collins] play in Star Wars I?'. The answer to this question was Qui-Gon Jinn in 'Star Wars: Episode I -- The Phantom Menace'. Finally, these two pieces of information were synthesized to directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.285197734832764,
+  "reasoning_steps": [
+    {
+      "query": "Who is the cast member of Michael Collins?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Liam Neeson starred as Michael Collins in the 1996 historical biopic.",
+      "reasoning": "The document 'Michael Collins (film)' explicitly states that Liam Neeson starred as Michael Collins in the film. The document 'A Walk Among the Tombstones (film)' further corroborates this by mentioning Neeson's performance in 'Michael Collins'.",
+      "cited_from": [
+        "Michael Collins (film)",
+        "A Walk Among the Tombstones (film)"
+      ],
+      "retrieved_doc_ids": [
+        "Michael Collins (film)",
+        "A Walk Among the Tombstones (film)",
+        "Michael McDonald (comedian)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What role did [the cast member of Michael Collins] play in Star Wars I?",
+      "resolved_query": "What role did Liam Neeson play in Star Wars I?",
+      "dependencies": {},
+      "answer": "Liam Neeson portrayed Qui-Gon Jinn in the 1999 film Star Wars: Episode I -- The Phantom Menace.",
+      "reasoning": "The document 'Qui-Gon Jinn' explicitly states that Liam Neeson portrayed Qui-Gon Jinn as one of the main protagonists of the 1999 film Star Wars: Episode I -- The Phantom Menace. This directly answers the question about Liam Neeson's role in Star Wars I.",
+      "cited_from": [
+        "Qui-Gon Jinn"
+      ],
+      "retrieved_doc_ids": [
+        "Qui-Gon Jinn",
+        "Michael Collins (film)",
+        "Star Wars: The Last Jedi"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

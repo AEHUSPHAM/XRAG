@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the General Treasurer of Providence Plantations, and the state that was founded by the individual, who started the first Baptist group in what is now the United States?
+
+├── ✓ Who founded Providence Plantations and started the first Baptist group in what is now the United States?
+│      → Roger Williams founded the First Baptist Church of Providenc...
+└── ✓ Who is the General Treasurer of Providence Plantations, and what is Roger Williams' full name?
+       → The provided documents do not contain information about the ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

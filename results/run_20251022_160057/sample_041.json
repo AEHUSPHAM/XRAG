@@ -1,0 +1,153 @@
+{
+  "example_id": 41,
+  "question": "When does it get cold in the state where The White Foliage was formed?",
+  "initial_decomposition": [
+    "In which state was The White Foliage formed?",
+    "When does it get cold in [the state where The White Foliage was formed]?"
+  ],
+  "gold_answer": "winter months",
+  "predicted_answer": "winter",
+  "final_answer_reasoning": "The White Foliage was formed in North Dakota. North Dakota gets cold in the winter months. Therefore, it gets cold in the winter in the state where The White Foliage was formed.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.84663987159729,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "39242d2c",
+        "query": "When does it get cold in the state where The White Foliage was formed?",
+        "original_query": "When does it get cold in the state where The White Foliage was formed?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "01ee19b9",
+          "7b908c67"
+        ]
+      },
+      {
+        "id": "01ee19b9",
+        "query": "In which state was The White Foliage formed?",
+        "original_query": "In which state was The White Foliage formed?",
+        "parent_id": "39242d2c",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The White Foliage was formed in North Dakota.",
+        "reasoning": "The document 'Secret Cities' mentions that the founding members of the band, Charles Gokey and Marie J. Parker, met in North Dakota. It also states that they lived in Fargo, North Dakota and Williston, North Dakota. The band later changed its name to The White Foliage. Therefore, the formation of the band, and subsequently The White Foliage, occurred in North Dakota.",
+        "cited_from": "Secret Cities",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Secret Cities",
+          "Charles Comiskey",
+          "We're Going to Be Friends"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "7b908c67",
+        "query": "When does it get cold in North Dakota?",
+        "original_query": "When does it get cold in [the state where The White Foliage was formed]?",
+        "parent_id": "39242d2c",
+        "depth": 1,
+        "dependencies": {
+          "[the state where The White Foliage was formed]": "01ee19b9"
+        },
+        "depends_on": [
+          "01ee19b9"
+        ],
+        "answer": "North Dakota experiences cold temperatures and blizzards during the winter months.",
+        "reasoning": "The question asks about when it gets cold in North Dakota. I looked for information related to temperature and seasons in North Dakota. Document 'Climate of North Dakota' explicitly mentions that North Dakota experiences \"blizzards during the winter months\" and \"\u2212 60 \u00b0 F (\u2212 51 \u00b0 C) temperatures\", indicating cold periods.",
+        "cited_from": "Climate of North Dakota",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Climate of North Dakota",
+          "Glacier",
+          "Secret Cities"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "39242d2c",
+        "to": "01ee19b9",
+        "type": "decomposition"
+      },
+      {
+        "from": "39242d2c",
+        "to": "7b908c67",
+        "type": "decomposition"
+      },
+      {
+        "from": "01ee19b9",
+        "to": "7b908c67",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which state was The White Foliage formed?",
+      "original_query": "In which state was The White Foliage formed?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The White Foliage was formed in North Dakota.",
+      "reasoning": "The document 'Secret Cities' mentions that the founding members of the band, Charles Gokey and Marie J. Parker, met in North Dakota. It also states that they lived in Fargo, North Dakota and Williston, North Dakota. The band later changed its name to The White Foliage. Therefore, the formation of the band, and subsequently The White Foliage, occurred in North Dakota.",
+      "cited_from": "Secret Cities",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Secret Cities",
+        "Charles Comiskey",
+        "We're Going to Be Friends"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When does it get cold in North Dakota?",
+      "original_query": "When does it get cold in [the state where The White Foliage was formed]?",
+      "dependencies": {
+        "[the state where The White Foliage was formed]": "01ee19b9"
+      },
+      "depends_on": [
+        "01ee19b9"
+      ],
+      "answer": "North Dakota experiences cold temperatures and blizzards during the winter months.",
+      "reasoning": "The question asks about when it gets cold in North Dakota. I looked for information related to temperature and seasons in North Dakota. Document 'Climate of North Dakota' explicitly mentions that North Dakota experiences \"blizzards during the winter months\" and \"\u2212 60 \u00b0 F (\u2212 51 \u00b0 C) temperatures\", indicating cold periods.",
+      "cited_from": "Climate of North Dakota",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Climate of North Dakota",
+        "Glacier",
+        "Secret Cities"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

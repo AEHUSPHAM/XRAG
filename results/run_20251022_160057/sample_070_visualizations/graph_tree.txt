@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the author of the biography of the same name as the artist who played Eva Peron in Evita?
+
+├── ✓ Who played Eva Peron in Evita?
+│      → Madonna played the title role of Eva Perón in the 1996 film ...
+└── ✓ Who is the author of the biography of Madonna?
+       → The biography of Madonna was written by English author Andre...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

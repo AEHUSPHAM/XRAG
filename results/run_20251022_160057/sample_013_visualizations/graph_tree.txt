@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who designed the place where Portrait of Francesco delle Opere can be found?
+
+├── ✓ Where is the Portrait of Francesco delle Opere located?
+│      → The Portrait of Francesco delle Opere is housed in the Uffiz...
+└── ✓ Who designed the Uffizi Gallery, Florence?
+       → The building of the Uffizi complex was begun by Giorgio Vasa...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

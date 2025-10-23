@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "41b966c1",
+      "query": "When did the civil war start in the country where Ana Maria is a citizen?",
+      "original_query": "When did the civil war start in the country where Ana Maria is a citizen?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "f816fe4f",
+        "29ab3ed8"
+      ]
+    },
+    {
+      "id": "f816fe4f",
+      "query": "What country is Ana Maria a citizen of?",
+      "original_query": "What country is Ana Maria a citizen of?",
+      "parent_id": "41b966c1",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Ana Mar\u00eda",
+        "Ana Bel\u00e9n Palomo",
+        "Mar\u00eda Pel\u00e1ez",
+        "Caso Cerrado",
+        "Paulina Ana Mar\u00eda Zapata Portillo"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "29ab3ed8",
+      "query": "When did the civil war start in Not enough information?",
+      "original_query": "When did the civil war start in [Ana Maria's country of citizenship]?",
+      "parent_id": "41b966c1",
+      "depth": 1,
+      "dependencies": {
+        "[Ana Maria's country of citizenship]": "f816fe4f"
+      },
+      "depends_on": [
+        "f816fe4f"
+      ],
+      "answer": "The civil war in Sierra Leone began on March 23, 1991.",
+      "reasoning": "The question asks for the start date of a civil war. I searched the provided documents for mentions of civil wars and their start dates. Document 'Sierra Leone Civil War' explicitly states, 'The Sierra Leone Civil War (1991 -- 2002) began on 23 March 1991'. This directly answers the question.",
+      "cited_from": "Sierra Leone Civil War",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Sierra Leone Civil War",
+        "Spain",
+        "Salvadoran Civil War"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "41b966c1",
+      "to": "f816fe4f",
+      "type": "decomposition"
+    },
+    {
+      "from": "41b966c1",
+      "to": "29ab3ed8",
+      "type": "decomposition"
+    },
+    {
+      "from": "f816fe4f",
+      "to": "29ab3ed8",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What nickname did the Count of Mortain's policy earn him?
+
+├── ✓ What was the Count of Mortain's policy?
+│      → The Count of Mortain's policy was to attempt to regain throu...
+└── ✓ What nickname was earned by the Count of Mortain's policy to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade, allying himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany, and seizing the town of Gamaches and leading a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais?
+       → John's policy earned him the disrespectful title of "John So...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

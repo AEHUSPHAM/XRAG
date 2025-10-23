@@ -1,0 +1,60 @@
+{
+  "example_id": 78,
+  "question": "When did Britain withdraw from the country where Barbar is located?",
+  "initial_decomposition": [
+    "Where is Barbar located?",
+    "When did Britain withdraw from [the country where Barbar is located]?"
+  ],
+  "gold_answer": "1971",
+  "predicted_answer": "The provided information does not specify when Britain withdrew from the country where Barbar is located, as the location of Barbar is unknown.",
+  "final_answer_reasoning": "The initial question asks about Britain's withdrawal from a country where Barbar is located. Q1, which aimed to identify the country, stated 'Not enough information' and listed several unrelated items. Q2 then provided withdrawal dates for Britain from Aden, Bahrain, and Maldives. However, since the location of Barbar was not established in Q1, it's impossible to determine which of the withdrawal dates from Q2, if any, would be relevant to the original question. Therefore, a direct answer cannot be provided.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.093472003936768,
+  "reasoning_steps": [
+    {
+      "query": "Where is Barbar located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss currency transaction reports, the geography of the United Kingdom, foreign policy of Cameroon, the British Empire's involvement in Africa, and a fictional story about a Mars expedition. None of these documents mention a location or entity named 'Barbar'. Therefore, there is not enough information to answer the question.",
+      "cited_from": [
+        "Currency transaction report",
+        "United Kingdom",
+        "Cameroon",
+        "British Empire",
+        "Rocketship X-M"
+      ],
+      "retrieved_doc_ids": [
+        "Currency transaction report",
+        "United Kingdom",
+        "Cameroon",
+        "British Empire",
+        "Rocketship X-M"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When did Britain withdraw from [the country where Barbar is located]?",
+      "resolved_query": "When did Britain withdraw from [Not enough information]?",
+      "dependencies": {
+        "step_1": "Where is Barbar located?"
+      },
+      "answer": "Britain withdrew from Aden in 1967, Bahrain in 1971, and Maldives in 1976.",
+      "reasoning": "The question asks about Britain's withdrawal from a location. The provided context mentions specific withdrawal dates for Aden, Bahrain, and Maldives. Therefore, I can directly answer the question by listing these locations and their respective withdrawal years.",
+      "cited_from": [
+        "British Empire"
+      ],
+      "retrieved_doc_ids": [
+        "British Empire",
+        "British Empire",
+        "British Empire"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

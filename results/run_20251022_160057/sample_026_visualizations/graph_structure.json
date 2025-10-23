@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "a8be5b0b",
+      "query": "How many states are there in the country that Ghee is from?",
+      "original_query": "How many states are there in the country that Ghee is from?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "29bf5cf8",
+        "5dee88d5"
+      ]
+    },
+    {
+      "id": "29bf5cf8",
+      "query": "What is Ghee?",
+      "original_query": "What is Ghee?",
+      "parent_id": "a8be5b0b",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Ghee is an ingredient used in the preparation of Xalwo (halva), a popular confection.",
+      "reasoning": "The question asks for the definition of Ghee. I searched the provided documents for the term 'Ghee'. Document 'Somalis' mentions 'Ghee' as an ingredient in the preparation of 'Xalwo (halva)'. This document provides enough information to answer the question.",
+      "cited_from": "Somalis",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "IHE Delft Institute for Water Education",
+        "Government of India",
+        "Somalis"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "5dee88d5",
+      "query": "How many states are in India?",
+      "original_query": "How many states are in [the country of origin for Ghee]?",
+      "parent_id": "a8be5b0b",
+      "depth": 1,
+      "dependencies": {
+        "[the country of origin for Ghee]": "29bf5cf8"
+      },
+      "depends_on": [
+        "29bf5cf8"
+      ],
+      "answer": "The Government of India is the union government of 29 states and seven union territories.",
+      "reasoning": "I looked for information about the number of states in India. The document 'Government of India' explicitly states that the union government is responsible for '29 states and seven union territories'.",
+      "cited_from": "Government of India",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Government of India",
+        "Indo-Pakistani wars and conflicts",
+        "Languages of the United States"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "a8be5b0b",
+      "to": "29bf5cf8",
+      "type": "decomposition"
+    },
+    {
+      "from": "a8be5b0b",
+      "to": "5dee88d5",
+      "type": "decomposition"
+    },
+    {
+      "from": "29bf5cf8",
+      "to": "5dee88d5",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

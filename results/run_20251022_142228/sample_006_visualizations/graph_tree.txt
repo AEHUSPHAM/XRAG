@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is Nasir Zaidi's birthplace the capital of?
+
+├── ✓ What is Nasir Zaidi's birthplace?
+│      → Nasir Zaidi was born in Karachi, Pakistan.
+└── ✗ What is the capital of Pakistan?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

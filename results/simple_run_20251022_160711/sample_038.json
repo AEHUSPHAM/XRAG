@@ -1,0 +1,52 @@
+{
+  "example_id": 38,
+  "question": "How old do you have to be to buy a handgun in the state where the majority of sweet corn is grown?",
+  "initial_decomposition": [
+    "Which U.S. state grows the majority of sweet corn?",
+    "What is the minimum age to buy a handgun in [the state that grows the majority of sweet corn]?"
+  ],
+  "gold_answer": "21 or older.",
+  "predicted_answer": "You have to be 21 years old to buy a handgun in Iowa, which is the state where the majority of sweet corn is grown.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the two sub-questions. First, it identifies Iowa as the state that grows the majority of sweet corn. Then, it states the minimum age to acquire a handgun in Iowa, which is 21 years old. By combining these two pieces of information, the final answer directly addresses the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.931938886642456,
+  "reasoning_steps": [
+    {
+      "query": "Which U.S. state grows the majority of sweet corn?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Iowa grows the majority of sweet corn.",
+      "reasoning": "The document 'Corn production in the United States' explicitly states that 'Iowa, the largest producer of corn in the US, grows three times as much corn as Mexico. Iowa harvested 3,548 acres (1,436 ha) of sweet corn in 2007.' This indicates Iowa's significant production of sweet corn.",
+      "cited_from": [
+        "Corn production in the United States"
+      ],
+      "retrieved_doc_ids": [
+        "Corn production in the United States",
+        "Rice Belt",
+        "Corn Belt"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the minimum age to buy a handgun in [the state that grows the majority of sweet corn]?",
+      "resolved_query": "What is the minimum age to buy a handgun in Iowa?",
+      "dependencies": {},
+      "answer": "The minimum age to acquire a handgun in Iowa is 21 years old.",
+      "reasoning": "The document 'Gun laws in Iowa' states that a Permit To Acquire (PTA) is required when purchasing or acquiring a handgun, and that this permit 'shall be issued to qualified applicants aged 21 or older'. This directly answers the question about the minimum age to buy a handgun.",
+      "cited_from": [
+        "Gun laws in Iowa"
+      ],
+      "retrieved_doc_ids": [
+        "Gun laws in Ohio",
+        "Gun laws in Iowa",
+        "Gun laws in Tennessee"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

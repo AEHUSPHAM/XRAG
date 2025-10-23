@@ -1,0 +1,55 @@
+{
+  "example_id": 5,
+  "question": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+  "initial_decomposition": [
+    "What is the birth city of Mahdi Tajik?",
+    "What region is [the birth city of Mahdi Tajik] located in?"
+  ],
+  "gold_answer": "Qaleh Now Rural District",
+  "predicted_answer": "Qaleh Now-e Khaleseh is located in the Tehran province of Iran.",
+  "final_answer_reasoning": "The original question asks for the region of Qaleh Now-e Khaleseh in Mahdi Tajik's birth city. The reasoning provided states that Mahdi Tajik's birth city is Tehran (A1). It then clarifies that Tehran is a province in Iran (A2), and mentions Qaleh Now-e Khaleseh as being within this context. Therefore, Qaleh Now-e Khaleseh is located in the Tehran province of Iran.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.921365976333618,
+  "reasoning_steps": [
+    {
+      "query": "What is the birth city of Mahdi Tajik?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Tehran",
+      "reasoning": "The document 'Mahdi Tajik' explicitly states that Mahdi Tajik was born in Tehran.",
+      "cited_from": [
+        "Mahdi Tajik"
+      ],
+      "retrieved_doc_ids": [
+        "Mahdi Tajik",
+        "Tajikistan",
+        "Istalif District"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What region is [the birth city of Mahdi Tajik] located in?",
+      "resolved_query": "What region is Tehran located in?",
+      "dependencies": {
+        "step_1": "What is the birth city of Mahdi Tajik?"
+      },
+      "answer": "Tehran is a province in Iran.",
+      "reasoning": "Document Qaleh Now-e Khaleseh states that Qaleh Now-e Khaleseh is located in Tehran Province, Iran. Document Qeshlaq-e Qaleh Now-e Amlak also mentions Tehran Province, Iran. This indicates that Tehran is a province within Iran.",
+      "cited_from": [
+        "Qaleh Now-e Khaleseh",
+        "Qeshlaq-e Qaleh Now-e Amlak"
+      ],
+      "retrieved_doc_ids": [
+        "Qaleh Now-e Khaleseh, Tehran",
+        "Istalif District",
+        "Qeshlaq-e Qaleh Now-e Amlak"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

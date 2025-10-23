@@ -1,0 +1,155 @@
+{
+  "example_id": 5,
+  "question": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+  "initial_decomposition": [
+    "Who is Mahdi Tajik?",
+    "What is the birth city of [Mahdi Tajik]?",
+    "What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?"
+  ],
+  "gold_answer": "Qaleh Now Rural District",
+  "predicted_answer": "Tehran Province",
+  "final_answer_reasoning": "The question asks for the region of Qaleh Now-e Khaleseh in Mahdi Tajik's birth city. The context states Mahdi Tajik was born in Tehran. The context also states Qaleh Now-e Khaleseh is located in Tehran Province, Iran. Therefore, the region is Tehran Province.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 5.3666040897369385,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "0e18e2e2",
+        "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+        "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "774e4f83",
+          "095650c6",
+          "9c15eb83"
+        ]
+      },
+      {
+        "id": "774e4f83",
+        "query": "Who is Mahdi Tajik?",
+        "original_query": "Who is Mahdi Tajik?",
+        "parent_id": "0e18e2e2",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Mahdi Tajik is an Iranian students\u2019 activist, journalist, and political prisoner. He was born in Tehran in 1381 and has been arrested multiple times, including in 2005 and 2006. In 2006, the Revolutionary Court sentenced him to two and a half years in prison, which was later reduced to a cash surcharge.",
+        "reasoning": "The question asks \"Who is Mahdi Tajik?\". I searched the provided documents for information about Mahdi Tajik. Document 'Mahdi Tajik' directly provides biographical details, including his profession, birthplace, and history of arrests and imprisonment. The other documents ('Tajikistan' and 'Istalif District') do not contain any information about Mahdi Tajik.",
+        "cited_from": "Mahdi Tajik",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "095650c6",
+        "query": "What is the birth city of [Mahdi Tajik]?",
+        "original_query": "What is the birth city of [Mahdi Tajik]?",
+        "parent_id": "0e18e2e2",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Mahdi Tajik was born in Tehran.",
+        "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik's birth city. Document 'Mahdi Tajik' explicitly states 'Mahdi Tajik (born 1381, Tehran)'. Therefore, I can answer the question using this document.",
+        "cited_from": "Mahdi Tajik",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "9c15eb83",
+        "query": "What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?",
+        "original_query": "What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?",
+        "parent_id": "0e18e2e2",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Qaleh Now-e Khaleseh is located in Tehran Province, Iran.",
+        "reasoning": "The question asks about the location of Qaleh Now-e Khaleseh in relation to the birth city of Mahdi Tajik. The context for Mahdi Tajik states he was born in Tehran. The context for Qaleh Now-e Khaleseh states it is a village in Tehran Province, Iran. Therefore, Qaleh Now-e Khaleseh is located in Tehran Province.",
+        "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "0e18e2e2",
+        "to": "774e4f83",
+        "type": "decomposition"
+      },
+      {
+        "from": "0e18e2e2",
+        "to": "095650c6",
+        "type": "decomposition"
+      },
+      {
+        "from": "0e18e2e2",
+        "to": "9c15eb83",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Mahdi Tajik?",
+      "original_query": "Who is Mahdi Tajik?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik is an Iranian students\u2019 activist, journalist, and political prisoner. He was born in Tehran in 1381 and has been arrested multiple times, including in 2005 and 2006. In 2006, the Revolutionary Court sentenced him to two and a half years in prison, which was later reduced to a cash surcharge.",
+      "reasoning": "The question asks \"Who is Mahdi Tajik?\". I searched the provided documents for information about Mahdi Tajik. Document 'Mahdi Tajik' directly provides biographical details, including his profession, birthplace, and history of arrests and imprisonment. The other documents ('Tajikistan' and 'Istalif District') do not contain any information about Mahdi Tajik.",
+      "cited_from": "Mahdi Tajik",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the birth city of [Mahdi Tajik]?",
+      "original_query": "What is the birth city of [Mahdi Tajik]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik's birth city. Document 'Mahdi Tajik' explicitly states 'Mahdi Tajik (born 1381, Tehran)'. Therefore, I can answer the question using this document.",
+      "cited_from": "Mahdi Tajik",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?",
+      "original_query": "What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Qaleh Now-e Khaleseh is located in Tehran Province, Iran.",
+      "reasoning": "The question asks about the location of Qaleh Now-e Khaleseh in relation to the birth city of Mahdi Tajik. The context for Mahdi Tajik states he was born in Tehran. The context for Qaleh Now-e Khaleseh states it is a village in Tehran Province, Iran. Therefore, Qaleh Now-e Khaleseh is located in Tehran Province.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

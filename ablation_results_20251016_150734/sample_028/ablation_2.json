@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__52582_47867",
+  "question": "How many championships in a row were won by the person who played in the most NBA finals games?",
+  "removed_document_id": "NBA Finals",
+  "removed_document_title": "NBA Finals",
+  "num_docs_in_ablation": 18,
+  "final_answer": "The provided context does not contain the necessary information to determine who played in the most NBA finals games, and therefore cannot answer how many championships in a row that person won.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who played in the most NBA finals games?",
+      "query": "Who played in the most NBA finals games?",
+      "query_for_relevance": "Who played in the most NBA finals games?",
+      "retrieved_docs": [
+        {
+          "id": "List of oldest and youngest National Basketball Association players",
+          "text": "The oldest player ever to play in the NBA was Nat Hickey who played one game in the 1947 -- 48 season when he was 45 years and 363 days old. Hickey, who was coaching the Providence Steamrollers at the time, decided to activate himself and played in a game for the Steamrollers. In his first and only game as a player for the Steamrollers, he missed all six of his shot attempts and only scored two points from three free throw attempts. The second oldest player is Kevin Willis. Willis, who had played 20 seasons (excluding the 1988 -- 89 season he missed due to injury) in the league before he sat out the 2005 -- 06 season and earned a contract with the Dallas Mavericks on April 2, 2007. He then played 5 games for the Mavericks at the age of 44. The third oldest player is Hall of Famer Robert Parish. Parish, who starred with the Boston Celtics in the 1980s, played his last season with the Chicago Bulls at the age of 43. He played in 1,611 regular season games during his 21 - year career, more than any other player in NBA history. When the Bulls won the 1997 Finals, Parish became the oldest player ever to win the NBA championship. There are currently 27 players who played in the NBA after they turned 40.",
+          "score": 0.5791015625
+        },
+        {
+          "id": "2006 NBA Finals",
+          "text": "The 2006 NBA Finals was the championship series of the 2005 -- 06 National Basketball Association season. The Miami Heat won the title in six games over the Dallas Mavericks, becoming the third team -- after the 1969 Celtics and the 1977 Trail Blazers -- to win a championship after trailing 0 -- 2 in the series. Heat guard Dwyane Wade was named Most Valuable Player of the series.",
+          "score": 0.5654296875
+        },
+        {
+          "id": "National Basketball Association",
+          "text": "The final playoff round, a best - of - seven series between the victors of both conferences, is known as the NBA Finals, and is held annually in June. The victor in the NBA Finals wins the Larry O'Brien Championship Trophy. Each player and major contributor -- including coaches and the general manager -- on the winning team receive a championship ring. In addition, the league awards the Bill Russell NBA Finals Most Valuable Player Award to the best performing player of the series.",
+          "score": 0.55224609375
+        }
+      ],
+      "answer": "The provided context does not contain information about who played in the most NBA Finals games."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which years did that person win NBA championships?",
+      "query": "Which years did that person win NBA championships?\n\nPrevious context:  The provided context does not contain information about who played in the most NBA Finals games.",
+      "query_for_relevance": "Which years did that person win NBA championships?",
+      "retrieved_docs": [
+        {
+          "id": "National Basketball Association",
+          "text": "The final playoff round, a best - of - seven series between the victors of both conferences, is known as the NBA Finals, and is held annually in June. The victor in the NBA Finals wins the Larry O'Brien Championship Trophy. Each player and major contributor -- including coaches and the general manager -- on the winning team receive a championship ring. In addition, the league awards the Bill Russell NBA Finals Most Valuable Player Award to the best performing player of the series.",
+          "score": 0.54248046875
+        },
+        {
+          "id": "Philadelphia 76ers",
+          "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in 1967, a team which was led by Chamberlain. The third title came in 1983, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, when they lost to the Los Angeles Lakers 4 games to 1.",
+          "score": 0.5322265625
+        },
+        {
+          "id": "Philadelphia 76ers",
+          "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in 1967, a team which was led by Chamberlain. The third title came in 1983, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, where they were led by Iverson and lost to the Los Angeles Lakers 4 games to 1.",
+          "score": 0.52978515625
+        }
+      ],
+      "answer": "The provided context does not specify who \"that person\" refers to, so it is not possible to answer which years they won NBA championships."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the longest streak of consecutive championships won by that person?",
+      "query": "What is the longest streak of consecutive championships won by that person?\n\nPrevious context:  The provided context does not contain information about who played in the most NBA Finals games. The provided context does not specify who \"that person\" refers to, so it is not possible to answer which years they won NBA championships.",
+      "query_for_relevance": "What is the longest streak of consecutive championships won by that person?",
+      "retrieved_docs": [
+        {
+          "id": "National Basketball Association",
+          "text": "The final playoff round, a best - of - seven series between the victors of both conferences, is known as the NBA Finals, and is held annually in June. The victor in the NBA Finals wins the Larry O'Brien Championship Trophy. Each player and major contributor -- including coaches and the general manager -- on the winning team receive a championship ring. In addition, the league awards the Bill Russell NBA Finals Most Valuable Player Award to the best performing player of the series.",
+          "score": 0.60009765625
+        },
+        {
+          "id": "2011 NBA Finals",
+          "text": "The 2011 NBA Finals was the championship series of the National Basketball Association (NBA)'s 2010 -- 11 season, and the conclusion of the season's playoffs. The Western Conference champion Dallas Mavericks defeated the Eastern Conference champion Miami Heat 4 games to 2 to win their first NBA championship. Dallas became the last NBA team from Texas to win its first title, after the Houston Rockets won back - to - back titles in 1994 and 1995, and the San Antonio Spurs won four NBA championships in 1999, 2003, 2005 and 2007, and a fifth one subsequently in 2014; all three Texas NBA teams have now won at least one NBA championship. It was also the first time in four years that the Los Angeles Lakers did not make the Finals, having been swept in the Western Conference semifinals by the eventual champion Dallas Mavericks.",
+          "score": 0.58154296875
+        },
+        {
+          "id": "Philadelphia 76ers",
+          "text": "The 76ers have had a rich history, with many of the greatest players in NBA history having played for the organization, including Wilt Chamberlain, Hal Greer, Billy Cunningham, Julius Erving, Moses Malone, Charles Barkley, and Allen Iverson. They have won three NBA championships, with their first coming as the Syracuse Nationals in 1955. The second title came in the 1966 -- 67 season, a team which was led by Chamberlain. The third title came in the 1982 -- 83 season, won by a team led by Erving and Malone. The 76ers have only been back to the NBA Finals once since then: in 2001, when they lost to the Los Angeles Lakers 4 games to 1.",
+          "score": 0.5771484375
+        }
+      ],
+      "answer": "The provided context does not specify who \"that person\" refers to, and therefore does not contain information about the longest streak of consecutive championships won by that person."
+    }
+  ],
+  "gct_score": 0.05107277043894232,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.563541313012441,
+      "p_entail": 0.9784368872642517,
+      "faithfulness_impact": 0.0380859375,
+      "link_score": 0.021000190154100963,
+      "query_used": "Who played in the most NBA finals games?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5548805892467499,
+      "p_entail": 0.8925102949142456,
+      "faithfulness_impact": 0.20068359375,
+      "link_score": 0.09938586834090904,
+      "query_used": "Which years did that person win NBA championships?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.39764193693796795,
+      "p_entail": 0.9813261032104492,
+      "faithfulness_impact": 0.16357421875,
+      "link_score": 0.06382934480967338,
+      "query_used": "What is the longest streak of consecutive championships won by that person?"
+    }
+  ]
+}

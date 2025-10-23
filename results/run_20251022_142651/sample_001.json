@@ -1,0 +1,181 @@
+{
+  "example_id": 1,
+  "question": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+  "initial_decomposition": [
+    "Who was 'Yellow Tiger'?",
+    "What region did #1 conquer in the mid-17th century?",
+    "Who was ordered to force a Tibetan assault into the region identified in #2?"
+  ],
+  "gold_answer": "Ming general Qu Neng",
+  "predicted_answer": "Qu Neng",
+  "final_answer_reasoning": "The original question asks who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger. The context states Yellow Tiger conquered Sichuan. The context also states Qu Neng was ordered to repel a Tibetan assault into Sichuan. Therefore, Qu Neng was the one ordered to force a Tibetan assault into Sichuan.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 13.593991041183472,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "9dbf4a05",
+        "query": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+        "original_query": "Who was ordered to force a Tibetan assault into the region conquered by Yellow Tiger in the mid-17th century?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "8e1002f8",
+          "85898eb4",
+          "650e35be"
+        ]
+      },
+      {
+        "id": "8e1002f8",
+        "query": "Who was 'Yellow Tiger'?",
+        "original_query": "Who was 'Yellow Tiger'?",
+        "parent_id": "9dbf4a05",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, was nicknamed Yellow Tiger.",
+        "reasoning": "I searched the documents for the term 'Yellow Tiger'. Document Sichuan explicitly mentions 'the peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, nicknamed Yellow Tiger'. This directly answers the question.",
+        "cited_from": "Sichuan",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "85898eb4",
+        "query": "What region did Zhang Xianzhong conquer in the mid-17th century?",
+        "original_query": "What region did #1 conquer in the mid-17th century?",
+        "parent_id": "9dbf4a05",
+        "depth": 1,
+        "dependencies": {
+          "#1": "8e1002f8"
+        },
+        "depends_on": [
+          "8e1002f8"
+        ],
+        "answer": "Zhang Xianzhong conquered Sichuan in the middle of the 17th century.",
+        "reasoning": "The question asks about a region conquered by Zhang Xianzhong in the mid-17th century. I scanned the provided documents for mentions of Zhang Xianzhong and the time period. Document Sichuan directly states that Zhang Xianzhong 'conquered Sichuan' in the middle of the 17th century. Therefore, this document provides the answer.",
+        "cited_from": "Sichuan",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "650e35be",
+        "query": "Who was ordered to force a Tibetan assault into Sichuan?",
+        "original_query": "Who was ordered to force a Tibetan assault into the region identified in #2?",
+        "parent_id": "9dbf4a05",
+        "depth": 1,
+        "dependencies": {
+          "#2": "85898eb4"
+        },
+        "depends_on": [
+          "85898eb4"
+        ],
+        "answer": "The Ming general Qu Neng was ordered to repel a Tibetan assault into Sichuan.",
+        "reasoning": "The question asks who was ordered to force a Tibetan assault into Sichuan. I searched the documents for mentions of Tibetan assaults into Sichuan and found a relevant sentence in the 'Sino-Tibetan relations during the Ming dynasty' document. This sentence states, 'the Ming general Qu Neng, under the command of Lan Yu, was ordered to repel a Tibetan assault into Sichuan in 1390.' This directly answers the question.",
+        "cited_from": "Sino-Tibetan relations during the Ming dynasty",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "9dbf4a05",
+        "to": "8e1002f8",
+        "type": "decomposition"
+      },
+      {
+        "from": "9dbf4a05",
+        "to": "85898eb4",
+        "type": "decomposition"
+      },
+      {
+        "from": "8e1002f8",
+        "to": "85898eb4",
+        "type": "dependency"
+      },
+      {
+        "from": "9dbf4a05",
+        "to": "650e35be",
+        "type": "decomposition"
+      },
+      {
+        "from": "85898eb4",
+        "to": "650e35be",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who was 'Yellow Tiger'?",
+      "original_query": "Who was 'Yellow Tiger'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, was nicknamed Yellow Tiger.",
+      "reasoning": "I searched the documents for the term 'Yellow Tiger'. Document Sichuan explicitly mentions 'the peasant rebel leader Zhang Xianzhong (1606\u20131646) from Yan'an, Shanxi Province, nicknamed Yellow Tiger'. This directly answers the question.",
+      "cited_from": "Sichuan",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What region did Zhang Xianzhong conquer in the mid-17th century?",
+      "original_query": "What region did #1 conquer in the mid-17th century?",
+      "dependencies": {
+        "#1": "8e1002f8"
+      },
+      "depends_on": [
+        "8e1002f8"
+      ],
+      "answer": "Zhang Xianzhong conquered Sichuan in the middle of the 17th century.",
+      "reasoning": "The question asks about a region conquered by Zhang Xianzhong in the mid-17th century. I scanned the provided documents for mentions of Zhang Xianzhong and the time period. Document Sichuan directly states that Zhang Xianzhong 'conquered Sichuan' in the middle of the 17th century. Therefore, this document provides the answer.",
+      "cited_from": "Sichuan",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was ordered to force a Tibetan assault into Sichuan?",
+      "original_query": "Who was ordered to force a Tibetan assault into the region identified in #2?",
+      "dependencies": {
+        "#2": "85898eb4"
+      },
+      "depends_on": [
+        "85898eb4"
+      ],
+      "answer": "The Ming general Qu Neng was ordered to repel a Tibetan assault into Sichuan.",
+      "reasoning": "The question asks who was ordered to force a Tibetan assault into Sichuan. I searched the documents for mentions of Tibetan assaults into Sichuan and found a relevant sentence in the 'Sino-Tibetan relations during the Ming dynasty' document. This sentence states, 'the Ming general Qu Neng, under the command of Lan Yu, was ordered to repel a Tibetan assault into Sichuan in 1390.' This directly answers the question.",
+      "cited_from": "Sino-Tibetan relations during the Ming dynasty",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

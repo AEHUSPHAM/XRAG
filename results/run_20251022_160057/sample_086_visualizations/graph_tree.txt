@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where does the Snake River start in the state where Voyageurs park is located?
+
+├── ✓ In which US state is Voyageurs National Park located?
+│      → Voyageurs National Park is located in Minnesota, United Stat...
+└── ✓ Where does the Snake River start in Minnesota?
+       → The Snake River in Minnesota starts in southern Aitkin Count...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

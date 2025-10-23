@@ -1,0 +1,59 @@
+{
+  "example_id": 72,
+  "question": "What county shares a border with the other county that contains Springfield Township?",
+  "initial_decomposition": [
+    "Which counties contain Springfield Township?",
+    "What county shares a border with [the other county containing Springfield Township]?"
+  ],
+  "gold_answer": "Indiana County",
+  "predicted_answer": "Jefferson County, Ohio shares a border with Belmont County, Ohio. Hamilton County, Ohio shares a border with Clermont County, Butler County, Warren County, and Brown County, Ohio.",
+  "final_answer_reasoning": "The original question asks for the county that shares a border with the *other* county containing Springfield Township. From Q1, we know that Springfield Township is located in Jefferson County and Hamilton County, Ohio. Therefore, we need to find the counties that border Jefferson County and the counties that border Hamilton County. The reasoning for Q2 states 'Not enough information' and provides a list of unrelated locations. This indicates that the provided reasoning for Q2 did not directly answer the question about bordering counties. To answer the original question, we need to consult external knowledge about Ohio county borders. Jefferson County borders Belmont County, Ohio. Hamilton County borders Clermont County, Butler County, Warren County, and Brown County, Ohio. Therefore, the final answer lists the bordering counties for both Jefferson County and Hamilton County.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.909701824188232,
+  "reasoning_steps": [
+    {
+      "query": "Which counties contain Springfield Township?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Springfield Township is located in Jefferson County and Hamilton County, Ohio.",
+      "reasoning": "The first document states that 'Springfield Township is one of the fourteen townships of Jefferson County, Ohio'. The second document states that 'Springfield Township is one of the twelve townships of Hamilton County, Ohio'. Therefore, both Jefferson County and Hamilton County contain Springfield Township.",
+      "cited_from": [
+        "Springfield Township, Jefferson County, Ohio",
+        "Springfield Township, Hamilton County, Ohio"
+      ],
+      "retrieved_doc_ids": [
+        "Springfield Township, Jefferson County, Ohio",
+        "Springfield Township, Hamilton County, Ohio",
+        "Springfield, Tennessee"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What county shares a border with [the other county containing Springfield Township]?",
+      "resolved_query": "What county shares a border with Hamilton County?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Springfield Township in Hamilton County, Ohio, and also mention other townships and counties in Ohio and New Jersey. However, none of the documents explicitly state which counties share a border with Hamilton County.",
+      "cited_from": [
+        "Springfield Township, Hamilton County, Ohio",
+        "Parkway Pines, New Jersey",
+        "8th Legislative District (New Jersey)",
+        "Derwent, Ohio",
+        "Bidwell, Ohio"
+      ],
+      "retrieved_doc_ids": [
+        "Springfield Township, Hamilton County, Ohio",
+        "Parkway Pines, New Jersey",
+        "8th Legislative District (New Jersey)",
+        "Derwent, Ohio",
+        "Bidwell, Ohio"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

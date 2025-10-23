@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__22777_22785",
+  "question": "Who failed to take back what the French believed instrumental in their defense?",
+  "removed_document_id": "Crimean War",
+  "removed_document_title": "Crimean War",
+  "num_docs_in_ablation": 18,
+  "final_answer": "The French, led by Charles Denis Bourbaki, failed to relieve the Siege of Belfort, but the provided context does not contain information about what the French believed was instrumental in their defense.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What did the French believe was instrumental in their defense?",
+      "query": "What did the French believe was instrumental in their defense?",
+      "query_for_relevance": "What did the French believe was instrumental in their defense?",
+      "retrieved_docs": [
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.475341796875
+        },
+        {
+          "id": "Primal Fear (film)",
+          "text": "The film tells the story of a Chicago defense attorney who believes that his altar boy client is not guilty of murdering an influential Catholic Archbishop.",
+          "score": 0.3828125
+        },
+        {
+          "id": "Pierre Jean Louis Ovide Doublet",
+          "text": "Doublet participated in the negotiations for the surrender of the Knights when Malta was captured by Napoleon in 1798. Grand Master Ferdinand von Hompesch zu Bolheim had failed to bolster Valletta's defenses against the French fleet and had peacefully admitted some French ships to the harbor, leading to the island's capture. Doublet, being in the Grand Master's direct service, was accused as a collaborator with the French and became caught in the political maneuvering by other members to depose Hompesch.",
+          "score": 0.353759765625
+        }
+      ],
+      "answer": "The provided context does not contain information about what the French believed was instrumental in their defense."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who attempted to take back this item or location?",
+      "query": "Who attempted to take back this item or location?\n\nPrevious context:  The provided context does not contain information about what the French believed was instrumental in their defense.",
+      "query_for_relevance": "Who attempted to take back this item or location?",
+      "retrieved_docs": [
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.469482421875
+        },
+        {
+          "id": "A cappella",
+          "text": "Those who subscribe to this interpretation believe that since the Christian scriptures never counter instrumental language with any negative judgment on instruments, opposition to instruments instead comes from an interpretation of history. There is no written opposition to musical instruments in any setting in the first century and a half of Christian churches (33 AD to 180AD). The use of instruments for Christian worship during this period is also undocumented. Toward the end of the 2nd century, Christians began condemning the instruments themselves. Those who oppose instruments today believe these Church Fathers had a better understanding of God's desire for the church,[citation needed] but there are significant differences between the teachings of these Church Fathers and Christian opposition to instruments today.",
+          "score": 0.39990234375
+        },
+        {
+          "id": "Pierre Jean Louis Ovide Doublet",
+          "text": "Doublet participated in the negotiations for the surrender of the Knights when Malta was captured by Napoleon in 1798. Grand Master Ferdinand von Hompesch zu Bolheim had failed to bolster Valletta's defenses against the French fleet and had peacefully admitted some French ships to the harbor, leading to the island's capture. Doublet, being in the Grand Master's direct service, was accused as a collaborator with the French and became caught in the political maneuvering by other members to depose Hompesch.",
+          "score": 0.385986328125
+        }
+      ],
+      "answer": "The French, led by Charles Denis Bourbaki, attempted to relieve the Siege of Belfort."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Did this attempt succeed?",
+      "query": "Did this attempt succeed?\n\nPrevious context:  The provided context does not contain information about what the French believed was instrumental in their defense. The French, led by Charles Denis Bourbaki, attempted to relieve the Siege of Belfort.",
+      "query_for_relevance": "Did this attempt succeed?",
+      "retrieved_docs": [
+        {
+          "id": "Battle of the Lisaine",
+          "text": "The Battle of the Lisaine, also known as the Battle of H\u00e9ricourt was fought from 15 January to 17 January 1871 between German and French forces. The French were led by Charles Denis Bourbaki, and were attempting to relieve the Siege of Belfort. The Germans prepared XIV Corps and several other divisions, some 40,000\u201345,000 men, to halt the French advance of about 110,000 men. The Germans had their outer posts overran quite swiftly but the Prussians forced back and counterattacked the French forces, breaking the morale of French troops and leaving them to either die or retreat. In the end their efforts failed, and they were forced to flee into Switzerland where they were all interned soon after.",
+          "score": 0.5986328125
+        },
+        {
+          "id": "Pierre Jean Louis Ovide Doublet",
+          "text": "Doublet participated in the negotiations for the surrender of the Knights when Malta was captured by Napoleon in 1798. Grand Master Ferdinand von Hompesch zu Bolheim had failed to bolster Valletta's defenses against the French fleet and had peacefully admitted some French ships to the harbor, leading to the island's capture. Doublet, being in the Grand Master's direct service, was accused as a collaborator with the French and became caught in the political maneuvering by other members to depose Hompesch.",
+          "score": 0.403564453125
+        },
+        {
+          "id": "Teheran 43",
+          "text": "\"Teheran 43\" starts in 1980 in Paris. The memories of hero Andrei take the story back to 1943. The Germans planned to assassinate the three men. 37 years later, the German agent Max lives with Fran\u00e7oise, a young Parisian woman, who hides him. But another Nazi, Scherner, is hunting down Max who failed to carry out the planned assassinations. Max trusts Fran\u00e7oise, but he doesn't know that she works for Scherner. Another plot in the movie is the romance between Andrei and the French woman Marie in 1943, followed in 1980.",
+          "score": 0.346923828125
+        }
+      ],
+      "answer": "Their efforts to relieve the Siege of Belfort failed, and they were forced to flee into Switzerland where they were all interned soon after."
+    }
+  ],
+  "gct_score": 0.0,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.44521088401476544,
+      "p_entail": 0.9891645312309265,
+      "faithfulness_impact": 0.0,
+      "link_score": 0.0,
+      "query_used": "What did the French believe was instrumental in their defense?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.42348533868789673,
+      "p_entail": 0.9834949374198914,
+      "faithfulness_impact": 0.62646484375,
+      "link_score": 0.26091990527295617,
+      "query_used": "Who attempted to take back this item or location?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.6648423671722412,
+      "p_entail": 0.09611553698778152,
+      "faithfulness_impact": 0.5498046875,
+      "link_score": 0.03513344382604699,
+      "query_used": "Did this attempt succeed?"
+    }
+  ]
+}

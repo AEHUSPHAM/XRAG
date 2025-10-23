@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the name of the airport in the city in North Carolina containing the house in The Choice?
+
+├── ✗ What is the name of the city in North Carolina containing the house in The Choice?
+│      → Not enough information
+└── ✗ What is the name of the airport in the city in North Carolina containing the house in The Choice?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

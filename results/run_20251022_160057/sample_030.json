@@ -1,0 +1,161 @@
+{
+  "example_id": 30,
+  "question": "What is the currency in the city in China that released Election 2?",
+  "initial_decomposition": [
+    "Which city in China released Election 2?",
+    "What is the currency in [the city in China that released Election 2]?"
+  ],
+  "gold_answer": "Hong Kong dollar",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The provided context explicitly states 'Not enough information' in response to the question about the currency in the city that released Election 2. Therefore, the answer is directly stated as insufficient information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 19.486785173416138,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "e64bebb9",
+        "query": "What is the currency in the city in China that released Election 2?",
+        "original_query": "What is the currency in the city in China that released Election 2?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "752b5a25",
+          "4af7f549"
+        ]
+      },
+      {
+        "id": "752b5a25",
+        "query": "Which city in China released Election 2?",
+        "original_query": "Which city in China released Election 2?",
+        "parent_id": "e64bebb9",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Election 2",
+          "Monster Hunt",
+          "History of Chinese currency",
+          "Myanmar",
+          "History of Chinese currency"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "4af7f549",
+        "query": "What is the currency in the city in China that released Election 2?",
+        "original_query": "What is the currency in [the city in China that released Election 2]?",
+        "parent_id": "e64bebb9",
+        "depth": 1,
+        "dependencies": {
+          "[the city in China that released Election 2]": "752b5a25"
+        },
+        "depends_on": [
+          "752b5a25"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Election 2",
+          "History of Chinese currency",
+          "History of Chinese currency",
+          "History of Chinese currency",
+          "Hong Kong dollar"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "e64bebb9",
+        "to": "752b5a25",
+        "type": "decomposition"
+      },
+      {
+        "from": "e64bebb9",
+        "to": "4af7f549",
+        "type": "decomposition"
+      },
+      {
+        "from": "752b5a25",
+        "to": "4af7f549",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 2,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which city in China released Election 2?",
+      "original_query": "Which city in China released Election 2?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Election 2",
+        "Monster Hunt",
+        "History of Chinese currency",
+        "Myanmar",
+        "History of Chinese currency"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the currency in the city in China that released Election 2?",
+      "original_query": "What is the currency in [the city in China that released Election 2]?",
+      "dependencies": {
+        "[the city in China that released Election 2]": "752b5a25"
+      },
+      "depends_on": [
+        "752b5a25"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Election 2",
+        "History of Chinese currency",
+        "History of Chinese currency",
+        "History of Chinese currency",
+        "Hong Kong dollar"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

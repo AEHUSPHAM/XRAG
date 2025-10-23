@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__3826_78497",
+  "question": "What is the population of the city where the torch event was held in Vietnam?",
+  "final_answer": "The population of Ho Chi Minh City, where the torch event was held in Vietnam, was 8,426,100 in 2016.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which city in Vietnam hosted a torch event?",
+      "query": "Which city in Vietnam hosted a torch event?",
+      "query_for_relevance": "Which city in Vietnam hosted a torch event?",
+      "retrieved_docs": [
+        {
+          "id": "2008 Summer Olympics torch relay",
+          "text": "Vietnam: The event was held in Ho Chi Minh City on April 29. Some 60 torchbearers carried the torch from the downtown Opera House to the Military Zone 7 Competition Hall stadium near Tan Son Nhat International Airport along an undisclosed route. Vietnam is involved in a territorial dispute with China (and other countries) for sovereignty of the Spratly and Paracel Islands; tensions have risen recently[when?] following reports that the Chinese government had established a county-level city named Sansha in the disputed territories, resulting in anti-Chinese demonstrations in December 2007 in Hanoi and Ho Chi Minh City. However to sustain its relationship with China the Vietnamese government has actively sought to head off protests during the torch relay, with Prime Minister Nguy\u1ec5n T\u1ea5n D\u0169ng warning government agencies that \"hostile forces\" may try to disrupt the torch relay.",
+          "score": 0.66943359375
+        },
+        {
+          "id": "2018 Winter Olympics torch relay",
+          "text": "The 2018 Winter Olympics torch relay began 24 October 2017 and ended on 9 February 2018, in advance of the 2018 Winter Olympics. After being lit in Olympia, Greece, the torch traveled to Athens on 31 October. The torch began its Korean journey on 1 November, visiting all Regions of Korea. The Korean leg began in Incheon: the torch travelled across the country for 101 days. 7,500 relay runners participated in the torch relay over a distance of 2,017 km. The torchbearers each carried the flame for 200 metres. The relay ended in Pyeongchang's Olympic Stadium, the main venue of the 2018 Olympics. The final torch was lit by figure skater Yuna Kim.",
+          "score": 0.5146484375
+        },
+        {
+          "id": "2008 Summer Olympics torch relay",
+          "text": "North Korea: The event was held in Pyongyang on April 28. It was the first time that the Olympic torch has traveled to North Korea. A crowd of thousands waving pink paper flowers and small flags with the Beijing Olympics logo were organized by the authoritarian regime watched the beginning of the relay in Pyongyang, some waving Chinese flags. The event was presided over by the head of the country's parliament, Kim Yong Nam. The North, an ally of China, has been critical of disruptions to the torch relay elsewhere and has supported Beijing in its actions against protests in Tibet. Kim passed the torch to the first runner Pak Du Ik, who played on North Korea's 1966 World Cup soccer team, as he began the 19-kilometre route through Pyongyang. The relay began from the large sculpted flame of the obelisk of the Juche Tower, which commemorates the national ideology of Juche, or \"self-reliance\", created by the country's late founding President Kim Il Sung, father of leader Kim Jong Il, who did not attend.",
+          "score": 0.505859375
+        }
+      ],
+      "answer": "Ho Chi Minh City in Vietnam hosted a torch event."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the population of that city?",
+      "query": "What is the population of that city?\n\nPrevious context:  Ho Chi Minh City in Vietnam hosted a torch event.",
+      "query_for_relevance": "What is the population of that city?",
+      "retrieved_docs": [
+        {
+          "id": "2008 Summer Olympics torch relay",
+          "text": "Vietnam: The event was held in Ho Chi Minh City on April 29. Some 60 torchbearers carried the torch from the downtown Opera House to the Military Zone 7 Competition Hall stadium near Tan Son Nhat International Airport along an undisclosed route. Vietnam is involved in a territorial dispute with China (and other countries) for sovereignty of the Spratly and Paracel Islands; tensions have risen recently[when?] following reports that the Chinese government had established a county-level city named Sansha in the disputed territories, resulting in anti-Chinese demonstrations in December 2007 in Hanoi and Ho Chi Minh City. However to sustain its relationship with China the Vietnamese government has actively sought to head off protests during the torch relay, with Prime Minister Nguy\u1ec5n T\u1ea5n D\u0169ng warning government agencies that \"hostile forces\" may try to disrupt the torch relay.",
+          "score": 0.6337890625
+        },
+        {
+          "id": "Ho Chi Minh City",
+          "text": "Ho Chi Minh City Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh Saigon or S\u00e0i G\u00f2n Municipality Th\u00e0nh ph\u1ed1 tr\u1ef1c thu\u1ed9c trung \u01b0\u01a1ng Clockwise, from left to right: B\u1ebfn Th\u00e0nh Market, Ho Chi Minh City Hall, District 1 view from Saigon river, Municipal Theatre, Notre - Dame Cathedral Basilica of Saigon, Independence Palace Seal Nickname (s): Pearl of the Far East Location in Vietnam and Southern Vietnam Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Country Vietnam Central district District 1 Founded as Gia \u0110\u1ecbnh 1698 Renamed to Ho Chi Minh City 1976 Founded by Nguy\u1ec5n H\u1eefu C\u1ea3nh Divisions 19 Urban districts, 5 Suburban districts Government Type Special - class Secretary of Communist Party Nguy\u1ec5n Thi\u1ec7n Nh\u00e2n Chairman of People's Committee Nguy\u1ec5n Th\u00e0nh Phong Chairman of People's Council Nguy\u1ec5n Th\u1ecb Quy\u1ebft T\u00e2m Area Total 2,096.56 km (809.23 sq mi) Elevation 19 m (63 ft) Population (2016) Total 8,426,100 Rank 1st Density 4,000 / km (10,000 / sq mi) GDP (PPP) (2015 estimate) Total US $127.8 billion Per capita US $15,977 GRDP (nominal) (2016) Total US $45.73 billion Per capita US $5,428 Time zone ICT (UTC + 07: 00) Area codes 8 (until 16 Jul 2017) 28 (from 17 Jun 2017) Website hochiminhcity.gov.vn",
+          "score": 0.5693359375
+        },
+        {
+          "id": "Torch Lake Township, Antrim County, Michigan",
+          "text": "Torch Lake Township is a civil township of Antrim County in the U.S. state of Michigan. As of the 2010 census, the township population was 1,194.",
+          "score": 0.485107421875
+        }
+      ],
+      "answer": "The population of Ho Chi Minh City was 8,426,100 in 2016."
+    }
+  ],
+  "gct_score": 0.12401438450444752,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6012738943099976,
+      "p_entail": 0.47293713688850403,
+      "faithfulness_impact": 0.3154296875,
+      "link_score": 0.08969708550940342,
+      "query_used": "Which city in Vietnam hosted a torch event?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.49588067332903546,
+      "p_entail": 0.5876672863960266,
+      "faithfulness_impact": 0.58837890625,
+      "link_score": 0.17146117375691802,
+      "query_used": "What is the population of that city?"
+    }
+  ]
+}

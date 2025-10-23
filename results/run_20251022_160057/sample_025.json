@@ -1,0 +1,157 @@
+{
+  "example_id": 25,
+  "question": "What county shares a border with the county where Bill Short was born?",
+  "initial_decomposition": [
+    "In which county was Bill Short born?",
+    "What counties share a border with [the county where Bill Short was born]?"
+  ],
+  "gold_answer": "Greene County",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Bill Short was born in Kingston, New York. The context also explicitly states that there is 'Not enough information' regarding which counties share a border with Kingston, New York. Therefore, the question about a bordering county cannot be answered.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.042645931243896,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "1a9f6006",
+        "query": "What county shares a border with the county where Bill Short was born?",
+        "original_query": "What county shares a border with the county where Bill Short was born?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "662fa396",
+          "975448ac"
+        ]
+      },
+      {
+        "id": "662fa396",
+        "query": "In which county was Bill Short born?",
+        "original_query": "In which county was Bill Short born?",
+        "parent_id": "1a9f6006",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Bill Short was born in Kingston, New York.",
+        "reasoning": "The question asks for the county where Bill Short was born. The document 'Bill Short' states that William Ross Short was born on November 27, 1937, at Kingston, New York. The document 'Kingston (town), New York' confirms that Kingston is a town in Ulster County, New York. Therefore, by combining these two pieces of information, we can infer that Bill Short was born in Ulster County, New York.",
+        "cited_from": "Bill Short",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Bill Short",
+          "Kingston (town), New York",
+          "Tatra County"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "975448ac",
+        "query": "What counties share a border with Kingston, New York?",
+        "original_query": "What counties share a border with [the county where Bill Short was born]?",
+        "parent_id": "1a9f6006",
+        "depth": 1,
+        "dependencies": {
+          "[the county where Bill Short was born]": "662fa396"
+        },
+        "depends_on": [
+          "662fa396"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Kingston (town), New York",
+          "Chichester, New York",
+          "Geography of Yukon",
+          "Tatra County",
+          "Northern Territory"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "1a9f6006",
+        "to": "662fa396",
+        "type": "decomposition"
+      },
+      {
+        "from": "1a9f6006",
+        "to": "975448ac",
+        "type": "decomposition"
+      },
+      {
+        "from": "662fa396",
+        "to": "975448ac",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which county was Bill Short born?",
+      "original_query": "In which county was Bill Short born?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Bill Short was born in Kingston, New York.",
+      "reasoning": "The question asks for the county where Bill Short was born. The document 'Bill Short' states that William Ross Short was born on November 27, 1937, at Kingston, New York. The document 'Kingston (town), New York' confirms that Kingston is a town in Ulster County, New York. Therefore, by combining these two pieces of information, we can infer that Bill Short was born in Ulster County, New York.",
+      "cited_from": "Bill Short",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Bill Short",
+        "Kingston (town), New York",
+        "Tatra County"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What counties share a border with Kingston, New York?",
+      "original_query": "What counties share a border with [the county where Bill Short was born]?",
+      "dependencies": {
+        "[the county where Bill Short was born]": "662fa396"
+      },
+      "depends_on": [
+        "662fa396"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Kingston (town), New York",
+        "Chichester, New York",
+        "Geography of Yukon",
+        "Tatra County",
+        "Northern Territory"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

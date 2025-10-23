@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__679261_120616",
+  "question": "When was the abolishment of the studio that distributed The Game?",
+  "removed_document_id": "PolyGram Filmed Entertainment",
+  "removed_document_title": "PolyGram Filmed Entertainment",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The information provided does not specify which studio distributed \"The Game\" (the 1997 film), nor does it state when the producing studios, Propaganda Films or PolyGram Filmed Entertainment, were abolished.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What specific game is referred to as \"The Game\"?",
+      "query": "What specific game is referred to as \"The Game\"?",
+      "query_for_relevance": "What specific game is referred to as \"The Game\"?",
+      "retrieved_docs": [
+        {
+          "id": "The Game (1997 film)",
+          "text": "The Game is a 1997 American mystery thriller film directed by David Fincher, starring Michael Douglas and Sean Penn, and produced by Propaganda Films and PolyGram Filmed Entertainment. It tells the story of a wealthy investment banker who is given a mysterious gift: participation in a game that integrates in strange ways with his everyday life. As the lines between the banker's real life and the game become more uncertain, hints of a large conspiracy become apparent.",
+          "score": 0.6513671875
+        },
+        {
+          "id": "The Ball Game",
+          "text": "The Ball Game is an 1898 American short black-and-white silent documentary sports film produced and distributed by Edison Manufacturing Company.",
+          "score": 0.54443359375
+        },
+        {
+          "id": "Pok\u00e9mon Conquest",
+          "text": "Pok\u00e9mon Conquest, known in Japan as , is a tactical role-playing video game developed by Tecmo Koei, published by The Pok\u00e9mon Company and distributed by Nintendo for the Nintendo DS. The game is a crossover between the \"Pok\u00e9mon\" and \"Nobunaga's Ambition\" video game series. The game was released in Japan on March 17, 2012, in North America on June 18, 2012, and in Europe on July 27, 2012.",
+          "score": 0.477783203125
+        }
+      ],
+      "answer": "\"The Game\" refers to a 1997 American mystery thriller film directed by David Fincher."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which studio distributed that game?",
+      "query": "Which studio distributed that game?\n\nPrevious context:  \"The Game\" refers to a 1997 American mystery thriller film directed by David Fincher.",
+      "query_for_relevance": "Which studio distributed that game?",
+      "retrieved_docs": [
+        {
+          "id": "The Game (1997 film)",
+          "text": "The Game is a 1997 American mystery thriller film directed by David Fincher, starring Michael Douglas and Sean Penn, and produced by Propaganda Films and PolyGram Filmed Entertainment. It tells the story of a wealthy investment banker who is given a mysterious gift: participation in a game that integrates in strange ways with his everyday life. As the lines between the banker's real life and the game become more uncertain, hints of a large conspiracy become apparent.",
+          "score": 0.80859375
+        },
+        {
+          "id": "The Ball Game",
+          "text": "The Ball Game is an 1898 American short black-and-white silent documentary sports film produced and distributed by Edison Manufacturing Company.",
+          "score": 0.48974609375
+        },
+        {
+          "id": "Super Mario Bros. (film)",
+          "text": "Super Mario Bros. is a 1993 American fantasy adventure film based on the Japanese video game series of the same name and the game Super Mario Bros. by Nintendo. It was directed by Rocky Morton and Annabel Jankel, written by Parker Bennett, Terry Runt\u00e9 and Ed Solomon, and distributed by Walt Disney Studios through Hollywood Pictures.",
+          "score": 0.473876953125
+        }
+      ],
+      "answer": "The context does not provide information about which studio distributed \"The Game\" (the 1997 film)."
+    },
+    {
+      "hop": 3,
+      "subquestion": "When was that studio abolished?",
+      "query": "When was that studio abolished?\n\nPrevious context:  \"The Game\" refers to a 1997 American mystery thriller film directed by David Fincher. The context does not provide information about which studio distributed \"The Game\" (the 1997 film).",
+      "query_for_relevance": "When was that studio abolished?",
+      "retrieved_docs": [
+        {
+          "id": "The Game (1997 film)",
+          "text": "The Game is a 1997 American mystery thriller film directed by David Fincher, starring Michael Douglas and Sean Penn, and produced by Propaganda Films and PolyGram Filmed Entertainment. It tells the story of a wealthy investment banker who is given a mysterious gift: participation in a game that integrates in strange ways with his everyday life. As the lines between the banker's real life and the game become more uncertain, hints of a large conspiracy become apparent.",
+          "score": 0.76318359375
+        },
+        {
+          "id": "The Ball Game",
+          "text": "The Ball Game is an 1898 American short black-and-white silent documentary sports film produced and distributed by Edison Manufacturing Company.",
+          "score": 0.50830078125
+        },
+        {
+          "id": "Nintendo",
+          "text": "Nintendo's first venture into the video gaming industry was securing rights to distribute the Magnavox Odyssey video game console in Japan in 1974. Nintendo began to produce its own hardware in 1977, with the Color TV - Game home video game consoles. Four versions of these consoles were produced, each including variations of a single game (for example, Color TV Game 6 featured six versions of Light Tennis).",
+          "score": 0.441162109375
+        }
+      ],
+      "answer": "The context does not provide information about when Propaganda Films or PolyGram Filmed Entertainment, the producers of \"The Game\" (1997 film), were abolished."
+    }
+  ],
+  "gct_score": 0.13259791676375418,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5634968678156534,
+      "p_entail": 0.8305572867393494,
+      "faithfulness_impact": 0.4931640625,
+      "link_score": 0.2308088837476962,
+      "query_used": "What specific game is referred to as \"The Game\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.572691798210144,
+      "p_entail": 0.9906888008117676,
+      "faithfulness_impact": 0.177734375,
+      "link_score": 0.10083925961547335,
+      "query_used": "Which studio distributed that game?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.3139844040075938,
+      "p_entail": 0.8333621025085449,
+      "faithfulness_impact": 0.3828125,
+      "link_score": 0.10016775352229984,
+      "query_used": "When was that studio abolished?"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "example_id": 89,
+  "question": "Who is the mother of the singer of Just Like?",
+  "initial_decomposition": [
+    "Who is the singer of the song 'Just Like'?",
+    "Who is the mother of [the singer of 'Just Like']?"
+  ],
+  "gold_answer": "Alberta Gay",
+  "predicted_answer": "Alberta Gay",
+  "final_answer_reasoning": "The singer of 'Just Like' is Marvin Gaye. Marvin Gaye's mother is Alberta Gay. Therefore, the mother of the singer of 'Just Like' is Alberta Gay.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.801856994628906,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "6ea59a2e",
+        "query": "Who is the mother of the singer of Just Like?",
+        "original_query": "Who is the mother of the singer of Just Like?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "63e25973",
+          "47096fba"
+        ]
+      },
+      {
+        "id": "63e25973",
+        "query": "Who is the singer of the song 'Just Like'?",
+        "original_query": "Who is the singer of the song 'Just Like'?",
+        "parent_id": "6ea59a2e",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Marvin Gaye recorded the song 'Just Like' in 1978.",
+        "reasoning": "The question asks for the singer of the song 'Just Like'. I searched the provided documents for information about a song titled 'Just Like'. The document titled 'Just Like' explicitly states that '\"Just Like\" is a song recorded by Marvin Gaye in 1978'. Therefore, Marvin Gaye is the singer.",
+        "cited_from": "Just Like",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Just Like",
+          "On a Day Like Today (song)",
+          "I Wan'na Be like You (The Monkey Song)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "47096fba",
+        "query": "Who is the mother of Marvin Gaye?",
+        "original_query": "Who is the mother of [the singer of 'Just Like']?",
+        "parent_id": "6ea59a2e",
+        "depth": 1,
+        "dependencies": {
+          "[the singer of 'Just Like']": "63e25973"
+        },
+        "depends_on": [
+          "63e25973"
+        ],
+        "answer": "Marvin Gaye's mother was Alberta Gay (n\u00e9e Cooper).",
+        "reasoning": "The question asks for the mother of Marvin Gaye. I searched the provided documents for information about Marvin Gaye's family. Document 'Marvin Gaye' explicitly states, '...to church minister Marvin Gay Sr., and domestic worker Alberta Gay (n\u00e9e Cooper).'. This directly answers the question.",
+        "cited_from": "Marvin Gaye",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Marvin Gaye",
+          "Jane Wyatt",
+          "Just Like"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "6ea59a2e",
+        "to": "63e25973",
+        "type": "decomposition"
+      },
+      {
+        "from": "6ea59a2e",
+        "to": "47096fba",
+        "type": "decomposition"
+      },
+      {
+        "from": "63e25973",
+        "to": "47096fba",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is the singer of the song 'Just Like'?",
+      "original_query": "Who is the singer of the song 'Just Like'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Marvin Gaye recorded the song 'Just Like' in 1978.",
+      "reasoning": "The question asks for the singer of the song 'Just Like'. I searched the provided documents for information about a song titled 'Just Like'. The document titled 'Just Like' explicitly states that '\"Just Like\" is a song recorded by Marvin Gaye in 1978'. Therefore, Marvin Gaye is the singer.",
+      "cited_from": "Just Like",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Just Like",
+        "On a Day Like Today (song)",
+        "I Wan'na Be like You (The Monkey Song)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the mother of Marvin Gaye?",
+      "original_query": "Who is the mother of [the singer of 'Just Like']?",
+      "dependencies": {
+        "[the singer of 'Just Like']": "63e25973"
+      },
+      "depends_on": [
+        "63e25973"
+      ],
+      "answer": "Marvin Gaye's mother was Alberta Gay (n\u00e9e Cooper).",
+      "reasoning": "The question asks for the mother of Marvin Gaye. I searched the provided documents for information about Marvin Gaye's family. Document 'Marvin Gaye' explicitly states, '...to church minister Marvin Gay Sr., and domestic worker Alberta Gay (n\u00e9e Cooper).'. This directly answers the question.",
+      "cited_from": "Marvin Gaye",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Marvin Gaye",
+        "Jane Wyatt",
+        "Just Like"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

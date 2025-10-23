@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?
+
+├── ✓ Which series features the episode 'Adverse Events'?
+│      → The episode 'Adverse Events' is featured in the series 'Hous...
+├── ✓ Who was the original broadcaster of House?
+│      → The original broadcaster of House was Fox.
+└── ✓ What were the Nielsen ratings for Fox in the 18-49 demographic during the series' original run?
+       → The provided documents do not contain specific Nielsen ratin...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

@@ -1,0 +1,19 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?
+
+└── ✓ ["Which country released the performer of As Seen Through Windows?", "What is the country of origin of the 48th Highlanders of [the country that released the performer]?"]
+       → Canada released the performer of As Seen Through Windows. Th...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 2
+leaf_nodes: 1
+failed_nodes: 0
+dependent_nodes: 0
+max_depth: 1
+total_edges: 1

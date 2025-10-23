@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "d41bf2ed",
+      "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "5d9b8e89",
+        "70572a92",
+        "5d195e69",
+        "08b4a6a9"
+      ]
+    },
+    {
+      "id": "5d9b8e89",
+      "query": "Which country released the performer of 'As Seen Through Windows'?",
+      "original_query": "Which country released the performer of 'As Seen Through Windows'?",
+      "parent_id": "d41bf2ed",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. Document 'As Seen Through Windows' states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is from Canada.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "70572a92",
+      "query": "What is the name of the performer of 'As Seen Through Windows'?",
+      "original_query": "What is the name of the performer of 'As Seen Through Windows'?",
+      "parent_id": "d41bf2ed",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Bell Orchestre",
+      "reasoning": "The question asks for the performer of 'As Seen Through Windows'. Document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, Bell Orchestre is the performer.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "5d195e69",
+      "query": "What is the country of origin of the performer of 'As Seen Through Windows'?",
+      "original_query": "What is the country of origin of the performer of 'As Seen Through Windows'?",
+      "parent_id": "d41bf2ed",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks for the country of origin of the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' This directly identifies the performer as Bell Orchestre and their country of origin as Canada.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "08b4a6a9",
+      "query": "Where is the headquarters of the 48th Highlanders of Canada?",
+      "original_query": "Where is the headquarters of the 48th Highlanders of #3?",
+      "parent_id": "d41bf2ed",
+      "depth": 1,
+      "dependencies": {
+        "#3": "5d195e69"
+      },
+      "depends_on": [
+        "5d195e69"
+      ],
+      "answer": "The 48th Highlanders of Canada is based in Toronto.",
+      "reasoning": "The question asks for the headquarters of the 48th Highlanders of Canada. Document 48th Highlanders of Canada explicitly states that the regiment is 'based in Toronto'. Therefore, this document directly answers the question.",
+      "cited_from": "48th Highlanders of Canada",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "d41bf2ed",
+      "to": "5d9b8e89",
+      "type": "decomposition"
+    },
+    {
+      "from": "d41bf2ed",
+      "to": "70572a92",
+      "type": "decomposition"
+    },
+    {
+      "from": "d41bf2ed",
+      "to": "5d195e69",
+      "type": "decomposition"
+    },
+    {
+      "from": "d41bf2ed",
+      "to": "08b4a6a9",
+      "type": "decomposition"
+    },
+    {
+      "from": "5d195e69",
+      "to": "08b4a6a9",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 5,
+    "leaf_nodes": 4,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

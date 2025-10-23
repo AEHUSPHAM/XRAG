@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the currency in the city in China that released Election 2?
+
+├── ✗ Which city in China released Election 2?
+│      → Not enough information
+└── ✗ What is the currency in the city in China that released Election 2?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

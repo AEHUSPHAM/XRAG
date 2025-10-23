@@ -1,0 +1,52 @@
+{
+  "example_id": 39,
+  "question": "When was the city where Howdy Holmes was born founded?",
+  "initial_decomposition": [
+    "Where was Howdy Holmes born?",
+    "When was [the city where Howdy Holmes was born] founded?"
+  ],
+  "gold_answer": "1824",
+  "predicted_answer": "The city where Howdy Holmes was born, Ann Arbor, Michigan, was founded in 1824.",
+  "final_answer_reasoning": "The original question asks for the founding date of the city where Howdy Holmes was born. The first sub-question and answer established that Howdy Holmes was born in Ann Arbor, Michigan. The second sub-question and answer then provided the founding date for Ann Arbor, Michigan, which is 1824. By combining these two pieces of information, we can directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.07279896736145,
+  "reasoning_steps": [
+    {
+      "query": "Where was Howdy Holmes born?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Howdy Holmes was born in Ann Arbor, Michigan.",
+      "reasoning": "The document 'Howdy Holmes' explicitly states that Howard \"Howdy\" S. Holmes was born on December 14, 1947, in Ann Arbor, Michigan.",
+      "cited_from": [
+        "Howdy Holmes"
+      ],
+      "retrieved_doc_ids": [
+        "Howdy Holmes",
+        "Jackie Holmes",
+        "Sherlock Holmes: A Game of Shadows"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When was [the city where Howdy Holmes was born] founded?",
+      "resolved_query": "When was Ann Arbor founded?",
+      "dependencies": {},
+      "answer": "Ann Arbor was founded in 1824.",
+      "reasoning": "The document titled 'Ann Arbor, Michigan' explicitly states the founding year of the city.",
+      "cited_from": [
+        "Ann Arbor, Michigan"
+      ],
+      "retrieved_doc_ids": [
+        "Ann Arbor, Michigan",
+        "The Adventure of the Abbas Ruby",
+        "Elmer Holmes Bobst Library"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

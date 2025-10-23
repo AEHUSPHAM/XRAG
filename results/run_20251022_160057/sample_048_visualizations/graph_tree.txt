@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: From what word is the name derived of the country where the mountain of Bruri is located?
+
+├── ✓ In which country is the mountain of Bruri located?
+│      → The mountain of Bruri is located in Norway.
+└── ✗ From what word is the name of Norway derived?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

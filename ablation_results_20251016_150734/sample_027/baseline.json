@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__35307_422900",
+  "question": "Who is the employer of the Iranian scientist who co-invented the first gas laser?",
+  "final_answer": "The employer of the Iranian scientist who co-invented the first gas laser is M.I.T. laboratory.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who co-invented the first gas laser?",
+      "query": "Who co-invented the first gas laser?",
+      "query_for_relevance": "Who co-invented the first gas laser?",
+      "retrieved_docs": [
+        {
+          "id": "Rainer Weiss",
+          "text": "Rainer \"Rai\" Weiss (; German: [va\u026as]; born September 29, 1932) is an American physicist, known for his contributions in gravitational physics and astrophysics. He is a professor of physics emeritus at MIT and an adjunct professor at LSU. He is best known for inventing the laser interferometric technique which is the basic operation of LIGO. He was Chair of the COBE Science Working Group.He is a member of Fermilab Holometer experiment, which uses a 40m laser interferometer to measure properties of space and time at quantum scale and provide Planck-precision tests of quantum holographic fluctuation.In 2017, Weiss was awarded the Nobel Prize in Physics, along with Kip Thorne and Barry Barish, \"for decisive contributions to the LIGO detector and the observation of gravitational waves\".",
+          "score": 0.51953125
+        },
+        {
+          "id": "Iran",
+          "text": "Iranian scientists outside Iran have also made some major contributions to science. In 1960, Ali Javan co-invented the first gas laser, and fuzzy set theory was introduced by Lotfi Zadeh. Iranian cardiologist, Tofy Mussivand invented and developed the first artificial cardiac pump, the precursor of the artificial heart. Furthering research and treatment of diabetes, HbA1c was discovered by Samuel Rahbar. Iranian physics is especially strong in string theory, with many papers being published in Iran. Iranian-American string theorist Kamran Vafa proposed the Vafa-Witten theorem together with Edward Witten. In August 2014, Maryam Mirzakhani became the first-ever woman, as well as the first-ever Iranian, to receive the Fields Medal, the highest prize in mathematics.",
+          "score": 0.51708984375
+        },
+        {
+          "id": "Red",
+          "text": "Lasers emitting in the red region of the spectrum have been available since the invention of the ruby laser in 1960. In 1962 the red helium\u2013neon laser was invented, and these two types of lasers were widely used in many scientific applications including holography, and in education. Red helium\u2013neon lasers were used commercially in LaserDisc players. The use of red laser diodes became widespread with the commercial success of modern DVD players, which use a 660 nm laser diode technology. Today, red and red-orange laser diodes are widely available to the public in the form of extremely inexpensive laser pointers. Portable, high-powered versions are also available for various applications. More recently, 671 nm diode-pumped solid state (DPSS) lasers have been introduced to the market for all-DPSS laser display systems, particle image velocimetry, Raman spectroscopy, and holography.",
+          "score": 0.50732421875
+        }
+      ],
+      "answer": "Ali Javan co-invented the first gas laser in 1960."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which of these co-inventors is an Iranian scientist?",
+      "query": "Which of these co-inventors is an Iranian scientist?\n\nPrevious context:  Ali Javan co-invented the first gas laser in 1960.",
+      "query_for_relevance": "Which of these co-inventors is an Iranian scientist?",
+      "retrieved_docs": [
+        {
+          "id": "Iran",
+          "text": "Iranian scientists outside Iran have also made some major contributions to science. In 1960, Ali Javan co-invented the first gas laser, and fuzzy set theory was introduced by Lotfi Zadeh. Iranian cardiologist, Tofy Mussivand invented and developed the first artificial cardiac pump, the precursor of the artificial heart. Furthering research and treatment of diabetes, HbA1c was discovered by Samuel Rahbar. Iranian physics is especially strong in string theory, with many papers being published in Iran. Iranian-American string theorist Kamran Vafa proposed the Vafa-Witten theorem together with Edward Witten. In August 2014, Maryam Mirzakhani became the first-ever woman, as well as the first-ever Iranian, to receive the Fields Medal, the highest prize in mathematics.",
+          "score": 0.5986328125
+        },
+        {
+          "id": "Fritz Goro",
+          "text": "Goro documented many major scientific breakthroughs, including pictures of the first plutonium ever produced, the first atomic-bomb test, the advent of microelectronics, the ruby laser, as well as photos of Ali Javan timing the frequency of light at M.I.T. laboratory.",
+          "score": 0.491455078125
+        },
+        {
+          "id": "Red",
+          "text": "Lasers emitting in the red region of the spectrum have been available since the invention of the ruby laser in 1960. In 1962 the red helium\u2013neon laser was invented, and these two types of lasers were widely used in many scientific applications including holography, and in education. Red helium\u2013neon lasers were used commercially in LaserDisc players. The use of red laser diodes became widespread with the commercial success of modern DVD players, which use a 660 nm laser diode technology. Today, red and red-orange laser diodes are widely available to the public in the form of extremely inexpensive laser pointers. Portable, high-powered versions are also available for various applications. More recently, 671 nm diode-pumped solid state (DPSS) lasers have been introduced to the market for all-DPSS laser display systems, particle image velocimetry, Raman spectroscopy, and holography.",
+          "score": 0.463134765625
+        }
+      ],
+      "answer": "Ali Javan is an Iranian scientist who co-invented the first gas laser."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the employer of that Iranian scientist?",
+      "query": "What is the employer of that Iranian scientist?\n\nPrevious context:  Ali Javan co-invented the first gas laser in 1960. Ali Javan is an Iranian scientist who co-invented the first gas laser.",
+      "query_for_relevance": "What is the employer of that Iranian scientist?",
+      "retrieved_docs": [
+        {
+          "id": "Iran",
+          "text": "Iranian scientists outside Iran have also made some major contributions to science. In 1960, Ali Javan co-invented the first gas laser, and fuzzy set theory was introduced by Lotfi Zadeh. Iranian cardiologist, Tofy Mussivand invented and developed the first artificial cardiac pump, the precursor of the artificial heart. Furthering research and treatment of diabetes, HbA1c was discovered by Samuel Rahbar. Iranian physics is especially strong in string theory, with many papers being published in Iran. Iranian-American string theorist Kamran Vafa proposed the Vafa-Witten theorem together with Edward Witten. In August 2014, Maryam Mirzakhani became the first-ever woman, as well as the first-ever Iranian, to receive the Fields Medal, the highest prize in mathematics.",
+          "score": 0.57763671875
+        },
+        {
+          "id": "Fritz Goro",
+          "text": "Goro documented many major scientific breakthroughs, including pictures of the first plutonium ever produced, the first atomic-bomb test, the advent of microelectronics, the ruby laser, as well as photos of Ali Javan timing the frequency of light at M.I.T. laboratory.",
+          "score": 0.474365234375
+        },
+        {
+          "id": "Rainer Weiss",
+          "text": "Rainer \"Rai\" Weiss (; German: [va\u026as]; born September 29, 1932) is an American physicist, known for his contributions in gravitational physics and astrophysics. He is a professor of physics emeritus at MIT and an adjunct professor at LSU. He is best known for inventing the laser interferometric technique which is the basic operation of LIGO. He was Chair of the COBE Science Working Group.He is a member of Fermilab Holometer experiment, which uses a 40m laser interferometer to measure properties of space and time at quantum scale and provide Planck-precision tests of quantum holographic fluctuation.In 2017, Weiss was awarded the Nobel Prize in Physics, along with Kip Thorne and Barry Barish, \"for decisive contributions to the LIGO detector and the observation of gravitational waves\".",
+          "score": 0.437744140625
+        }
+      ],
+      "answer": "Ali Javan worked at M.I.T. laboratory."
+    }
+  ],
+  "gct_score": 0.18009688056505432,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.56184321641922,
+      "p_entail": 0.7173209190368652,
+      "faithfulness_impact": 0.38720703125,
+      "link_score": 0.1560529104681032,
+      "query_used": "Who co-invented the first gas laser?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.45680491129557294,
+      "p_entail": 0.9973795413970947,
+      "faithfulness_impact": 0.46728515625,
+      "link_score": 0.2128987960935911,
+      "query_used": "Which of these co-inventors is an Iranian scientist?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.44494911034901935,
+      "p_entail": 0.6699249744415283,
+      "faithfulness_impact": 0.58984375,
+      "link_score": 0.1758221122192597,
+      "query_used": "What is the employer of that Iranian scientist?"
+    }
+  ]
+}

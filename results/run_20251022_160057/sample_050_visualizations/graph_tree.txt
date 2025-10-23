@@ -1,0 +1,25 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did birth control become legal in the country compared to a stringed agent as a lion is compared to the country Queen Margaret and her son travel to?
+
+├── ✓ When did birth control become legal in the country?
+│      → Contraception was illegal in Ireland from 1935 until 1980, w...
+├── ✓ What is the stringed agent that is compared to a lion?
+│      → The stringed agent that is compared to a lion is a harp.
+├── ✓ Who are Queen Margaret and her son?
+│      → Queen Margaret and her son had fled to north Wales, parts of...
+└── ✓ Where did Queen Margaret and her son travel to?
+       → Queen Margaret and her son travelled by sea to Scotland to n...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 5
+leaf_nodes: 4
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 6

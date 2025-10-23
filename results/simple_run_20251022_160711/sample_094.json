@@ -1,0 +1,52 @@
+{
+  "example_id": 94,
+  "question": "The Glendale is found in what county of the largest wheat producing state?",
+  "initial_decomposition": [
+    "What is the largest wheat producing state in the US?",
+    "In which county of [the largest wheat producing state] is Glendale located?"
+  ],
+  "gold_answer": "Saline County",
+  "predicted_answer": "The Glendale is found in Saline County, Kansas.",
+  "final_answer_reasoning": "The reasoning first identified Kansas as the largest wheat-producing state in the US. Then, it pinpointed Glendale's location within that state, specifying Saline County as the county where Glendale is situated.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.50199294090271,
+  "reasoning_steps": [
+    {
+      "query": "What is the largest wheat producing state in the US?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Kansas is the largest wheat-producing state in the US.",
+      "reasoning": "The document 'Wheat production in the United States' explicitly states that Kansas produced 10.8 million tons of wheat, which is the largest amount mentioned for any state in the US. North Dakota is also mentioned as a large producer, but Kansas's production is higher.",
+      "cited_from": [
+        "Wheat production in the United States"
+      ],
+      "retrieved_doc_ids": [
+        "Wheat production in the United States",
+        "M. S. Swaminathan",
+        "Greater Hesse"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "In which county of [the largest wheat producing state] is Glendale located?",
+      "resolved_query": "In which county of Kansas is Glendale located?",
+      "dependencies": {},
+      "answer": "Glendale is located in Saline County, Kansas.",
+      "reasoning": "The document 'Glendale, Kansas' explicitly states that 'Glendale is an unincorporated community in northwestern Saline County, Kansas, United States.' This directly answers the question about the county in Kansas where Glendale is located.",
+      "cited_from": [
+        "Glendale, Kansas"
+      ],
+      "retrieved_doc_ids": [
+        "Glendale, Kansas",
+        "Glendale, Humboldt County, California",
+        "Glendale High School (Missouri)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

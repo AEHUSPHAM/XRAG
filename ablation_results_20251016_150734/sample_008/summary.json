@@ -1,0 +1,28 @@
+{
+  "sample_index": 8,
+  "example_id": "2hop__125960_675104",
+  "question": "Where did the Baldevins bryllup director die?",
+  "gold_answer": "Copenhagen",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.1575888379572878,
+  "baseline_answer": "The context does not provide information about where the director of \"Baldevins bryllup\" died.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Baldevins bryllup",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.01851333762414451,
+      "gct_drop": 0.13907550033314328,
+      "answer": "The context does not provide information about where the director of \"Baldevins bryllup\" died."
+    },
+    {
+      "index": 2,
+      "removed_doc": "George Schn\u00e9evoigt",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.1572585950423874,
+      "gct_drop": 0.00033024291490038604,
+      "answer": "The provided context does not contain information about where George Schn\u00e9evoigt died."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__81704_59948",
+  "question": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+  "final_answer": "The provided context does not state when the author of season 7 of Game of Thrones began writing Winds of Winter.",
+  "num_hops": 1,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+      "query": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+      "query_for_relevance": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+      "retrieved_docs": [
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991, and it was published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin six years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.650390625
+        },
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991 and had it published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin five years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.650390625
+        },
+        {
+          "id": "Game of Thrones (season 7)",
+          "text": "Depending upon the release of George R.R. Martin's forthcoming The Winds of Winter, the seventh season may comprise original material not found in the A Song of Ice and Fire series. According to previous reports, some of the show's sixth season had consisted of material revealed to the writers of the television series during discussions with Martin.",
+          "score": 0.62353515625
+        }
+      ],
+      "answer": "The provided context does not state when George R.R. Martin began writing The Winds of Winter, only that he is still writing it."
+    }
+  ],
+  "gct_score": 0.13198958337457042,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.604550321896871,
+      "p_entail": 0.8013144135475159,
+      "faithfulness_impact": 0.2724609375,
+      "link_score": 0.13198958337457042,
+      "query_used": "When did the author of season 7 of game of thrones begin writing Winds of Winter?"
+    }
+  ]
+}

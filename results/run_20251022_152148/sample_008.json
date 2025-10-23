@@ -1,0 +1,203 @@
+{
+  "example_id": 8,
+  "question": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+  "initial_decomposition": [
+    "Which country released the performer of As Seen Through Windows?",
+    "What is the country of origin for the 48th Highlanders?",
+    "Where is the headquarters of [the country of origin for the 48th Highlanders] located?"
+  ],
+  "gold_answer": "Moss Park Armoury",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The performer of 'As Seen Through Windows' was released by Canada. The 48th Highlanders are also from Canada. However, the context states there is 'Not enough information' regarding the headquarters of Canada.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 14.267398834228516,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "df9ae90a",
+        "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+        "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "f87074e3",
+          "0119ab38",
+          "5230680b"
+        ]
+      },
+      {
+        "id": "f87074e3",
+        "query": "Which country released the performer of As Seen Through Windows?",
+        "original_query": "Which country released the performer of As Seen Through Windows?",
+        "parent_id": "df9ae90a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Canada",
+        "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+        "cited_from": "As Seen Through Windows",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "As Seen Through Windows",
+          "Still in Saigon",
+          "Country of the Deaf"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "0119ab38",
+        "query": "What is the country of origin for the 48th Highlanders?",
+        "original_query": "What is the country of origin for the 48th Highlanders?",
+        "parent_id": "df9ae90a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Canada",
+        "reasoning": "The question asks for the country of origin for the 48th Highlanders. Document 48th Highlanders of Canada explicitly states that 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve... infantry regiment based in Toronto'. This directly indicates that the regiment is from Canada.",
+        "cited_from": "48th Highlanders of Canada",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "48th Highlanders of Canada",
+          "48th Armored Medical Battalion",
+          "Nepal"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "5230680b",
+        "query": "Where is the headquarters of Canada located?",
+        "original_query": "Where is the headquarters of [the country of origin for the 48th Highlanders] located?",
+        "parent_id": "df9ae90a",
+        "depth": 1,
+        "dependencies": {
+          "[the country of origin for the 48th Highlanders]": "0119ab38"
+        },
+        "depends_on": [
+          "0119ab38"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Headquarters of the United Nations",
+          "Headquarters of the United Nations",
+          "Nepal",
+          "48th Highlanders of Canada",
+          "Bell Orchestre"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "df9ae90a",
+        "to": "f87074e3",
+        "type": "decomposition"
+      },
+      {
+        "from": "df9ae90a",
+        "to": "0119ab38",
+        "type": "decomposition"
+      },
+      {
+        "from": "df9ae90a",
+        "to": "5230680b",
+        "type": "decomposition"
+      },
+      {
+        "from": "0119ab38",
+        "to": "5230680b",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 4
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country released the performer of As Seen Through Windows?",
+      "original_query": "Which country released the performer of As Seen Through Windows?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks about the country of origin for the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, the performer is Canadian.",
+      "cited_from": "As Seen Through Windows",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "As Seen Through Windows",
+        "Still in Saigon",
+        "Country of the Deaf"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the country of origin for the 48th Highlanders?",
+      "original_query": "What is the country of origin for the 48th Highlanders?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks for the country of origin for the 48th Highlanders. Document 48th Highlanders of Canada explicitly states that 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve... infantry regiment based in Toronto'. This directly indicates that the regiment is from Canada.",
+      "cited_from": "48th Highlanders of Canada",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "48th Highlanders of Canada",
+        "48th Armored Medical Battalion",
+        "Nepal"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Where is the headquarters of Canada located?",
+      "original_query": "Where is the headquarters of [the country of origin for the 48th Highlanders] located?",
+      "dependencies": {
+        "[the country of origin for the 48th Highlanders]": "0119ab38"
+      },
+      "depends_on": [
+        "0119ab38"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Headquarters of the United Nations",
+        "Headquarters of the United Nations",
+        "Nepal",
+        "48th Highlanders of Canada",
+        "Bell Orchestre"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

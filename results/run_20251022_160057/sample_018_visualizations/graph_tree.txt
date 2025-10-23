@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: In 2017, who was the leader of the country where Prince of Thieves was filmed, titled after the character who also inspired the series that includes Sherriff Got Your Tongue?
+
+├── ✓ In what country was Prince of Thieves filmed?
+│      → Principal exteriors for the film Robin Hood: Prince of Thiev...
+├── ✓ What is the title of the character who inspired the series that includes Sherriff Got Your Tongue?
+│      → The character who inspired the series that includes "Sheriff...
+└── ✓ Who was the leader of the United Kingdom in 2017?
+       → Theresa May was the leader of the United Kingdom in 2017.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 4

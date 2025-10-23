@@ -1,0 +1,108 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__30913_30900",
+  "question": "When did Bush declare the war causing Kerry to criticize him during the 2004 campaign?",
+  "final_answer": "George W. Bush did not declare a war, as the power to declare war rests with Congress. However, John Kerry frequently criticized President Bush for the Iraq War during the 2004 presidential campaign.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What war did George W. Bush declare?",
+      "query": "What war did George W. Bush declare?",
+      "query_for_relevance": "What war did George W. Bush declare?",
+      "retrieved_docs": [
+        {
+          "id": "Powers of the United States Congress",
+          "text": "The Constitution also gives Congress an important role in national defense, including the exclusive power to declare war, to raise and maintain the armed forces, and to make rules for the military. Some critics charge that the executive branch has usurped Congress's Constitutionally - defined task of declaring war. While historically presidents initiated the process for going to war, they asked for and received formal war declarations from Congress for the War of 1812, the Mexican -- American War, the Spanish -- American War, World War I, and World War II, although President Theodore Roosevelt's military move into Panama in 1903 did not get Congressional assent. Presidents have initiated war without Congressional war declarations; Truman called the Korean War a ``police action ''and the Vietnam War lasted over a decade without a declaration of war. In 1970, Time magazine noted:`` All told, it has been calculated, U.S. presidents have ordered troops into position or action without a formal congressional declaration a total of 149 times'' before 1970. In 1993, one writer noted ``Congress's war power has become the most flagrantly disregarded provision in the Constitution, ''and that the`` real erosion (of Congressional authority to declare war) began after World War II.'' President George H.W. Bush claimed he could begin Operation Desert Storm and launch a ``deliberate, unhurried, post -- Cold War decision to start a war ''without Congressional approval. Critics charge that President George W. Bush largely initiated the Iraq War with little debate in Congress or consultation with Congress, despite a Congressional vote on military force authorization. Disagreement about the extent of congressional versus presidential power regarding war has been present periodically throughout the nation's history.",
+          "score": 0.59130859375
+        },
+        {
+          "id": "John Kerry",
+          "text": "In the lead up to the Iraq War, Kerry said on October 9, 2002; \"I will be voting to give the President of the United States the authority to use force, if necessary, to disarm Saddam Hussein because I believe that a deadly arsenal of weapons of mass destruction in his hands is a real and grave threat to our security.\" Bush relied on that resolution in ordering the 2003 invasion of Iraq. Kerry also gave a January 23, 2003 speech to Georgetown University saying \"Without question, we need to disarm Saddam Hussein. He is a brutal, murderous dictator; leading an oppressive regime he presents a particularly grievous threat because he is so consistently prone to miscalculation. So the threat of Saddam Hussein with weapons of mass destruction is real.\" Kerry did, however, warn that the administration should exhaust its diplomatic avenues before launching war: \"Mr. President, do not rush to war, take the time to build the coalition, because it's not winning the war that's hard, it's winning the peace that's hard.\"",
+          "score": 0.5341796875
+        },
+        {
+          "id": "John Kerry",
+          "text": "During his bid to be elected president in 2004, Kerry frequently criticized President George W. Bush for the Iraq War. While Kerry had initially voted in support of authorizing President Bush to use force in dealing with Saddam Hussein, he voted against an $87 billion supplemental appropriations bill to pay for the subsequent war. His statement on March 16, 2004, \"I actually did vote for the $87 billion before I voted against it,\" helped the Bush campaign to paint him as a flip-flopper and has been cited as contributing to Kerry's defeat.",
+          "score": 0.517578125
+        }
+      ],
+      "answer": "The context does not state that George W. Bush declared any war; instead, it notes that Congress has the exclusive power to declare war and that presidents have initiated wars without formal declarations."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did George W. Bush declare that war?",
+      "query": "When did George W. Bush declare that war?\n\nPrevious context:  The context does not state that George W. Bush declared any war; instead, it notes that Congress has the exclusive power to declare war and that presidents have initiated wars without formal declarations.",
+      "query_for_relevance": "When did George W. Bush declare that war?",
+      "retrieved_docs": [
+        {
+          "id": "Powers of the United States Congress",
+          "text": "The Constitution also gives Congress an important role in national defense, including the exclusive power to declare war, to raise and maintain the armed forces, and to make rules for the military. Some critics charge that the executive branch has usurped Congress's Constitutionally - defined task of declaring war. While historically presidents initiated the process for going to war, they asked for and received formal war declarations from Congress for the War of 1812, the Mexican -- American War, the Spanish -- American War, World War I, and World War II, although President Theodore Roosevelt's military move into Panama in 1903 did not get Congressional assent. Presidents have initiated war without Congressional war declarations; Truman called the Korean War a ``police action ''and the Vietnam War lasted over a decade without a declaration of war. In 1970, Time magazine noted:`` All told, it has been calculated, U.S. presidents have ordered troops into position or action without a formal congressional declaration a total of 149 times'' before 1970. In 1993, one writer noted ``Congress's war power has become the most flagrantly disregarded provision in the Constitution, ''and that the`` real erosion (of Congressional authority to declare war) began after World War II.'' President George H.W. Bush claimed he could begin Operation Desert Storm and launch a ``deliberate, unhurried, post -- Cold War decision to start a war ''without Congressional approval. Critics charge that President George W. Bush largely initiated the Iraq War with little debate in Congress or consultation with Congress, despite a Congressional vote on military force authorization. Disagreement about the extent of congressional versus presidential power regarding war has been present periodically throughout the nation's history.",
+          "score": 0.68505859375
+        },
+        {
+          "id": "Presidency of George W. Bush",
+          "text": "The presidency of George W. Bush began at noon EST on January 20, 2001, when George W. Bush was inaugurated as 43rd President of the United States, and ended on January 20, 2009. Bush, a Republican, took office following a very close victory over Democratic incumbent Vice President Al Gore in the 2000 presidential election. Four years later, in the 2004 election, he defeated Democrat John Kerry to win re-election. Bush, the 43rd President, is the eldest son of the 41st President, George H.W. Bush. He was succeeded by Democrat Barack Obama, who won the 2008 presidential election.",
+          "score": 0.54833984375
+        },
+        {
+          "id": "George H. W. Bush",
+          "text": "George Herbert Walker Bush (born June 12, 1924) is an American politician who served as the 41st President of the United States from 1989 to 1993. Prior to assuming the presidency, Bush served as the 43rd Vice President of the United States from 1981 to 1989. A member of the Republican Party, he had previously been a Congressman, Ambassador and Director of Central Intelligence. During his career in public service, he was known simply as George Bush; since 2001, he has often been referred to as ``George H.W. Bush '',`` Bush 41'', or ``George Bush Senior ''in order to distinguish him from his eldest son, George W. Bush, the 43rd president of the United States. He is the nation's oldest living president and vice president, as well as the longest - lived president in history.",
+          "score": 0.5146484375
+        }
+      ],
+      "answer": "The context does not state that George W. Bush declared any war, as the Constitution gives Congress the exclusive power to declare war."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Did John Kerry criticize George W. Bush regarding this war during the 2004 presidential campaign?",
+      "query": "Did John Kerry criticize George W. Bush regarding this war during the 2004 presidential campaign?\n\nPrevious context:  The context does not state that George W. Bush declared any war; instead, it notes that Congress has the exclusive power to declare war and that presidents have initiated wars without formal declarations. The context does not state that George W. Bush declared any war, as the Constitution gives Congress the exclusive power to declare war.",
+      "query_for_relevance": "Did John Kerry criticize George W. Bush regarding this war during the 2004 presidential campaign?",
+      "retrieved_docs": [
+        {
+          "id": "Powers of the United States Congress",
+          "text": "The Constitution also gives Congress an important role in national defense, including the exclusive power to declare war, to raise and maintain the armed forces, and to make rules for the military. Some critics charge that the executive branch has usurped Congress's Constitutionally - defined task of declaring war. While historically presidents initiated the process for going to war, they asked for and received formal war declarations from Congress for the War of 1812, the Mexican -- American War, the Spanish -- American War, World War I, and World War II, although President Theodore Roosevelt's military move into Panama in 1903 did not get Congressional assent. Presidents have initiated war without Congressional war declarations; Truman called the Korean War a ``police action ''and the Vietnam War lasted over a decade without a declaration of war. In 1970, Time magazine noted:`` All told, it has been calculated, U.S. presidents have ordered troops into position or action without a formal congressional declaration a total of 149 times'' before 1970. In 1993, one writer noted ``Congress's war power has become the most flagrantly disregarded provision in the Constitution, ''and that the`` real erosion (of Congressional authority to declare war) began after World War II.'' President George H.W. Bush claimed he could begin Operation Desert Storm and launch a ``deliberate, unhurried, post -- Cold War decision to start a war ''without Congressional approval. Critics charge that President George W. Bush largely initiated the Iraq War with little debate in Congress or consultation with Congress, despite a Congressional vote on military force authorization. Disagreement about the extent of congressional versus presidential power regarding war has been present periodically throughout the nation's history.",
+          "score": 0.69677734375
+        },
+        {
+          "id": "John Kerry",
+          "text": "During his bid to be elected president in 2004, Kerry frequently criticized President George W. Bush for the Iraq War. While Kerry had initially voted in support of authorizing President Bush to use force in dealing with Saddam Hussein, he voted against an $87 billion supplemental appropriations bill to pay for the subsequent war. His statement on March 16, 2004, \"I actually did vote for the $87 billion before I voted against it,\" helped the Bush campaign to paint him as a flip-flopper and has been cited as contributing to Kerry's defeat.",
+          "score": 0.60595703125
+        },
+        {
+          "id": "John Kerry",
+          "text": "In the lead up to the Iraq War, Kerry said on October 9, 2002; \"I will be voting to give the President of the United States the authority to use force, if necessary, to disarm Saddam Hussein because I believe that a deadly arsenal of weapons of mass destruction in his hands is a real and grave threat to our security.\" Bush relied on that resolution in ordering the 2003 invasion of Iraq. Kerry also gave a January 23, 2003 speech to Georgetown University saying \"Without question, we need to disarm Saddam Hussein. He is a brutal, murderous dictator; leading an oppressive regime he presents a particularly grievous threat because he is so consistently prone to miscalculation. So the threat of Saddam Hussein with weapons of mass destruction is real.\" Kerry did, however, warn that the administration should exhaust its diplomatic avenues before launching war: \"Mr. President, do not rush to war, take the time to build the coalition, because it's not winning the war that's hard, it's winning the peace that's hard.\"",
+          "score": 0.57666015625
+        }
+      ],
+      "answer": "Yes, John Kerry frequently criticized President George W. Bush for the Iraq War during his bid to be elected president in 2004."
+    }
+  ],
+  "gct_score": 0.13709583444582243,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5506113966306051,
+      "p_entail": 0.9663139581680298,
+      "faithfulness_impact": 0.22998046875,
+      "link_score": 0.12236420809601935,
+      "query_used": "What war did George W. Bush declare?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5623718102773031,
+      "p_entail": 0.9562737345695496,
+      "faithfulness_impact": 0.2119140625,
+      "link_score": 0.11396343935256027,
+      "query_used": "When did George W. Bush declare that war?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.5760670105616251,
+      "p_entail": 0.9804714918136597,
+      "faithfulness_impact": 0.3271484375,
+      "link_score": 0.18477909102738993,
+      "query_used": "Did John Kerry criticize George W. Bush regarding this war during the 2004 presidential campaign?"
+    }
+  ]
+}

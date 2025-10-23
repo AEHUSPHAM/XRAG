@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__81704_59948",
+  "question": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+  "removed_document_id": "Game of Thrones (season 7)",
+  "removed_document_title": "Game of Thrones (season 7)",
+  "num_docs_in_ablation": 17,
+  "final_answer": "George R.R. Martin, the author of The Winds of Winter, had already finished five chapters of the novel by the middle of 2010.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the author of the book series \"A Song of Ice and Fire,\" on which the TV show \"Game of Thrones\" is based?",
+      "query": "Who is the author of the book series \"A Song of Ice and Fire,\" on which the TV show \"Game of Thrones\" is based?",
+      "query_for_relevance": "Who is the author of the book series \"A Song of Ice and Fire,\" on which the TV show \"Game of Thrones\" is based?",
+      "retrieved_docs": [
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991, and it was published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin six years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.728515625
+        },
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991 and had it published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin five years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.72412109375
+        },
+        {
+          "id": "Game of Thrones (season 8)",
+          "text": "The eighth and final season of the fantasy drama television series Game of Thrones was announced by HBO in July 2016. Unlike the first six seasons that each had ten episodes and the seventh that had seven episodes, the eighth season will have only six episodes. Like the previous season, it will largely consist of original content not found currently in George R.R. Martin's A Song of Ice and Fire series, and will instead adapt material Martin has revealed to showrunners about the upcoming novels in the series, The Winds of Winter and A Dream of Spring.",
+          "score": 0.5693359375
+        }
+      ],
+      "answer": "The author of the book series \"A Song of Ice and Fire\" is George R.R. Martin."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did this author begin writing the novel \"The Winds of Winter\"?",
+      "query": "When did this author begin writing the novel \"The Winds of Winter\"?\n\nPrevious context:  The author of the book series \"A Song of Ice and Fire\" is George R.R. Martin.",
+      "query_for_relevance": "When did this author begin writing the novel \"The Winds of Winter\"?",
+      "retrieved_docs": [
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991, and it was published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin six years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.78564453125
+        },
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R.R. Martin. He began the first volume of the series, A Game of Thrones, in 1991 and had it published in 1996. Martin, who initially envisioned the series as a trilogy, has published five out of a planned seven volumes. The fifth and most recent volume of the series published in 2011, A Dance with Dragons, took Martin five years to write. He is still writing the sixth novel, The Winds of Winter.",
+          "score": 0.7841796875
+        },
+        {
+          "id": "A Song of Ice and Fire",
+          "text": "The Winds of Winter will resolve the cliffhangers from A Dance with Dragons early on and ``will open with the two big battles that (the fifth book) was building up to, the battle in the ice and the battle (...) of Slaver's Bay. And then take it from there. ''By the middle of 2010, Martin had already finished five chapters of The Winds of Winter from the viewpoints of Sansa Stark, Arya Stark, Arianne Martell, and Aeron Greyjoy, accumulating to around 100 completed pages. After the publication of A Dance with Dragons in 2011, Martin announced he would return to writing in January 2012. He spent the meantime on book tours, conventions, and continued working on his The World of Ice & Fire companion guide and a new Tales of Dunk and Egg novella.",
+          "score": 0.58154296875
+        }
+      ],
+      "answer": "George R.R. Martin had already finished five chapters of The Winds of Winter by the middle of 2010."
+    }
+  ],
+  "gct_score": 0.05719845529568433,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6399029692014059,
+      "p_entail": 0.48866328597068787,
+      "faithfulness_impact": 0.37744140625,
+      "link_score": 0.11802482848623702,
+      "query_used": "Who is the author of the book series \"A Song of Ice and Fire,\" on which the TV show \"Game of Thrones\" is based?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.6344876090685526,
+      "p_entail": 0.09518624097108841,
+      "faithfulness_impact": 0.458984375,
+      "link_score": 0.027720127452622485,
+      "query_used": "When did this author begin writing the novel \"The Winds of Winter\"?"
+    }
+  ]
+}

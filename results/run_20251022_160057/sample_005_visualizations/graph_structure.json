@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "104deca0",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "ccd48d0b",
+        "13758f73"
+      ]
+    },
+    {
+      "id": "ccd48d0b",
+      "query": "Where is Mahdi Tajik's birth city?",
+      "original_query": "Where is Mahdi Tajik's birth city?",
+      "parent_id": "104deca0",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "I searched the documents for information about Mahdi Tajik's birth city. Document 'Mahdi Tajik' explicitly states 'Mahdi Tajik (born 1381, Tehran)'.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Mahdi Tajik",
+        "Tajikistan",
+        "Istalif District"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "13758f73",
+      "query": "What region is Qaleh Now-e Khaleseh in Tehran?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in [Mahdi Tajik's birth city]?",
+      "parent_id": "104deca0",
+      "depth": 1,
+      "dependencies": {
+        "[Mahdi Tajik's birth city]": "ccd48d0b"
+      },
+      "depends_on": [
+        "ccd48d0b"
+      ],
+      "answer": "Qaleh Now-e Khaleseh is located in Tehran Province, Iran.",
+      "reasoning": "The question asks about the region of Qaleh Now-e Khaleseh in Tehran. Document Qaleh Now-e Khaleseh, Tehran explicitly states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. This directly answers the question.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Qaleh Now-e Khaleseh, Tehran",
+        "Qeshlaq-e Qaleh Now-e Amlak",
+        "Qaleh Khach"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "104deca0",
+      "to": "ccd48d0b",
+      "type": "decomposition"
+    },
+    {
+      "from": "104deca0",
+      "to": "13758f73",
+      "type": "decomposition"
+    },
+    {
+      "from": "ccd48d0b",
+      "to": "13758f73",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

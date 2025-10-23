@@ -1,0 +1,279 @@
+{
+  "example_id": 79,
+  "question": "When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?",
+  "initial_decomposition": [
+    "Which country signed a non-aggression pact with Germany in 1939?",
+    "Which group included the US and [the country signing a non-aggression pact with Germany in 1939] as important members?",
+    "Who was the largest troop contributor to [the group including the US and the country signing a non-aggression pact with Germany in 1939]?",
+    "When was Eritrea annexed by [the largest troop contributor]?"
+  ],
+  "gold_answer": "1953",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The original question asks when Eritrea was annexed by the largest troop contributor to the group in which the US and the Soviet Union (who signed a non-aggression pact with Germany in 1939) were important members. The context identifies the Soviet Union as signing the pact and being a member of the Big Four/Four Policemen with the US. However, it states there is 'Not enough information' regarding the largest troop contributor to the Big Four and when Eritrea was annexed by the Soviet Union. Therefore, the direct answer to the original question cannot be determined from the provided context.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 26.04074764251709,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "c9670e41",
+        "query": "When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?",
+        "original_query": "When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "9c7b743a",
+          "1a6a0cf6",
+          "7b869d73",
+          "87738f46"
+        ]
+      },
+      {
+        "id": "9c7b743a",
+        "query": "Which country signed a non-aggression pact with Germany in 1939?",
+        "original_query": "Which country signed a non-aggression pact with Germany in 1939?",
+        "parent_id": "c9670e41",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The Soviet Union signed a non-aggression pact with Germany in 1939.",
+        "reasoning": "The first document explicitly states that the Molotov-Ribbentrop Pact, also known as the Nazi-Soviet Pact or the German-Soviet Non-aggression Pact, was a neutrality pact between Nazi Germany and the Soviet Union signed on 23 August 1939. This directly answers the question about which country signed a non-aggression pact with Germany in 1939.",
+        "cited_from": "Molotov\u2013Ribbentrop Pact",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Molotov\u2013Ribbentrop Pact",
+          "Molotov\u2013Ribbentrop Pact",
+          "Molotov\u2013Ribbentrop Pact"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "1a6a0cf6",
+        "query": "Which group included the US and the Soviet Union as important members?",
+        "original_query": "Which group included the US and [the country signing a non-aggression pact with Germany in 1939] as important members?",
+        "parent_id": "c9670e41",
+        "depth": 1,
+        "dependencies": {
+          "[the country signing a non-aggression pact with Germany in 1939]": "9c7b743a"
+        },
+        "depends_on": [
+          "9c7b743a"
+        ],
+        "answer": "The Soviet Union, along with the United States, the United Kingdom, and China, were considered the Big Four of Allied powers in World War II and later became the Four Policemen, which formed the foundation of the United Nations Security Council.",
+        "reasoning": "The question asks about a group that included the US and the Soviet Union. I scanned the documents for mentions of both the US and the Soviet Union together. Document 'Soviet Union' explicitly states that 'the Soviet Union together with the United States, the United Kingdom and China were considered as the Big Four of Allied powers in World War II and later became the Four Policemen which was the foundation of the United Nations Security Council.' This directly answers the question.",
+        "cited_from": "Soviet Union",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Soviet Union",
+          "Member states of NATO",
+          "Warsaw Pact"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "7b869d73",
+        "query": "Who was the largest troop contributor to the Big Four of Allied powers in World War II?",
+        "original_query": "Who was the largest troop contributor to [the group including the US and the country signing a non-aggression pact with Germany in 1939]?",
+        "parent_id": "c9670e41",
+        "depth": 1,
+        "dependencies": {
+          "[the group including the US and the country signing a non-aggression pact with Germany in 1939]": "9c7b743a"
+        },
+        "depends_on": [
+          "9c7b743a"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Soviet Union",
+          "Treaty of Versailles",
+          "Member states of NATO",
+          "Treaty of Versailles",
+          "Israel"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "87738f46",
+        "query": "When was Eritrea annexed by the Soviet Union?",
+        "original_query": "When was Eritrea annexed by [the largest troop contributor]?",
+        "parent_id": "c9670e41",
+        "depth": 1,
+        "dependencies": {
+          "[the largest troop contributor]": "7b869d73"
+        },
+        "depends_on": [
+          "7b869d73"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Eritrea",
+          "Eritrea",
+          "Molotov\u2013Ribbentrop Pact",
+          "Soviet Union",
+          "Molotov\u2013Ribbentrop Pact"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "c9670e41",
+        "to": "9c7b743a",
+        "type": "decomposition"
+      },
+      {
+        "from": "c9670e41",
+        "to": "1a6a0cf6",
+        "type": "decomposition"
+      },
+      {
+        "from": "9c7b743a",
+        "to": "1a6a0cf6",
+        "type": "dependency"
+      },
+      {
+        "from": "c9670e41",
+        "to": "7b869d73",
+        "type": "decomposition"
+      },
+      {
+        "from": "9c7b743a",
+        "to": "7b869d73",
+        "type": "dependency"
+      },
+      {
+        "from": "c9670e41",
+        "to": "87738f46",
+        "type": "decomposition"
+      },
+      {
+        "from": "7b869d73",
+        "to": "87738f46",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 5,
+      "leaf_nodes": 4,
+      "failed_nodes": 2,
+      "dependent_nodes": 3,
+      "max_depth": 1,
+      "total_edges": 7
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country signed a non-aggression pact with Germany in 1939?",
+      "original_query": "Which country signed a non-aggression pact with Germany in 1939?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Soviet Union signed a non-aggression pact with Germany in 1939.",
+      "reasoning": "The first document explicitly states that the Molotov-Ribbentrop Pact, also known as the Nazi-Soviet Pact or the German-Soviet Non-aggression Pact, was a neutrality pact between Nazi Germany and the Soviet Union signed on 23 August 1939. This directly answers the question about which country signed a non-aggression pact with Germany in 1939.",
+      "cited_from": "Molotov\u2013Ribbentrop Pact",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Which group included the US and the Soviet Union as important members?",
+      "original_query": "Which group included the US and [the country signing a non-aggression pact with Germany in 1939] as important members?",
+      "dependencies": {
+        "[the country signing a non-aggression pact with Germany in 1939]": "9c7b743a"
+      },
+      "depends_on": [
+        "9c7b743a"
+      ],
+      "answer": "The Soviet Union, along with the United States, the United Kingdom, and China, were considered the Big Four of Allied powers in World War II and later became the Four Policemen, which formed the foundation of the United Nations Security Council.",
+      "reasoning": "The question asks about a group that included the US and the Soviet Union. I scanned the documents for mentions of both the US and the Soviet Union together. Document 'Soviet Union' explicitly states that 'the Soviet Union together with the United States, the United Kingdom and China were considered as the Big Four of Allied powers in World War II and later became the Four Policemen which was the foundation of the United Nations Security Council.' This directly answers the question.",
+      "cited_from": "Soviet Union",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Soviet Union",
+        "Member states of NATO",
+        "Warsaw Pact"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was the largest troop contributor to the Big Four of Allied powers in World War II?",
+      "original_query": "Who was the largest troop contributor to [the group including the US and the country signing a non-aggression pact with Germany in 1939]?",
+      "dependencies": {
+        "[the group including the US and the country signing a non-aggression pact with Germany in 1939]": "9c7b743a"
+      },
+      "depends_on": [
+        "9c7b743a"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Soviet Union",
+        "Treaty of Versailles",
+        "Member states of NATO",
+        "Treaty of Versailles",
+        "Israel"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When was Eritrea annexed by the Soviet Union?",
+      "original_query": "When was Eritrea annexed by [the largest troop contributor]?",
+      "dependencies": {
+        "[the largest troop contributor]": "7b869d73"
+      },
+      "depends_on": [
+        "7b869d73"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Eritrea",
+        "Eritrea",
+        "Molotov\u2013Ribbentrop Pact",
+        "Soviet Union",
+        "Molotov\u2013Ribbentrop Pact"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

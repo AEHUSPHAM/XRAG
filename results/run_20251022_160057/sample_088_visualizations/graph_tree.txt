@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Whose life do people from the group accused of starting the Great Fire of 64 AD learn from?
+
+├── ✓ Who was accused of starting the Great Fire of 64 AD?
+│      → Emperor Nero accused the Christians of starting the Great Fi...
+└── ✓ Whose life do the Christians learn from?
+       → Christians adhere to Christianity, a religion based on the l...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

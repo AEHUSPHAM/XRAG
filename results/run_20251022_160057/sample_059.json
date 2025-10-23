@@ -1,0 +1,216 @@
+{
+  "example_id": 59,
+  "question": "Who led the military body that Oryol Front was a part of and made it an effective fighting force?",
+  "initial_decomposition": [
+    "What military body was Oryol Front a part of?",
+    "Who led [the military body Oryol Front was a part of]?",
+    "What actions did [the leader of the military body] take to make it an effective fighting force?"
+  ],
+  "gold_answer": "Marshal Mikhail Tukhachevsky",
+  "predicted_answer": "Marshal Mikhail Tukhachevsky",
+  "final_answer_reasoning": "The question asks who led the military body Oryol Front was part of and made it effective. The context states Oryol Front was part of the Red Army. The context also states Marshal Mikhail Tukhachevsky led the development of the deep operations doctrine for the Soviet military (Red Army) and details his actions to make it an effective fighting force. Therefore, Marshal Mikhail Tukhachevsky is the answer.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 7.621652841567993,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "0ef32f1b",
+        "query": "Who led the military body that Oryol Front was a part of and made it an effective fighting force?",
+        "original_query": "Who led the military body that Oryol Front was a part of and made it an effective fighting force?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "77edf302",
+          "4d305281",
+          "e7583b9b"
+        ]
+      },
+      {
+        "id": "77edf302",
+        "query": "What military body was Oryol Front a part of?",
+        "original_query": "What military body was Oryol Front a part of?",
+        "parent_id": "0ef32f1b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The Oryol Front was a front of the Red Army during the Second World War.",
+        "reasoning": "The question asks about the Oryol Front. Document 'Oryol Front' directly states that 'The Oryol Front was very briefly a front of the Red Army during the Second World War.' This document provides a direct answer to the question.",
+        "cited_from": "Oryol Front",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Oryol Front",
+          "Kursk Front",
+          "Military history of the United States"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "4d305281",
+        "query": "Who led the Red Army?",
+        "original_query": "Who led [the military body Oryol Front was a part of]?",
+        "parent_id": "0ef32f1b",
+        "depth": 1,
+        "dependencies": {
+          "[the military body Oryol Front was a part of]": "77edf302"
+        },
+        "depends_on": [
+          "77edf302"
+        ],
+        "answer": "Marshal Mikhail Tukhachevsky led the development of the deep operations doctrine for the Soviet military.",
+        "reasoning": "The question asks who led the Red Army. I scanned the documents for mentions of leadership within military contexts. The 'Red Army' document explicitly states that 'Soviet military theoreticians led by Marshal Mikhail Tukhachevsky developed the deep operations doctrine'. This directly answers who was a leader in the context of the Red Army's theoretical development.",
+        "cited_from": "Red Army",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Intelligence-led policing",
+          "Tibet",
+          "Sahara",
+          "Kyoto Protocol",
+          "Red Army"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "e7583b9b",
+        "query": "What actions did Marshal Mikhail Tukhachevsky take to make it an effective fighting force?",
+        "original_query": "What actions did [the leader of the military body] take to make it an effective fighting force?",
+        "parent_id": "0ef32f1b",
+        "depth": 1,
+        "dependencies": {
+          "[the leader of the military body]": "77edf302"
+        },
+        "depends_on": [
+          "77edf302"
+        ],
+        "answer": "Marshal Mikhail Tukhachevsky led the development of the deep operations doctrine, which involved simultaneous corps- and army-size unit maneuvers and parallel attacks throughout the enemy's ground forces to induce catastrophic defensive failure. This doctrine relied on aviation and armor advances, with the belief that maneuver warfare offered quick, efficient, and decisive victory. Tukhachevsky stated that aerial warfare should be employed en masse against targets beyond the range of other arms, concentrating aircraft in time and space against targets of the highest tactical importance.",
+        "reasoning": "The question asks about the actions taken by Marshal Mikhail Tukhachevsky to make the Red Army an effective fighting force. Document 'Red Army' directly discusses Marshal Mikhail Tukhachevsky and his role in developing the 'deep operations doctrine'. It details the principles of this doctrine, including the use of aviation and armor, and Tukhachevsky's specific views on aerial warfare. This document provides sufficient information to answer the question.",
+        "cited_from": "Red Army",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Red Army",
+          "Russo-Japanese War",
+          "Kursk Front"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "0ef32f1b",
+        "to": "77edf302",
+        "type": "decomposition"
+      },
+      {
+        "from": "0ef32f1b",
+        "to": "4d305281",
+        "type": "decomposition"
+      },
+      {
+        "from": "77edf302",
+        "to": "4d305281",
+        "type": "dependency"
+      },
+      {
+        "from": "0ef32f1b",
+        "to": "e7583b9b",
+        "type": "decomposition"
+      },
+      {
+        "from": "77edf302",
+        "to": "e7583b9b",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What military body was Oryol Front a part of?",
+      "original_query": "What military body was Oryol Front a part of?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Oryol Front was a front of the Red Army during the Second World War.",
+      "reasoning": "The question asks about the Oryol Front. Document 'Oryol Front' directly states that 'The Oryol Front was very briefly a front of the Red Army during the Second World War.' This document provides a direct answer to the question.",
+      "cited_from": "Oryol Front",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Oryol Front",
+        "Kursk Front",
+        "Military history of the United States"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who led the Red Army?",
+      "original_query": "Who led [the military body Oryol Front was a part of]?",
+      "dependencies": {
+        "[the military body Oryol Front was a part of]": "77edf302"
+      },
+      "depends_on": [
+        "77edf302"
+      ],
+      "answer": "Marshal Mikhail Tukhachevsky led the development of the deep operations doctrine for the Soviet military.",
+      "reasoning": "The question asks who led the Red Army. I scanned the documents for mentions of leadership within military contexts. The 'Red Army' document explicitly states that 'Soviet military theoreticians led by Marshal Mikhail Tukhachevsky developed the deep operations doctrine'. This directly answers who was a leader in the context of the Red Army's theoretical development.",
+      "cited_from": "Red Army",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Intelligence-led policing",
+        "Tibet",
+        "Sahara",
+        "Kyoto Protocol",
+        "Red Army"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What actions did Marshal Mikhail Tukhachevsky take to make it an effective fighting force?",
+      "original_query": "What actions did [the leader of the military body] take to make it an effective fighting force?",
+      "dependencies": {
+        "[the leader of the military body]": "77edf302"
+      },
+      "depends_on": [
+        "77edf302"
+      ],
+      "answer": "Marshal Mikhail Tukhachevsky led the development of the deep operations doctrine, which involved simultaneous corps- and army-size unit maneuvers and parallel attacks throughout the enemy's ground forces to induce catastrophic defensive failure. This doctrine relied on aviation and armor advances, with the belief that maneuver warfare offered quick, efficient, and decisive victory. Tukhachevsky stated that aerial warfare should be employed en masse against targets beyond the range of other arms, concentrating aircraft in time and space against targets of the highest tactical importance.",
+      "reasoning": "The question asks about the actions taken by Marshal Mikhail Tukhachevsky to make the Red Army an effective fighting force. Document 'Red Army' directly discusses Marshal Mikhail Tukhachevsky and his role in developing the 'deep operations doctrine'. It details the principles of this doctrine, including the use of aviation and armor, and Tukhachevsky's specific views on aerial warfare. This document provides sufficient information to answer the question.",
+      "cited_from": "Red Army",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Red Army",
+        "Russo-Japanese War",
+        "Kursk Front"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

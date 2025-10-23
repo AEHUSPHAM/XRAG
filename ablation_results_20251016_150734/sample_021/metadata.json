@@ -1,0 +1,20 @@
+{
+  "sample_index": 21,
+  "example_id": "2hop__140732_126525",
+  "question": "When did the network which airs Alt for Norge start?",
+  "gold_answer": "1988",
+  "question_decomposition": [
+    {
+      "id": 140732,
+      "question": "Which original network is part of Alt for Norge?",
+      "answer": "TVNorge",
+      "paragraph_support_idx": 4
+    },
+    {
+      "id": 126525,
+      "question": "What is year of inception of #1 ?",
+      "answer": "1988",
+      "paragraph_support_idx": 15
+    }
+  ]
+}

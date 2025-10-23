@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "1fda16c8",
+      "query": "What is a staple food in the place that had a lot of contacts during Yuan with the country of the person able to describe the process of evaporation?",
+      "original_query": "What is a staple food in the place that had a lot of contacts during Yuan with the country of the person able to describe the process of evaporation?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "56db5aa7",
+        "bbd8c487"
+      ]
+    },
+    {
+      "id": "56db5aa7",
+      "query": "Which country's person is able to describe the process of evaporation?",
+      "original_query": "Which country's person is able to describe the process of evaporation?",
+      "parent_id": "1fda16c8",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Wang Chong, a Chinese meteorologist, astronomer, and philosopher, accurately described the process of the water cycle.",
+      "reasoning": "The question asks about a person who could describe the process of evaporation. Document 'Wang Chong' states that Wang Chong accurately described the process of the water cycle. The water cycle inherently involves evaporation. Therefore, this document provides the answer.",
+      "cited_from": "Wang Chong",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "John Augustus Just",
+        "Wang Chong",
+        "Pasteurization"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "bbd8c487",
+      "query": "What is a staple food in China, which had a lot of contacts during Yuan with China?",
+      "original_query": "What is a staple food in the place that had a lot of contacts during Yuan with [the country identified in the previous step]?",
+      "parent_id": "1fda16c8",
+      "depth": 1,
+      "dependencies": {
+        "[the country identified in the previous step]": "56db5aa7"
+      },
+      "depends_on": [
+        "56db5aa7"
+      ],
+      "answer": "Sorghum was introduced to China during the Yuan period.",
+      "reasoning": "The question asks about a staple food in China during the Yuan dynasty. The document 'Yuan dynasty' mentions that 'Contacts with the West also brought the introduction to China of a major food crop, sorghum'. This directly answers the question about a food product introduced to China during that period.",
+      "cited_from": "Yuan dynasty",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Roman Republic",
+        "Yuan dynasty",
+        "Tibet"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "1fda16c8",
+      "to": "56db5aa7",
+      "type": "decomposition"
+    },
+    {
+      "from": "1fda16c8",
+      "to": "bbd8c487",
+      "type": "decomposition"
+    },
+    {
+      "from": "56db5aa7",
+      "to": "bbd8c487",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

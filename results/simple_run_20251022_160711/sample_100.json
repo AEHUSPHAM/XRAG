@@ -1,0 +1,95 @@
+{
+  "example_id": 100,
+  "question": "Nasser is a leader of a country that in the 1st century BC became a colony of an empire. Who is the mother of the emperor under who the empire reached it's greatest extent?",
+  "initial_decomposition": [
+    "Which country did Nasser lead?",
+    "Which empire conquered [the country led by Nasser] in the 1st century BC?",
+    "Which emperor ruled [the empire that conquered the country led by Nasser] when it reached its greatest extent?",
+    "Who was the mother of [the emperor who ruled the empire at its greatest extent]?"
+  ],
+  "gold_answer": "Marcia",
+  "predicted_answer": "There is not enough information to determine the mother of the emperor under whom the Roman Empire reached its greatest extent.",
+  "final_answer_reasoning": "The reasoning correctly identified that Nasser led Egypt, and that Egypt was conquered by the Roman Empire in the 1st century BC. It also correctly identified Trajan as the emperor under whom the Roman Empire reached its greatest extent. However, the final step of identifying Trajan's mother was not possible with the provided information, leading to the conclusion that the question cannot be fully answered.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 11.541650295257568,
+  "reasoning_steps": [
+    {
+      "query": "Which country did Nasser lead?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Egypt",
+      "reasoning": "The document 'Gamal Abdel Nasser' states that Nasser was able to symbolize the popular Arab will and that incoming Arab nationalist heads of state sought good relations with Egypt to gain popular legitimacy. This strongly implies that Nasser led Egypt. The document 'Josip Broz Tito' further supports this by mentioning that Tito met with 'Egypt's Gamal Abdel Nasser', confirming his leadership role in Egypt.",
+      "cited_from": [
+        "Gamal Abdel Nasser",
+        "Josip Broz Tito"
+      ],
+      "retrieved_doc_ids": [
+        "Gamal Abdel Nasser",
+        "Josip Broz Tito",
+        "British Empire"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Which empire conquered [the country led by Nasser] in the 1st century BC?",
+      "resolved_query": "Which empire conquered Egypt in the 1st century BC?",
+      "dependencies": {
+        "step_1": "Which country did Nasser lead?"
+      },
+      "answer": "The Roman Empire conquered Egypt in the 1st century BC.",
+      "reasoning": "The 'History of Egypt' document states that the death of Cleopatra ended Egypt's nominal independence, resulting in Egypt becoming a province of the Roman Empire. Cleopatra died in 30 BC, which falls within the 1st century BC. Therefore, the Roman Empire conquered Egypt in the 1st century BC.",
+      "cited_from": [
+        "History of Egypt"
+      ],
+      "retrieved_doc_ids": [
+        "History of Egypt",
+        "Greece",
+        "Mithridates II of Commagene"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Which emperor ruled [the empire that conquered the country led by Nasser] when it reached its greatest extent?",
+      "resolved_query": "Which emperor ruled the Roman Empire when it reached its greatest extent?",
+      "dependencies": {},
+      "answer": "Trajan",
+      "reasoning": "The document 'Roman Empire' states that 'The empire reached its greatest extent under Trajan, the second in this line.' This directly answers the question about which emperor ruled when the Roman Empire reached its greatest extent.",
+      "cited_from": [
+        "Roman Empire"
+      ],
+      "retrieved_doc_ids": [
+        "Roman Empire",
+        "History of India",
+        "Greece"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who was the mother of [the emperor who ruled the empire at its greatest extent]?",
+      "resolved_query": "Who was the mother of Trajan?",
+      "dependencies": {
+        "step_3": "Which emperor ruled [the empire that conquered the country led by Nasser] when it reached its greatest extent?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Trajan's father's side of the family and his mother's family name (Gens Marcia), but they do not explicitly state the name of his mother. Therefore, there is not enough information to answer the question.",
+      "cited_from": [
+        "Trajan"
+      ],
+      "retrieved_doc_ids": [
+        "Trajan",
+        "Olympias",
+        "Marcus Antonius Creticus",
+        "Cleopatra's Daughter",
+        "Mithridates II of Commagene"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

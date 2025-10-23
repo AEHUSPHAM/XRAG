@@ -1,0 +1,53 @@
+{
+  "example_id": 83,
+  "question": "When were the mosaics at the church in the same city as Hagios Demetrios created?",
+  "initial_decomposition": [
+    "In which city is Hagios Demetrios located?",
+    "When were the mosaics at the church in [the city of Hagios Demetrios] created?"
+  ],
+  "gold_answer": "5th\u20136th centuries",
+  "predicted_answer": "The mosaics at the church in Thessaloniki, the same city as Hagios Demetrios, were created at various times: between 1310\u201314 for the Church of the Holy Apostles, in the 6th century for the apse of the Church of Hosios David, and between 634 and 730 for the Hagios Demetrios Church itself.",
+  "final_answer_reasoning": "The original question asks about the creation date of mosaics in the same city as Hagios Demetrios. Q1 establishes that Hagios Demetrios is in Thessaloniki, Greece. Q2 then provides creation dates for mosaics in several churches within Thessaloniki: the Church of the Holy Apostles (1310\u201314), the Church of Hosios David (6th century), and the Hagios Demetrios Church itself (634\u2013730). By synthesizing this information, we can provide a comprehensive answer that lists the creation dates for mosaics in different churches within Thessaloniki.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.065262079238892,
+  "reasoning_steps": [
+    {
+      "query": "In which city is Hagios Demetrios located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Hagios Demetrios is located in Thessaloniki, Greece.",
+      "reasoning": "The document 'Hagios Demetrios' explicitly states that Hagios Demetrios is the main sanctuary dedicated to Saint Demetrius, the patron saint of Thessaloniki (in Central Macedonia, Greece).",
+      "cited_from": [
+        "Hagios Demetrios"
+      ],
+      "retrieved_doc_ids": [
+        "Hagios Demetrios",
+        "Mosaic",
+        "Mosaic"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When were the mosaics at the church in [the city of Hagios Demetrios] created?",
+      "resolved_query": "When were the mosaics at the church in Thessaloniki created?",
+      "dependencies": {},
+      "answer": "The mosaics at the Church of the Holy Apostles in Thessaloniki were created between 1310\u201314. The mosaics in the apse of the Church of Hosios David in Thessaloniki date to the 6th century, and the mosaics in the Hagios Demetrios Church were made between 634 and 730.",
+      "reasoning": "The first document mentions the Church of the Holy Apostles in Thessaloniki and states it was built in 1310-14, implying its mosaics are from this period. The second document provides information about two other churches in Thessaloniki: the Church of Hosios David, with a 6th-century mosaic, and the Hagios Demetrios Church, with mosaics made between 634 and 730. Therefore, to answer the question about when mosaics in Thessaloniki were created, I combined information from both documents that mention Thessaloniki.",
+      "cited_from": [
+        "Mosaic",
+        "Mosaic"
+      ],
+      "retrieved_doc_ids": [
+        "Mosaic",
+        "Mosaic",
+        "Mosaic"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

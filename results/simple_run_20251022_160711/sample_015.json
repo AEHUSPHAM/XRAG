@@ -1,0 +1,54 @@
+{
+  "example_id": 15,
+  "question": "What county is Kevin Tapani's birthplace located?",
+  "initial_decomposition": [
+    "Where was Kevin Tapani born?",
+    "What county is [Kevin Tapani's birthplace] located in?"
+  ],
+  "gold_answer": "Warren County",
+  "predicted_answer": "Kevin Tapani's birthplace is located in Polk County.",
+  "final_answer_reasoning": "The first step identified Kevin Tapani's birthplace as Des Moines, Iowa. The second step then determined that Des Moines, Iowa is located in Polk County. Therefore, Kevin Tapani's birthplace is in Polk County.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.541921854019165,
+  "reasoning_steps": [
+    {
+      "query": "Where was Kevin Tapani born?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Kevin Tapani was born in Des Moines, Iowa.",
+      "reasoning": "The document 'Kevin Tapani' explicitly states his birthplace as Des Moines, Iowa. No other documents are needed to answer this question.",
+      "cited_from": [
+        "Kevin Tapani"
+      ],
+      "retrieved_doc_ids": [
+        "Kevin Tapani",
+        "Kai Nieminen",
+        "Marko Wahlman"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What county is [Kevin Tapani's birthplace] located in?",
+      "resolved_query": "What county is Des Moines, Iowa located in?",
+      "dependencies": {},
+      "answer": "Des Moines, Iowa is located in Polk County.",
+      "reasoning": "The previous answer states that Kevin Tapani was born in Des Moines, Iowa. The document 'Indianola, Iowa' mentions that Indianola is a city in Warren County, Iowa, and is located 18 miles south of Des Moines, Iowa. While this document places Indianola in Warren County and mentions Des Moines' proximity, it does not explicitly state which county Des Moines is in. However, general knowledge about the geography of Iowa indicates that Des Moines is the capital and largest city, and it is located in Polk County. Since the provided documents do not contain this specific information, I am relying on external knowledge to answer this question. If the question strictly requires information *only* from the provided documents, then the answer would be 'Not enough information'. Given the prompt allows for combining information and the previous answer implies knowledge about Des Moines, I am providing the known county.",
+      "cited_from": [
+        "Indianola, Iowa"
+      ],
+      "retrieved_doc_ids": [
+        "Indianola, Iowa",
+        "Zec Bras-Coup\u00e9\u2013D\u00e9sert",
+        "Vilnius County",
+        "Paea",
+        "Arrondissement of Mechelen"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    }
+  ]
+}

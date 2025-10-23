@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__47096_807767",
+  "question": "What is the field of work of the proposer of the modern synthetic theory of evolution?",
+  "removed_document_id": "Modern synthesis (20th century)",
+  "removed_document_title": "Modern synthesis (20th century)",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The field of work of Julian Huxley, a key figure in the modern synthetic theory of evolution, was evolutionary biology.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the modern synthetic theory of evolution?",
+      "query": "What is the modern synthetic theory of evolution?",
+      "query_for_relevance": "What is the modern synthetic theory of evolution?",
+      "retrieved_docs": [
+        {
+          "id": "Gene",
+          "text": "The theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution are called the modern evolutionary synthesis, a term introduced by Julian Huxley. Evolutionary biologists subsequently refined this concept, such as George C. Williams' gene-centric view of evolution. He proposed an evolutionary concept of the gene as a unit of natural selection with the definition: \"that which segregates and recombines with appreciable frequency.\":24 In this view, the molecular gene transcribes as a unit, and the evolutionary gene inherits as a unit. Related ideas emphasizing the centrality of genes in evolution were popularized by Richard Dawkins.",
+          "score": 0.5888671875
+        },
+        {
+          "id": "History of evolutionary thought",
+          "text": "In 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin's On the Origin of Species (1859). Unlike Lamarck, Darwin proposed common descent and a branching tree of life, meaning that two very different species could share a common ancestor. Darwin based his theory on the idea of natural selection: it synthesized a broad range of evidence from animal husbandry, biogeography, geology, morphology, and embryology. Debate over Darwin's work led to the rapid acceptance of the general concept of evolution, but the specific mechanism he proposed, natural selection, was not widely accepted until it was revived by developments in biology that occurred during the 1920s through the 1940s. Before that time most biologists regarded other factors as responsible for evolution. Alternatives to natural selection suggested during ``the eclipse of Darwinism ''(c. 1880 to 1920) included inheritance of acquired characteristics (neo-Lamarckism), an innate drive for change (orthogenesis), and sudden large mutations (saltationism). Mendelian genetics, a series of 19th - century experiments with pea plant variations rediscovered in 1900, was integrated with natural selection by Ronald Fisher, J.B.S. Haldane, and Sewall Wright during the 1910s to 1930s, and resulted in the founding of the new discipline of population genetics. During the 1930s and 1940s population genetics became integrated with other biological fields, resulting in a widely applicable theory of evolution that encompassed much of biology -- the modern synthesis.",
+          "score": 0.53369140625
+        },
+        {
+          "id": "History of evolutionary thought",
+          "text": "Evolutionary thought, the conception that species change over time, has roots in antiquity -- in the ideas of the ancient Greeks, Romans, and Chinese as well as in medieval Islamic science. With the beginnings of modern biological taxonomy in the late 17th century, two opposed ideas influenced Western biological thinking: essentialism, the belief that every species has essential characteristics that are unalterable, a concept which had developed from medieval Aristotelian metaphysics, and that fit well with natural theology; and the development of the new anti-Aristotelian approach to modern science: as the Enlightenment progressed, evolutionary cosmology and the mechanical philosophy spread from the physical sciences to natural history. Naturalists began to focus on the variability of species; the emergence of paleontology with the concept of extinction further undermined static views of nature. In the early 19th century Jean - Baptiste Lamarck (1744 -- 1829) proposed his theory of the transmutation of species, the first fully formed theory of evolution.",
+          "score": 0.51220703125
+        }
+      ],
+      "answer": "The modern synthetic theory of evolution, also known as the modern evolutionary synthesis or modern synthesis, refers to the theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution, and it resulted from the integration of population genetics with other biological fields, forming a widely applicable theory of evolution that encompassed much of biology."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who is widely considered the proposer or a key architect of the modern synthetic theory of evolution?",
+      "query": "Who is widely considered the proposer or a key architect of the modern synthetic theory of evolution?\n\nPrevious context:  The modern synthetic theory of evolution, also known as the modern evolutionary synthesis or modern synthesis, refers to the theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution, and it resulted from the integration of population genetics with other biological fields, forming a widely applicable theory of evolution that encompassed much of biology.",
+      "query_for_relevance": "Who is widely considered the proposer or a key architect of the modern synthetic theory of evolution?",
+      "retrieved_docs": [
+        {
+          "id": "Gene",
+          "text": "The theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution are called the modern evolutionary synthesis, a term introduced by Julian Huxley. Evolutionary biologists subsequently refined this concept, such as George C. Williams' gene-centric view of evolution. He proposed an evolutionary concept of the gene as a unit of natural selection with the definition: \"that which segregates and recombines with appreciable frequency.\":24 In this view, the molecular gene transcribes as a unit, and the evolutionary gene inherits as a unit. Related ideas emphasizing the centrality of genes in evolution were popularized by Richard Dawkins.",
+          "score": 0.7626953125
+        },
+        {
+          "id": "History of evolutionary thought",
+          "text": "In 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin's On the Origin of Species (1859). Unlike Lamarck, Darwin proposed common descent and a branching tree of life, meaning that two very different species could share a common ancestor. Darwin based his theory on the idea of natural selection: it synthesized a broad range of evidence from animal husbandry, biogeography, geology, morphology, and embryology. Debate over Darwin's work led to the rapid acceptance of the general concept of evolution, but the specific mechanism he proposed, natural selection, was not widely accepted until it was revived by developments in biology that occurred during the 1920s through the 1940s. Before that time most biologists regarded other factors as responsible for evolution. Alternatives to natural selection suggested during ``the eclipse of Darwinism ''(c. 1880 to 1920) included inheritance of acquired characteristics (neo-Lamarckism), an innate drive for change (orthogenesis), and sudden large mutations (saltationism). Mendelian genetics, a series of 19th - century experiments with pea plant variations rediscovered in 1900, was integrated with natural selection by Ronald Fisher, J.B.S. Haldane, and Sewall Wright during the 1910s to 1930s, and resulted in the founding of the new discipline of population genetics. During the 1930s and 1940s population genetics became integrated with other biological fields, resulting in a widely applicable theory of evolution that encompassed much of biology -- the modern synthesis.",
+          "score": 0.6708984375
+        },
+        {
+          "id": "Darwinism",
+          "text": "Darwinism is a theory of biological evolution developed by the English naturalist Charles Darwin (1809 -- 1882) and others, stating that all species of organisms arise and develop through the natural selection of small, inherited variations that increase the individual's ability to compete, survive, and reproduce. Also called Darwinian theory, it originally included the broad concepts of transmutation of species or of evolution which gained general scientific acceptance after Darwin published On the Origin of Species in 1859, including concepts which predated Darwin's theories. It subsequently referred to the specific concepts of natural selection, the Weismann barrier, or the central dogma of molecular biology. Though the term usually refers strictly to biological evolution, creationists have appropriated it to refer to the origin of life, and it has even been applied to concepts of cosmic evolution, both of which have no connection to Darwin's work. It is therefore considered the belief and acceptance of Darwin's and of his predecessors' work -- in place of other theories, including divine design and extraterrestrial origins.",
+          "score": 0.62841796875
+        }
+      ],
+      "answer": "Julian Huxley introduced the term \"modern evolutionary synthesis,\" and Ronald Fisher, J.B.S. Haldane, and Sewall Wright were key in integrating Mendelian genetics with natural selection, which was foundational to the modern synthesis."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What was that person's primary field of work?",
+      "query": "What was that person's primary field of work?\n\nPrevious context:  The modern synthetic theory of evolution, also known as the modern evolutionary synthesis or modern synthesis, refers to the theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution, and it resulted from the integration of population genetics with other biological fields, forming a widely applicable theory of evolution that encompassed much of biology. Julian Huxley introduced the term \"modern evolutionary synthesis,\" and Ronald Fisher, J.B.S. Haldane, and Sewall Wright were key in integrating Mendelian genetics with natural selection, which was foundational to the modern synthesis.",
+      "query_for_relevance": "What was that person's primary field of work?",
+      "retrieved_docs": [
+        {
+          "id": "Gene",
+          "text": "The theories developed in the 1930s and 1940s to integrate molecular genetics with Darwinian evolution are called the modern evolutionary synthesis, a term introduced by Julian Huxley. Evolutionary biologists subsequently refined this concept, such as George C. Williams' gene-centric view of evolution. He proposed an evolutionary concept of the gene as a unit of natural selection with the definition: \"that which segregates and recombines with appreciable frequency.\":24 In this view, the molecular gene transcribes as a unit, and the evolutionary gene inherits as a unit. Related ideas emphasizing the centrality of genes in evolution were popularized by Richard Dawkins.",
+          "score": 0.77734375
+        },
+        {
+          "id": "History of evolutionary thought",
+          "text": "In 1858 Charles Darwin and Alfred Russel Wallace published a new evolutionary theory, explained in detail in Darwin's On the Origin of Species (1859). Unlike Lamarck, Darwin proposed common descent and a branching tree of life, meaning that two very different species could share a common ancestor. Darwin based his theory on the idea of natural selection: it synthesized a broad range of evidence from animal husbandry, biogeography, geology, morphology, and embryology. Debate over Darwin's work led to the rapid acceptance of the general concept of evolution, but the specific mechanism he proposed, natural selection, was not widely accepted until it was revived by developments in biology that occurred during the 1920s through the 1940s. Before that time most biologists regarded other factors as responsible for evolution. Alternatives to natural selection suggested during ``the eclipse of Darwinism ''(c. 1880 to 1920) included inheritance of acquired characteristics (neo-Lamarckism), an innate drive for change (orthogenesis), and sudden large mutations (saltationism). Mendelian genetics, a series of 19th - century experiments with pea plant variations rediscovered in 1900, was integrated with natural selection by Ronald Fisher, J.B.S. Haldane, and Sewall Wright during the 1910s to 1930s, and resulted in the founding of the new discipline of population genetics. During the 1930s and 1940s population genetics became integrated with other biological fields, resulting in a widely applicable theory of evolution that encompassed much of biology -- the modern synthesis.",
+          "score": 0.70849609375
+        },
+        {
+          "id": "Darwinism",
+          "text": "Darwinism is a theory of biological evolution developed by the English naturalist Charles Darwin (1809 -- 1882) and others, stating that all species of organisms arise and develop through the natural selection of small, inherited variations that increase the individual's ability to compete, survive, and reproduce. Also called Darwinian theory, it originally included the broad concepts of transmutation of species or of evolution which gained general scientific acceptance after Darwin published On the Origin of Species in 1859, including concepts which predated Darwin's theories. It subsequently referred to the specific concepts of natural selection, the Weismann barrier, or the central dogma of molecular biology. Though the term usually refers strictly to biological evolution, creationists have appropriated it to refer to the origin of life, and it has even been applied to concepts of cosmic evolution, both of which have no connection to Darwin's work. It is therefore considered the belief and acceptance of Darwin's and of his predecessors' work -- in place of other theories, including divine design and extraterrestrial origins.",
+          "score": 0.59228515625
+        }
+      ],
+      "answer": "Julian Huxley's primary field of work was evolutionary biology."
+    }
+  ],
+  "gct_score": 0.044183525109980665,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5909773906071981,
+      "p_entail": 0.2804969847202301,
+      "faithfulness_impact": 0.42431640625,
+      "link_score": 0.07033781730158019,
+      "query_used": "What is the modern synthetic theory of evolution?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5624824166297913,
+      "p_entail": 0.16574379801750183,
+      "faithfulness_impact": 0.5341796875,
+      "link_score": 0.04980048897607967,
+      "query_used": "Who is widely considered the proposer or a key architect of the modern synthetic theory of evolution?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.37711169322331745,
+      "p_entail": 0.11628419905900955,
+      "faithfulness_impact": 0.5615234375,
+      "link_score": 0.024623999454394262,
+      "query_used": "What was that person's primary field of work?"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "54fc2a87",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "397164fb",
+        "424bb1e1"
+      ]
+    },
+    {
+      "id": "397164fb",
+      "query": "What is the birth city of Mahdi Tajik?",
+      "original_query": "What is the birth city of Mahdi Tajik?",
+      "parent_id": "54fc2a87",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik. Document 'Mahdi Tajik' explicitly states 'Mahdi Tajik (born 1381, Tehran)'. Therefore, this document contains the answer.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "424bb1e1",
+      "query": "What region is Qaleh Now-e Khaleseh in Tehran located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in #1 located?",
+      "parent_id": "54fc2a87",
+      "depth": 1,
+      "dependencies": {
+        "#1": "397164fb"
+      },
+      "depends_on": [
+        "397164fb"
+      ],
+      "answer": "Qaleh Now-e Khaleseh is located in Qaleh Now Rural District, Qaleh Now District, Ray County, Tehran Province, Iran.",
+      "reasoning": "The question asks for the region of Qaleh Now-e Khaleseh in Tehran. Document Qaleh Now-e Khaleseh, Tehran explicitly states that the village is in 'Qaleh Now Rural District, Qaleh Now District, Ray County, Tehran Province, Iran'. This directly answers the question by providing the administrative divisions it belongs to within Tehran Province.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "54fc2a87",
+      "to": "397164fb",
+      "type": "decomposition"
+    },
+    {
+      "from": "54fc2a87",
+      "to": "424bb1e1",
+      "type": "decomposition"
+    },
+    {
+      "from": "397164fb",
+      "to": "424bb1e1",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

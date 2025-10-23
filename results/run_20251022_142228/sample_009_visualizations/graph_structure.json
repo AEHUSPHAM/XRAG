@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "81f993b3",
+      "query": "Who is the spouse of the director of The Yellow Ticket?",
+      "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "db4576e2",
+        "c6500120"
+      ]
+    },
+    {
+      "id": "db4576e2",
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "parent_id": "81f993b3",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "I looked for the director of the film titled 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": "The Yellow Ticket",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "c6500120",
+      "query": "Who is the spouse of Raoul Walsh?",
+      "original_query": "Who is the spouse of #1?",
+      "parent_id": "81f993b3",
+      "depth": 1,
+      "dependencies": {
+        "#1": "db4576e2"
+      },
+      "depends_on": [
+        "db4576e2"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "81f993b3",
+      "to": "db4576e2",
+      "type": "decomposition"
+    },
+    {
+      "from": "81f993b3",
+      "to": "c6500120",
+      "type": "decomposition"
+    },
+    {
+      "from": "db4576e2",
+      "to": "c6500120",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

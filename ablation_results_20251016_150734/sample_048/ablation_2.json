@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__3826_78497",
+  "question": "What is the population of the city where the torch event was held in Vietnam?",
+  "removed_document_id": "2008 Summer Olympics torch relay",
+  "removed_document_title": "2008 Summer Olympics torch relay",
+  "num_docs_in_ablation": 14,
+  "final_answer": "Based on the provided context, there is no information about a torch event held in Vietnam, therefore the population of the city where such an event was held cannot be determined.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What torch event was held in Vietnam?",
+      "query": "What torch event was held in Vietnam?",
+      "query_for_relevance": "What torch event was held in Vietnam?",
+      "retrieved_docs": [
+        {
+          "id": "2018 Winter Olympics torch relay",
+          "text": "The 2018 Winter Olympics torch relay began 24 October 2017 and ended on 9 February 2018, in advance of the 2018 Winter Olympics. After being lit in Olympia, Greece, the torch traveled to Athens on 31 October. The torch began its Korean journey on 1 November, visiting all Regions of Korea. The Korean leg began in Incheon: the torch travelled across the country for 101 days. 7,500 relay runners participated in the torch relay over a distance of 2,017 km. The torchbearers each carried the flame for 200 metres. The relay ended in Pyeongchang's Olympic Stadium, the main venue of the 2018 Olympics. The final torch was lit by figure skater Yuna Kim.",
+          "score": 0.51025390625
+        },
+        {
+          "id": "Floyd James Thompson",
+          "text": "Floyd James ``Jim ''Thompson (July 8, 1933 -- July 16, 2002) was a United States Army colonel. He was the longest held American prisoner of war in U.S. history, spending nearly nine years in captivity in the jungle camps and mountains of South Vietnam and Laos, and in North Vietnam during the Vietnam War.",
+          "score": 0.3974609375
+        },
+        {
+          "id": "Ho Chi Minh City",
+          "text": "Ho Chi Minh City Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh Saigon or S\u00e0i G\u00f2n Municipality Th\u00e0nh ph\u1ed1 tr\u1ef1c thu\u1ed9c trung \u01b0\u01a1ng Clockwise, from left to right: B\u1ebfn Th\u00e0nh Market, Ho Chi Minh City Hall, District 1 view from Saigon river, Municipal Theatre, Notre - Dame Cathedral Basilica of Saigon, Independence Palace Seal Nickname (s): Pearl of the Far East Location in Vietnam and Southern Vietnam Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Country Vietnam Central district District 1 Founded as Gia \u0110\u1ecbnh 1698 Renamed to Ho Chi Minh City 1976 Founded by Nguy\u1ec5n H\u1eefu C\u1ea3nh Divisions 19 Urban districts, 5 Suburban districts Government Type Special - class Secretary of Communist Party Nguy\u1ec5n Thi\u1ec7n Nh\u00e2n Chairman of People's Committee Nguy\u1ec5n Th\u00e0nh Phong Chairman of People's Council Nguy\u1ec5n Th\u1ecb Quy\u1ebft T\u00e2m Area Total 2,096.56 km (809.23 sq mi) Elevation 19 m (63 ft) Population (2016) Total 8,426,100 Rank 1st Density 4,000 / km (10,000 / sq mi) GDP (PPP) (2015 estimate) Total US $127.8 billion Per capita US $15,977 GRDP (nominal) (2016) Total US $45.73 billion Per capita US $5,428 Time zone ICT (UTC + 07: 00) Area codes 8 (until 16 Jul 2017) 28 (from 17 Jun 2017) Website hochiminhcity.gov.vn",
+          "score": 0.36328125
+        }
+      ],
+      "answer": "Based on the provided context, there is no information about a torch event held in Vietnam."
+    },
+    {
+      "hop": 2,
+      "subquestion": "In which city in Vietnam was that torch event held?",
+      "query": "In which city in Vietnam was that torch event held?\n\nPrevious context:  Based on the provided context, there is no information about a torch event held in Vietnam.",
+      "query_for_relevance": "In which city in Vietnam was that torch event held?",
+      "retrieved_docs": [
+        {
+          "id": "2018 Winter Olympics torch relay",
+          "text": "The 2018 Winter Olympics torch relay began 24 October 2017 and ended on 9 February 2018, in advance of the 2018 Winter Olympics. After being lit in Olympia, Greece, the torch traveled to Athens on 31 October. The torch began its Korean journey on 1 November, visiting all Regions of Korea. The Korean leg began in Incheon: the torch travelled across the country for 101 days. 7,500 relay runners participated in the torch relay over a distance of 2,017 km. The torchbearers each carried the flame for 200 metres. The relay ended in Pyeongchang's Olympic Stadium, the main venue of the 2018 Olympics. The final torch was lit by figure skater Yuna Kim.",
+          "score": 0.40283203125
+        },
+        {
+          "id": "Bobsleigh at the 2018 Winter Olympics",
+          "text": "Bobsleigh at the 2018 Winter Olympics was held at the Alpensia Sliding Centre near Pyeongchang, South Korea. The events were scheduled to take place between 18 and 25 February 2018. A total of three bobsleigh events were held.",
+          "score": 0.33642578125
+        },
+        {
+          "id": "Dengue fever",
+          "text": "International Anti-Dengue Day is observed every year on 15 June. The idea was first agreed upon in 2010 with the first event held in Jakarta, Indonesia in 2011. Further events were held in 2012 in Yangon, Myanmar and in 2013 in Vietnam. Goals are to increase public awareness about dengue, mobilize resources for its prevention and control and, to demonstrate the Asian region's commitment in tackling the disease.",
+          "score": 0.3291015625
+        }
+      ],
+      "answer": "The context does not provide information about a torch event held in Vietnam."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the population of that city?",
+      "query": "What is the population of that city?\n\nPrevious context:  Based on the provided context, there is no information about a torch event held in Vietnam. The context does not provide information about a torch event held in Vietnam.",
+      "query_for_relevance": "What is the population of that city?",
+      "retrieved_docs": [
+        {
+          "id": "Ho Chi Minh City",
+          "text": "Ho Chi Minh City Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh Saigon or S\u00e0i G\u00f2n Municipality Th\u00e0nh ph\u1ed1 tr\u1ef1c thu\u1ed9c trung \u01b0\u01a1ng Clockwise, from left to right: B\u1ebfn Th\u00e0nh Market, Ho Chi Minh City Hall, District 1 view from Saigon river, Municipal Theatre, Notre - Dame Cathedral Basilica of Saigon, Independence Palace Seal Nickname (s): Pearl of the Far East Location in Vietnam and Southern Vietnam Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Coordinates: 10 \u00b0 46 \u2032 36.8 ''N 106 \u00b0 42 \u2032 02.9'' E \ufeff / \ufeff 10.776889 \u00b0 N 106.700806 \u00b0 E \ufeff / 10.776889; 106.700806 Country Vietnam Central district District 1 Founded as Gia \u0110\u1ecbnh 1698 Renamed to Ho Chi Minh City 1976 Founded by Nguy\u1ec5n H\u1eefu C\u1ea3nh Divisions 19 Urban districts, 5 Suburban districts Government Type Special - class Secretary of Communist Party Nguy\u1ec5n Thi\u1ec7n Nh\u00e2n Chairman of People's Committee Nguy\u1ec5n Th\u00e0nh Phong Chairman of People's Council Nguy\u1ec5n Th\u1ecb Quy\u1ebft T\u00e2m Area Total 2,096.56 km (809.23 sq mi) Elevation 19 m (63 ft) Population (2016) Total 8,426,100 Rank 1st Density 4,000 / km (10,000 / sq mi) GDP (PPP) (2015 estimate) Total US $127.8 billion Per capita US $15,977 GRDP (nominal) (2016) Total US $45.73 billion Per capita US $5,428 Time zone ICT (UTC + 07: 00) Area codes 8 (until 16 Jul 2017) 28 (from 17 Jun 2017) Website hochiminhcity.gov.vn",
+          "score": 0.432861328125
+        },
+        {
+          "id": "2018 Winter Olympics torch relay",
+          "text": "The 2018 Winter Olympics torch relay began 24 October 2017 and ended on 9 February 2018, in advance of the 2018 Winter Olympics. After being lit in Olympia, Greece, the torch traveled to Athens on 31 October. The torch began its Korean journey on 1 November, visiting all Regions of Korea. The Korean leg began in Incheon: the torch travelled across the country for 101 days. 7,500 relay runners participated in the torch relay over a distance of 2,017 km. The torchbearers each carried the flame for 200 metres. The relay ended in Pyeongchang's Olympic Stadium, the main venue of the 2018 Olympics. The final torch was lit by figure skater Yuna Kim.",
+          "score": 0.40380859375
+        },
+        {
+          "id": "Torch Lake Township, Antrim County, Michigan",
+          "text": "Torch Lake Township is a civil township of Antrim County in the U.S. state of Michigan. As of the 2010 census, the township population was 1,194.",
+          "score": 0.399169921875
+        }
+      ],
+      "answer": "The population of Ho Chi Minh City was 8,426,100 in 2016."
+    }
+  ],
+  "gct_score": 0.008688439383897332,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.44190579652786255,
+      "p_entail": 0.0382605716586113,
+      "faithfulness_impact": 0.0361328125,
+      "link_score": 0.0006109179986261422,
+      "query_used": "What torch event was held in Vietnam?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.45345450441042584,
+      "p_entail": 0.965832531452179,
+      "faithfulness_impact": 0.01708984375,
+      "link_score": 0.007484686970829599,
+      "query_used": "In which city in Vietnam was that torch event held?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.49046387275060016,
+      "p_entail": 0.4958208203315735,
+      "faithfulness_impact": 0.58984375,
+      "link_score": 0.14343950062211197,
+      "query_used": "What is the population of that city?"
+    }
+  ]
+}

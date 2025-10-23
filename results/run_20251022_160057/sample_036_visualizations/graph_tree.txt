@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who did the producer of Songs I Wrote with Amy write the song "Thinking Out Loud" for?
+
+├── ✗ Who is the producer of 'Songs I Wrote with Amy'?
+│      → Not enough information
+├── ✓ Who wrote the song 'Thinking Out Loud'?
+│      → The song "Thinking Out Loud" was written by Ed Sheeran and A...
+└── ✓ For whom did Ed Sheeran and Amy Wadge write 'Thinking Out Loud'?
+       → Ed Sheeran and Amy Wadge wrote "Thinking Out Loud" about "ev...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 4

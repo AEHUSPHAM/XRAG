@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the university that employed Penelope Schott an instance of?
+
+├── ✓ Who is Penelope Schott?
+│      → Penelope Scambly Schott is a feminist poet and former profes...
+└── ✓ What university employed Penelope Scambly Schott?
+       → Penelope Scambly Schott was a former professor of English at...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

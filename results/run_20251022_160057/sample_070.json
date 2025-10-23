@@ -1,0 +1,153 @@
+{
+  "example_id": 70,
+  "question": "Who is the author of the biography of the same name as the artist who played Eva Peron in Evita?",
+  "initial_decomposition": [
+    "Who played Eva Peron in Evita?",
+    "Who is the author of the biography of [the actress who played Eva Peron]?"
+  ],
+  "gold_answer": "Andrew Morton",
+  "predicted_answer": "Andrew Morton",
+  "final_answer_reasoning": "The original question asks for the author of the biography of the artist who played Eva Peron in Evita. The context states Madonna played Eva Peron. The context also states Andrew Morton wrote the biography of Madonna. Therefore, Andrew Morton is the author.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.129316091537476,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "73da5b06",
+        "query": "Who is the author of the biography of the same name as the artist who played Eva Peron in Evita?",
+        "original_query": "Who is the author of the biography of the same name as the artist who played Eva Peron in Evita?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "15cd4716",
+          "616b30a8"
+        ]
+      },
+      {
+        "id": "15cd4716",
+        "query": "Who played Eva Peron in Evita?",
+        "original_query": "Who played Eva Peron in Evita?",
+        "parent_id": "73da5b06",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Madonna played the title role of Eva Per\u00f3n in the 1996 film \"Evita.\"",
+        "reasoning": "The question asks who played Eva Peron in \"Evita.\" Document 'Madonna (entertainer)' explicitly states, 'In Evita (1996), Madonna played the title role of Eva Per\u00f3n.' This document directly answers the question.",
+        "cited_from": "Madonna (entertainer)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Evita (1996 film)",
+          "Madonna (entertainer)",
+          "Op zoek naar Evita"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "616b30a8",
+        "query": "Who is the author of the biography of Madonna?",
+        "original_query": "Who is the author of the biography of [the actress who played Eva Peron]?",
+        "parent_id": "73da5b06",
+        "depth": 1,
+        "dependencies": {
+          "[the actress who played Eva Peron]": "15cd4716"
+        },
+        "depends_on": [
+          "15cd4716"
+        ],
+        "answer": "The biography of Madonna was written by English author Andrew Morton.",
+        "reasoning": "The question asks for the author of the biography of Madonna. I looked for a document that discusses a biography of Madonna and its author. Document 'Madonna (book)' explicitly states, 'Madonna is a biography by English author Andrew Morton, chronicling the life of American recording artist Madonna.' This directly answers the question.",
+        "cited_from": "Madonna (book)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Madonna (book)",
+          "Evita (1996 film)",
+          "Madonna (entertainer)"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "73da5b06",
+        "to": "15cd4716",
+        "type": "decomposition"
+      },
+      {
+        "from": "73da5b06",
+        "to": "616b30a8",
+        "type": "decomposition"
+      },
+      {
+        "from": "15cd4716",
+        "to": "616b30a8",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who played Eva Peron in Evita?",
+      "original_query": "Who played Eva Peron in Evita?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Madonna played the title role of Eva Per\u00f3n in the 1996 film \"Evita.\"",
+      "reasoning": "The question asks who played Eva Peron in \"Evita.\" Document 'Madonna (entertainer)' explicitly states, 'In Evita (1996), Madonna played the title role of Eva Per\u00f3n.' This document directly answers the question.",
+      "cited_from": "Madonna (entertainer)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Evita (1996 film)",
+        "Madonna (entertainer)",
+        "Op zoek naar Evita"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the author of the biography of Madonna?",
+      "original_query": "Who is the author of the biography of [the actress who played Eva Peron]?",
+      "dependencies": {
+        "[the actress who played Eva Peron]": "15cd4716"
+      },
+      "depends_on": [
+        "15cd4716"
+      ],
+      "answer": "The biography of Madonna was written by English author Andrew Morton.",
+      "reasoning": "The question asks for the author of the biography of Madonna. I looked for a document that discusses a biography of Madonna and its author. Document 'Madonna (book)' explicitly states, 'Madonna is a biography by English author Andrew Morton, chronicling the life of American recording artist Madonna.' This directly answers the question.",
+      "cited_from": "Madonna (book)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Madonna (book)",
+        "Evita (1996 film)",
+        "Madonna (entertainer)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

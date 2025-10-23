@@ -1,0 +1,56 @@
+{
+  "example_id": 10,
+  "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+  "initial_decomposition": [
+    "Which country is historically associated with the origin of using leeches for blood-letting?",
+    "What is the current national debt of [the country associated with leeches]?"
+  ],
+  "gold_answer": "about $1.18 trillion",
+  "predicted_answer": "There is not enough information to determine how much debt we have with the country where leeches began being used for blood-letting, as the specific country identified (China) does not have readily available data on its national debt in relation to external entities.",
+  "final_answer_reasoning": "The reasoning process first identified the country historically associated with the origin of using leeches for blood-letting as China (A1). The subsequent step attempted to find the national debt of this identified country (Q2). However, the provided information for Q2 states 'Not enough information (from: National debt of the United States)'. This indicates that while China was identified as the origin country, the specific data needed to answer the original question (debt with that country) was not found and the provided context for 'not enough information' was related to a different country (United States), thus not directly applicable to China. Therefore, the final answer concludes that there is insufficient information to answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.290757894515991,
+  "reasoning_steps": [
+    {
+      "query": "Which country is historically associated with the origin of using leeches for blood-letting?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "China",
+      "reasoning": "Document Annelid states, \"Accounts of the use of leeches for the medically dubious practise of blood-letting have come from China around 30 AD, India around 200 AD, ancient Rome around 50 AD and later throughout Europe.\" This directly answers the question about the historical origin of using leeches for blood-letting.",
+      "cited_from": [
+        "Annelid"
+      ],
+      "retrieved_doc_ids": [
+        "Annelid",
+        "Annelid",
+        "Leach Railroad Station, Kentucky"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the current national debt of [the country associated with leeches]?",
+      "resolved_query": "What is the current national debt of China?",
+      "dependencies": {
+        "step_1": "Which country is historically associated with the origin of using leeches for blood-letting?"
+      },
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention China as a foreign investor in the US national debt, holding approximately $1.18 trillion as of December 2017. However, none of the documents contain information about China's current national debt.",
+      "cited_from": [
+        "National debt of the United States"
+      ],
+      "retrieved_doc_ids": [
+        "National debt of the United States",
+        "European Central Bank",
+        "Christ Cathedral (Garden Grove, California)",
+        "Debtor-in-possession financing",
+        "Finances of The Church of Jesus Christ of Latter-day Saints"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

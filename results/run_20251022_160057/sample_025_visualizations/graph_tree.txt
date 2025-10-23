@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What county shares a border with the county where Bill Short was born?
+
+├── ✓ In which county was Bill Short born?
+│      → Bill Short was born in Kingston, New York.
+└── ✗ What counties share a border with Kingston, New York?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

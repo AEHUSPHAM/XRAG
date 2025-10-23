@@ -1,0 +1,60 @@
+{
+  "example_id": 60,
+  "question": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+  "initial_decomposition": [
+    "What is the name of the city in North Carolina containing the house in The Choice?",
+    "What is the name of the airport in [the North Carolina city containing the house in The Choice]?"
+  ],
+  "gold_answer": "Wilmington International Airport",
+  "predicted_answer": "There is not enough information to determine the name of the airport in the North Carolina city containing the house from 'The Choice'.",
+  "final_answer_reasoning": "The initial question asks for the airport in the North Carolina city where the house from 'The Choice' is located. The first sub-question (Q1) attempted to identify this city but concluded there was 'Not enough information'. The second sub-question (Q2) then tried to find the airport in that city, but also concluded 'Not enough information'. Since the city itself could not be identified, it is impossible to identify the airport serving it. Therefore, the final answer is that there is not enough information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 10.658320188522339,
+  "reasoning_steps": [
+    {
+      "query": "What is the name of the city in North Carolina containing the house in The Choice?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention several locations in North Carolina, including Hillsborough (Ayr Mount), Raleigh (various attractions), and multiple towns named Bethel. However, none of the documents mention a house called 'The Choice' or its location.",
+      "cited_from": [
+        "Document Ayr Mount",
+        "Document Bethel, North Carolina",
+        "Document Bedford Brown",
+        "Document North Carolina"
+      ],
+      "retrieved_doc_ids": [
+        "J. Warren Smith House",
+        "Ayr Mount",
+        "Bethel, North Carolina",
+        "Bedford Brown",
+        "North Carolina"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What is the name of the airport in [the North Carolina city containing the house in The Choice]?",
+      "resolved_query": "What is the name of the airport in the North Carolina city containing the house in The Choice?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention several airports in North Carolina: Wilmington International Airport and Raleigh-Durham International Airport. However, none of the documents contain any information about a house in North Carolina related to 'The Choice', nor do they link any specific airport to such a location.",
+      "cited_from": [
+        "Wilmington International Airport",
+        "Raleigh, North Carolina"
+      ],
+      "retrieved_doc_ids": [
+        "Charleston, South Carolina",
+        "Wilmington International Airport",
+        "Raleigh, North Carolina",
+        "WEAL",
+        "Darlington County Jetport"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the main subject of biographies of the composer of Piano Sonata No. 14?
+
+├── ✓ Who composed Piano Sonata No. 14?
+│      → Wolfgang Amadeus Mozart composed Piano Sonata No. 14.
+└── ✓ What is the main subject of biographies of Wolfgang Amadeus Mozart?
+       → Biographies of Wolfgang Amadeus Mozart focus on his death af...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

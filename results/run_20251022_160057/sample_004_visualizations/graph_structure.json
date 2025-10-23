@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "142d9b6b",
+      "query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+      "original_query": "Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "ad3f5f64",
+        "874b5927",
+        "81e59e2c"
+      ]
+    },
+    {
+      "id": "ad3f5f64",
+      "query": "Who is Alfred Seaman?",
+      "original_query": "Who is Alfred Seaman?",
+      "parent_id": "142d9b6b",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Alfred Seaman was born in Norfolk in 1844. He started his career as a builder and developed an interest in photography in the 1860s. He established his first photography studio in Chesterfield Derbyshire in 1880 and later operated studios in various other locations including Ilkeston, Alfreton, Matlock, Sheffield, Leeds, Newcastle, Liverpool, Hull, and Brighton.",
+      "reasoning": "The question asks for information about Alfred Seaman. I searched the provided documents for mentions of 'Alfred Seaman'. Document 'Alfred Seaman' directly provides biographical details about him, including his birth year, birthplace, early career, and photography business.",
+      "cited_from": "Alfred Seaman",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Seaman, Ohio",
+        "Johannes Alfred Hultman",
+        "Noblesville West Middle School shooting",
+        "Alfred Seaman",
+        "Norfolk Rhapsodies"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "874b5927",
+      "query": "What county is Norfolk?",
+      "original_query": "What county is [Alfred Seaman's birthplace]?",
+      "parent_id": "142d9b6b",
+      "depth": 1,
+      "dependencies": {
+        "[Alfred Seaman's birthplace]": "ad3f5f64"
+      },
+      "depends_on": [
+        "ad3f5f64"
+      ],
+      "answer": "Norfolk is an English county.",
+      "reasoning": "The question asks about the county of Norfolk. Document 'Norfolk Rhapsodies' mentions 'the English county of Norfolk' in relation to folk songs collected by Ralph Vaughan Williams. This directly answers the question about what kind of place Norfolk is.",
+      "cited_from": "Norfolk Rhapsodies",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Alfred Seaman",
+        "Seaman, Ohio"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "81e59e2c",
+      "query": "Who is the composer of Rhapsody No. 1, inspired by Norfolk?",
+      "original_query": "Who is the composer of Rhapsody No. 1, inspired by [the county Seaman was born in]?",
+      "parent_id": "142d9b6b",
+      "depth": 1,
+      "dependencies": {
+        "[the county Seaman was born in]": "ad3f5f64"
+      },
+      "depends_on": [
+        "ad3f5f64"
+      ],
+      "answer": "The composer of the Norfolk Rhapsodies, which were based on folk songs collected in Norfolk, was Ralph Vaughan Williams.",
+      "reasoning": "The question asks about the composer of a rhapsody inspired by Norfolk. Document 'Norfolk Rhapsodies' explicitly states that 'The Norfolk Rhapsodies are three orchestral rhapsodies by Ralph Vaughan Williams' and that 'They were based on folk songs Vaughan Williams had collected in the English county of Norfolk'. This directly answers the question.",
+      "cited_from": "Norfolk Rhapsodies",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Norfolk Rhapsodies",
+        "Rhapsody (Ashton)",
+        "Zigeunerweisen"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "142d9b6b",
+      "to": "ad3f5f64",
+      "type": "decomposition"
+    },
+    {
+      "from": "142d9b6b",
+      "to": "874b5927",
+      "type": "decomposition"
+    },
+    {
+      "from": "ad3f5f64",
+      "to": "874b5927",
+      "type": "dependency"
+    },
+    {
+      "from": "142d9b6b",
+      "to": "81e59e2c",
+      "type": "decomposition"
+    },
+    {
+      "from": "ad3f5f64",
+      "to": "81e59e2c",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 0,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

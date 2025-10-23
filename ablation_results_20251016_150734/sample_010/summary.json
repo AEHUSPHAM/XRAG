@@ -1,0 +1,28 @@
+{
+  "sample_index": 10,
+  "example_id": "2hop__28482_46077",
+  "question": "Which major Russian city borders the body of water in which Saaremaa is located?",
+  "gold_answer": "Saint Petersburg",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.07808382006678413,
+  "baseline_answer": "The provided context does not specify which major Russian city borders the Baltic Sea, as it does not state which Russian cities are considered major.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Baltic Sea",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.01860071410227879,
+      "gct_drop": 0.059483105964505345,
+      "answer": "The provided context does not contain information about the location of Saaremaa or the body of water it is located in, therefore, it is not possible to determine which major Russian city borders that body of water."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Estonia",
+      "num_docs_in_ablation": 17,
+      "gct_score": 0.046013014953961894,
+      "gct_drop": 0.03207080511282224,
+      "answer": "The provided context does not contain information about the location of Saaremaa or the body of water it is in, thus it is not possible to determine which major Russian city borders it."
+    }
+  ]
+}

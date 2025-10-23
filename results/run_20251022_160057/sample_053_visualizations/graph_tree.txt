@@ -1,0 +1,27 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How many countries on the continent of Nikifor Popov's birth does the mediator of the truce ending the Iran-Iraq War recognize?
+
+├── ✓ Who is Nikifor Popov?
+│      → Nikifor Popov was a Russian long-distance runner who compete...
+├── ✓ What continent is associated with Nikifor Popov's birth in Russia?
+│      → Russia is associated with the continent of Europe.
+├── ✓ Who was the mediator of the truce ending the Iran-Iraq War?
+│      → A truce mediated by the UN ended the Iran-Iraq War.
+├── ✓ Which countries are on the continent of Europe?
+│      → The provided documents do not list all countries on the cont...
+└── ✓ Does the UN recognize the countries on the continent of Europe?
+       → The document 'United Nations Regional Groups' implies that t...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 6
+leaf_nodes: 5
+failed_nodes: 0
+dependent_nodes: 3
+max_depth: 1
+total_edges: 9

@@ -1,0 +1,52 @@
+{
+  "example_id": 19,
+  "question": "When was the last time Arsenal's greatest rival won a trophy?",
+  "initial_decomposition": [
+    "Who is Arsenal's greatest rival?",
+    "When did [Arsenal's greatest rival] last win a trophy?"
+  ],
+  "gold_answer": "2015",
+  "predicted_answer": "Tottenham Hotspur, Arsenal's greatest rival, last won a trophy in 2015 when they won the AIA Cup.",
+  "final_answer_reasoning": "The original question asks for the last time Arsenal's greatest rival won a trophy. Sub-answer A1 establishes that while Manchester United has been considered a rival, the rivalry with Tottenham Hotspur is considered more important and is Arsenal's longest-running and deepest rivalry. Therefore, Tottenham Hotspur is identified as Arsenal's greatest rival for the purpose of this question. Sub-answer A2 directly states that Tottenham Hotspur last won a trophy in 2015, specifically the AIA Cup. By combining these two pieces of information, the final answer directly addresses the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.496699094772339,
+  "reasoning_steps": [
+    {
+      "query": "Who is Arsenal's greatest rival?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "While Tottenham Hotspur is Arsenal's longest-running and deepest rivalry, a 2003 online poll by the Football Fans Census listed Manchester United as Arsenal's biggest rivals. However, a subsequent 2008 poll indicated that the rivalry with Tottenham was considered more important.",
+      "reasoning": "The first document, 'Arsenal F.C.', directly addresses Arsenal's rivalries. It states that Tottenham Hotspur is their longest-running and deepest rivalry. It also mentions a 2003 poll where Manchester United was listed as their biggest rival, followed by Tottenham and Chelsea, and a 2008 poll that ranked the Tottenham rivalry as more important. This information is sufficient to answer the question by presenting the conflicting poll results.",
+      "cited_from": [
+        "Arsenal F.C."
+      ],
+      "retrieved_doc_ids": [
+        "Arsenal F.C.",
+        "Arsenal F.C.\u2013Manchester United F.C. rivalry",
+        "Arsenal F.C."
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When did [Arsenal's greatest rival] last win a trophy?",
+      "resolved_query": "When did Tottenham Hotspur last win a trophy?",
+      "dependencies": {},
+      "answer": "Tottenham Hotspur last won a trophy in 2015 when they won the AIA Cup.",
+      "reasoning": "The document 'Tottenham Hotspur F.C.' lists the trophies won by the club. I scanned this list to find the most recent trophy win. The AIA Cup in 2015 is the last listed trophy win for Tottenham Hotspur.",
+      "cited_from": [
+        "Tottenham Hotspur F.C."
+      ],
+      "retrieved_doc_ids": [
+        "FA Cup",
+        "FA Cup",
+        "Tottenham Hotspur F.C."
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

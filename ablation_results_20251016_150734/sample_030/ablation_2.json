@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__143789_699083",
+  "question": "What instrument did the artiste for Vi skall fara bortom m\u00e5nen play?",
+  "removed_document_id": "Carl \u00d6st",
+  "removed_document_title": "Carl \u00d6st",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The artiste for Vi skall fara bortom m\u00e5nen played the guitar.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the artiste for \"Vi skall fara bortom m\u00e5nen\"?",
+      "query": "Who is the artiste for \"Vi skall fara bortom m\u00e5nen\"?",
+      "query_for_relevance": "Who is the artiste for \"Vi skall fara bortom m\u00e5nen\"?",
+      "retrieved_docs": [
+        {
+          "id": "Vi skall fara bortom m\u00e5nen",
+          "text": "Vi skall fara bortom m\u00e5nen is a s Christian song written by Carl \u00d6st, describing the importance of faith with references to the Space Race between the United States and the USSR. The song was recorded by him on the EP record \"Carl \u00d6st sjunger till gitarr\", released 1966.",
+          "score": 0.65673828125
+        },
+        {
+          "id": "Vi g\u00f6r s\u00e5 gott vi kan",
+          "text": "Vi g\u00f6r s\u00e5 gott vi kan is a song written by Lasse Holm and Gert Lengstrand as a fight song for the Sweden national football team for the 1978 FIFA World Cup in Argentina.",
+          "score": 0.413330078125
+        },
+        {
+          "id": "Diw\u00e2n",
+          "text": "Diw\u00e2n is a studio album released in 1998 by Franco-Algerian ra\u00ef artist Rachid Taha. In contrast to his earlier releases, Diw\u00e2n contains less rock and punk music, and features more traditional Arabic instruments. Many of the songs are about the founding fathers of ra\u00ef music, and the lyrics are in Arabic and French.",
+          "score": 0.388916015625
+        }
+      ],
+      "answer": "The artiste for \"Vi skall fara bortom m\u00e5nen\" is Carl \u00d6st."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What instrument does that artiste play?",
+      "query": "What instrument does that artiste play?\n\nPrevious context:  The artiste for \"Vi skall fara bortom m\u00e5nen\" is Carl \u00d6st.",
+      "query_for_relevance": "What instrument does that artiste play?",
+      "retrieved_docs": [
+        {
+          "id": "Vi skall fara bortom m\u00e5nen",
+          "text": "Vi skall fara bortom m\u00e5nen is a s Christian song written by Carl \u00d6st, describing the importance of faith with references to the Space Race between the United States and the USSR. The song was recorded by him on the EP record \"Carl \u00d6st sjunger till gitarr\", released 1966.",
+          "score": 0.69921875
+        },
+        {
+          "id": "Susan Nigro",
+          "text": "Susan L. Nigro (born 1951) is an American contrabassoonist. Unlike most players of the instrument, Nigro's career is primarily as a solo recitalist and recording artist rather than an orchestral player.",
+          "score": 0.384033203125
+        },
+        {
+          "id": "Scheila Gonzalez",
+          "text": "Scheila Gonzalez (born August 5, 1971 in Los Angeles, California) is an American, Grammy winning multi-instrumentalist and music educator. She is best known for playing the saxophone and other instruments with artists such as Dweezil Zappa, Alex Acu\u00f1a, Ray Parker Jr., and many others. She currently plays alto saxophone in the all-female DIVA Jazz Orchestra and is a full-time member of the Zappa Plays Zappa world tour, in which she sings and plays several instruments.",
+          "score": 0.38330078125
+        }
+      ],
+      "answer": "Carl \u00d6st plays the guitar."
+    }
+  ],
+  "gct_score": 0.007332659283063637,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4917720953623454,
+      "p_entail": 0.7140780687332153,
+      "faithfulness_impact": 0.287109375,
+      "link_score": 0.10082238127469695,
+      "query_used": "Who is the artiste for \"Vi skall fara bortom m\u00e5nen\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5134502450625101,
+      "p_entail": 0.002022003522142768,
+      "faithfulness_impact": 0.513671875,
+      "link_score": 0.0005332932180505171,
+      "query_used": "What instrument does that artiste play?"
+    }
+  ]
+}

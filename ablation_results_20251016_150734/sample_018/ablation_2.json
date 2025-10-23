@@ -1,0 +1,144 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__607476_26791",
+  "question": "Where did the director who provided the lyrics to A Time for Singing attend school?",
+  "removed_document_id": "A Time for Singing",
+  "removed_document_title": "A Time for Singing",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about where the director who provided the lyrics to A Time for Singing attended school.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who wrote the lyrics for \"A Time for Singing\"?",
+      "query": "Who wrote the lyrics for \"A Time for Singing\"?",
+      "query_for_relevance": "Who wrote the lyrics for \"A Time for Singing\"?",
+      "retrieved_docs": [
+        {
+          "id": "A Grand Night for Singing",
+          "text": "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.",
+          "score": 0.55078125
+        },
+        {
+          "id": "Moon River",
+          "text": "Mercer and Mancini wrote the song for Audrey Hepburn to sing in the film Breakfast at Tiffany's. The lyrics, written by Mercer, are reminiscent of his childhood in Savannah, Georgia, including its waterways. As a child, he had picked huckleberries in summer, and connected them with a carefree childhood and Mark Twain's Huckleberry Finn. Although an instrumental version is played over the film's opening titles, the lyrics are first heard in a scene where Paul ``Fred ''Varjak (George Peppard) discovers Holly Golightly (Hepburn) singing the song, and accompanying herself on the guitar, while sitting on the fire escape outside their apartments.",
+          "score": 0.5087890625
+        },
+        {
+          "id": "Rosemary Clooney Sings the Lyrics of Ira Gershwin",
+          "text": "Rosemary Clooney Sings the Lyrics of Ira Gershwin is a 1979 album by Rosemary Clooney, of songs with lyrics by Ira Gershwin.",
+          "score": 0.46337890625
+        }
+      ],
+      "answer": "The provided context does not contain information about who wrote the lyrics for \"A Time for Singing.\""
+    },
+    {
+      "hop": 2,
+      "subquestion": "Is the person who wrote the lyrics also a director?",
+      "query": "Is the person who wrote the lyrics also a director?\n\nPrevious context:  The provided context does not contain information about who wrote the lyrics for \"A Time for Singing.\"",
+      "query_for_relevance": "Is the person who wrote the lyrics also a director?",
+      "retrieved_docs": [
+        {
+          "id": "A Grand Night for Singing",
+          "text": "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.",
+          "score": 0.4814453125
+        },
+        {
+          "id": "Rosemary Clooney Sings the Lyrics of Ira Gershwin",
+          "text": "Rosemary Clooney Sings the Lyrics of Ira Gershwin is a 1979 album by Rosemary Clooney, of songs with lyrics by Ira Gershwin.",
+          "score": 0.47119140625
+        },
+        {
+          "id": "Bill Cosby Sings Hooray for the Salvation Army Band!",
+          "text": "Bill Cosby Sings Hooray for the Salvation Army Band! (1968) is the seventh album by Bill Cosby. This was his second studio album to feature his singing, and features less serious renditions (often with satirical lyrics written or improvised by Cosby) of then-current rock and soul hits. As on his previous, debut music album \"\", he is backed by the Watts 103rd Street Rhythm Band.",
+          "score": 0.3974609375
+        }
+      ],
+      "answer": "The provided context does not contain information about whether the person who wrote the lyrics is also a director."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What is the name of that director?",
+      "query": "What is the name of that director?\n\nPrevious context:  The provided context does not contain information about who wrote the lyrics for \"A Time for Singing.\" The provided context does not contain information about whether the person who wrote the lyrics is also a director.",
+      "query_for_relevance": "What is the name of that director?",
+      "retrieved_docs": [
+        {
+          "id": "A Grand Night for Singing",
+          "text": "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.",
+          "score": 0.498779296875
+        },
+        {
+          "id": "Rosemary Clooney Sings the Lyrics of Ira Gershwin",
+          "text": "Rosemary Clooney Sings the Lyrics of Ira Gershwin is a 1979 album by Rosemary Clooney, of songs with lyrics by Ira Gershwin.",
+          "score": 0.45361328125
+        },
+        {
+          "id": "Vocal jazz",
+          "text": "Vocal jazz or jazz singing is an instrumental approach to the voice, where the singer can match the instruments in their stylistic approach to the lyrics, improvised or otherwise, or through scat singing; that is, the use of non-morphemic syllables to imitate the sound of instruments.",
+          "score": 0.408203125
+        }
+      ],
+      "answer": "The provided context does not contain information about the name of a director."
+    },
+    {
+      "hop": 4,
+      "subquestion": "Where did that director attend school?",
+      "query": "Where did that director attend school?\n\nPrevious context:  The provided context does not contain information about who wrote the lyrics for \"A Time for Singing.\" The provided context does not contain information about whether the person who wrote the lyrics is also a director. The provided context does not contain information about the name of a director.",
+      "query_for_relevance": "Where did that director attend school?",
+      "retrieved_docs": [
+        {
+          "id": "A Grand Night for Singing",
+          "text": "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.",
+          "score": 0.4619140625
+        },
+        {
+          "id": "A cappella",
+          "text": "The reasons for the strong Swedish dominance are as explained by Richard Sparks manifold; suffice to say here that there is a long-standing tradition, an unsusually large proportion of the populations (5% is often cited) regularly sing in choirs, the Swedish choral director Eric Ericson had an enormous impact on a cappella choral development not only in Sweden but around the world, and finally there are a large number of very popular primary and secondary schools (music schools) with high admission standards based on auditions that combine a rigid academic regimen with high level choral singing on every school day, a system that started with Adolf Fredrik's Music School in Stockholm in 1939 but has spread over the country.",
+          "score": 0.442626953125
+        },
+        {
+          "id": "Jennifer Morrison",
+          "text": "Morrison was born in Chicago, Illinois, and grew up in Arlington Heights, Illinois. She is the oldest of three children; her sister, Julia, is a singer-songwriter and music therapist, and her brother, Daniel, is a high school band director. Her father, David L. Morrison, is a retired music teacher and high school band director who was named Teacher of the Year by the Illinois State Board of Education in 2003.Morrison attended South Middle School, and then graduated from Prospect High School (where her parents worked) in 1997. She was friends with writer Ian Brennan. She was an All-State clarinet player in the school's marching band, sang in the choir, and was a cheerleader in the school pep squad. She attended Loyola University Chicago, where she majored in Theatre and minored in English, graduating in 2000. She studied at the Steppenwolf Theatre Company before moving to Los Angeles, California to pursue a career in acting.",
+          "score": 0.43896484375
+        }
+      ],
+      "answer": "The provided context does not contain information about where any of the mentioned directors (Eric Ericson, Morrison's brother, or Morrison's father) attended school."
+    }
+  ],
+  "gct_score": 0.0,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5776103337605795,
+      "p_entail": 0.9647913575172424,
+      "faithfulness_impact": 0.0,
+      "link_score": 0.0,
+      "query_used": "Who wrote the lyrics for \"A Time for Singing\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4834541976451874,
+      "p_entail": 0.9947118759155273,
+      "faithfulness_impact": 0.16015625,
+      "link_score": 0.07701876135239882,
+      "query_used": "Is the person who wrote the lyrics also a director?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.29392291605472565,
+      "p_entail": 0.9875321984291077,
+      "faithfulness_impact": 0.056640625,
+      "link_score": 0.016440413985051368,
+      "query_used": "What is the name of that director?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.43766669432322186,
+      "p_entail": 0.9787473678588867,
+      "faithfulness_impact": 0.25927734375,
+      "link_score": 0.11106537178285919,
+      "query_used": "Where did that director attend school?"
+    }
+  ]
+}

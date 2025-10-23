@@ -1,0 +1,532 @@
+[
+  {
+    "example_id": 2,
+    "question": "What date was the start of the season of Grey's Anatomy where Eric died?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "September 25, 2014",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 3,
+    "question": "When did the publisher of Tetrisphere unveil their new systems?",
+    "predicted_answer": "June 1985",
+    "gold_answer": "October 18, 1985",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 5,
+    "question": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+    "predicted_answer": "Tehran Province",
+    "gold_answer": "Qaleh Now Rural District",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 7,
+    "question": "Who founded the publisher of Journal of Bisexuality?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "George Routledge",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 8,
+    "question": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Moss Park Armoury",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 9,
+    "question": "Who is the spouse of the director of The Yellow Ticket?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Miriam Cooper",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 10,
+    "question": "How much debt do we have with the country where leeches began being used for blood-letting?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "about $1.18 trillion",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 16,
+    "question": "Where is the district in which Latrigg is located in the UK?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "county of Cumbria",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 17,
+    "question": "Which body of water is by the author of The Hollow Chest's birthplace?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Mystic River",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 19,
+    "question": "When was the last time Arsenal's greatest rival won a trophy?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "2015",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 20,
+    "question": "What is the death place of Adolf Frederick of the country holding the 2014 football season having the sports team with Marcus M\u00e5rtensson as a member ?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Stockholm",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 23,
+    "question": "When does the south west wind blow in the largest economy in Africa?",
+    "predicted_answer": "rainy season",
+    "gold_answer": "April",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 24,
+    "question": "What is the university that employed Penelope Schott an instance of?",
+    "predicted_answer": "Raritan Valley Community College and Rutgers University",
+    "gold_answer": "land-grant university",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 25,
+    "question": "What county shares a border with the county where Bill Short was born?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Greene County",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 27,
+    "question": "By what means did the British govern the area with the only Reformed church?",
+    "predicted_answer": "Resident Commissioner",
+    "gold_answer": "British protectorate",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 28,
+    "question": "What do most consider to be the event that ended the country that Titus Lucretius Tricipitinus held a citizenship?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Roman Senate's grant of extraordinary powers to Octavian",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 29,
+    "question": "Who is the child of the singer of It's Late in the Evening?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Harper Simon",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 30,
+    "question": "What is the currency in the city in China that released Election 2?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Hong Kong dollar",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 31,
+    "question": "When did the country that released the film Sepet gain independence from Great Britain?",
+    "predicted_answer": "August 31, 1957",
+    "gold_answer": "31 August 1957",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 34,
+    "question": "What position was it that the person who said man cannot live by bread alone was the Son of God?",
+    "predicted_answer": "Son of God",
+    "gold_answer": "the Arian position",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 42,
+    "question": "What was the importance to the American Revolution of the battle named after the capital of the county where Princeton is also located?",
+    "predicted_answer": "Morale boost, recruits joined.",
+    "gold_answer": "significantly boosted the Continental Army's flagging morale, and inspired re-enlistments",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 43,
+    "question": "Who was the first Muslim elected president of Lal Mia's political party?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Badruddin Tayyab Ji",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 45,
+    "question": "Who was the president of the U.S. immediately following the conflict in which the 55th Infantry Division from the district where North Meols is located participated?",
+    "predicted_answer": "Harry S. Truman",
+    "gold_answer": "Thomas Woodrow Wilson",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 46,
+    "question": "when was the great plague of the city where the actress who plays Annie and Hallie in Parent Trap lives in?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "1665",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 48,
+    "question": "From what word is the name derived of the country where the mountain of Bruri is located?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "north",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 52,
+    "question": "When did the country Luis Villafane is from become independent from Spain?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "1898",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 53,
+    "question": "How many countries on the continent of Nikifor Popov's birth does the mediator of the truce ending the Iran-Iraq War recognize?",
+    "predicted_answer": "unknown",
+    "gold_answer": "53 member states",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 57,
+    "question": "What is the body of water by the city where Karl-Heinz Metzner died?",
+    "predicted_answer": "Intracellular fluid",
+    "gold_answer": "Fulda",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 58,
+    "question": "What county shares a border with the community of Dean, in the province where Chignecto Bay can be found?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Colchester County",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 60,
+    "question": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Wilmington International Airport",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 61,
+    "question": "Which year witnessed the formation of the publisher of The Space Vampires?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "2001",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 64,
+    "question": "What city was the creator of the paintings named after the country Al Ahmadi is located born in?",
+    "predicted_answer": "Baghdad",
+    "gold_answer": "Beirut",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 69,
+    "question": "When was Greece accepted into the jurisdiction that the European Economic and Social Committee applies to?",
+    "predicted_answer": "1981",
+    "gold_answer": "19 June 2000",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 71,
+    "question": "Who did the original singer of dancing in the dark father?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Phillip Crosby",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 72,
+    "question": "What county shares a border with the other county that contains Springfield Township?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Indiana County",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 75,
+    "question": "Which episode of Doctor Who had the creator of La Mousm\u00e9?",
+    "predicted_answer": "\"Vincent and the Doctor\"",
+    "gold_answer": "``Vincent and the Doctor ''",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 76,
+    "question": "How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?",
+    "predicted_answer": "Not specified",
+    "gold_answer": "eight years",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 77,
+    "question": "In which country did the performer of Burning hold citizenship?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "Norway",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 79,
+    "question": "When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "1953",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 80,
+    "question": "What is the main subject of biographies of the composer of Piano Sonata No. 14?",
+    "predicted_answer": "Mozart's death, reputation, and status",
+    "gold_answer": "Wolfgang Amadeus Mozart",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 81,
+    "question": "When did the civil war start in the country where Ana Maria is a citizen?",
+    "predicted_answer": "March 23, 1991",
+    "gold_answer": "October 15, 1979",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 82,
+    "question": "Who does the cast member of Michael Collins play in Star Wars I?",
+    "predicted_answer": "Qui-Gon Jinn",
+    "gold_answer": "Qui - Gon Jinn",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 83,
+    "question": "When were the mosaics at the church in the same city as Hagios Demetrios created?",
+    "predicted_answer": "1310-1314",
+    "gold_answer": "5th\u20136th centuries",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 84,
+    "question": "What title did the resident of Sandringham House hold?",
+    "predicted_answer": "King",
+    "gold_answer": "Emperor of India",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 85,
+    "question": "Where can you find the show ESPN College Football on the original broadcaster of The Bachelor?",
+    "predicted_answer": "ABC",
+    "gold_answer": "American Broadcasting Company",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 87,
+    "question": "Who does the artist who popularized dance music as mainstream play in A League of Their Own?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "taxi dancer ``All the Way ''Mae Mordabito",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 90,
+    "question": "What is a staple food in the place that had a lot of contacts during Yuan with the country of the person able to describe the process of evaporation?",
+    "predicted_answer": "Sorghum",
+    "gold_answer": "yak meat",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 91,
+    "question": "Who is the original broadcaster of Benson and NHL?",
+    "predicted_answer": "ABC and CBS",
+    "gold_answer": "American Broadcasting Company",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 92,
+    "question": "During the Blitz, what did Goring believe the operator of the F class escort ships would gain with further support?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "control of more Luftwaffe units",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 95,
+    "question": "Who is the General Treasurer of Providence Plantations, and the state that was founded by the individual, who started the first Baptist group in what is now the United States?",
+    "predicted_answer": "Not found",
+    "gold_answer": "Seth Magaziner",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 96,
+    "question": "Who founded the school that publishes Encyclopedia Brunoniana?",
+    "predicted_answer": "Not enough information",
+    "gold_answer": "James Manning",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 98,
+    "question": "When did the singer of I Wanna Dance with Somebody record The Greatest Love of All?",
+    "predicted_answer": "1986",
+    "gold_answer": "1985",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  },
+  {
+    "example_id": 100,
+    "question": "Nasser is a leader of a country that in the 1st century BC became a colony of an empire. Who is the mother of the emperor under who the empire reached it's greatest extent?",
+    "predicted_answer": "Not specified",
+    "gold_answer": "Marcia",
+    "evaluation": "incorrect",
+    "correct": 0,
+    "matched_answer": null,
+    "all_matches": []
+  }
+]

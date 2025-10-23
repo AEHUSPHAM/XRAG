@@ -1,0 +1,92 @@
+{
+  "example_id": 20,
+  "question": "What is the death place of Adolf Frederick of the country holding the 2014 football season having the sports team with Marcus M\u00e5rtensson as a member ?",
+  "initial_decomposition": [
+    "Which country hosted the 2014 football season?",
+    "Which sports team in [the country holding the 2014 football season] had Marcus M\u00e5rtensson as a member?",
+    "Who is Adolf Frederick?",
+    "What is the death place of [Adolf Frederick]?"
+  ],
+  "gold_answer": "Stockholm",
+  "predicted_answer": "There is not enough information to determine the death place of Adolf Frederick in relation to the country holding the 2014 football season and the sports team with Marcus M\u00e5rtensson as a member.",
+  "final_answer_reasoning": "The reasoning successfully identified the country hosting the 2014 football season as Sweden and the sports team with Marcus M\u00e5rtensson as a member as Falkenbergs FF. However, it also correctly identified that there is not enough information to determine who Adolf Frederick is or what his death place is. Therefore, the original question cannot be answered with the provided information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 4,
+  "elapsed_time_seconds": 12.592679023742676,
+  "reasoning_steps": [
+    {
+      "query": "Which country hosted the 2014 football season?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Sweden",
+      "reasoning": "Document 2014 Superettan explicitly states that the 2014 Superettan was part of the '2014 Swedish football season' and that Superettan is 'Sweden's second-tier football league'. This directly answers the question about which country hosted the 2014 football season.",
+      "cited_from": [
+        "2014 Superettan"
+      ],
+      "retrieved_doc_ids": [
+        "2014 Superettan",
+        "Draft Day",
+        "Jarkko M\u00e4\u00e4tt\u00e4"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Which sports team in [the country holding the 2014 football season] had Marcus M\u00e5rtensson as a member?",
+      "resolved_query": "Which sports team in Sweden had Marcus M\u00e5rtensson as a member?",
+      "dependencies": {
+        "step_1": "Which country hosted the 2014 football season?"
+      },
+      "answer": "Falkenbergs FF",
+      "reasoning": "The document 'Marcus M\u00e5rtensson' states that Marcus M\u00e5rtensson plays for Stafsinge IF on loan from Falkenbergs FF. This indicates that Falkenbergs FF is a sports team in Sweden that Marcus M\u00e5rtensson was associated with.",
+      "cited_from": [
+        "Marcus M\u00e5rtensson"
+      ],
+      "retrieved_doc_ids": [
+        "Marcus M\u00e5rtensson",
+        "Tobias Nilsson",
+        "Jarkko M\u00e4\u00e4tt\u00e4"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is Adolf Frederick?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "I have reviewed all the provided documents. None of them contain any information about a person named Adolf Frederick. Therefore, I cannot answer the question based on the given context.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Marcus M\u00e5rtensson",
+        "Boston",
+        "Kabaddi",
+        "Sports in the United States",
+        "List of U.S. state sports"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What is the death place of [Adolf Frederick]?",
+      "resolved_query": "What is the death place of Adolf Frederick?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention King Adolf Frederick of Sweden as the father of Prince Frederick Adolf. However, none of the documents contain information about the death place of King Adolf Frederick himself. The document about Prince Frederick Adolf only states his birth and death dates and locations, not his father's.",
+      "cited_from": [
+        "Document Prince Frederick Adolf, Duke of \u00d6sterg\u00f6tland"
+      ],
+      "retrieved_doc_ids": [
+        "Prince Frederick Adolf, Duke of \u00d6sterg\u00f6tland",
+        "McCurdy Field",
+        "Georg Haupt",
+        "Kabaddi",
+        "Boston"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "c7ec5029",
+      "query": "Whose life do people from the group accused of starting the Great Fire of 64 AD learn from?",
+      "original_query": "Whose life do people from the group accused of starting the Great Fire of 64 AD learn from?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "88f0811b",
+        "637ae773"
+      ]
+    },
+    {
+      "id": "88f0811b",
+      "query": "Who was accused of starting the Great Fire of 64 AD?",
+      "original_query": "Who was accused of starting the Great Fire of 64 AD?",
+      "parent_id": "c7ec5029",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Emperor Nero accused the Christians of starting the Great Fire of Rome in 64 AD.",
+      "reasoning": "The question asks who was accused of starting the Great Fire of 64 AD. I scanned the documents for mentions of 'Great Fire' and the year '64 AD'. Document 'Religion in ancient Rome' explicitly states, 'After the Great Fire of Rome in 64 AD, Emperor Nero accused the Christians as convenient scapegoats'. This directly answers the question.",
+      "cited_from": "Religion in ancient Rome",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Religion in ancient Rome",
+        "Robert Hubert",
+        "James Patrick O'Leary"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "637ae773",
+      "query": "Whose life do the Christians learn from?",
+      "original_query": "Whose life do [the accused group] learn from?",
+      "parent_id": "c7ec5029",
+      "depth": 1,
+      "dependencies": {
+        "[the accused group]": "88f0811b"
+      },
+      "depends_on": [
+        "88f0811b"
+      ],
+      "answer": "Christians adhere to Christianity, a religion based on the life and teachings of Jesus Christ.",
+      "reasoning": "The question asks whose life Christians learn from. I looked for information about the basis of Christianity. Document Christian explicitly states that Christianity is \"based on the life and teachings of Jesus Christ.\" Therefore, this document directly answers the question.",
+      "cited_from": "Christian",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Christian",
+        "Religion in ancient Rome",
+        "Samurai"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "c7ec5029",
+      "to": "88f0811b",
+      "type": "decomposition"
+    },
+    {
+      "from": "c7ec5029",
+      "to": "637ae773",
+      "type": "decomposition"
+    },
+    {
+      "from": "88f0811b",
+      "to": "637ae773",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

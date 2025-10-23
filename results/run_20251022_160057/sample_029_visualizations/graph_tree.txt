@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the child of the singer of It's Late in the Evening?
+
+├── ✗ Who is the singer of 'It's Late'?
+│      → Not enough information
+└── ✗ Who is the child of Not enough information?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

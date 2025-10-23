@@ -1,0 +1,52 @@
+{
+  "example_id": 91,
+  "question": "Who is the original broadcaster of Benson and NHL?",
+  "initial_decomposition": [
+    "Who is the original broadcaster of Benson?",
+    "Who is the original broadcaster of NHL?"
+  ],
+  "gold_answer": "American Broadcasting Company",
+  "predicted_answer": "The original broadcaster of the TV series \"Benson\" was ABC, and the original American broadcaster of NHL games was CBS.",
+  "final_answer_reasoning": "The reasoning synthesized the information from the two sub-answers. For 'Benson', the original broadcaster was identified as ABC based on the provided source. For 'NHL', the original American broadcaster was identified as CBS, also based on the provided source. The final answer combines these two pieces of information to directly address the original question about the original broadcasters of both 'Benson' and 'NHL'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.033400058746338,
+  "reasoning_steps": [
+    {
+      "query": "Who is the original broadcaster of Benson?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The original broadcaster of the TV series \"Benson\" was ABC.",
+      "reasoning": "The document 'Benson (TV series)' explicitly states that the American sitcom 'Benson' originally aired on ABC from September 13, 1979, to April 19, 1986. No other documents are needed to answer this question.",
+      "cited_from": [
+        "Benson (TV series)"
+      ],
+      "retrieved_doc_ids": [
+        "Benson (TV series)",
+        "Benson (surname)",
+        "ESPN College Basketball on ABC"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the original broadcaster of NHL?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "CBS was the first American television network to broadcast NHL games, starting in 1957.",
+      "reasoning": "The document 'NHL on CBS' explicitly states: 'With the original 1957 game telecasts, CBS became the first American television network to broadcast NHL games.' This directly answers the question about the original broadcaster of NHL games in the US.",
+      "cited_from": [
+        "NHL on CBS"
+      ],
+      "retrieved_doc_ids": [
+        "NHL on CBS",
+        "NHL on ABC",
+        "ESPN College Basketball on ABC"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

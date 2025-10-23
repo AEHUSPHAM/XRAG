@@ -1,0 +1,153 @@
+{
+  "example_id": 31,
+  "question": "When did the country that released the film Sepet gain independence from Great Britain?",
+  "initial_decomposition": [
+    "Which country released the film Sepet?",
+    "When did [the country that released Sepet] gain independence from Great Britain?"
+  ],
+  "gold_answer": "31 August 1957",
+  "predicted_answer": "August 31, 1957",
+  "final_answer_reasoning": "The film 'Sepet' was released by Malaysia. Malaysia (as the Federation of Malaya) gained independence from Great Britain on August 31, 1957.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.2292540073394775,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "7cba03d9",
+        "query": "When did the country that released the film Sepet gain independence from Great Britain?",
+        "original_query": "When did the country that released the film Sepet gain independence from Great Britain?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "7358a06f",
+          "0aaadcac"
+        ]
+      },
+      {
+        "id": "7358a06f",
+        "query": "Which country released the film Sepet?",
+        "original_query": "Which country released the film Sepet?",
+        "parent_id": "7cba03d9",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Malaysia",
+        "reasoning": "The document 'Sepet' explicitly states that Sepet is a '2005 Malaysian teen romantic comedy-drama film'. This directly answers the question about the country of release for the film Sepet.",
+        "cited_from": "Sepet",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Sepet",
+          "Act of Reprisal",
+          "Indian Police Service"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "0aaadcac",
+        "query": "When did Malaysia gain independence from Great Britain?",
+        "original_query": "When did [the country that released Sepet] gain independence from Great Britain?",
+        "parent_id": "7cba03d9",
+        "depth": 1,
+        "dependencies": {
+          "[the country that released Sepet]": "7358a06f"
+        },
+        "depends_on": [
+          "7358a06f"
+        ],
+        "answer": "The Federation of Malaya gained independence on 31 August 1957.",
+        "reasoning": "The question asks about Malaysia's independence. The 'History of Malaysia' document explicitly states, 'A tough military response was needed to end the insurgency and bring about the establishment of an independent, multi-racial Federation of Malaya on 31 August 1957.' This directly answers the question about when independence was established.",
+        "cited_from": "History of Malaysia",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "History of Malaysia",
+          "Elizabeth II",
+          "Decolonisation of Africa"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "7cba03d9",
+        "to": "7358a06f",
+        "type": "decomposition"
+      },
+      {
+        "from": "7cba03d9",
+        "to": "0aaadcac",
+        "type": "decomposition"
+      },
+      {
+        "from": "7358a06f",
+        "to": "0aaadcac",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which country released the film Sepet?",
+      "original_query": "Which country released the film Sepet?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Malaysia",
+      "reasoning": "The document 'Sepet' explicitly states that Sepet is a '2005 Malaysian teen romantic comedy-drama film'. This directly answers the question about the country of release for the film Sepet.",
+      "cited_from": "Sepet",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Sepet",
+        "Act of Reprisal",
+        "Indian Police Service"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Malaysia gain independence from Great Britain?",
+      "original_query": "When did [the country that released Sepet] gain independence from Great Britain?",
+      "dependencies": {
+        "[the country that released Sepet]": "7358a06f"
+      },
+      "depends_on": [
+        "7358a06f"
+      ],
+      "answer": "The Federation of Malaya gained independence on 31 August 1957.",
+      "reasoning": "The question asks about Malaysia's independence. The 'History of Malaysia' document explicitly states, 'A tough military response was needed to end the insurgency and bring about the establishment of an independent, multi-racial Federation of Malaya on 31 August 1957.' This directly answers the question about when independence was established.",
+      "cited_from": "History of Malaysia",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "History of Malaysia",
+        "Elizabeth II",
+        "Decolonisation of Africa"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

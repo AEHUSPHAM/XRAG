@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "909f9a10",
+      "query": "How many records has the performer of Rust in Peace Live sold worldwide?",
+      "original_query": "How many records has the performer of Rust in Peace Live sold worldwide?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "75dddc04",
+        "d5aef31b"
+      ]
+    },
+    {
+      "id": "75dddc04",
+      "query": "Who is the performer of Rust in Peace Live?",
+      "original_query": "Who is the performer of Rust in Peace Live?",
+      "parent_id": "909f9a10",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The performer of Rust in Peace Live is the American heavy metal band Megadeth.",
+      "reasoning": "The question asks for the performer of 'Rust in Peace Live'. I looked for a document that mentions this album. Document 'Rust in Peace Live' explicitly states that 'Rust in Peace \u2022Live\u2022 is a live album by American heavy metal band Megadeth'. This directly answers the question.",
+      "cited_from": "Rust in Peace Live",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Rust in Peace Live",
+        "Rust Never Sleeps",
+        "Rage Against the Machine"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "d5aef31b",
+      "query": "How many records has Megadeth sold worldwide?",
+      "original_query": "How many records has [the performer of Rust in Peace Live] sold worldwide?",
+      "parent_id": "909f9a10",
+      "depth": 1,
+      "dependencies": {
+        "[the performer of Rust in Peace Live]": "75dddc04"
+      },
+      "depends_on": [
+        "75dddc04"
+      ],
+      "answer": "Megadeth has sold over 38 million records worldwide.",
+      "reasoning": "The question asks about the number of records sold worldwide by Megadeth. I searched the provided documents for information related to Megadeth's record sales. Document 'Megadeth' directly states that 'Megadeth has sold over 38 million records worldwide'.",
+      "cited_from": "Megadeth",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Megadeth",
+        "Rust in Peace Live",
+        "Prince albums discography"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "909f9a10",
+      "to": "75dddc04",
+      "type": "decomposition"
+    },
+    {
+      "from": "909f9a10",
+      "to": "d5aef31b",
+      "type": "decomposition"
+    },
+    {
+      "from": "75dddc04",
+      "to": "d5aef31b",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

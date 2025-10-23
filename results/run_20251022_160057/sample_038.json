@@ -1,0 +1,153 @@
+{
+  "example_id": 38,
+  "question": "How old do you have to be to buy a handgun in the state where the majority of sweet corn is grown?",
+  "initial_decomposition": [
+    "\"Which U.S. state grows the majority of sweet corn?\"",
+    "\"What is the minimum age to purchase a handgun in [the U.S. state that grows the majority of sweet corn]?\""
+  ],
+  "gold_answer": "21 or older.",
+  "predicted_answer": "21",
+  "final_answer_reasoning": "The context states Iowa grows the majority of sweet corn and that the minimum age to purchase a handgun in Iowa is 21.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.893520832061768,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "39c8e73e",
+        "query": "How old do you have to be to buy a handgun in the state where the majority of sweet corn is grown?",
+        "original_query": "How old do you have to be to buy a handgun in the state where the majority of sweet corn is grown?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "d1398edf",
+          "d6ad6930"
+        ]
+      },
+      {
+        "id": "d1398edf",
+        "query": "\"Which U.S. state grows the majority of sweet corn?\"",
+        "original_query": "\"Which U.S. state grows the majority of sweet corn?\"",
+        "parent_id": "39c8e73e",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Iowa, the largest producer of corn in the US, harvested 3,548 acres of sweet corn in 2007.",
+        "reasoning": "The question asks which U.S. state grows the majority of sweet corn. I looked for information about sweet corn production in the provided documents. Document 'Corn production in the United States' explicitly states that 'Iowa, the largest producer of corn in the US, grows three times as much corn as Mexico. Iowa harvested 3,548 acres (1,436 ha) of sweet corn in 2007.' This directly answers the question by identifying Iowa and providing a specific acreage for sweet corn.",
+        "cited_from": "Corn production in the United States",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Corn production in the United States",
+          "Rice Belt",
+          "Corn Belt"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "d6ad6930",
+        "query": "What is the minimum age to purchase a handgun in Iowa?",
+        "original_query": "\"What is the minimum age to purchase a handgun in [the U.S. state that grows the majority of sweet corn]?\"",
+        "parent_id": "39c8e73e",
+        "depth": 1,
+        "dependencies": {
+          "[the U.S. state that grows the majority of sweet corn]": "d1398edf"
+        },
+        "depends_on": [
+          "d1398edf"
+        ],
+        "answer": "In Iowa, individuals must be 21 years or older to be issued a Permit To Acquire (PTA), which is required when purchasing or acquiring a handgun.",
+        "reasoning": "The question asks about the minimum age to purchase a handgun in Iowa. I scanned the provided documents for information related to handgun purchase age requirements in Iowa. Document 'Gun laws in Iowa' directly states that a Permit To Acquire shall be issued to qualified applicants aged 21 or older, and this permit is required for purchasing a handgun. Therefore, this document contains the answer.",
+        "cited_from": "Gun laws in Iowa",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Gun laws in Ohio",
+          "Gun laws in Iowa",
+          "Gun laws in Tennessee"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "39c8e73e",
+        "to": "d1398edf",
+        "type": "decomposition"
+      },
+      {
+        "from": "39c8e73e",
+        "to": "d6ad6930",
+        "type": "decomposition"
+      },
+      {
+        "from": "d1398edf",
+        "to": "d6ad6930",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "\"Which U.S. state grows the majority of sweet corn?\"",
+      "original_query": "\"Which U.S. state grows the majority of sweet corn?\"",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Iowa, the largest producer of corn in the US, harvested 3,548 acres of sweet corn in 2007.",
+      "reasoning": "The question asks which U.S. state grows the majority of sweet corn. I looked for information about sweet corn production in the provided documents. Document 'Corn production in the United States' explicitly states that 'Iowa, the largest producer of corn in the US, grows three times as much corn as Mexico. Iowa harvested 3,548 acres (1,436 ha) of sweet corn in 2007.' This directly answers the question by identifying Iowa and providing a specific acreage for sweet corn.",
+      "cited_from": "Corn production in the United States",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Corn production in the United States",
+        "Rice Belt",
+        "Corn Belt"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the minimum age to purchase a handgun in Iowa?",
+      "original_query": "\"What is the minimum age to purchase a handgun in [the U.S. state that grows the majority of sweet corn]?\"",
+      "dependencies": {
+        "[the U.S. state that grows the majority of sweet corn]": "d1398edf"
+      },
+      "depends_on": [
+        "d1398edf"
+      ],
+      "answer": "In Iowa, individuals must be 21 years or older to be issued a Permit To Acquire (PTA), which is required when purchasing or acquiring a handgun.",
+      "reasoning": "The question asks about the minimum age to purchase a handgun in Iowa. I scanned the provided documents for information related to handgun purchase age requirements in Iowa. Document 'Gun laws in Iowa' directly states that a Permit To Acquire shall be issued to qualified applicants aged 21 or older, and this permit is required for purchasing a handgun. Therefore, this document contains the answer.",
+      "cited_from": "Gun laws in Iowa",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Gun laws in Ohio",
+        "Gun laws in Iowa",
+        "Gun laws in Tennessee"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

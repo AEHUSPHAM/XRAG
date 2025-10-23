@@ -1,0 +1,55 @@
+{
+  "example_id": 61,
+  "question": "Which year witnessed the formation of the publisher of The Space Vampires?",
+  "initial_decomposition": [
+    "Who published The Space Vampires?",
+    "When was [the publisher of The Space Vampires] formed?"
+  ],
+  "gold_answer": "2001",
+  "predicted_answer": "The year of formation for Random House, the publisher of The Space Vampires, cannot be determined from the provided information.",
+  "final_answer_reasoning": "The original question asks for the year of formation of the publisher of 'The Space Vampires'. The first sub-question identified that Random House published 'The Space Vampires'. The second sub-question attempted to find the formation year of Random House but concluded that there was 'Not enough information' based on the provided documents. Therefore, the direct answer to the original question is that the information is insufficient.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.877796173095703,
+  "reasoning_steps": [
+    {
+      "query": "Who published The Space Vampires?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Random House published The Space Vampires.",
+      "reasoning": "The document 'The Space Vampires' explicitly states that the novel was 'first published in England and the United States by Random House in 1976.'",
+      "cited_from": [
+        "The Space Vampires"
+      ],
+      "retrieved_doc_ids": [
+        "The Space Vampires",
+        "Tales in Time",
+        "Charles R. Tanner"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When was [the publisher of The Space Vampires] formed?",
+      "resolved_query": "When was Random House formed?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention 'Random House' in the context of publishing 'The Space Vampires' and as the parent company of 'Penguin Random House Grupo Editorial'. However, none of the documents contain information about when Random House was originally formed.",
+      "cited_from": [
+        "Document Random House",
+        "Document The Space Vampires"
+      ],
+      "retrieved_doc_ids": [
+        "Random House",
+        "Charles R. Tanner",
+        "From Bauhaus to Our House",
+        "The Space Vampires",
+        "True Blood (season 1)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

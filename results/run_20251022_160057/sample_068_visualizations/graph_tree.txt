@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What war was the Battle of Jackson, in the state where the film O Brother, Where Art Thou is set, a part of?
+
+├── ✓ In which U.S. state is the film O Brother, Where Art Thou set?
+│      → The film O Brother, Where Art Thou? is set in rural Mississi...
+└── ✓ What war was the Battle of Jackson, in Mississippi, a part of?
+       → The Battle of Jackson, Mississippi, was part of the Vicksbur...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

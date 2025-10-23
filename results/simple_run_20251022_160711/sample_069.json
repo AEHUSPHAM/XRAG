@@ -1,0 +1,61 @@
+{
+  "example_id": 69,
+  "question": "When was Greece accepted into the jurisdiction that the European Economic and Social Committee applies to?",
+  "initial_decomposition": [
+    "What is the jurisdiction that the European Economic and Social Committee applies to?",
+    "When was Greece accepted into [the EESC jurisdiction]?"
+  ],
+  "gold_answer": "19 June 2000",
+  "predicted_answer": "The provided information does not contain the answer to when Greece was accepted into the jurisdiction that the European Economic and Social Committee applies to. The reasoning indicates that the jurisdiction of the EESC is not specified in the documents, and therefore, the specific date of Greece's acceptance into that jurisdiction cannot be determined.",
+  "final_answer_reasoning": "The reasoning provided states that the jurisdiction of the European Economic and Social Committee (EESC) is not specified in the available documents. Consequently, the second sub-question, which asks about Greece's acceptance into this unspecified jurisdiction, is answered with 'Not enough information'. Therefore, the final answer must reflect this lack of specific information regarding Greece's acceptance into the EESC's jurisdiction.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 10.982003927230835,
+  "reasoning_steps": [
+    {
+      "query": "What is the jurisdiction that the European Economic and Social Committee applies to?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The provided documents do not specify the jurisdiction to which the European Economic and Social Committee (EESC) applies. The documents describe the EESC as a consultative body of the European Union composed of social partners, but they do not detail its geographical or legal scope of application.",
+      "reasoning": "I reviewed all provided documents to find information about the EESC's jurisdiction. The document 'European Economic and Social Committee' describes what the EESC is and who it comprises, but not where its jurisdiction extends. The other documents discuss European Union law, other organizations, Greece's economic status, and a Member of the European Parliament, none of which contain information about the EESC's jurisdiction. Therefore, the information is not present in the provided context.",
+      "cited_from": [
+        "European Economic and Social Committee",
+        "European Union law",
+        "Committee for Economic Development of Australia",
+        "Greece",
+        "Willi Piecyk"
+      ],
+      "retrieved_doc_ids": [
+        "European Economic and Social Committee",
+        "European Union law",
+        "Committee for Economic Development of Australia",
+        "Greece",
+        "Willi Piecyk"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When was Greece accepted into [the EESC jurisdiction]?",
+      "resolved_query": "When was Greece accepted into the jurisdiction that the European Economic and Social Committee applies to?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The question asks when Greece was accepted into the jurisdiction of the European Economic and Social Committee (EESC). The provided documents state that Greece joined the European Union in 1981 (Document Economy of Greece) and that the EESC is a consultative body of the European Union (Document European Economic and Social Committee). However, none of the documents specify that Greece's membership in the EU automatically means it is subject to the EESC's jurisdiction, nor do they provide any information about Greece being accepted into such a jurisdiction. Therefore, the information needed to answer the question is not present.",
+      "cited_from": [
+        "Economy of Greece",
+        "European Economic and Social Committee"
+      ],
+      "retrieved_doc_ids": [
+        "Greece",
+        "Economy of Greece",
+        "European Economic and Social Committee",
+        "Economy of Greece",
+        "Church of Greece"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

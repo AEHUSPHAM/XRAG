@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "3d291837",
+      "query": "Who designed the place where Portrait of Francesco delle Opere can be found?",
+      "original_query": "Who designed the place where Portrait of Francesco delle Opere can be found?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "10382a0e",
+        "72b16421"
+      ]
+    },
+    {
+      "id": "10382a0e",
+      "query": "Where is the Portrait of Francesco delle Opere located?",
+      "original_query": "Where is the Portrait of Francesco delle Opere located?",
+      "parent_id": "3d291837",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Portrait of Francesco delle Opere is housed in the Uffizi Gallery, Florence.",
+      "reasoning": "The question asks for the location of the 'Portrait of Francesco delle Opere'. I scanned the provided documents for this exact title. Document 'Portrait of Francesco delle Opere' directly mentions that the painting 'is housed in the Uffizi Gallery, Florence'. Therefore, this document contains the answer.",
+      "cited_from": "Portrait of Francesco delle Opere",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Portrait of Francesco delle Opere",
+        "Portrait of Francesco Gonzaga",
+        "Bust of Francesco I d'Este"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "72b16421",
+      "query": "Who designed the Uffizi Gallery, Florence?",
+      "original_query": "Who designed [the location where the Portrait of Francesco delle Opere is found]?",
+      "parent_id": "3d291837",
+      "depth": 1,
+      "dependencies": {
+        "[the location where the Portrait of Francesco delle Opere is found]": "10382a0e"
+      },
+      "depends_on": [
+        "10382a0e"
+      ],
+      "answer": "The building of the Uffizi complex was begun by Giorgio Vasari.",
+      "reasoning": "The question asks who designed the Uffizi Gallery. I searched the provided documents for information related to the design or construction of the Uffizi. Document Uffizi explicitly states that 'The building of Uffizi complex was begun by Giorgio Vasari'. Therefore, this document directly answers the question.",
+      "cited_from": "Uffizi",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Uffizi",
+        "Portrait of Francesco delle Opere",
+        "Bust of Francesco Barberini"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "3d291837",
+      "to": "10382a0e",
+      "type": "decomposition"
+    },
+    {
+      "from": "3d291837",
+      "to": "72b16421",
+      "type": "decomposition"
+    },
+    {
+      "from": "10382a0e",
+      "to": "72b16421",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

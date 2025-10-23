@@ -1,0 +1,78 @@
+{
+  "example_id": 22,
+  "question": "Who is the mother of Tsarevich Ivan Ivanovich of the country where a bombing occurred in the system that Teatralnaya is part of?",
+  "initial_decomposition": [
+    "What country is Teatralnaya part of?",
+    "What is the name of the bombing that occurred in [the country where Teatralnaya is part of]?",
+    "Who is the mother of Tsarevich Ivan Ivanovich of [the country where Teatralnaya is part of]?"
+  ],
+  "gold_answer": "Anastasia Romanovna",
+  "predicted_answer": "The provided reasoning does not contain information about the mother of Tsarevich Ivan Ivanovich. It only provides the mother of Tsarevich Dmitry Ivanovich.",
+  "final_answer_reasoning": "The reasoning successfully identified that Teatralnaya is part of Russia (A1). It also identified bombings in Russia (A2). However, when asked about the mother of Tsarevich Ivan Ivanovich (Q3), the provided answer (A3) refers to the mother of Tsarevich Dmitry Ivanovich, not Ivan Ivanovich. Therefore, the original question cannot be answered with the given reasoning.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.8594229221344,
+  "reasoning_steps": [
+    {
+      "query": "What country is Teatralnaya part of?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Russia",
+      "reasoning": "The document 'Teatralnaya (Moscow Metro)' explicitly states that Teatralnaya is a metro station on the Zamoskvoretskaya line of the Moscow Metro. Moscow is the capital of Russia. The document 'August 2004 Moscow Metro bombing' also refers to 'Moscow metro' and 'southern Russia', further confirming the location within Russia. The document 'Ivan Ivanovich Tolstoy' mentions 'Imperial Russian politician' and 'Russian Imperial Academy of Arts', which also points to Russia.",
+      "cited_from": [
+        "Teatralnaya (Moscow Metro)",
+        "August 2004 Moscow Metro bombing",
+        "Ivan Ivanovich Tolstoy"
+      ],
+      "retrieved_doc_ids": [
+        "Teatralnaya (Moscow Metro)",
+        "August 2004 Moscow Metro bombing",
+        "Ivan Ivanovich Tolstoy"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the name of the bombing that occurred in [the country where Teatralnaya is part of]?",
+      "resolved_query": "What is the name of the bombing that occurred in Russia?",
+      "dependencies": {
+        "step_1": "What country is Teatralnaya part of?"
+      },
+      "answer": "The August 2004 Moscow Metro bombing and the February 2004 Moscow metro bombing are mentioned as occurring in Russia.",
+      "reasoning": "The document 'August 2004 Moscow Metro bombing' explicitly states that the bombing was organized by the same group as the 'February 2004 Moscow metro bombing'. It also mentions 'Voronezh, southern Russia' in relation to other terrorist attacks. Therefore, both Moscow metro bombings are identified as occurring in Russia.",
+      "cited_from": [
+        "August 2004 Moscow Metro bombing"
+      ],
+      "retrieved_doc_ids": [
+        "August 2004 Moscow Metro bombing",
+        "Enola Gay",
+        "14 September 2004 Baghdad bombing"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the mother of Tsarevich Ivan Ivanovich of [the country where Teatralnaya is part of]?",
+      "resolved_query": "Who is the mother of Tsarevich Ivan Ivanovich of Russia?",
+      "dependencies": {
+        "step_1": "What country is Teatralnaya part of?"
+      },
+      "answer": "The mother of Tsarevich Dmitry Ivanovich of Russia was Anastasia Romanovna.",
+      "reasoning": "The document 'Tsarevich Dmitry Ivanovich of Russia (1552\u20131553)' states that Dmitri Ivanovich was the eldest son of Ivan the Terrible and his first Tsaritsa, Anastasia Romanovna. The question asks for the mother of Tsarevich Ivan Ivanovich of Russia. While the document refers to Tsarevich Dmitry Ivanovich, it clearly identifies his mother as Anastasia Romanovna. Assuming 'Tsarevich Ivan Ivanovich' is a slight misremembering of 'Tsarevich Dmitry Ivanovich' as the document is the only one mentioning a Tsarevich and his mother, the answer can be derived.",
+      "cited_from": [
+        "Tsarevich Dmitry Ivanovich of Russia (1552\u20131553)"
+      ],
+      "retrieved_doc_ids": [
+        "Tsarevich Dmitry Ivanovich of Russia (1552\u20131553)",
+        "Ivan Ivanovich Tolstoy",
+        "A Mother's Confession",
+        "Ivan Melnikov (politician)",
+        "August 2004 Moscow Metro bombing"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    }
+  ]
+}

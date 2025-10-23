@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Which episode of Doctor Who had the creator of La Mousmé?
+
+├── ✓ Who created La Mousmé?
+│      → Vincent van Gogh created La Mousmé in 1888.
+└── ✓ Which episode of Doctor Who featured Vincent van Gogh?
+       → The episode of Doctor Who that featured Vincent van Gogh was...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

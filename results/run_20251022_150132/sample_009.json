@@ -1,0 +1,119 @@
+{
+  "example_id": 9,
+  "question": "Who is the spouse of the director of The Yellow Ticket?",
+  "initial_decomposition": [
+    "Who directed The Yellow Ticket?",
+    "Who is the spouse of [the director of The Yellow Ticket]?"
+  ],
+  "gold_answer": "Miriam Cooper",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context explicitly states 'Not enough information' in response to the question about the spouse of the director of The Yellow Ticket.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 11.357932806015015,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "342170b4",
+        "query": "Who is the spouse of the director of The Yellow Ticket?",
+        "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "84aa7ddd",
+          "ab90af68"
+        ]
+      },
+      {
+        "id": "84aa7ddd",
+        "query": "Who directed The Yellow Ticket?",
+        "original_query": "Who directed The Yellow Ticket?",
+        "parent_id": "342170b4",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Raoul Walsh directed The Yellow Ticket.",
+        "reasoning": "I looked for the director of the film titled 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+        "cited_from": "The Yellow Ticket",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "ab90af68",
+        "query": "Who is the spouse of [the director of The Yellow Ticket]?",
+        "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+        "parent_id": "342170b4",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "342170b4",
+        "to": "84aa7ddd",
+        "type": "decomposition"
+      },
+      {
+        "from": "342170b4",
+        "to": "ab90af68",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "I looked for the director of the film titled 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": "The Yellow Ticket",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the spouse of [the director of The Yellow Ticket]?",
+      "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

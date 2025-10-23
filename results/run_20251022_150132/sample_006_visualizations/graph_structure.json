@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "50cc32dd",
+      "query": "What is Nasir Zaidi's birthplace the capital of?",
+      "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "9d845dc3",
+        "04a8f80a"
+      ]
+    },
+    {
+      "id": "9d845dc3",
+      "query": "Who is Nasir Zaidi?",
+      "original_query": "Who is Nasir Zaidi?",
+      "parent_id": "50cc32dd",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    },
+    {
+      "id": "04a8f80a",
+      "query": "What is the birthplace of [Nasir Zaidi]?",
+      "original_query": "What is the birthplace of [Nasir Zaidi]?",
+      "parent_id": "50cc32dd",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for the birthplace of Nasir Zaidi. I searched the provided documents for information about Nasir Zaidi and found the document titled 'Nasir Zaidi'. This document explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' Therefore, Karachi, Pakistan is identified as his birthplace.",
+      "cited_from": "Nasir Zaidi",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "50cc32dd",
+      "to": "9d845dc3",
+      "type": "decomposition"
+    },
+    {
+      "from": "50cc32dd",
+      "to": "04a8f80a",
+      "type": "decomposition"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 0,
+    "max_depth": 1,
+    "total_edges": 2
+  }
+}

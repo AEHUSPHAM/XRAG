@@ -1,0 +1,56 @@
+{
+  "example_id": 41,
+  "question": "When does it get cold in the state where The White Foliage was formed?",
+  "initial_decomposition": [
+    "Where was The White Foliage formed?",
+    "When does it get cold in [the state where The White Foliage was formed]?"
+  ],
+  "gold_answer": "winter months",
+  "predicted_answer": "The provided information does not specify the state where \"The White Foliage\" was formed, therefore it is not possible to determine when it gets cold in that specific state.",
+  "final_answer_reasoning": "The original question asks about the timing of cold weather in the state where \"The White Foliage\" was formed.  Sub-answer A1 explicitly states that there is 'Not enough information' to determine this state.  Sub-answer A2 provides information about when it gets cold in North Dakota, but since North Dakota has not been identified as the state of origin for \"The White Foliage\", this information cannot be directly applied to answer the original question. Therefore, the final answer reflects the lack of necessary information to answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 8.245353937149048,
+  "reasoning_steps": [
+    {
+      "query": "Where was The White Foliage formed?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention that The White Foliage was a moniker used by the band Secret Cities. Secret Cities was formed by Charles Gokey and Marie J. Parker, who met in high school in North Dakota. However, the documents do not specify the exact location where the band was formed, only that the founding members were from Fargo and Williston, North Dakota.",
+      "cited_from": [
+        "Secret Cities"
+      ],
+      "retrieved_doc_ids": [
+        "Secret Cities",
+        "We're Going to Be Friends",
+        "Glacier",
+        "The Flying Missile",
+        "Charles Comiskey"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "When does it get cold in [the state where The White Foliage was formed]?",
+      "resolved_query": "When does it get cold in [Not enough information]?",
+      "dependencies": {
+        "step_1": "Where was The White Foliage formed?"
+      },
+      "answer": "It gets cold in North Dakota during the winter months, with temperatures potentially reaching -60\u00b0F (-51\u00b0C) and experiencing blizzards.",
+      "reasoning": "The question asks about when it gets cold in a specific location. The context mentions \"Climate of North Dakota\" and states that \"North Dakota is far enough north to experience \u2212 60 \u00b0 F (\u2212 51 \u00b0 C) temperatures and blizzards during the winter months\". This directly answers the question about when it gets cold in North Dakota.",
+      "cited_from": [
+        "Climate of North Dakota"
+      ],
+      "retrieved_doc_ids": [
+        "Climate of North Dakota",
+        "Glacier",
+        "We're Going to Be Friends"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "example_id": 84,
+  "question": "What title did the resident of Sandringham House hold?",
+  "initial_decomposition": [
+    "What is Sandringham House?",
+    "What title did the resident of [Sandringham House] hold?"
+  ],
+  "gold_answer": "Emperor of India",
+  "predicted_answer": "The resident of Sandringham House held the title of King.",
+  "final_answer_reasoning": "The reasoning synthesizes information from two sub-questions. Q1 establishes Sandringham House as a royal estate. Q2 directly answers the original question by stating that the resident held the title of King, referencing King Edward VII as an indicator of this royal connection to the estate.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.8537280559539795,
+  "reasoning_steps": [
+    {
+      "query": "What is Sandringham House?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Sandringham House is a royal estate located in Sandringham, Norfolk. The Appleton Water Tower was built in 1877 to improve the water supply to Sandringham House and its estate. Wolferton railway station was the closest station to Sandringham House, serving as a transport hub for the royal family's visits to the estate.",
+      "reasoning": "The sub-query asks about Sandringham House. Document 'Appleton Water Tower' mentions that the tower was constructed to improve the water supply to 'Sandringham House and its estate'. Document 'Wolferton railway station' states it was the 'nearest station to Sandringham House'. Document 'Sandringham time' mentions 'the royal estate of Sandringham', implying Sandringham House is part of this estate. By combining these pieces of information, I can infer that Sandringham House is a royal estate in Sandringham, Norfolk, and that it was served by the Appleton Water Tower and Wolferton railway station.",
+      "cited_from": [
+        "Appleton Water Tower",
+        "Wolferton railway station",
+        "Sandringham time"
+      ],
+      "retrieved_doc_ids": [
+        "Sandringham time",
+        "Appleton Water Tower",
+        "Wolferton railway station"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What title did the resident of [Sandringham House] hold?",
+      "resolved_query": "What title did the resident of Sandringham House hold?",
+      "dependencies": {},
+      "answer": "The resident of Sandringham House held the title of King, as indicated by the mention of King Edward VII and the royal estate.",
+      "reasoning": "The document 'Sandringham time' explicitly mentions 'King Edward VII' in relation to the royal estate of Sandringham. This directly implies that the resident of Sandringham House held the title of King.",
+      "cited_from": [
+        "Sandringham time"
+      ],
+      "retrieved_doc_ids": [
+        "Sandringham time",
+        "Appleton Water Tower",
+        "Wolferton railway station"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

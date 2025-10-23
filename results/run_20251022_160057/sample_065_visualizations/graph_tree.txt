@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When was the country where the groups not from the United States originated from in The Sing-Off annexed by the United States?
+
+├── ✓ Which countries were represented by groups not from the United States in The Sing-Off?
+│      → The Sing-Off featured eight a cappella groups from the Unite...
+└── ✓ When was Puerto Rico annexed by the United States?
+       → Puerto Rico was invaded and became a possession of the Unite...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

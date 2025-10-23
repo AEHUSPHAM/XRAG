@@ -1,0 +1,44 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__158204_27721",
+  "question": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+  "final_answer": "The provided context does not state the year France hosted the finals of the competition featuring Samoa for going on 30 years.",
+  "num_hops": 1,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+      "query": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+      "query_for_relevance": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?",
+      "retrieved_docs": [
+        {
+          "id": "Samoa",
+          "text": "Rugby union is the national sport in Samoa and the national team, nicknamed the Manu Samoa, is consistently competitive against teams from vastly more populous nations. Samoa has competed at every Rugby World Cup since 1991, and made the quarter finals in 1991, 1995 and the second round of the 1999 World Cup. At the 2003 world cup, Manu Samoa came close to beating eventual world champions, England. Samoa also played in the Pacific Nations Cup and the Pacific Tri-Nations. The sport is governed by the Samoa Rugby Football Union, who are members of the Pacific Islands Rugby Alliance, and thus, also contribute to the international Pacific Islanders rugby union team.",
+          "score": 0.51513671875
+        },
+        {
+          "id": "2014 FIFA World Cup",
+          "text": "Thirty - one national teams advanced through qualification competitions to join the host nation in the final tournament (with Bosnia and Herzegovina as only debutant). A total of 64 matches were played in 12 venues located in as many host cities across Brazil. For the first time at a World Cup finals, match officials used goal - line technology, as well as vanishing spray for free kicks. FIFA Fan Fests in each host city gathered a total of 5 million people, and the country received 1 million visitors from 202 countries. Every World Cup - winning team since the first tournament in 1930 -- Argentina, Brazil, England, France, Germany, Italy, Spain and Uruguay -- qualified for this tournament. Spain, the title holders, were eliminated at the group stage, along with England and Italy. Uruguay were eliminated in the round of 16, and France exited in the quarter - finals. Host nation Brazil, who had won the 2013 FIFA Confederations Cup, lost to Germany 7 -- 1 in the semi-finals and eventually finished in fourth place.",
+          "score": 0.5009765625
+        },
+        {
+          "id": "FIFA World Cup",
+          "text": "FIFA World Cup Founded 1930; 88 years ago (1930) Region International (FIFA) Number of teams 32 (finals) 211 (eligible to enter qualification) Related competitions FIFA Confederations Cup Current champions France (2nd title) Most successful team (s) Brazil (5 titles) Television broadcasters List of broadcasters Website fifa.com/worldcup/",
+          "score": 0.492431640625
+        }
+      ],
+      "answer": "The provided context does not state in what year France hosted the finals of the Rugby World Cup, the competition featuring Samoa for going on 30 years."
+    }
+  ],
+  "gct_score": 0.09435793258975288,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.49353650212287903,
+      "p_entail": 0.9862762689590454,
+      "faithfulness_impact": 0.19384765625,
+      "link_score": 0.09435793258975288,
+      "query_used": "In what year did France host the finals of the competition featuring Samoa for going on 30 years?"
+    }
+  ]
+}

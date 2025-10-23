@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__94429_480639",
+  "question": "Where did Peter and Paul Fortress' designer die?",
+  "removed_document_id": "Peter and Paul Fortress",
+  "removed_document_title": "Peter and Paul Fortress",
+  "num_docs_in_ablation": 18,
+  "final_answer": "The provided context does not contain information about who designed the Peter and Paul Fortress, and therefore, it does not contain information about where that designer died.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the Peter and Paul Fortress?",
+      "query": "What is the Peter and Paul Fortress?",
+      "query_for_relevance": "What is the Peter and Paul Fortress?",
+      "retrieved_docs": [
+        {
+          "id": "Peter, Paul and Mary",
+          "text": "Peter, Paul and Mary was an American folk group formed in New York City in 1961, during the American folk music revival phenomenon. The trio was composed of tenor Peter Yarrow, baritone Noel Paul Stookey and alto Mary Travers. The group's repertoire included songs written by Yarrow and Stookey, as well as covers written by other folk musicians. After the death of Travers in 2009, Yarrow and Stookey continued to perform as a duo under their individual names.",
+          "score": 0.469482421875
+        },
+        {
+          "id": "Saint Peter",
+          "text": "According to Christian tradition, Peter was crucified in Rome under Emperor Nero Augustus Caesar. It is traditionally held that he was crucified upside down at his own request, since he saw himself unworthy to be crucified in the same way as Jesus. Tradition holds that he was crucified at the site of the Clementine Chapel. His remains are said to be those contained in the underground Confessio of St. Peter's Basilica, where Pope Paul VI announced in 1968 the excavated discovery of a first - century Roman cemetery. Every 29 June since 1736, a statue of Saint Peter in St. Peter's Basilica is adorned with papal tiara, ring of the fisherman, and papal vestments, as part of the celebration of the Feast of Saints Peter and Paul. According to Catholic doctrine, the direct papal successor to Saint Peter is the incumbent pope, currently Pope Francis.",
+          "score": 0.447265625
+        },
+        {
+          "id": "Andrey Dostoevsky",
+          "text": "In late 1841 Andrey Dostoyevsky moved to Saint Petersburg. The following year he entered the Saint-Petersburg State University of Architecture and Civil Engineering, graduating in June 1848. Subsequently, he worked as an engineer in Saint Petersburg. He had none of the literary talent of his brothers Fyodor and Mikhail. In 1849 Andrey was arrested as a member of Petrashevsky Circle and placed in Peter and Paul Fortress, because he was mistaken for Mikhail. 13 days later Andrey was released, but this incident ruined his career. Because of the relations to Dostoyevsky family, he was sent out of Saint Petersburg and appointed as head architect in Elisavetgrad. In July 1850 Andrey Dostoyevsky married Domnika Fedorchenko. They had 2 sons and 2 daughters.",
+          "score": 0.445556640625
+        }
+      ],
+      "answer": "The Peter and Paul Fortress is a place where Andrey Dostoyevsky was placed after his arrest in 1849."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who designed the Peter and Paul Fortress?",
+      "query": "Who designed the Peter and Paul Fortress?\n\nPrevious context:  The Peter and Paul Fortress is a place where Andrey Dostoyevsky was placed after his arrest in 1849.",
+      "query_for_relevance": "Who designed the Peter and Paul Fortress?",
+      "retrieved_docs": [
+        {
+          "id": "Andrey Dostoevsky",
+          "text": "In late 1841 Andrey Dostoyevsky moved to Saint Petersburg. The following year he entered the Saint-Petersburg State University of Architecture and Civil Engineering, graduating in June 1848. Subsequently, he worked as an engineer in Saint Petersburg. He had none of the literary talent of his brothers Fyodor and Mikhail. In 1849 Andrey was arrested as a member of Petrashevsky Circle and placed in Peter and Paul Fortress, because he was mistaken for Mikhail. 13 days later Andrey was released, but this incident ruined his career. Because of the relations to Dostoyevsky family, he was sent out of Saint Petersburg and appointed as head architect in Elisavetgrad. In July 1850 Andrey Dostoyevsky married Domnika Fedorchenko. They had 2 sons and 2 daughters.",
+          "score": 0.67529296875
+        },
+        {
+          "id": "Adolf Muench House",
+          "text": "The Adolf Muench House is listed on the National Register of Historic Places in Saint Paul, Minnesota, United States. The 1884 house designed by Emil W. Ulrici overlooks Saint Paul from the bluffs east of downtown.",
+          "score": 0.44482421875
+        },
+        {
+          "id": "Ruotsinsalmi sea fortress",
+          "text": "Ruotsinsalmi sea fortress (Swedish:; both names meaning \"Swedish Strait\") is a fortification system in Kotka, Finland. It is part of the South-Eastern Finland fortification system built by Russia after Russo-Swedish War of 1788-1790. Ruotsinsalmi sea fortress formed the southern part of a double fortress together with Kyminlinna and it was built to counter the Swedish sea fortresses of Svartholm in Loviisa and Sveaborg (Suomenlinna) in Helsinki. Ruotsinsalmi also acted as an outpost of the Kronstadt sea fortress in Saint Petersburg. During the Crimean War, a British-French fleet destroyed the Ruotsinsalmi fortifications in 1855.",
+          "score": 0.414794921875
+        }
+      ],
+      "answer": "The provided context does not contain information about who designed the Peter and Paul Fortress."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Where did that designer die?",
+      "query": "Where did that designer die?\n\nPrevious context:  The Peter and Paul Fortress is a place where Andrey Dostoyevsky was placed after his arrest in 1849. The provided context does not contain information about who designed the Peter and Paul Fortress.",
+      "query_for_relevance": "Where did that designer die?",
+      "retrieved_docs": [
+        {
+          "id": "Andrey Dostoevsky",
+          "text": "In late 1841 Andrey Dostoyevsky moved to Saint Petersburg. The following year he entered the Saint-Petersburg State University of Architecture and Civil Engineering, graduating in June 1848. Subsequently, he worked as an engineer in Saint Petersburg. He had none of the literary talent of his brothers Fyodor and Mikhail. In 1849 Andrey was arrested as a member of Petrashevsky Circle and placed in Peter and Paul Fortress, because he was mistaken for Mikhail. 13 days later Andrey was released, but this incident ruined his career. Because of the relations to Dostoyevsky family, he was sent out of Saint Petersburg and appointed as head architect in Elisavetgrad. In July 1850 Andrey Dostoyevsky married Domnika Fedorchenko. They had 2 sons and 2 daughters.",
+          "score": 0.646484375
+        },
+        {
+          "id": "Adolf Muench House",
+          "text": "The Adolf Muench House is listed on the National Register of Historic Places in Saint Paul, Minnesota, United States. The 1884 house designed by Emil W. Ulrici overlooks Saint Paul from the bluffs east of downtown.",
+          "score": 0.4189453125
+        },
+        {
+          "id": "Dongdaemun Design Plaza",
+          "text": "The Dongdaemun Design Plaza, also called the DDP, is a major urban development landmark in Seoul, South Korea designed by Zaha Hadid and Samoo, with a distinctively neofuturistic design characterized by the \"powerful, curving forms of elongated structures\". The landmark is the centerpiece of South Korea's fashion hub and popular tourist destination, Dongdaemun, featuring a walkable park on its roofs, large global exhibition spaces, futuristic retail stores and restored parts of the Seoul fortress.",
+          "score": 0.41748046875
+        }
+      ],
+      "answer": "The provided context does not contain information about who designed the Peter and Paul Fortress, and therefore, it does not contain information about where that designer died."
+    }
+  ],
+  "gct_score": NaN,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5388975342114767,
+      "p_entail": 0.9806452393531799,
+      "faithfulness_impact": 0.5361328125,
+      "link_score": 0.2833286606265478,
+      "query_used": "What is the Peter and Paul Fortress?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.48756806055704754,
+      "p_entail": 0.9935821890830994,
+      "faithfulness_impact": -0.0009765625,
+      "link_score": -0.000473084903257102,
+      "query_used": "Who designed the Peter and Paul Fortress?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.6302777528762817,
+      "p_entail": 0.7722293138504028,
+      "faithfulness_impact": 0.19873046875,
+      "link_score": 0.09672588640234459,
+      "query_used": "Where did that designer die?"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__1007_59746",
+  "question": "When did the manufacturer of a pedometer accessory for the iPod become a publicly traded company?",
+  "removed_document_id": "IPod",
+  "removed_document_title": "IPod",
+  "num_docs_in_ablation": 16,
+  "final_answer": "The provided context does not contain information about the manufacturer of a pedometer accessory for the iPod or when that company became publicly traded.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What were some pedometer accessories for the iPod?",
+      "query": "What were some pedometer accessories for the iPod?",
+      "query_for_relevance": "What were some pedometer accessories for the iPod?",
+      "retrieved_docs": [
+        {
+          "id": "IPod Hi-Fi",
+          "text": "iPod Hi-Fi is a speaker system that was developed and manufactured by Apple Inc. and was released on February 28, 2006, for use with any iPod digital music player. The iPod Hi-Fi retailed at the Apple Store for US$349 until its discontinuation on September 5, 2007.",
+          "score": 0.5537109375
+        },
+        {
+          "id": "IPod Touch (6th generation)",
+          "text": "The sixth - generation iPod Touch (stylized and marketed as the iPod touch, and colloquially known as the iPod touch 6G, iPod touch 6, or iPod touch (2015)) is a multipurpose pocket computer designed and marketed by Apple Inc. with a touchscreen - based user interface. It is the successor to the iPod Touch (5th generation), becoming the first major update to the iPod lineup in more than two and a half years. It was released on the online Apple Store on July 15, 2015, along with a new iPod Nano and iPod Shuffle, which received minor upgrades.",
+          "score": 0.497314453125
+        },
+        {
+          "id": "Aspinal of London",
+          "text": "Aspinal of London is a London designer, manufacturer and retailer of luxury leather goods and accessories for men and women.",
+          "score": 0.35498046875
+        }
+      ],
+      "answer": "Based on the context provided, there is no information about pedometer accessories for the iPod."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Who was the manufacturer of one of these pedometer accessories?",
+      "query": "Who was the manufacturer of one of these pedometer accessories?\n\nPrevious context:  Based on the context provided, there is no information about pedometer accessories for the iPod.",
+      "query_for_relevance": "Who was the manufacturer of one of these pedometer accessories?",
+      "retrieved_docs": [
+        {
+          "id": "IPod Hi-Fi",
+          "text": "iPod Hi-Fi is a speaker system that was developed and manufactured by Apple Inc. and was released on February 28, 2006, for use with any iPod digital music player. The iPod Hi-Fi retailed at the Apple Store for US$349 until its discontinuation on September 5, 2007.",
+          "score": 0.5224609375
+        },
+        {
+          "id": "IPod Touch (6th generation)",
+          "text": "The sixth - generation iPod Touch (stylized and marketed as the iPod touch, and colloquially known as the iPod touch 6G, iPod touch 6, or iPod touch (2015)) is a multipurpose pocket computer designed and marketed by Apple Inc. with a touchscreen - based user interface. It is the successor to the iPod Touch (5th generation), becoming the first major update to the iPod lineup in more than two and a half years. It was released on the online Apple Store on July 15, 2015, along with a new iPod Nano and iPod Shuffle, which received minor upgrades.",
+          "score": 0.429443359375
+        },
+        {
+          "id": "Nike, Inc.",
+          "text": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency. The following year, the agency created the first ``brand ad ''for Nike, called`` There is no finish line'', in which no Nike product was shown. By 1980, Nike had attained a 50% market share in the U.S. athletic shoe market, and the company went public in December of that year.",
+          "score": 0.388671875
+        }
+      ],
+      "answer": "Based on the context provided, there is no information about pedometer accessories or their manufacturers."
+    },
+    {
+      "hop": 3,
+      "subquestion": "When did that specific manufacturer become a publicly traded company?",
+      "query": "When did that specific manufacturer become a publicly traded company?\n\nPrevious context:  Based on the context provided, there is no information about pedometer accessories for the iPod. Based on the context provided, there is no information about pedometer accessories or their manufacturers.",
+      "query_for_relevance": "When did that specific manufacturer become a publicly traded company?",
+      "retrieved_docs": [
+        {
+          "id": "IPod Hi-Fi",
+          "text": "iPod Hi-Fi is a speaker system that was developed and manufactured by Apple Inc. and was released on February 28, 2006, for use with any iPod digital music player. The iPod Hi-Fi retailed at the Apple Store for US$349 until its discontinuation on September 5, 2007.",
+          "score": 0.54443359375
+        },
+        {
+          "id": "Nike, Inc.",
+          "text": "In 1976, the company hired John Brown and Partners, based in Seattle, as its first advertising agency. The following year, the agency created the first ``brand ad ''for Nike, called`` There is no finish line'', in which no Nike product was shown. By 1980, Nike had attained a 50% market share in the U.S. athletic shoe market, and the company went public in December of that year.",
+          "score": 0.529296875
+        },
+        {
+          "id": "IPod Touch (6th generation)",
+          "text": "The sixth - generation iPod Touch (stylized and marketed as the iPod touch, and colloquially known as the iPod touch 6G, iPod touch 6, or iPod touch (2015)) is a multipurpose pocket computer designed and marketed by Apple Inc. with a touchscreen - based user interface. It is the successor to the iPod Touch (5th generation), becoming the first major update to the iPod lineup in more than two and a half years. It was released on the online Apple Store on July 15, 2015, along with a new iPod Nano and iPod Shuffle, which received minor upgrades.",
+          "score": 0.4736328125
+        }
+      ],
+      "answer": "Based on the context provided, there is no information about when Apple Inc. became a publicly traded company."
+    }
+  ],
+  "gct_score": 0.02917245920421477,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5297105411688486,
+      "p_entail": 0.3397360146045685,
+      "faithfulness_impact": 0.0703125,
+      "link_score": 0.012653560416848474,
+      "query_used": "What were some pedometer accessories for the iPod?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4664733608563741,
+      "p_entail": 0.8242204189300537,
+      "faithfulness_impact": 0.076171875,
+      "link_score": 0.02928632399860406,
+      "query_used": "Who was the manufacturer of one of these pedometer accessories?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.4371207356452942,
+      "p_entail": 0.8370257019996643,
+      "faithfulness_impact": 0.18310546875,
+      "link_score": 0.06699486522438575,
+      "query_used": "When did that specific manufacturer become a publicly traded company?"
+    }
+  ]
+}

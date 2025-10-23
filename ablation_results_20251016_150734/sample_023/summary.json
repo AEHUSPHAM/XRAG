@@ -1,0 +1,28 @@
+{
+  "sample_index": 23,
+  "example_id": "2hop__47096_807767",
+  "question": "What is the field of work of the proposer of the modern synthetic theory of evolution?",
+  "gold_answer": "bio",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.022340890067731493,
+  "baseline_answer": "The field of work of the proposer of the modern synthetic theory of evolution cannot be determined from the provided context, as the individual considered the main proposer is not identified.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Modern synthesis (20th century)",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.044183525109980665,
+      "gct_drop": -0.021842635042249172,
+      "answer": "The field of work of Julian Huxley, a key figure in the modern synthetic theory of evolution, was evolutionary biology."
+    },
+    {
+      "index": 2,
+      "removed_doc": "The Science of Life",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.04961908737591906,
+      "gct_drop": -0.027278197308187566,
+      "answer": "The field of work of the key architects of the modern synthetic theory of evolution, Ronald Fisher, J.B.S. Haldane, and Sewall Wright, was population genetics."
+    }
+  ]
+}

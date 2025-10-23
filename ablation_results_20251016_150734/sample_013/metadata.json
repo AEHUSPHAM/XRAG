@@ -1,0 +1,20 @@
+{
+  "sample_index": 13,
+  "example_id": "2hop__121758_211071",
+  "question": "What is the college Francis Walsingham attended an instance of?",
+  "gold_answer": "college of the University of Cambridge",
+  "question_decomposition": [
+    {
+      "id": 121758,
+      "question": "What college did Francis Walsingham go to?",
+      "answer": "King's College",
+      "paragraph_support_idx": 11
+    },
+    {
+      "id": 211071,
+      "question": "#1 >> instance of",
+      "answer": "college of the University of Cambridge",
+      "paragraph_support_idx": 13
+    }
+  ]
+}

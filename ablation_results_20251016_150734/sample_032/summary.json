@@ -1,0 +1,28 @@
+{
+  "sample_index": 32,
+  "example_id": "2hop__81704_59948",
+  "question": "When did the author of season 7 of game of thrones begin writing Winds of Winter?",
+  "gold_answer": "2010",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.13198958337457042,
+  "baseline_answer": "The provided context does not state when the author of season 7 of Game of Thrones began writing Winds of Winter.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Game of Thrones (season 7)",
+      "num_docs_in_ablation": 17,
+      "gct_score": 0.05719845529568433,
+      "gct_drop": 0.07479112807888609,
+      "answer": "George R.R. Martin, the author of The Winds of Winter, had already finished five chapters of the novel by the middle of 2010."
+    },
+    {
+      "index": 2,
+      "removed_doc": "A Song of Ice and Fire",
+      "num_docs_in_ablation": 15,
+      "gct_score": 0.0781041011376101,
+      "gct_drop": 0.053885482236960325,
+      "answer": "The provided context does not state when George R.R. Martin began writing The Winds of Winter."
+    }
+  ]
+}

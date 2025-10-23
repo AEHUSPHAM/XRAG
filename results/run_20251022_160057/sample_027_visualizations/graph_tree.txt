@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: By what means did the British govern the area with the only Reformed church?
+
+├── ✓ What area is being referred to as having the only Reformed church?
+│      → Tuvalu has the only established church in the Reformed tradi...
+└── ✓ By what means did the British govern Tuvalu?
+       → The Ellice Islands were administered as a British protectora...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

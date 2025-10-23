@@ -1,0 +1,157 @@
+{
+  "example_id": 43,
+  "question": "Who was the first Muslim elected president of Lal Mia's political party?",
+  "initial_decomposition": [
+    "Who is Lal Mia's political party?",
+    "Who was the first Muslim elected president of [Lal Mia's political party]?"
+  ],
+  "gold_answer": "Badruddin Tayyab Ji",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states Lal Mia was a member of the Muslim League, but it does not provide information about who was the first Muslim elected president of that party. The second provided Q&A explicitly states 'Not enough information' for that specific question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.849775314331055,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "9456a18d",
+        "query": "Who was the first Muslim elected president of Lal Mia's political party?",
+        "original_query": "Who was the first Muslim elected president of Lal Mia's political party?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "def8e423",
+          "2a7d6058"
+        ]
+      },
+      {
+        "id": "def8e423",
+        "query": "Who is Lal Mia's political party?",
+        "original_query": "Who is Lal Mia's political party?",
+        "parent_id": "9456a18d",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Chowdhury Abd-Allah Zaheeruddin, also known as Lal Mia, was a member of the Indian National Congress and later the Muslim League.",
+        "reasoning": "The question asks for Lal Mia's political party. I searched the documents for 'Lal Mia' and found information in the 'Chowdhury Abd-Allah Zaheeruddin (Lal Mia)' document. This document explicitly states his political affiliations.",
+        "cited_from": "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+          "National League for Democracy",
+          "Master Mohan Lal"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "2a7d6058",
+        "query": "Who was the first Muslim elected president of the Muslim League?",
+        "original_query": "Who was the first Muslim elected president of [Lal Mia's political party]?",
+        "parent_id": "9456a18d",
+        "depth": 1,
+        "dependencies": {
+          "[Lal Mia's political party]": "def8e423"
+        },
+        "depends_on": [
+          "def8e423"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+          "Rahimtulla M. Sayani",
+          "Aliu Mahama",
+          "List of presidents of India",
+          "K. Avukader Kutty Naha"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "9456a18d",
+        "to": "def8e423",
+        "type": "decomposition"
+      },
+      {
+        "from": "9456a18d",
+        "to": "2a7d6058",
+        "type": "decomposition"
+      },
+      {
+        "from": "def8e423",
+        "to": "2a7d6058",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Lal Mia's political party?",
+      "original_query": "Who is Lal Mia's political party?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Chowdhury Abd-Allah Zaheeruddin, also known as Lal Mia, was a member of the Indian National Congress and later the Muslim League.",
+      "reasoning": "The question asks for Lal Mia's political party. I searched the documents for 'Lal Mia' and found information in the 'Chowdhury Abd-Allah Zaheeruddin (Lal Mia)' document. This document explicitly states his political affiliations.",
+      "cited_from": "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "National League for Democracy",
+        "Master Mohan Lal"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was the first Muslim elected president of the Muslim League?",
+      "original_query": "Who was the first Muslim elected president of [Lal Mia's political party]?",
+      "dependencies": {
+        "[Lal Mia's political party]": "def8e423"
+      },
+      "depends_on": [
+        "def8e423"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Chowdhury Abd-Allah Zaheeruddin (Lal Mia)",
+        "Rahimtulla M. Sayani",
+        "Aliu Mahama",
+        "List of presidents of India",
+        "K. Avukader Kutty Naha"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

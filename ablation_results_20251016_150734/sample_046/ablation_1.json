@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__88376_84230",
+  "question": "What is the source of the river where Southern California gets most of its water?",
+  "removed_document_id": "Colorado River",
+  "removed_document_title": "Colorado River",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The river from which Southern California gets most of its water, the Colorado River, originates in the Rocky Mountains of Colorado and Wyoming.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which river supplies most of the water to Southern California?",
+      "query": "Which river supplies most of the water to Southern California?",
+      "query_for_relevance": "Which river supplies most of the water to Southern California?",
+      "retrieved_docs": [
+        {
+          "id": "Water in California",
+          "text": "The Colorado River originates more than 1,000 miles (1,600 km) from California in the Rocky Mountains of Colorado and Wyoming and forms the state's southeastern border in the Mojave Desert. Unlike the other California watersheds, essentially all of the water flowing in the Colorado originates outside the state. The Colorado is a critical source of irrigation and urban water for southern California, providing between 55 and 65 percent of the total supply.",
+          "score": 0.623046875
+        },
+        {
+          "id": "Water in California",
+          "text": "Rivers of the Lahontan watersheds in eastern California are part of the high desert Great Basin and do not drain to the Pacific. Most of the water is used locally in eastern California and western Nevada for irrigation. The Owens River of the South Lahontan region, however, is a principal source of water for Los Angeles.",
+          "score": 0.6064453125
+        },
+        {
+          "id": "Central Valley Project",
+          "text": "The Central Valley Project (CVP) is a federal water management project in the U.S. state of California under the supervision of the United States Bureau of Reclamation (USBR). It was devised in 1933 in order to provide irrigation and municipal water to much of California's Central Valley -- by regulating and storing water in reservoirs in the water - rich northern half of the state, and transporting it to the water - poor San Joaquin Valley and its surroundings by means of a series of canals, aqueducts and pump plants, some shared with the California State Water Project (SWP). Many CVP water users are represented by the Central Valley Project Water Association.",
+          "score": 0.529296875
+        }
+      ],
+      "answer": "The Colorado River supplies between 55 and 65 percent of the total water supply for Southern California."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the source of that river?",
+      "query": "What is the source of that river?\n\nPrevious context:  The Colorado River supplies between 55 and 65 percent of the total water supply for Southern California.",
+      "query_for_relevance": "What is the source of that river?",
+      "retrieved_docs": [
+        {
+          "id": "Water in California",
+          "text": "The Colorado River originates more than 1,000 miles (1,600 km) from California in the Rocky Mountains of Colorado and Wyoming and forms the state's southeastern border in the Mojave Desert. Unlike the other California watersheds, essentially all of the water flowing in the Colorado originates outside the state. The Colorado is a critical source of irrigation and urban water for southern California, providing between 55 and 65 percent of the total supply.",
+          "score": 0.72509765625
+        },
+        {
+          "id": "Water in California",
+          "text": "Rivers of the Lahontan watersheds in eastern California are part of the high desert Great Basin and do not drain to the Pacific. Most of the water is used locally in eastern California and western Nevada for irrigation. The Owens River of the South Lahontan region, however, is a principal source of water for Los Angeles.",
+          "score": 0.54150390625
+        },
+        {
+          "id": "Southern California",
+          "text": "\"Southern California\" is not a formal geographic designation, and definitions of what constitutes southern California vary. Geographically, California's north-south midway point lies at exactly 37\u00b0 9' 58.23\" latitude, around 11 miles (18 km) south of San Jose; however, this does not coincide with popular use of the term. When the state is divided into two areas (northern and southern California), the term \"southern California\" usually refers to the ten southern-most counties of the state. This definition coincides neatly with the county lines at 35\u00b0 47\u2032 28\u2033 north latitude, which form the northern borders of San Luis Obispo, Kern, and San Bernardino counties. Another definition for southern California uses Point Conception and the Tehachapi Mountains as the northern boundary.",
+          "score": 0.5048828125
+        }
+      ],
+      "answer": "The Colorado River originates in the Rocky Mountains of Colorado and Wyoming."
+    }
+  ],
+  "gct_score": 0.22823766492221748,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5996870597203573,
+      "p_entail": 0.989600419998169,
+      "faithfulness_impact": 0.345703125,
+      "link_score": 0.20515771525685875,
+      "query_used": "Which river supplies most of the water to Southern California?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.48448052008946735,
+      "p_entail": 0.997534990310669,
+      "faithfulness_impact": 0.525390625,
+      "link_score": 0.25391407592898163,
+      "query_used": "What is the source of that river?"
+    }
+  ]
+}

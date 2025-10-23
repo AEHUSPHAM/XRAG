@@ -1,0 +1,20 @@
+{
+  "sample_index": 24,
+  "example_id": "2hop__79482_65123",
+  "question": "When was the season of Greys Anatomy when Derek died filmed?",
+  "gold_answer": "filming for the eleventh season would begin on July 25, 2014",
+  "question_decomposition": [
+    {
+      "id": 79482,
+      "question": "what season did derek die in greys anatomy",
+      "answer": "In season 11",
+      "paragraph_support_idx": 9
+    },
+    {
+      "id": 65123,
+      "question": "when was #1 of greys anatomy filmed",
+      "answer": "filming for the eleventh season would begin on July 25, 2014",
+      "paragraph_support_idx": 12
+    }
+  ]
+}

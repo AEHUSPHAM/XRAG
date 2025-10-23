@@ -1,0 +1,157 @@
+{
+  "example_id": 19,
+  "question": "When was the last time Arsenal's greatest rival won a trophy?",
+  "initial_decomposition": [
+    "Who is Arsenal's greatest rival?",
+    "When did [Arsenal's greatest rival] last win a trophy?"
+  ],
+  "gold_answer": "2015",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Manchester United is considered Arsenal's greatest rival in one poll, but then says there is 'Not enough information' regarding when Manchester United last won a trophy. Therefore, the question about Arsenal's greatest rival winning a trophy cannot be answered with the provided context.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.887169122695923,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "dccb13f7",
+        "query": "When was the last time Arsenal's greatest rival won a trophy?",
+        "original_query": "When was the last time Arsenal's greatest rival won a trophy?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "daf7f7bd",
+          "34431094"
+        ]
+      },
+      {
+        "id": "daf7f7bd",
+        "query": "Who is Arsenal's greatest rival?",
+        "original_query": "Who is Arsenal's greatest rival?",
+        "parent_id": "dccb13f7",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "A 2003 online poll by the Football Fans Census listed Manchester United as Arsenal's biggest rivals, followed by Tottenham and Chelsea. However, a 2008 poll listed the Tottenham rivalry as more important.",
+        "reasoning": "The question asks about Arsenal's greatest rival. Document 'Arsenal F.C.' directly addresses this by mentioning two polls that identified different clubs as Arsenal's biggest rivals, providing specific details about each poll and its findings.",
+        "cited_from": "Arsenal F.C.",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Arsenal F.C.",
+          "Arsenal F.C.\u2013Manchester United F.C. rivalry",
+          "Arsenal F.C."
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "34431094",
+        "query": "When did Manchester United last win a trophy?",
+        "original_query": "When did [Arsenal's greatest rival] last win a trophy?",
+        "parent_id": "dccb13f7",
+        "depth": 1,
+        "dependencies": {
+          "[Arsenal's greatest rival]": "daf7f7bd"
+        },
+        "depends_on": [
+          "daf7f7bd"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "2013\u201314 Manchester City F.C. season",
+          "FA Cup",
+          "FA Cup",
+          "Arsenal F.C.",
+          "Arsenal F.C."
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "dccb13f7",
+        "to": "daf7f7bd",
+        "type": "decomposition"
+      },
+      {
+        "from": "dccb13f7",
+        "to": "34431094",
+        "type": "decomposition"
+      },
+      {
+        "from": "daf7f7bd",
+        "to": "34431094",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Arsenal's greatest rival?",
+      "original_query": "Who is Arsenal's greatest rival?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "A 2003 online poll by the Football Fans Census listed Manchester United as Arsenal's biggest rivals, followed by Tottenham and Chelsea. However, a 2008 poll listed the Tottenham rivalry as more important.",
+      "reasoning": "The question asks about Arsenal's greatest rival. Document 'Arsenal F.C.' directly addresses this by mentioning two polls that identified different clubs as Arsenal's biggest rivals, providing specific details about each poll and its findings.",
+      "cited_from": "Arsenal F.C.",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Arsenal F.C.",
+        "Arsenal F.C.\u2013Manchester United F.C. rivalry",
+        "Arsenal F.C."
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Manchester United last win a trophy?",
+      "original_query": "When did [Arsenal's greatest rival] last win a trophy?",
+      "dependencies": {
+        "[Arsenal's greatest rival]": "daf7f7bd"
+      },
+      "depends_on": [
+        "daf7f7bd"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "2013\u201314 Manchester City F.C. season",
+        "FA Cup",
+        "FA Cup",
+        "Arsenal F.C.",
+        "Arsenal F.C."
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

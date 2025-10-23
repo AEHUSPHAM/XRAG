@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "b628a239",
+      "query": "Who founded the school that publishes Encyclopedia Brunoniana?",
+      "original_query": "Who founded the school that publishes Encyclopedia Brunoniana?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "c78e746b",
+        "df62ce95",
+        "df75e0ea"
+      ]
+    },
+    {
+      "id": "c78e746b",
+      "query": "What is Encyclopedia Brunoniana?",
+      "original_query": "What is Encyclopedia Brunoniana?",
+      "parent_id": "b628a239",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Encyclopedia Brunoniana is an American reference work by Martha Mitchell about Brown University, published in 1993 by the Brown University Library. It contains 629 pages and a digital version is available online for free.",
+      "reasoning": "The question asks for information about 'Encyclopedia Brunoniana'. I scanned the provided documents for mentions of this term. Document 'Encyclopedia Brunoniana' directly describes the encyclopedia, including its author, subject, publisher, publication year, page count, and availability of a digital version. This document contains all the necessary information to answer the question.",
+      "cited_from": "Encyclopedia Brunoniana",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Encyclopedia Brunoniana",
+        "Biologia Centrali-Americana",
+        "The Dune Encyclopedia"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "df62ce95",
+      "query": "What school publishes Encyclopedia Brunoniana?",
+      "original_query": "What school publishes [the Encyclopedia Brunoniana]?",
+      "parent_id": "b628a239",
+      "depth": 1,
+      "dependencies": {
+        "[the Encyclopedia Brunoniana]": "c78e746b"
+      },
+      "depends_on": [
+        "c78e746b"
+      ],
+      "answer": "Brown University Library publishes Encyclopedia Brunoniana.",
+      "reasoning": "The question asks about the publisher of Encyclopedia Brunoniana. I searched the provided documents for information related to this encyclopedia. The document 'Encyclopedia Brunoniana' explicitly states that it was 'Published in 1993 by the Brown University Library'.",
+      "cited_from": "Encyclopedia Brunoniana",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Encyclopedia Brunoniana",
+        "Nordisk familjebok",
+        "The Dune Encyclopedia"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "df75e0ea",
+      "query": "Who founded Brown University Library?",
+      "original_query": "Who founded [the publishing school]?",
+      "parent_id": "b628a239",
+      "depth": 1,
+      "dependencies": {
+        "[the publishing school]": "df62ce95"
+      },
+      "depends_on": [
+        "df62ce95"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "James Manning (minister)",
+        "Encyclopedia Brunoniana",
+        "Winkler Prins",
+        "Great Soviet Encyclopedia",
+        "The Dune Encyclopedia"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "b628a239",
+      "to": "c78e746b",
+      "type": "decomposition"
+    },
+    {
+      "from": "b628a239",
+      "to": "df62ce95",
+      "type": "decomposition"
+    },
+    {
+      "from": "c78e746b",
+      "to": "df62ce95",
+      "type": "dependency"
+    },
+    {
+      "from": "b628a239",
+      "to": "df75e0ea",
+      "type": "decomposition"
+    },
+    {
+      "from": "df62ce95",
+      "to": "df75e0ea",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 1,
+    "dependent_nodes": 2,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sample_index": 35,
+  "example_id": "2hop__11598_11596",
+  "question": "When did the majority of the patents held by the company the Italian patents firm was representing expire?",
+  "gold_answer": "2015",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.24352433753147515,
+  "baseline_answer": "The majority of the US patents administered by Sisvel expired in 2015.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "MP3",
+      "num_docs_in_ablation": 15,
+      "gct_score": 0.05461455556192703,
+      "gct_drop": 0.1889097819695481,
+      "answer": "The provided context does not contain information about an Italian patents firm, the company it was representing, or the expiration dates of any patents held by such a company. Therefore, it is not possible to determine when the majority of those patents expired."
+    },
+    {
+      "index": 2,
+      "removed_doc": "MP3",
+      "num_docs_in_ablation": 15,
+      "gct_score": 0.06127846991620653,
+      "gct_drop": 0.18224586761526862,
+      "answer": "The provided context does not contain information about an Italian patents firm, the company it represented, or the specific expiration dates of the majority of patents held by any particular company."
+    }
+  ]
+}

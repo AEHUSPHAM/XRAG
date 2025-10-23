@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What county was Suzanne Reynolds born in?
+
+├── ✓ Who is Suzanne Reynolds?
+│      → Suzanne Reynolds is a law professor and dean at Wake Forest ...
+└── ✓ What county was Suzanne Reynolds born in?
+       → Suzanne Reynolds was born in Lexington, North Carolina.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

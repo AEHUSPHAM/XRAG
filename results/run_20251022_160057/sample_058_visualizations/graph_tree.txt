@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What county shares a border with the community of Dean, in the province where Chignecto Bay can be found?
+
+├── ✓ In which Canadian province is Chignecto Bay located?
+│      → Chignecto Bay is located between the Canadian provinces of N...
+└── ✗ What county shares a border with the community of Dean, in New Brunswick and Nova Scotia?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

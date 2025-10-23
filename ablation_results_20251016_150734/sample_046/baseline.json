@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__88376_84230",
+  "question": "What is the source of the river where Southern California gets most of its water?",
+  "final_answer": "The source of the Colorado River, which supplies most of Southern California's water, is La Poudre Pass in the Rocky Mountains, Colorado, United States.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Which river supplies most of Southern California's water?",
+      "query": "Which river supplies most of Southern California's water?",
+      "query_for_relevance": "Which river supplies most of Southern California's water?",
+      "retrieved_docs": [
+        {
+          "id": "Water in California",
+          "text": "The Colorado River originates more than 1,000 miles (1,600 km) from California in the Rocky Mountains of Colorado and Wyoming and forms the state's southeastern border in the Mojave Desert. Unlike the other California watersheds, essentially all of the water flowing in the Colorado originates outside the state. The Colorado is a critical source of irrigation and urban water for southern California, providing between 55 and 65 percent of the total supply.",
+          "score": 0.6201171875
+        },
+        {
+          "id": "Water in California",
+          "text": "Rivers of the Lahontan watersheds in eastern California are part of the high desert Great Basin and do not drain to the Pacific. Most of the water is used locally in eastern California and western Nevada for irrigation. The Owens River of the South Lahontan region, however, is a principal source of water for Los Angeles.",
+          "score": 0.60595703125
+        },
+        {
+          "id": "Colorado River",
+          "text": "Colorado River The Colorado River at Horseshoe Bend, Arizona, a few miles below Glen Canyon Dam Countries United States, Mexico States Colorado, Utah, Arizona, Nevada, California, Baja California, Sonora Tributaries - left Fraser River, Blue River, Eagle River, Roaring Fork River, Gunnison River, Dolores River, San Juan River, Little Colorado River, Bill Williams River, Gila River - right Green River, Dirty Devil River, Escalante River, Kanab River, Virgin River, Hardy River Cities Glenwood Springs, CO, Grand Junction, CO, Moab, UT, Page, AZ, Bullhead City, AZ, Lake Havasu City, AZ, Yuma, AZ, San Luis Rio Colorado, SON Source La Poudre Pass - location Rocky Mountains, Colorado, United States - elevation 10,184 ft (3,104 m) - coordinates 40 \u00b0 28 \u2032 20 ''N 105 \u00b0 49 \u2032 34'' W \ufeff / \ufeff 40.47222 \u00b0 N 105.82611 \u00b0 W \ufeff / 40.47222; - 105.82611 Mouth Gulf of California - location Colorado River Delta, Baja California -- Sonora, Mexico - elevation 0 ft (0 m) - coordinates 31 \u00b0 54 \u2032 00 ''N 114 \u00b0 57 \u2032 03'' W \ufeff / \ufeff 31.90000 \u00b0 N 114.95083 \u00b0 W \ufeff / 31.90000; - 114.95083 Coordinates: 31 \u00b0 54 \u2032 00 ''N 114 \u00b0 57 \u2032 03'' W \ufeff / \ufeff 31.90000 \u00b0 N 114.95083 \u00b0 W \ufeff / 31.90000; - 114.95083 Length 1,450 mi (2,334 km) Basin 246,000 sq mi (637,137 km) Discharge for mouth (average virgin flow), max and min at Topock, AZ, 300 mi (480 km) from the mouth - average 22,500 cu ft / s (637 m / s) - max 384,000 cu ft / s (10,900 m / s) - min 422 cu ft / s (12 m / s) Map of the Colorado River basin Wikimedia Commons: Colorado River",
+          "score": 0.56591796875
+        }
+      ],
+      "answer": "The Colorado River supplies between 55 and 65 percent of Southern California's total water supply."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What is the source of that river?",
+      "query": "What is the source of that river?\n\nPrevious context:  The Colorado River supplies between 55 and 65 percent of Southern California's total water supply.",
+      "query_for_relevance": "What is the source of that river?",
+      "retrieved_docs": [
+        {
+          "id": "Water in California",
+          "text": "The Colorado River originates more than 1,000 miles (1,600 km) from California in the Rocky Mountains of Colorado and Wyoming and forms the state's southeastern border in the Mojave Desert. Unlike the other California watersheds, essentially all of the water flowing in the Colorado originates outside the state. The Colorado is a critical source of irrigation and urban water for southern California, providing between 55 and 65 percent of the total supply.",
+          "score": 0.72509765625
+        },
+        {
+          "id": "Colorado River",
+          "text": "Colorado River The Colorado River at Horseshoe Bend, Arizona, a few miles below Glen Canyon Dam Countries United States, Mexico States Colorado, Utah, Arizona, Nevada, California, Baja California, Sonora Tributaries - left Fraser River, Blue River, Eagle River, Roaring Fork River, Gunnison River, Dolores River, San Juan River, Little Colorado River, Bill Williams River, Gila River - right Green River, Dirty Devil River, Escalante River, Kanab River, Virgin River, Hardy River Cities Glenwood Springs, CO, Grand Junction, CO, Moab, UT, Page, AZ, Bullhead City, AZ, Lake Havasu City, AZ, Yuma, AZ, San Luis Rio Colorado, SON Source La Poudre Pass - location Rocky Mountains, Colorado, United States - elevation 10,184 ft (3,104 m) - coordinates 40 \u00b0 28 \u2032 20 ''N 105 \u00b0 49 \u2032 34'' W \ufeff / \ufeff 40.47222 \u00b0 N 105.82611 \u00b0 W \ufeff / 40.47222; - 105.82611 Mouth Gulf of California - location Colorado River Delta, Baja California -- Sonora, Mexico - elevation 0 ft (0 m) - coordinates 31 \u00b0 54 \u2032 00 ''N 114 \u00b0 57 \u2032 03'' W \ufeff / \ufeff 31.90000 \u00b0 N 114.95083 \u00b0 W \ufeff / 31.90000; - 114.95083 Coordinates: 31 \u00b0 54 \u2032 00 ''N 114 \u00b0 57 \u2032 03'' W \ufeff / \ufeff 31.90000 \u00b0 N 114.95083 \u00b0 W \ufeff / 31.90000; - 114.95083 Length 1,450 mi (2,334 km) Basin 246,000 sq mi (637,137 km) Discharge for mouth (average virgin flow), max and min at Topock, AZ, 300 mi (480 km) from the mouth - average 22,500 cu ft / s (637 m / s) - max 384,000 cu ft / s (10,900 m / s) - min 422 cu ft / s (12 m / s) Map of the Colorado River basin Wikimedia Commons: Colorado River",
+          "score": 0.61474609375
+        },
+        {
+          "id": "Water in California",
+          "text": "Rivers of the Lahontan watersheds in eastern California are part of the high desert Great Basin and do not drain to the Pacific. Most of the water is used locally in eastern California and western Nevada for irrigation. The Owens River of the South Lahontan region, however, is a principal source of water for Los Angeles.",
+          "score": 0.54541015625
+        }
+      ],
+      "answer": "The source of the Colorado River is La Poudre Pass in the Rocky Mountains, Colorado, United States."
+    }
+  ],
+  "gct_score": 0.15925300907973566,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6137499809265137,
+      "p_entail": 0.631377100944519,
+      "faithfulness_impact": 0.333984375,
+      "link_score": 0.12942151153559622,
+      "query_used": "Which river supplies most of Southern California's water?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5519823431968689,
+      "p_entail": 0.6609687209129333,
+      "faithfulness_impact": 0.537109375,
+      "link_score": 0.1959606297286592,
+      "query_used": "What is the source of that river?"
+    }
+  ]
+}

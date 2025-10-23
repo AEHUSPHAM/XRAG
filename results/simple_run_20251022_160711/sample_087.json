@@ -1,0 +1,59 @@
+{
+  "example_id": 87,
+  "question": "Who does the artist who popularized dance music as mainstream play in A League of Their Own?",
+  "initial_decomposition": [
+    "Who popularized dance music as mainstream?",
+    "What movie is [the artist who popularized dance music] in A League of Their Own?"
+  ],
+  "gold_answer": "taxi dancer ``All the Way ''Mae Mordabito",
+  "predicted_answer": "There is not enough information to determine who the artist who popularized dance music as mainstream plays in A League of Their Own.",
+  "final_answer_reasoning": "The provided reasoning indicates that while House music and Electronic Dance Music (EDM) gained mainstream popularity in the 1980s and 1990s, the specific artist responsible for this popularization is not definitively identified in a way that links them to the movie 'A League of Their Own'. The second sub-answer explicitly states 'Not enough information' when trying to connect the artist who popularized dance music to the movie. Therefore, a direct answer cannot be provided.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 7.891924858093262,
+  "reasoning_steps": [
+    {
+      "query": "Who popularized dance music as mainstream?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "House music, a genre of electronic dance music, gained mainstream popularity in Europe in the mid-to-late 1980s, with several songs charting in the pop charts. Since the early to mid-1990s, house music has been infused into mainstream pop and dance music globally. Electronic dance music (EDM) also acquired mainstream popularity in Europe in the late 1980s and early 1990s, although its acceptance in the United States was not universal at that time.",
+      "reasoning": "The question asks who popularized dance music as mainstream. Document 'House music' directly addresses the mainstream success of house music, stating it became popular in Europe in the mid-to-late 1980s and has been infused into mainstream pop and dance music worldwide since the early to mid-1990s. Document 'Electronic dance music' further supports this by mentioning that EDM acquired mainstream popularity in Europe in the late 1980s and early 1990s. The document 'Madonna (entertainer)' discusses Madonna's influence on mainstream popular music but does not specifically link her to the popularization of dance music as a genre. Therefore, the information from 'House music' and 'Electronic dance music' is used to answer the question.",
+      "cited_from": [
+        "House music",
+        "Electronic dance music"
+      ],
+      "retrieved_doc_ids": [
+        "House music",
+        "Madonna (entertainer)",
+        "Electronic dance music"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What movie is [the artist who popularized dance music] in A League of Their Own?",
+      "resolved_query": "What movie is the artist who popularized house music in A League of Their Own?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss the origins and popularization of house music and electronic dance music, as well as information about Madonna and Enrique Iglesias. However, none of the documents mention the movie 'A League of Their Own' or any artist associated with it in relation to popularizing house music. Therefore, the information needed to answer the question is not present in the context.",
+      "cited_from": [
+        "House music",
+        "Madonna (entertainer)",
+        "Miami",
+        "Enrique Iglesias",
+        "Electronic dance music"
+      ],
+      "retrieved_doc_ids": [
+        "House music",
+        "Madonna (entertainer)",
+        "Miami",
+        "Enrique Iglesias",
+        "Electronic dance music"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is a staple food in the place that had a lot of contacts during Yuan with the country of the person able to describe the process of evaporation?
+
+├── ✓ Which country's person is able to describe the process of evaporation?
+│      → Wang Chong, a Chinese meteorologist, astronomer, and philoso...
+└── ✓ What is a staple food in China, which had a lot of contacts during Yuan with China?
+       → Sorghum was introduced to China during the Yuan period.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

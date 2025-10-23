@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "7d5b2bf8",
+      "query": "The famous chain of music-themed restaurants opening its first establishment in the British city having the George Inn was founded by who?",
+      "original_query": "The famous chain of music-themed restaurants opening its first establishment in the British city having the George Inn was founded by who?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "6af83f8e",
+        "5cfcff71",
+        "6ae1eb41"
+      ]
+    },
+    {
+      "id": "6af83f8e",
+      "query": "Which British city has the George Inn?",
+      "original_query": "Which British city has the George Inn?",
+      "parent_id": "7d5b2bf8",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The George Inn is located in Southwark, London.",
+      "reasoning": "The question asks which British city has the George Inn. Document Pub mentions 'the George Inn, Southwark, London' as one of the public houses owned by the National Trust. This directly answers the question by specifying the city.",
+      "cited_from": "Pub",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Pub",
+        "Pub",
+        "London"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "5cfcff71",
+      "query": "What is the name of the famous chain of music-themed restaurants?",
+      "original_query": "What is the name of the famous chain of music-themed restaurants?",
+      "parent_id": "7d5b2bf8",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Hard Rock Caf\u00e9 is a famous chain of music-themed restaurants.",
+      "reasoning": "The document 'Isaac Tigrett' mentions the Hard Rock Caf\u00e9 and describes it as a restaurant that combined rock music, memorabilia related to rock 'n' roll, and American cuisine. This description directly answers the question about a famous chain of music-themed restaurants.",
+      "cited_from": "Isaac Tigrett",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Isaac Tigrett",
+        "London",
+        "Twisters"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "6ae1eb41",
+      "query": "Who founded the Hard Rock Caf\u00e9 that opened its first establishment in Southwark, London?",
+      "original_query": "Who founded [the music-themed restaurant chain] that opened its first establishment in [the British city with the George Inn]?",
+      "parent_id": "7d5b2bf8",
+      "depth": 1,
+      "dependencies": {
+        "[the music-themed restaurant chain]": "5cfcff71",
+        "[the British city with the George Inn]": "6af83f8e"
+      },
+      "depends_on": [
+        "5cfcff71",
+        "6af83f8e"
+      ],
+      "answer": "Isaac Tigrett and Peter Morton started the first Hard Rock Caf\u00e9 in London's fashionable Mayfair district on June 14, 1971.",
+      "reasoning": "The question asks about the founder of the Hard Rock Caf\u00e9 that opened its first establishment in Southwark, London. I searched the documents for information about the founding of the Hard Rock Caf\u00e9. Document 'Isaac Tigrett' explicitly states that Isaac Tigrett and Peter Morton started the first Hard Rock Caf\u00e9. While the question mentions Southwark, the document states it opened in London's Mayfair district. However, the core of the question is about the founders of the Hard Rock Caf\u00e9, which is directly answered by this document. Document 'London' mentions the city is home to the first and original Hard Rock Cafe, but doesn't name the founders. Document 'McDonald's Canada' is irrelevant.",
+      "cited_from": "Isaac Tigrett",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Isaac Tigrett",
+        "London",
+        "McDonald's Canada"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "7d5b2bf8",
+      "to": "6af83f8e",
+      "type": "decomposition"
+    },
+    {
+      "from": "7d5b2bf8",
+      "to": "5cfcff71",
+      "type": "decomposition"
+    },
+    {
+      "from": "7d5b2bf8",
+      "to": "6ae1eb41",
+      "type": "decomposition"
+    },
+    {
+      "from": "5cfcff71",
+      "to": "6ae1eb41",
+      "type": "dependency"
+    },
+    {
+      "from": "6af83f8e",
+      "to": "6ae1eb41",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 5
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sample_index": 47,
+  "example_id": "2hop__122993_12945",
+  "question": "When was the university Elizabeth Harwood attended formed?",
+  "gold_answer": "1972",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.009194494141097761,
+  "baseline_answer": "The context does not provide information about what university Elizabeth Harwood attended or when that university was formed.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Elizabeth Harwood",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.0,
+      "gct_drop": 0.009194494141097761,
+      "answer": "The provided context does not contain information about what university Elizabeth Harwood attended, nor when any such university was formed."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Lancashire",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.026593897221280194,
+      "gct_drop": -0.01739940308018243,
+      "answer": "The context does not provide information about what university Elizabeth Harwood attended or when it was formed."
+    }
+  ]
+}

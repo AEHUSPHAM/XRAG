@@ -1,0 +1,20 @@
+{
+  "sample_index": 18,
+  "example_id": "2hop__607476_26791",
+  "question": "Where did the director who provided the lyrics to A Time for Singing attend school?",
+  "gold_answer": "Northwestern's School of Communication",
+  "question_decomposition": [
+    {
+      "id": 607476,
+      "question": "A Time for Singing >> lyrics by",
+      "answer": "Gerald Freedman",
+      "paragraph_support_idx": 13
+    },
+    {
+      "id": 26791,
+      "question": "Where did director #1 attend school?",
+      "answer": "Northwestern's School of Communication",
+      "paragraph_support_idx": 4
+    }
+  ]
+}

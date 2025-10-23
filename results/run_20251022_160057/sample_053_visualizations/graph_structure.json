@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "b1792aa9",
+      "query": "How many countries on the continent of Nikifor Popov's birth does the mediator of the truce ending the Iran-Iraq War recognize?",
+      "original_query": "How many countries on the continent of Nikifor Popov's birth does the mediator of the truce ending the Iran-Iraq War recognize?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "35eb333d",
+        "ee44fa42",
+        "ef1706c5",
+        "e66ecdef",
+        "29f53db2"
+      ]
+    },
+    {
+      "id": "35eb333d",
+      "query": "Who is Nikifor Popov?",
+      "original_query": "Who is Nikifor Popov?",
+      "parent_id": "b1792aa9",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nikifor Popov was a Russian long-distance runner who competed for the Soviet Union in the 1952 Summer Olympics in the 5,000 metres and 10,000 metres. He was 40 years old when he qualified for the Olympics and set Masters M40 World records in both the 5,000 metres and 10,000 metres.",
+      "reasoning": "The question asks to identify Nikifor Popov. Document 'Nikifor Popov' directly provides biographical information about him, including his nationality, sport, participation in the Olympics, and records set. Therefore, this document is sufficient to answer the question.",
+      "cited_from": "Nikifor Popov",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Nikifor Popov",
+        "2003 invasion of Iraq",
+        "Khabarovsk"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "ee44fa42",
+      "query": "What continent is associated with Nikifor Popov's birth in Russia?",
+      "original_query": "What continent is associated with [Nikifor Popov's birth]?",
+      "parent_id": "b1792aa9",
+      "depth": 1,
+      "dependencies": {
+        "[Nikifor Popov's birth]": "35eb333d"
+      },
+      "depends_on": [
+        "35eb333d"
+      ],
+      "answer": "Russia is associated with the continent of Europe.",
+      "reasoning": "The question asks about the continent associated with Russia, where Nikifor Popov was born. The document 'Nikifor Popov' states he was a Russian long-distance runner. While it doesn't explicitly state Russia's continent, general knowledge dictates that Russia is part of Europe. The document 'United Nations Regional Groups' lists the 'Eastern European Group' which includes Russia, confirming its European association.",
+      "cited_from": "Nikifor Popov",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Nikifor Popov",
+        "Southern Europe",
+        "United Nations Regional Groups"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "ef1706c5",
+      "query": "Who was the mediator of the truce ending the Iran-Iraq War?",
+      "original_query": "Who was the mediator of the truce ending the Iran-Iraq War?",
+      "parent_id": "b1792aa9",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "A truce mediated by the UN ended the Iran-Iraq War.",
+      "reasoning": "The question asks about the mediator of the truce that ended the Iran-Iraq War. I scanned the provided documents for keywords like \"Iran-Iraq War\", \"truce\", and \"mediated\". Document Iran explicitly states, \"Subsequently, Khomeini accepted a truce mediated by the UN.\" This directly answers the question by identifying the UN as the mediator.",
+      "cited_from": "Iran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Iran",
+        "Ayesha Gaddafi",
+        "2003 invasion of Iraq"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "e66ecdef",
+      "query": "Which countries are on the continent of Europe?",
+      "original_query": "Which countries are on the continent of [the continent associated with Nikifor Popov's birth]?",
+      "parent_id": "b1792aa9",
+      "depth": 1,
+      "dependencies": {
+        "[the continent associated with Nikifor Popov's birth]": "ee44fa42"
+      },
+      "depends_on": [
+        "ee44fa42"
+      ],
+      "answer": "The provided documents do not list all countries on the continent of Europe. However, the document 'United Nations Regional Groups' mentions the 'Eastern European Group' and the 'Western European and Others Group', implying the existence of countries within Europe.",
+      "reasoning": "I searched for information about countries on the continent of Europe. The document 'United Nations Regional Groups' mentions regional groups that include European countries ('Eastern European Group' and 'Western European and Others Group'), but it does not provide a comprehensive list of all European countries. The other documents do not contain this information.",
+      "cited_from": "United Nations Regional Groups",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "United Nations Regional Groups",
+        "Southern Europe",
+        "Ancient Near East"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "29f53db2",
+      "query": "Does the UN recognize the countries on the continent of Europe?",
+      "original_query": "Does [the mediator of the Iran-Iraq War truce] recognize the countries on [the continent associated with Nikifor Popov's birth]?",
+      "parent_id": "b1792aa9",
+      "depth": 1,
+      "dependencies": {
+        "[the mediator of the Iran-Iraq War truce]": "ef1706c5",
+        "[the continent associated with Nikifor Popov's birth]": "ee44fa42"
+      },
+      "depends_on": [
+        "ef1706c5",
+        "ee44fa42"
+      ],
+      "answer": "The document 'United Nations Regional Groups' implies that the UN recognizes countries on the continent of Europe by listing the 'Eastern European Group' and the 'Western European and Others Group'.",
+      "reasoning": "The question asks if the UN recognizes countries on the continent of Europe. I looked for mentions of the UN and Europe in the provided documents. The 'United Nations Regional Groups' document lists regional groups within the UN, including the 'Eastern European Group' and the 'Western European and Others Group'. The existence of these groups, named after geographical regions, suggests that the UN recognizes countries within those regions, including Europe.",
+      "cited_from": "United Nations Regional Groups",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "United Nations Regional Groups",
+        "Southern Europe",
+        "Ancient Near East"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "b1792aa9",
+      "to": "35eb333d",
+      "type": "decomposition"
+    },
+    {
+      "from": "b1792aa9",
+      "to": "ee44fa42",
+      "type": "decomposition"
+    },
+    {
+      "from": "35eb333d",
+      "to": "ee44fa42",
+      "type": "dependency"
+    },
+    {
+      "from": "b1792aa9",
+      "to": "ef1706c5",
+      "type": "decomposition"
+    },
+    {
+      "from": "b1792aa9",
+      "to": "e66ecdef",
+      "type": "decomposition"
+    },
+    {
+      "from": "ee44fa42",
+      "to": "e66ecdef",
+      "type": "dependency"
+    },
+    {
+      "from": "b1792aa9",
+      "to": "29f53db2",
+      "type": "decomposition"
+    },
+    {
+      "from": "ef1706c5",
+      "to": "29f53db2",
+      "type": "dependency"
+    },
+    {
+      "from": "ee44fa42",
+      "to": "29f53db2",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 6,
+    "leaf_nodes": 5,
+    "failed_nodes": 0,
+    "dependent_nodes": 3,
+    "max_depth": 1,
+    "total_edges": 9
+  }
+}

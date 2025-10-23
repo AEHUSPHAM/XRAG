@@ -1,0 +1,25 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When was Eritrea annexed by the largest troop contributor to the group in which the US and country signing a non-aggression pact with Germany in 1939 became important members?
+
+├── ✓ Which country signed a non-aggression pact with Germany in 1939?
+│      → The Soviet Union signed a non-aggression pact with Germany i...
+├── ✓ Which group included the US and the Soviet Union as important members?
+│      → The Soviet Union, along with the United States, the United K...
+├── ✗ Who was the largest troop contributor to the Big Four of Allied powers in World War II?
+│      → Not enough information
+└── ✗ When was Eritrea annexed by the Soviet Union?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 5
+leaf_nodes: 4
+failed_nodes: 2
+dependent_nodes: 3
+max_depth: 1
+total_edges: 7

@@ -1,0 +1,161 @@
+{
+  "example_id": 78,
+  "question": "When did Britain withdraw from the country where Barbar is located?",
+  "initial_decomposition": [
+    "Where is Barbar located?",
+    "When did Britain withdraw from [the country where Barbar is located]?"
+  ],
+  "gold_answer": "1971",
+  "predicted_answer": "1971",
+  "final_answer_reasoning": "The context directly states 'Britain withdrew from Bahrain in 1971.' The question asks for the year of withdrawal. Therefore, the answer is 1971.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 12.834354877471924,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "3b2fcfcb",
+        "query": "When did Britain withdraw from the country where Barbar is located?",
+        "original_query": "When did Britain withdraw from the country where Barbar is located?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "1fc76e39",
+          "f2ae6109"
+        ]
+      },
+      {
+        "id": "1fc76e39",
+        "query": "Where is Barbar located?",
+        "original_query": "Where is Barbar located?",
+        "parent_id": "3b2fcfcb",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Currency transaction report",
+          "United Kingdom",
+          "Cameroon",
+          "British Empire",
+          "Rocketship X-M"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "f2ae6109",
+        "query": "When did Britain withdraw from the country where Barbar is located?",
+        "original_query": "When did Britain withdraw from [the country where Barbar is located]?",
+        "parent_id": "3b2fcfcb",
+        "depth": 1,
+        "dependencies": {
+          "[the country where Barbar is located]": "1fc76e39"
+        },
+        "depends_on": [
+          "1fc76e39"
+        ],
+        "answer": "Britain withdrew from Bahrain in 1971.",
+        "reasoning": "The question asks about Britain's withdrawal from the country where Barbar is located. The first document states that Barbar is a village in Bahrain. The last document mentions that Britain withdrew from Bahrain in 1971. Therefore, by combining information from these two documents, I can answer the question.",
+        "cited_from": "British Empire",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Barbar, Bahrain",
+          "British Empire",
+          "British Empire",
+          "British Empire",
+          "British Empire"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "3b2fcfcb",
+        "to": "1fc76e39",
+        "type": "decomposition"
+      },
+      {
+        "from": "3b2fcfcb",
+        "to": "f2ae6109",
+        "type": "decomposition"
+      },
+      {
+        "from": "1fc76e39",
+        "to": "f2ae6109",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Where is Barbar located?",
+      "original_query": "Where is Barbar located?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Currency transaction report",
+        "United Kingdom",
+        "Cameroon",
+        "British Empire",
+        "Rocketship X-M"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did Britain withdraw from the country where Barbar is located?",
+      "original_query": "When did Britain withdraw from [the country where Barbar is located]?",
+      "dependencies": {
+        "[the country where Barbar is located]": "1fc76e39"
+      },
+      "depends_on": [
+        "1fc76e39"
+      ],
+      "answer": "Britain withdrew from Bahrain in 1971.",
+      "reasoning": "The question asks about Britain's withdrawal from the country where Barbar is located. The first document states that Barbar is a village in Bahrain. The last document mentions that Britain withdrew from Bahrain in 1971. Therefore, by combining information from these two documents, I can answer the question.",
+      "cited_from": "British Empire",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Barbar, Bahrain",
+        "British Empire",
+        "British Empire",
+        "British Empire",
+        "British Empire"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

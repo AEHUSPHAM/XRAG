@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "1b5174d0",
+      "query": "Who is the General Treasurer of Providence Plantations, and the state that was founded by the individual, who started the first Baptist group in what is now the United States?",
+      "original_query": "Who is the General Treasurer of Providence Plantations, and the state that was founded by the individual, who started the first Baptist group in what is now the United States?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "14e69a25",
+        "99929789"
+      ]
+    },
+    {
+      "id": "14e69a25",
+      "query": "Who founded Providence Plantations and started the first Baptist group in what is now the United States?",
+      "original_query": "Who founded Providence Plantations and started the first Baptist group in what is now the United States?",
+      "parent_id": "1b5174d0",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Roger Williams founded the First Baptist Church of Providence, Rhode Island, in 1638, which is recognized as the oldest Baptist church congregation in the United States.",
+      "reasoning": "The question asks who founded Providence Plantations and started the first Baptist group in the United States. I looked for information about the founding of the first Baptist church and the founder. Document 'First Baptist Church in America' explicitly states that the First Baptist Church of Providence, Rhode Island, is the oldest Baptist church congregation in the United States, founded by Roger Williams in Providence, Rhode Island in 1638. This document directly answers both parts of the question.",
+      "cited_from": "First Baptist Church in America",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "First Baptist Church in America",
+        "Baptists",
+        "Baptists"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "99929789",
+      "query": "Who is the General Treasurer of Providence Plantations, and what is Roger Williams' full name?",
+      "original_query": "Who is the General Treasurer of Providence Plantations, and what is [the founder's] full name?",
+      "parent_id": "1b5174d0",
+      "depth": 1,
+      "dependencies": {
+        "[the founder's]": "14e69a25"
+      },
+      "depends_on": [
+        "14e69a25"
+      ],
+      "answer": "The provided documents do not contain information about the General Treasurer of Providence Plantations. Roger Williams' full name is Roger Williams.",
+      "reasoning": "I searched the documents for 'General Treasurer of Providence Plantations' but found no relevant information. I then searched for 'Roger Williams' full name' and found it in the document 'Separation of church and state in the United States'.",
+      "cited_from": "Separation of church and state in the United States",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Seth Magaziner",
+        "Daniel Hale Williams",
+        "Separation of church and state in the United States"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "1b5174d0",
+      "to": "14e69a25",
+      "type": "decomposition"
+    },
+    {
+      "from": "1b5174d0",
+      "to": "99929789",
+      "type": "decomposition"
+    },
+    {
+      "from": "14e69a25",
+      "to": "99929789",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

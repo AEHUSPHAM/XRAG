@@ -1,0 +1,74 @@
+{
+  "example_id": 45,
+  "question": "Who was the president of the U.S. immediately following the conflict in which the 55th Infantry Division from the district where North Meols is located participated?",
+  "initial_decomposition": [
+    "In which conflict did the 55th Infantry Division from the district where North Meols is located participate?",
+    "Who was the president of the U.S. immediately following [the conflict identified]?",
+    "What is the district where North Meols is located?"
+  ],
+  "gold_answer": "Thomas Woodrow Wilson",
+  "predicted_answer": "Harry S. Truman was the president of the U.S. immediately following World War II, the conflict in which the 55th Infantry Division from West Lancashire (the district where North Meols is located) participated.",
+  "final_answer_reasoning": "The reasoning process first identified the conflict in which the 55th Infantry Division from North Meols participated. North Meols is located in West Lancashire, and the 55th (West Lancashire) Infantry Division participated in World War II. Next, it determined who was the U.S. president immediately following World War II, which was Harry S. Truman. Therefore, combining these pieces of information directly answers the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 7.421052932739258,
+  "reasoning_steps": [
+    {
+      "query": "In which conflict did the 55th Infantry Division from the district where North Meols is located participate?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The 55th (West Lancashire) Infantry Division participated in World War II.",
+      "reasoning": "The sub-query asks about a conflict involving the 55th Infantry Division from the district where North Meols is located. Document 'North Meols' states that North Meols is in the West Lancashire district. Document '199th (Manchester) Brigade' mentions that the 199th Infantry Brigade served with the 55th (West Lancashire) Infantry Division until August 1944 during World War II. Therefore, the 55th (West Lancashire) Infantry Division participated in World War II.",
+      "cited_from": [
+        "North Meols",
+        "199th (Manchester) Brigade"
+      ],
+      "retrieved_doc_ids": [
+        "North Meols",
+        "Battle of Taejon",
+        "Normandy landings",
+        "199th (Manchester) Brigade",
+        "20th Infantry Division (India)"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "Who was the president of the U.S. immediately following [the conflict identified]?",
+      "resolved_query": "Who was the president of the U.S. immediately following World War II?",
+      "dependencies": {},
+      "answer": "Harry S. Truman was the president of the U.S. immediately following World War II.",
+      "reasoning": "The \"Harry S. Truman\" document states that he was the 33rd President of the United States and was in office from April 12, 1945, to January 20, 1953. World War II concluded in 1945. Therefore, Truman was the president immediately following the war. The \"Woodrow Wilson\" document mentions he led the U.S. during World War I, which is a different conflict.",
+      "cited_from": [
+        "Harry S. Truman",
+        "Woodrow Wilson"
+      ],
+      "retrieved_doc_ids": [
+        "Woodrow Wilson",
+        "Harry S. Truman",
+        "First Bank of the United States"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the district where North Meols is located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "West Lancashire",
+      "reasoning": "The document 'North Meols' explicitly states that North Meols is a civil parish and electoral ward in the West Lancashire district of Lancashire, England.",
+      "cited_from": [
+        "North Meols"
+      ],
+      "retrieved_doc_ids": [
+        "North Meols",
+        "Otterbein, Baltimore",
+        "Cross Timbers State Park"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

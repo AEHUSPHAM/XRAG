@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How many records has the performer of Rust in Peace Live sold worldwide?
+
+├── ✓ Who is the performer of Rust in Peace Live?
+│      → The performer of Rust in Peace Live is the American heavy me...
+└── ✓ How many records has Megadeth sold worldwide?
+       → Megadeth has sold over 38 million records worldwide.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

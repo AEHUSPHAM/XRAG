@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What date was the start of the season of Grey's Anatomy where Eric died?
+
+├── ✓ In which season of Grey's Anatomy did the character Eric die?
+│      → The character Eric Dane, who portrayed Mark Sloan, died in t...
+└── ✗ What was the premiere date of [the season Eric died in]?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 0
+max_depth: 1
+total_edges: 2

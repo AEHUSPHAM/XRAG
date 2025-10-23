@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__446183_21489",
+  "question": "In what year was the author of The Insider's Guide to the Colleges established?",
+  "removed_document_id": "The Insider's Guide to the Colleges",
+  "removed_document_title": "The Insider's Guide to the Colleges",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The year in which the author of \"The Insider's Guide to the Colleges\" was established cannot be determined from the provided context.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the author of \"The Insider's Guide to the Colleges\"?",
+      "query": "Who is the author of \"The Insider's Guide to the Colleges\"?",
+      "query_for_relevance": "Who is the author of \"The Insider's Guide to the Colleges\"?",
+      "retrieved_docs": [
+        {
+          "id": "Joe Leydon",
+          "text": "Joseph Patrick Michael \"Joe\" Leydon (born August 22, 1952) is an American film critic and historian. A critic and correspondent for \"Variety\" since 1990, he is the author of \"Joe Leydon's Guide to Essential Movies You Must See\" (Michael Wiese Productions), and was a contributing critic for \"Leonard Maltin's Movie Guide\". He is also a founding member of Houston Film Critics Society and a senior writer for \"Cowboys & Indians Magazine\". Since 2001, Leydon has been an instructor at Houston Community College and the Jack J. Valenti School of Communication at University of Houston.",
+          "score": 0.454833984375
+        },
+        {
+          "id": "Journal of Diversity in Higher Education",
+          "text": "The Journal of Diversity in Higher Education is a peer-reviewed academic journal published by the American Psychological Association on behalf of the National Association of Diversity Officers in Higher Education. The journal, established in 2008, \"offers research findings, theory, and promising practices to help guide the efforts of institutions of higher education in the pursuit of inclusive excellence.\" The current editor-in-chief is Kimberly A. Griffin of the University of Maryland, College Park.",
+          "score": 0.43896484375
+        },
+        {
+          "id": "Derek Croxton",
+          "text": "Derek Croxton is an American academic specialized in history. He authored several articles on military and diplomatic aspects of the Thirty Years' War. Croxton wrote \"\". He also worked as Adjunct Professor at Madonna College and has taught at Ohio State University and at Columbus State Community College.",
+          "score": 0.402099609375
+        }
+      ],
+      "answer": "The provided context does not contain information about the author of \"The Insider's Guide to the Colleges\"."
+    },
+    {
+      "hop": 2,
+      "subquestion": "In what year was that author born?",
+      "query": "In what year was that author born?\n\nPrevious context:  The provided context does not contain information about the author of \"The Insider's Guide to the Colleges\".",
+      "query_for_relevance": "In what year was that author born?",
+      "retrieved_docs": [
+        {
+          "id": "Journal of Diversity in Higher Education",
+          "text": "The Journal of Diversity in Higher Education is a peer-reviewed academic journal published by the American Psychological Association on behalf of the National Association of Diversity Officers in Higher Education. The journal, established in 2008, \"offers research findings, theory, and promising practices to help guide the efforts of institutions of higher education in the pursuit of inclusive excellence.\" The current editor-in-chief is Kimberly A. Griffin of the University of Maryland, College Park.",
+          "score": 0.406982421875
+        },
+        {
+          "id": "Derek Croxton",
+          "text": "Derek Croxton is an American academic specialized in history. He authored several articles on military and diplomatic aspects of the Thirty Years' War. Croxton wrote \"\". He also worked as Adjunct Professor at Madonna College and has taught at Ohio State University and at Columbus State Community College.",
+          "score": 0.398193359375
+        },
+        {
+          "id": "Joe Leydon",
+          "text": "Joseph Patrick Michael \"Joe\" Leydon (born August 22, 1952) is an American film critic and historian. A critic and correspondent for \"Variety\" since 1990, he is the author of \"Joe Leydon's Guide to Essential Movies You Must See\" (Michael Wiese Productions), and was a contributing critic for \"Leonard Maltin's Movie Guide\". He is also a founding member of Houston Film Critics Society and a senior writer for \"Cowboys & Indians Magazine\". Since 2001, Leydon has been an instructor at Houston Community College and the Jack J. Valenti School of Communication at University of Houston.",
+          "score": 0.384033203125
+        }
+      ],
+      "answer": "The provided context does not contain information about the birth year of the author of \"The Insider's Guide to the Colleges\"."
+    }
+  ],
+  "gct_score": 0.00637199450955489,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4932970603307088,
+      "p_entail": 0.978653073310852,
+      "faithfulness_impact": 0.0009765625,
+      "link_score": 0.00047145183998814155,
+      "query_used": "Who is the author of \"The Insider's Guide to the Colleges\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.3958154320716858,
+      "p_entail": 0.9480971097946167,
+      "faithfulness_impact": 0.2294921875,
+      "link_score": 0.0861218699047159,
+      "query_used": "In what year was that author born?"
+    }
+  ]
+}

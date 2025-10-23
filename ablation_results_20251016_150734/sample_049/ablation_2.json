@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__159330_466510",
+  "question": "Who is the spouse of one of the artist who have had concerts in the stadium?",
+  "removed_document_id": "KCOM Stadium",
+  "removed_document_title": "KCOM Stadium",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about the spouse of any artist who has had concerts in the stadium.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What concerts have been held in the stadium?",
+      "query": "What concerts have been held in the stadium?",
+      "query_for_relevance": "What concerts have been held in the stadium?",
+      "retrieved_docs": [
+        {
+          "id": "Nissan Stadium",
+          "text": "Nissan Stadium is a multi-purpose stadium in Nashville, Tennessee, United States, owned by the Metropolitan Government of Nashville and Davidson County. It is primarily used for football and is the home field of the Tennessee Titans of the National Football League (NFL) and the Tennessee State Tigers of Tennessee State University. The stadium is also the site of the Franklin American Mortgage Music City Bowl, a postseason college football bowl game played each December, and is occasionally used as a venue for soccer matches. Nissan Stadium is used for large concerts, such as the CMA Music Festival nightly concerts which take place for four days every June. Facilities are included to enable the stadium to host other public events, meetings, parties, and gatherings.",
+          "score": 0.60498046875
+        },
+        {
+          "id": "Yankee Stadium",
+          "text": "Yankee Stadium is a stadium located in the Concourse section of the Bronx, a borough of New York City. It serves as the home ballpark for the New York Yankees of Major League Baseball (MLB). The $2.3 billion stadium, built with $1.2 billion in public subsidies, replaced the original Yankee Stadium in 2009. It is located one block north of the original, on the 24 - acre former site of Macombs Dam Park; the 8 - acre site of the original stadium is now a public park called Heritage Field. The stadium incorporates replicas of some design elements from the original Yankee Stadium, and like its predecessor, it has hosted additional events, including college football games, soccer matches, two outdoor NHL games, and concerts. Although Yankee Stadium's construction began in August 2006, the project spanned many years and faced many controversies, including the high public cost and the loss of public parkland. The overall price tag makes the new Yankee Stadium the most expensive stadium ever built. It is also the home park for New York City FC of Major League Soccer (MLS).",
+          "score": 0.5712890625
+        },
+        {
+          "id": "Live at Shea Stadium: The Concert",
+          "text": "Live at Shea Stadium: The Concert is a CD and DVD music compilation of songs performed by American singer / songwriter Billy Joel during two concerts at Shea Stadium in New York City on July 16 and 18 of 2008. It was released on March 8, 2011. The film was produced by Jon Small, Joel's former bandmate in the 1960s groups The Hassles and Attila.",
+          "score": 0.568359375
+        }
+      ],
+      "answer": "The CMA Music Festival nightly concerts have been held at Nissan Stadium, and Billy Joel concerts were held at Shea Stadium."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which artists performed at these concerts?",
+      "query": "Which artists performed at these concerts?\n\nPrevious context:  The CMA Music Festival nightly concerts have been held at Nissan Stadium, and Billy Joel concerts were held at Shea Stadium.",
+      "query_for_relevance": "Which artists performed at these concerts?",
+      "retrieved_docs": [
+        {
+          "id": "Live at Shea Stadium: The Concert",
+          "text": "Live at Shea Stadium: The Concert is a CD and DVD music compilation of songs performed by American singer / songwriter Billy Joel during two concerts at Shea Stadium in New York City on July 16 and 18 of 2008. It was released on March 8, 2011. The film was produced by Jon Small, Joel's former bandmate in the 1960s groups The Hassles and Attila.",
+          "score": 0.6787109375
+        },
+        {
+          "id": "Nissan Stadium",
+          "text": "Nissan Stadium is a multi-purpose stadium in Nashville, Tennessee, United States, owned by the Metropolitan Government of Nashville and Davidson County. It is primarily used for football and is the home field of the Tennessee Titans of the National Football League (NFL) and the Tennessee State Tigers of Tennessee State University. The stadium is also the site of the Franklin American Mortgage Music City Bowl, a postseason college football bowl game played each December, and is occasionally used as a venue for soccer matches. Nissan Stadium is used for large concerts, such as the CMA Music Festival nightly concerts which take place for four days every June. Facilities are included to enable the stadium to host other public events, meetings, parties, and gatherings.",
+          "score": 0.6044921875
+        },
+        {
+          "id": "Live Aid",
+          "text": "Live Aid was a dual-venue benefit concert held on Saturday 13 July 1985, and an ongoing music-based fundraising initiative. The original event was organised by Bob Geldof and Midge Ure to raise funds for relief of the ongoing Ethiopian famine. Billed as the \"global jukebox\", the event was held simultaneously at Wembley Stadium in London, England, United Kingdom (attended by 72,000 people) and John F. Kennedy Stadium in Philadelphia, Pennsylvania, United States (attended by about 100,000 people).",
+          "score": 0.44580078125
+        }
+      ],
+      "answer": "Billy Joel performed at Shea Stadium, but the specific artists who performed at the CMA Music Festival nightly concerts at Nissan Stadium are not mentioned in the provided context."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who is the spouse of each of these artists?",
+      "query": "Who is the spouse of each of these artists?\n\nPrevious context:  The CMA Music Festival nightly concerts have been held at Nissan Stadium, and Billy Joel concerts were held at Shea Stadium. Billy Joel performed at Shea Stadium, but the specific artists who performed at the CMA Music Festival nightly concerts at Nissan Stadium are not mentioned in the provided context.",
+      "query_for_relevance": "Who is the spouse of each of these artists?",
+      "retrieved_docs": [
+        {
+          "id": "Live at Shea Stadium: The Concert",
+          "text": "Live at Shea Stadium: The Concert is a CD and DVD music compilation of songs performed by American singer / songwriter Billy Joel during two concerts at Shea Stadium in New York City on July 16 and 18 of 2008. It was released on March 8, 2011. The film was produced by Jon Small, Joel's former bandmate in the 1960s groups The Hassles and Attila.",
+          "score": 0.66064453125
+        },
+        {
+          "id": "Nissan Stadium",
+          "text": "Nissan Stadium is a multi-purpose stadium in Nashville, Tennessee, United States, owned by the Metropolitan Government of Nashville and Davidson County. It is primarily used for football and is the home field of the Tennessee Titans of the National Football League (NFL) and the Tennessee State Tigers of Tennessee State University. The stadium is also the site of the Franklin American Mortgage Music City Bowl, a postseason college football bowl game played each December, and is occasionally used as a venue for soccer matches. Nissan Stadium is used for large concerts, such as the CMA Music Festival nightly concerts which take place for four days every June. Facilities are included to enable the stadium to host other public events, meetings, parties, and gatherings.",
+          "score": 0.580078125
+        },
+        {
+          "id": "Canadian Open (tennis)",
+          "text": "The events alternate from year to year between the cities of Montreal and Toronto. Since 1980 in odd - numbered years the men's tournament is held in Montreal, while the women's tournament is held in Toronto, and vice versa in even - numbered years. Before 2011, they were held during separate weeks in the July -- August period, now the two competitions are held during the same week in August. The Toronto tournament is held at the Aviva Centre and the Montreal tournament is held at the IGA Stadium.",
+          "score": 0.486083984375
+        }
+      ],
+      "answer": "The provided context does not contain information about the spouse of Billy Joel or any other artists."
+    }
+  ],
+  "gct_score": 0.1743308238797517,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6029941240946451,
+      "p_entail": 0.993787944316864,
+      "faithfulness_impact": 0.5390625,
+      "link_score": 0.32303228187751887,
+      "query_used": "What concerts have been held in the stadium?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5274468163649241,
+      "p_entail": 0.9937490224838257,
+      "faithfulness_impact": 0.482421875,
+      "link_score": 0.2528613091195073,
+      "query_used": "Which artists performed at these concerts?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.3116594652334849,
+      "p_entail": 0.9866431951522827,
+      "faithfulness_impact": 0.2109375,
+      "link_score": 0.06486258316867398,
+      "query_used": "Who is the spouse of each of these artists?"
+    }
+  ]
+}

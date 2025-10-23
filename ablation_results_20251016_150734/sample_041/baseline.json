@@ -1,0 +1,140 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__94680_446437",
+  "question": "What languages can the star of Accident on Hill Road speak, write or sign?",
+  "final_answer": "Farooq Sheikh, one of the main stars of \"Accident on Hill Road,\" can speak Hindi. There is no information provided about what languages he can write or sign.",
+  "num_hops": 4,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who is the main star of the movie \"Accident on Hill Road\"?",
+      "query": "Who is the main star of the movie \"Accident on Hill Road\"?",
+      "query_for_relevance": "Who is the main star of the movie \"Accident on Hill Road\"?",
+      "retrieved_docs": [
+        {
+          "id": "Accident on Hill Road",
+          "text": "Accident on Hill Road is a 2009 Bollywood film, directed by Mahesh Nair and produced by Nari Hira, starring Farooq Sheikh, Abhimanyu Singh, Celina Jaitly. The film is an authorised remake of the 2007 American film \"Stuck\", which is based on the true story of Chante Mallard.",
+          "score": 0.7099609375
+        },
+        {
+          "id": "Navarathinam",
+          "text": "Navarathinam (), is a 1977 Indian Tamil-language action road film, written and directed by A. P. Nagarajan, starring M. G. Ramachandran in the lead role, Latha, Jayachitra, Zarina Wahab and others enacting supporting roles.",
+          "score": 0.43798828125
+        },
+        {
+          "id": "Casanova Brown",
+          "text": "Casanova Brown is a 1944 American romantic comedy film directed by Sam Wood, written by Nunnally Johnson, and starring Gary Cooper, Teresa Wright, and Frank Morgan. The film had its world premiere in western France after the Allies had liberated those territories following the D-Day Invasion. The film is based on the 1927 novel \"An Unmarried Father\" by Floyd Dell and the 1928 play \"Little Accident\" by Dell and Thomas Mitchell, which had been previously filmed by Universal Pictures in 1930 as \"The Little Accident\" and in 1939 as \"Little Accident\".",
+          "score": 0.402099609375
+        }
+      ],
+      "answer": "The main stars of the movie \"Accident on Hill Road\" are Farooq Sheikh, Abhimanyu Singh, and Celina Jaitly."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What languages can this person speak?",
+      "query": "What languages can this person speak?\n\nPrevious context:  The main stars of the movie \"Accident on Hill Road\" are Farooq Sheikh, Abhimanyu Singh, and Celina Jaitly.",
+      "query_for_relevance": "What languages can this person speak?",
+      "retrieved_docs": [
+        {
+          "id": "Accident on Hill Road",
+          "text": "Accident on Hill Road is a 2009 Bollywood film, directed by Mahesh Nair and produced by Nari Hira, starring Farooq Sheikh, Abhimanyu Singh, Celina Jaitly. The film is an authorised remake of the 2007 American film \"Stuck\", which is based on the true story of Chante Mallard.",
+          "score": 0.6875
+        },
+        {
+          "id": "Navarathinam",
+          "text": "Navarathinam (), is a 1977 Indian Tamil-language action road film, written and directed by A. P. Nagarajan, starring M. G. Ramachandran in the lead role, Latha, Jayachitra, Zarina Wahab and others enacting supporting roles.",
+          "score": 0.455322265625
+        },
+        {
+          "id": "Katha (1983 film)",
+          "text": "Katha (English: Story) is a 1983 Hindi film by Sai Paranjpye featuring Naseeruddin Shah, Farooq Shaikh and Deepti Naval in the main roles. The film is about the daily lives of people living in a Mumbai \"chawl\". The story is based on S.G. Sathye's Marathi play \"Sasa aani Kasav\" (Hare and Tortoise), which was also adapted into the 1988 movie \"Mukunthetta Sumitra Vilikkunnu\".",
+          "score": 0.4384765625
+        }
+      ],
+      "answer": "Farooq Sheikh can speak Hindi."
+    },
+    {
+      "hop": 3,
+      "subquestion": "What languages can this person write?",
+      "query": "What languages can this person write?\n\nPrevious context:  The main stars of the movie \"Accident on Hill Road\" are Farooq Sheikh, Abhimanyu Singh, and Celina Jaitly. Farooq Sheikh can speak Hindi.",
+      "query_for_relevance": "What languages can this person write?",
+      "retrieved_docs": [
+        {
+          "id": "Accident on Hill Road",
+          "text": "Accident on Hill Road is a 2009 Bollywood film, directed by Mahesh Nair and produced by Nari Hira, starring Farooq Sheikh, Abhimanyu Singh, Celina Jaitly. The film is an authorised remake of the 2007 American film \"Stuck\", which is based on the true story of Chante Mallard.",
+          "score": 0.68505859375
+        },
+        {
+          "id": "Katha (1983 film)",
+          "text": "Katha (English: Story) is a 1983 Hindi film by Sai Paranjpye featuring Naseeruddin Shah, Farooq Shaikh and Deepti Naval in the main roles. The film is about the daily lives of people living in a Mumbai \"chawl\". The story is based on S.G. Sathye's Marathi play \"Sasa aani Kasav\" (Hare and Tortoise), which was also adapted into the 1988 movie \"Mukunthetta Sumitra Vilikkunnu\".",
+          "score": 0.441650390625
+        },
+        {
+          "id": "Navarathinam",
+          "text": "Navarathinam (), is a 1977 Indian Tamil-language action road film, written and directed by A. P. Nagarajan, starring M. G. Ramachandran in the lead role, Latha, Jayachitra, Zarina Wahab and others enacting supporting roles.",
+          "score": 0.437255859375
+        }
+      ],
+      "answer": "Based on the provided context, there is no information about what languages Farooq Sheikh can write."
+    },
+    {
+      "hop": 4,
+      "subquestion": "What languages can this person sign?",
+      "query": "What languages can this person sign?\n\nPrevious context:  The main stars of the movie \"Accident on Hill Road\" are Farooq Sheikh, Abhimanyu Singh, and Celina Jaitly. Farooq Sheikh can speak Hindi. Based on the provided context, there is no information about what languages Farooq Sheikh can write.",
+      "query_for_relevance": "What languages can this person sign?",
+      "retrieved_docs": [
+        {
+          "id": "Accident on Hill Road",
+          "text": "Accident on Hill Road is a 2009 Bollywood film, directed by Mahesh Nair and produced by Nari Hira, starring Farooq Sheikh, Abhimanyu Singh, Celina Jaitly. The film is an authorised remake of the 2007 American film \"Stuck\", which is based on the true story of Chante Mallard.",
+          "score": 0.63330078125
+        },
+        {
+          "id": "Navarathinam",
+          "text": "Navarathinam (), is a 1977 Indian Tamil-language action road film, written and directed by A. P. Nagarajan, starring M. G. Ramachandran in the lead role, Latha, Jayachitra, Zarina Wahab and others enacting supporting roles.",
+          "score": 0.410888671875
+        },
+        {
+          "id": "Katha (1983 film)",
+          "text": "Katha (English: Story) is a 1983 Hindi film by Sai Paranjpye featuring Naseeruddin Shah, Farooq Shaikh and Deepti Naval in the main roles. The film is about the daily lives of people living in a Mumbai \"chawl\". The story is based on S.G. Sathye's Marathi play \"Sasa aani Kasav\" (Hare and Tortoise), which was also adapted into the 1988 movie \"Mukunthetta Sumitra Vilikkunnu\".",
+          "score": 0.4091796875
+        }
+      ],
+      "answer": "Based on the provided context, there is no information about what languages Farooq Sheikh can sign."
+    }
+  ],
+  "gct_score": 0.07443518951669544,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5553563435872396,
+      "p_entail": 0.9942106008529663,
+      "faithfulness_impact": 0.38818359375,
+      "link_score": 0.21433214131644232,
+      "query_used": "Who is the main star of the movie \"Accident on Hill Road\"?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.37467868129412335,
+      "p_entail": 0.9220629930496216,
+      "faithfulness_impact": 0.515625,
+      "link_score": 0.1781367566890027,
+      "query_used": "What languages can this person speak?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.3571814000606537,
+      "p_entail": 0.28138455748558044,
+      "faithfulness_impact": 0.24169921875,
+      "link_score": 0.02429205978910294,
+      "query_used": "What languages can this person write?"
+    },
+    {
+      "hop": 4,
+      "p_rel": 0.33527689178784686,
+      "p_entail": 0.43385881185531616,
+      "faithfulness_impact": 0.2275390625,
+      "link_score": 0.03309847685729799,
+      "query_used": "What languages can this person sign?"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the mother of the singer of Just Like?
+
+├── ✓ Who is the singer of the song 'Just Like'?
+│      → Marvin Gaye recorded the song 'Just Like' in 1978.
+└── ✓ Who is the mother of Marvin Gaye?
+       → Marvin Gaye's mother was Alberta Gay (née Cooper).
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

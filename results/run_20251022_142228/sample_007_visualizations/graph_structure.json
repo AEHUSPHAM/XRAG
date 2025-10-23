@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "d69c2025",
+      "query": "Who founded the publisher of Journal of Bisexuality?",
+      "original_query": "Who founded the publisher of Journal of Bisexuality?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "97c09441",
+        "5e9d30f6"
+      ]
+    },
+    {
+      "id": "97c09441",
+      "query": "What is the publisher of the Journal of Bisexuality?",
+      "original_query": "What is the publisher of the Journal of Bisexuality?",
+      "parent_id": "d69c2025",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Journal of Bisexuality is published by the Taylor & Francis Group under the Routledge imprint.",
+      "reasoning": "I searched the provided documents for information about the publisher of the 'Journal of Bisexuality'. The document titled 'Journal of Bisexuality' explicitly states that it is 'published quarterly by the Taylor & Francis Group under the Routledge imprint'.",
+      "cited_from": "Journal of Bisexuality",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "5e9d30f6",
+      "query": "Who founded the Journal of Bisexuality?",
+      "original_query": "Who founded #1?",
+      "parent_id": "d69c2025",
+      "depth": 1,
+      "dependencies": {
+        "#1": "97c09441"
+      },
+      "depends_on": [
+        "97c09441"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "d69c2025",
+      "to": "97c09441",
+      "type": "decomposition"
+    },
+    {
+      "from": "d69c2025",
+      "to": "5e9d30f6",
+      "type": "decomposition"
+    },
+    {
+      "from": "97c09441",
+      "to": "5e9d30f6",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

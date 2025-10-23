@@ -1,0 +1,54 @@
+{
+  "example_id": 89,
+  "question": "Who is the mother of the singer of Just Like?",
+  "initial_decomposition": [
+    "Who is the singer of the song 'Just Like'?",
+    "Who is the mother of [the singer of 'Just Like']?"
+  ],
+  "gold_answer": "Alberta Gay",
+  "predicted_answer": "Alberta Gay (n\u00e9e Cooper) is the mother of Marvin Gaye, the singer of 'Just Like'.",
+  "final_answer_reasoning": "The original question asks for the mother of the singer of 'Just Like'. The first sub-question identified Marvin Gaye as the singer of 'Just Like'. The second sub-question identified Alberta Gay (n\u00e9e Cooper) as the mother of Marvin Gaye. By combining these two pieces of information, we can directly answer the original question.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.4430999755859375,
+  "reasoning_steps": [
+    {
+      "query": "Who is the singer of the song 'Just Like'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Marvin Gaye",
+      "reasoning": "The document 'Just Like' explicitly states that 'Just Like' is a song recorded by Marvin Gaye.",
+      "cited_from": [
+        "Just Like"
+      ],
+      "retrieved_doc_ids": [
+        "Just Like",
+        "On a Day Like Today (song)",
+        "I Wan'na Be like You (The Monkey Song)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the mother of [the singer of 'Just Like']?",
+      "resolved_query": "Who is the mother of Marvin Gaye?",
+      "dependencies": {
+        "step_1": "Who is the singer of the song 'Just Like'?"
+      },
+      "answer": "Alberta Gay (n\u00e9e Cooper)",
+      "reasoning": "The document 'Marvin Gaye' states that Marvin Gaye was born to church minister Marvin Gay Sr. and domestic worker Alberta Gay (n\u00e9e Cooper). Therefore, Alberta Gay is his mother.",
+      "cited_from": [
+        "Marvin Gaye"
+      ],
+      "retrieved_doc_ids": [
+        "Marvin Gaye",
+        "Jane Wyatt",
+        "Just Like"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

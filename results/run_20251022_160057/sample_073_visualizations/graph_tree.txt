@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: The famous chain of music-themed restaurants opening its first establishment in the British city having the George Inn was founded by who?
+
+├── ✓ Which British city has the George Inn?
+│      → The George Inn is located in Southwark, London.
+├── ✓ What is the name of the famous chain of music-themed restaurants?
+│      → The Hard Rock Café is a famous chain of music-themed restaur...
+└── ✓ Who founded the Hard Rock Café that opened its first establishment in Southwark, London?
+       → Isaac Tigrett and Peter Morton started the first Hard Rock C...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 5

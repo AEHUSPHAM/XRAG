@@ -1,0 +1,25 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the composer of Rhapsody No. 1, named after and inspired by the county where Alfred Seaman was born?
+
+├── ✓ Who is Alfred Seaman?
+│      → Alfred Seaman was born in Norfolk in 1844. He started his ca...
+├── ✓ What county was Alfred Seaman born in?
+│      → Alfred Seaman was born in Norfolk.
+├── ✓ What is the name of Rhapsody No. 1, which is named after and inspired by the county Norfolk?
+│      → The Norfolk Rhapsodies are three orchestral rhapsodies by Ra...
+└── ✓ Who is the composer of The Norfolk Rhapsodies, which are three orchestral rhapsodies by Ralph Vaughan Williams, drafted in 1905–06, based on folk songs Vaughan Williams had collected in the English county of Norfolk, in particular the fishing port of King's Lynn in January 1905, with only the first rhapsody surviving in its entirety, having been revised by the composer in 1914?
+       → The composer of The Norfolk Rhapsodies is Ralph Vaughan Will...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 5
+leaf_nodes: 4
+failed_nodes: 0
+dependent_nodes: 3
+max_depth: 1
+total_edges: 7

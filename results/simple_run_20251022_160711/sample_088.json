@@ -1,0 +1,52 @@
+{
+  "example_id": 88,
+  "question": "Whose life do people from the group accused of starting the Great Fire of 64 AD learn from?",
+  "initial_decomposition": [
+    "Who was accused of starting the Great Fire of 64 AD?",
+    "Whose life do [the accused group] learn from?"
+  ],
+  "gold_answer": "Jesus Christ",
+  "predicted_answer": "People from the group accused of starting the Great Fire of 64 AD, who were Christians, learn from the life and teachings of Jesus Christ.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the two sub-answers. First, it establishes that Christians were the group accused of starting the Great Fire of 64 AD (from A1). Then, it states that Christians learn from the life and teachings of Jesus Christ (from A2). By combining these two pieces of information, the final answer directly addresses the original question by identifying the group accused and the person whose life they learn from.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.225739002227783,
+  "reasoning_steps": [
+    {
+      "query": "Who was accused of starting the Great Fire of 64 AD?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Christians were accused of starting the Great Fire of Rome in 64 AD.",
+      "reasoning": "The document 'Religion in ancient Rome' explicitly states that 'Emperor Nero accused the Christians as convenient scapegoats' after the Great Fire of Rome in 64 AD. This directly answers the question about who was accused of starting that specific fire.",
+      "cited_from": [
+        "Religion in ancient Rome"
+      ],
+      "retrieved_doc_ids": [
+        "Religion in ancient Rome",
+        "Robert Hubert",
+        "James Patrick O'Leary"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Whose life do [the accused group] learn from?",
+      "resolved_query": "Whose life do Christians learn from?",
+      "dependencies": {},
+      "answer": "Christians learn from the life and teachings of Jesus Christ.",
+      "reasoning": "Document Christian explicitly states that Christianity is a religion based on the life and teachings of Jesus Christ. Therefore, a person who adheres to Christianity learns from Jesus Christ.",
+      "cited_from": [
+        "Document Christian"
+      ],
+      "retrieved_doc_ids": [
+        "Christian",
+        "Religion in ancient Rome",
+        "Samurai"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

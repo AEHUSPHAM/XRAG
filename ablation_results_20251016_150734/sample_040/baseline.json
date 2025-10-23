@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__146496_719024",
+  "question": "What city is the place Kara V\u00e2s\u0131f Bey died located in?",
+  "final_answer": "The city where Kara V\u00e2s\u0131f Bey died is Istanbul.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Where did Kara V\u00e2s\u0131f Bey die?",
+      "query": "Where did Kara V\u00e2s\u0131f Bey die?",
+      "query_for_relevance": "Where did Kara V\u00e2s\u0131f Bey die?",
+      "retrieved_docs": [
+        {
+          "id": "Kara V\u00e2s\u0131f Bey",
+          "text": "Kara V\u00e2s\u0131f Bey (1880; 'Asir \u2013 December 5, 1931; Kad\u0131k\u00f6y) was an officer of the Ottoman Army, and a politician of the Republic of Turkey. He was one of the founding members of the Karakol society and his family took the surname \"Karakol\" after his death.",
+          "score": 0.63818359375
+        },
+        {
+          "id": "FC Uchkun Kara-Suu",
+          "text": "FC Uchkun Kara-Suu is a Kyrgyz football club based in Kara-Suu, Kyrgyzstan that played in the top division in Kyrgyzstan, the Kyrgyzstan League.",
+          "score": 0.32373046875
+        },
+        {
+          "id": "Kad\u0131k\u00f6y",
+          "text": "Kad\u0131k\u00f6y (; in Byzantine Chalcedon, in ), is a large, populous, and cosmopolitan district in the Asian side of Istanbul, Turkey on the northern shore of the Sea of Marmara, facing the historic city centre on the European side of the Bosporus. Kad\u0131k\u00f6y is also the name of the most prominent neighbourhood of the district, a residential and commercial area that, with its numerous bars, cinemas and bookshops, is the cultural centre of the Anatolian side of Istanbul. Kad\u0131k\u00f6y became a district in 1928 when it was separated from \u00dcsk\u00fcdar district. The neighbourhoods of \u0130\u00e7erenk\u00f6y, Bostanc\u0131 and Suadiye were also separated from the district of Kartal in the same year, and eventually joined the newly formed district of Kad\u0131k\u00f6y. Its neighbouring districts are \u00dcsk\u00fcdar to the northwest, Ata\u015fehir to the northeast, Maltepe to the southeast, and Kartal beyond Maltepe. The population of Kad\u0131k\u00f6y district, according to the 2007 census, is 509,282.",
+          "score": 0.318359375
+        }
+      ],
+      "answer": "Kara V\u00e2s\u0131f Bey died in Kad\u0131k\u00f6y."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What city is that place located in?",
+      "query": "What city is that place located in?\n\nPrevious context:  Kara V\u00e2s\u0131f Bey died in Kad\u0131k\u00f6y.",
+      "query_for_relevance": "What city is that place located in?",
+      "retrieved_docs": [
+        {
+          "id": "Kad\u0131k\u00f6y",
+          "text": "Kad\u0131k\u00f6y (; in Byzantine Chalcedon, in ), is a large, populous, and cosmopolitan district in the Asian side of Istanbul, Turkey on the northern shore of the Sea of Marmara, facing the historic city centre on the European side of the Bosporus. Kad\u0131k\u00f6y is also the name of the most prominent neighbourhood of the district, a residential and commercial area that, with its numerous bars, cinemas and bookshops, is the cultural centre of the Anatolian side of Istanbul. Kad\u0131k\u00f6y became a district in 1928 when it was separated from \u00dcsk\u00fcdar district. The neighbourhoods of \u0130\u00e7erenk\u00f6y, Bostanc\u0131 and Suadiye were also separated from the district of Kartal in the same year, and eventually joined the newly formed district of Kad\u0131k\u00f6y. Its neighbouring districts are \u00dcsk\u00fcdar to the northwest, Ata\u015fehir to the northeast, Maltepe to the southeast, and Kartal beyond Maltepe. The population of Kad\u0131k\u00f6y district, according to the 2007 census, is 509,282.",
+          "score": 0.591796875
+        },
+        {
+          "id": "Kara V\u00e2s\u0131f Bey",
+          "text": "Kara V\u00e2s\u0131f Bey (1880; 'Asir \u2013 December 5, 1931; Kad\u0131k\u00f6y) was an officer of the Ottoman Army, and a politician of the Republic of Turkey. He was one of the founding members of the Karakol society and his family took the surname \"Karakol\" after his death.",
+          "score": 0.58935546875
+        },
+        {
+          "id": "FC Uchkun Kara-Suu",
+          "text": "FC Uchkun Kara-Suu is a Kyrgyz football club based in Kara-Suu, Kyrgyzstan that played in the top division in Kyrgyzstan, the Kyrgyzstan League.",
+          "score": 0.426025390625
+        }
+      ],
+      "answer": "Kad\u0131k\u00f6y is located in Istanbul, Turkey."
+    }
+  ],
+  "gct_score": 0.04775020609287203,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.47681596875190735,
+      "p_entail": 0.07849317044019699,
+      "faithfulness_impact": 0.25048828125,
+      "link_score": 0.009374974079236141,
+      "query_used": "Where did Kara V\u00e2s\u0131f Bey die?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4146641095479329,
+      "p_entail": 0.9993312358856201,
+      "faithfulness_impact": 0.5869140625,
+      "link_score": 0.2432094385158589,
+      "query_used": "What city is that place located in?"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "run_type": "baseline",
+  "example_id": "2hop__94429_480639",
+  "question": "Where did Peter and Paul Fortress' designer die?",
+  "final_answer": "The provided context does not contain information about where Domenico Trezzini, the designer of the Peter and Paul Fortress, died.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who designed the Peter and Paul Fortress?",
+      "query": "Who designed the Peter and Paul Fortress?",
+      "query_for_relevance": "Who designed the Peter and Paul Fortress?",
+      "retrieved_docs": [
+        {
+          "id": "Peter and Paul Fortress",
+          "text": "The Peter and Paul Fortress is the original citadel of St. Petersburg, Russia, founded by Peter the Great in 1703 and built to Domenico Trezzini's designs from 1706 to 1740 as a star fortress. In the early 1920s, it was still used as a prison and execution ground by the Bolshevik government.",
+          "score": 0.6845703125
+        },
+        {
+          "id": "Andrey Dostoevsky",
+          "text": "In late 1841 Andrey Dostoyevsky moved to Saint Petersburg. The following year he entered the Saint-Petersburg State University of Architecture and Civil Engineering, graduating in June 1848. Subsequently, he worked as an engineer in Saint Petersburg. He had none of the literary talent of his brothers Fyodor and Mikhail. In 1849 Andrey was arrested as a member of Petrashevsky Circle and placed in Peter and Paul Fortress, because he was mistaken for Mikhail. 13 days later Andrey was released, but this incident ruined his career. Because of the relations to Dostoyevsky family, he was sent out of Saint Petersburg and appointed as head architect in Elisavetgrad. In July 1850 Andrey Dostoyevsky married Domnika Fedorchenko. They had 2 sons and 2 daughters.",
+          "score": 0.474365234375
+        },
+        {
+          "id": "Adolf Muench House",
+          "text": "The Adolf Muench House is listed on the National Register of Historic Places in Saint Paul, Minnesota, United States. The 1884 house designed by Emil W. Ulrici overlooks Saint Paul from the bluffs east of downtown.",
+          "score": 0.451171875
+        }
+      ],
+      "answer": "Domenico Trezzini designed the Peter and Paul Fortress."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Where did the designer of the Peter and Paul Fortress die?",
+      "query": "Where did the designer of the Peter and Paul Fortress die?\n\nPrevious context:  Domenico Trezzini designed the Peter and Paul Fortress.",
+      "query_for_relevance": "Where did the designer of the Peter and Paul Fortress die?",
+      "retrieved_docs": [
+        {
+          "id": "Peter and Paul Fortress",
+          "text": "The Peter and Paul Fortress is the original citadel of St. Petersburg, Russia, founded by Peter the Great in 1703 and built to Domenico Trezzini's designs from 1706 to 1740 as a star fortress. In the early 1920s, it was still used as a prison and execution ground by the Bolshevik government.",
+          "score": 0.5869140625
+        },
+        {
+          "id": "Saint Peter",
+          "text": "According to Christian tradition, Peter was crucified in Rome under Emperor Nero Augustus Caesar. It is traditionally held that he was crucified upside down at his own request, since he saw himself unworthy to be crucified in the same way as Jesus. Tradition holds that he was crucified at the site of the Clementine Chapel. His remains are said to be those contained in the underground Confessio of St. Peter's Basilica, where Pope Paul VI announced in 1968 the excavated discovery of a first - century Roman cemetery. Every 29 June since 1736, a statue of Saint Peter in St. Peter's Basilica is adorned with papal tiara, ring of the fisherman, and papal vestments, as part of the celebration of the Feast of Saints Peter and Paul. According to Catholic doctrine, the direct papal successor to Saint Peter is the incumbent pope, currently Pope Francis.",
+          "score": 0.43798828125
+        },
+        {
+          "id": "Andrey Dostoevsky",
+          "text": "In late 1841 Andrey Dostoyevsky moved to Saint Petersburg. The following year he entered the Saint-Petersburg State University of Architecture and Civil Engineering, graduating in June 1848. Subsequently, he worked as an engineer in Saint Petersburg. He had none of the literary talent of his brothers Fyodor and Mikhail. In 1849 Andrey was arrested as a member of Petrashevsky Circle and placed in Peter and Paul Fortress, because he was mistaken for Mikhail. 13 days later Andrey was released, but this incident ruined his career. Because of the relations to Dostoyevsky family, he was sent out of Saint Petersburg and appointed as head architect in Elisavetgrad. In July 1850 Andrey Dostoyevsky married Domnika Fedorchenko. They had 2 sons and 2 daughters.",
+          "score": 0.415283203125
+        }
+      ],
+      "answer": "The provided context does not contain information about where the designer of the Peter and Paul Fortress, Domenico Trezzini, died."
+    }
+  ],
+  "gct_score": 0.0899532651730892,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5909293790658315,
+      "p_entail": 0.6038373708724976,
+      "faithfulness_impact": 0.3671875,
+      "link_score": 0.13102176877689198,
+      "query_used": "Who designed the Peter and Paul Fortress?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.5335935254891714,
+      "p_entail": 0.9959392547607422,
+      "faithfulness_impact": 0.1162109375,
+      "link_score": 0.061757599449590084,
+      "query_used": "Where did the designer of the Peter and Paul Fortress die?"
+    }
+  ]
+}

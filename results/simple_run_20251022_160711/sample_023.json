@@ -1,0 +1,53 @@
+{
+  "example_id": 23,
+  "question": "When does the south west wind blow in the largest economy in Africa?",
+  "initial_decomposition": [
+    "What is the largest economy in Africa?",
+    "When does the south west wind blow in [the largest economy in Africa]?"
+  ],
+  "gold_answer": "April",
+  "predicted_answer": "The south west wind, also known as the Tropical Maritime (MT) airmass, blows in Nigeria, the largest economy in Africa, from July to September, influencing the rainy season.",
+  "final_answer_reasoning": "The reasoning synthesizes the information from the two sub-questions. First, it establishes that Nigeria is the largest economy in Africa (from A1). Then, it uses the information from A2 to explain that the south west wind influences the rainy season in Nigeria and blows from July to September.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.6797709465026855,
+  "reasoning_steps": [
+    {
+      "query": "What is the largest economy in Africa?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Nigeria is the largest economy in Africa.",
+      "reasoning": "The document 'Nigeria' states that 'It overtook South Africa to become Africa's largest economy in 2014.' This directly answers the question.",
+      "cited_from": [
+        "Nigeria"
+      ],
+      "retrieved_doc_ids": [
+        "Nigeria",
+        "South Africa",
+        "South Africa"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "When does the south west wind blow in [the largest economy in Africa]?",
+      "resolved_query": "When does the south west wind blow in Nigeria?",
+      "dependencies": {},
+      "answer": "The south west wind, also known as the Tropical Maritime (MT) airmass, influences the rainy season in Nigeria. This wind arrives in central Nigeria in July and brings high humidity, heavy cloud cover, and daily rainfall that can last until September when it begins to retreat southward.",
+      "reasoning": "The first document states that the rainy season in Nigeria is heavily influenced by an airmass originating from the south Atlantic ocean, locally known as the south west wind or the Tropical Maritime (MT) airmass. The second document elaborates on this by explaining that the Monsoons from the south Atlantic ocean arrive in central Nigeria in July, bringing with them high humidity, heavy cloud cover, and heavy rainfall, and that this continues until September when the monsoons retreat southward. Therefore, the south west wind blows during the rainy season, which starts in central Nigeria around July and lasts until September.",
+      "cited_from": [
+        "Geography of Nigeria",
+        "Geography of Nigeria"
+      ],
+      "retrieved_doc_ids": [
+        "Geography of Nigeria",
+        "Geography of Nigeria",
+        "Wind direction"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "example_id": 67,
+  "question": "What is the name of the castle in the city where Josef Lada resided when he died?",
+  "initial_decomposition": [
+    "In which city did Josef Lada reside when he died?",
+    "What is the name of the castle in [the city where Josef Lada died]?"
+  ],
+  "gold_answer": "Prague Castle",
+  "predicted_answer": "Prague Castle",
+  "final_answer_reasoning": "The original question asks for the name of the castle in the city where Josef Lada died. The context states Josef Lada died in Prague. The context also states the castle in Prague is called Prague Castle. Therefore, the answer is Prague Castle.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.484125852584839,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "df04bbe2",
+        "query": "What is the name of the castle in the city where Josef Lada resided when he died?",
+        "original_query": "What is the name of the castle in the city where Josef Lada resided when he died?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "c02543d3",
+          "3e62e4be"
+        ]
+      },
+      {
+        "id": "c02543d3",
+        "query": "In which city did Josef Lada reside when he died?",
+        "original_query": "In which city did Josef Lada reside when he died?",
+        "parent_id": "df04bbe2",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Josef Lada died in Prague.",
+        "reasoning": "The question asks for the city where Josef Lada died. I scanned the provided documents for information about Josef Lada. The document titled 'Josef Lada' explicitly states that he died 'in Prague'.",
+        "cited_from": "Josef Lada",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Josef Lada",
+          "Archduke Franz Josef of Austria, Prince of Tuscany",
+          "Josef Jungmann"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "3e62e4be",
+        "query": "What is the name of the castle in Prague?",
+        "original_query": "What is the name of the castle in [the city where Josef Lada died]?",
+        "parent_id": "df04bbe2",
+        "depth": 1,
+        "dependencies": {
+          "[the city where Josef Lada died]": "c02543d3"
+        },
+        "depends_on": [
+          "c02543d3"
+        ],
+        "answer": "The castle in Prague is called Prague Castle.",
+        "reasoning": "The question asks for the name of the castle in Prague. I scanned the documents for mentions of castles and their locations. Document 'Prague Castle' explicitly states 'Prague Castle' and its location as 'Prague 1, Czech Republic'. This directly answers the question.",
+        "cited_from": "Prague Castle",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Prague Castle",
+          "Peqin Castle",
+          "Mearns Castle"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "df04bbe2",
+        "to": "c02543d3",
+        "type": "decomposition"
+      },
+      {
+        "from": "df04bbe2",
+        "to": "3e62e4be",
+        "type": "decomposition"
+      },
+      {
+        "from": "c02543d3",
+        "to": "3e62e4be",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which city did Josef Lada reside when he died?",
+      "original_query": "In which city did Josef Lada reside when he died?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Josef Lada died in Prague.",
+      "reasoning": "The question asks for the city where Josef Lada died. I scanned the provided documents for information about Josef Lada. The document titled 'Josef Lada' explicitly states that he died 'in Prague'.",
+      "cited_from": "Josef Lada",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Josef Lada",
+        "Archduke Franz Josef of Austria, Prince of Tuscany",
+        "Josef Jungmann"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the name of the castle in Prague?",
+      "original_query": "What is the name of the castle in [the city where Josef Lada died]?",
+      "dependencies": {
+        "[the city where Josef Lada died]": "c02543d3"
+      },
+      "depends_on": [
+        "c02543d3"
+      ],
+      "answer": "The castle in Prague is called Prague Castle.",
+      "reasoning": "The question asks for the name of the castle in Prague. I scanned the documents for mentions of castles and their locations. Document 'Prague Castle' explicitly states 'Prague Castle' and its location as 'Prague 1, Czech Republic'. This directly answers the question.",
+      "cited_from": "Prague Castle",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Prague Castle",
+        "Peqin Castle",
+        "Mearns Castle"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

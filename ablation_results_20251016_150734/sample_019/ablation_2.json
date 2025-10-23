@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__46304_83854",
+  "question": "When did the country formerly known as Zaire become independent?",
+  "removed_document_id": "Zaire",
+  "removed_document_title": "Zaire",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The country formerly known as Zaire became independent in 1960.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What is the current name of the country that was formerly known as Zaire?",
+      "query": "What is the current name of the country that was formerly known as Zaire?",
+      "query_for_relevance": "What is the current name of the country that was formerly known as Zaire?",
+      "retrieved_docs": [
+        {
+          "id": "History of the Democratic Republic of the Congo",
+          "text": "After an uprising by the Congolese people, Belgium surrendered to the independence of the Congo in 1960. However, the Congo remained unstable because tribal leaders had more power than the central government. Prime Minister Patrice Lumumba tried to restore order with the aid of the Soviet Union as part of the Cold War, causing the United States to support a coup led by Colonel Joseph Mobutu in 1965. Mobutu quickly seized complete power of the Congo and renamed the country Zaire. He sought to Africanize the country, changing his own name to Mobutu Sese Seko, and demanded that African citizens change their Western names to traditional African names. Mobutu sought to repress any opposition to his rule, in which he successfully did throughout the 1980s. However, with his regime weakened in the 1990s, Mobutu was forced to agree to a power - sharing government with the opposition party. Mobutu remained the head of state and promised elections within the next two years that never took place.",
+          "score": 0.568359375
+        },
+        {
+          "id": "Tshibumba Kanda-Matulu",
+          "text": "Tshibumba Kanda-Matulu (1947 in \u00c9lisabethville, Belgian Congo \u2013 1981 in Zaire), commonly abbreviated to TKM, was a noted artist and painter from Zaire (the modern-day Democratic Republic of the Congo). TKM worked within the style termed \"African popular art\" or \"genre painting\" and is known for his prolific paintings depicting key moments of Congolese history as they appeared in folk memory. TKM disappeared in 1981 and is believed to have been killed in rioting.",
+          "score": 0.40771484375
+        },
+        {
+          "id": "Yugoslavia at the Olympics",
+          "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992\u20132002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics.",
+          "score": 0.4033203125
+        }
+      ],
+      "answer": "The current name of the country that was formerly known as Zaire is the Democratic Republic of the Congo."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When did that country achieve independence?",
+      "query": "When did that country achieve independence?\n\nPrevious context:  The current name of the country that was formerly known as Zaire is the Democratic Republic of the Congo.",
+      "query_for_relevance": "When did that country achieve independence?",
+      "retrieved_docs": [
+        {
+          "id": "History of the Democratic Republic of the Congo",
+          "text": "After an uprising by the Congolese people, Belgium surrendered to the independence of the Congo in 1960. However, the Congo remained unstable because tribal leaders had more power than the central government. Prime Minister Patrice Lumumba tried to restore order with the aid of the Soviet Union as part of the Cold War, causing the United States to support a coup led by Colonel Joseph Mobutu in 1965. Mobutu quickly seized complete power of the Congo and renamed the country Zaire. He sought to Africanize the country, changing his own name to Mobutu Sese Seko, and demanded that African citizens change their Western names to traditional African names. Mobutu sought to repress any opposition to his rule, in which he successfully did throughout the 1980s. However, with his regime weakened in the 1990s, Mobutu was forced to agree to a power - sharing government with the opposition party. Mobutu remained the head of state and promised elections within the next two years that never took place.",
+          "score": 0.60546875
+        },
+        {
+          "id": "Yugoslavia at the Olympics",
+          "text": "Federal Republic of Yugoslavia, formed as a joint state by only Montenegro and Serbia after the breakup of Yugoslavia, from 1992\u20132002 (due to UN ban allowed to compete as Independent Olympic Participants at the 1992 Summer Olympics and was not allowed to compete at 1994 Winter Olympics)Two of the successor nations (Croatia and Slovenia) began to compete as independent teams at the Olympics starting at the 1992 Winter Games and Bosnia and Herzegovina at the 1992 Summer Games and as of the 2008 Summer Olympics, all six successor nations, former socialist republics, have participated independently. Kosovo, a former autonomous province, made its Olympic debut as an independent national team at the 2016 Summer Olympics.",
+          "score": 0.47119140625
+        },
+        {
+          "id": "South Sudan",
+          "text": "On 9 July 2011 South Sudan became the 54th independent country in Africa and since 14 July 2011, South Sudan is the 193rd member of the United Nations. On 27 July 2011 South Sudan became the 54th country to join the African Union.",
+          "score": 0.455322265625
+        }
+      ],
+      "answer": "The Democratic Republic of the Congo, formerly known as Zaire, achieved independence in 1960."
+    }
+  ],
+  "gct_score": 0.13659448912189218,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.453563114007314,
+      "p_entail": 0.7257407307624817,
+      "faithfulness_impact": 0.26171875,
+      "link_score": 0.08614975831656452,
+      "query_used": "What is the current name of the country that was formerly known as Zaire?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.49208783109982807,
+      "p_entail": 0.8768120408058167,
+      "faithfulness_impact": 0.501953125,
+      "link_score": 0.21657697970445997,
+      "query_used": "When did that country achieve independence?"
+    }
+  ]
+}

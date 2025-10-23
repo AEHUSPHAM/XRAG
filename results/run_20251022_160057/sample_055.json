@@ -1,0 +1,153 @@
+{
+  "example_id": 55,
+  "question": "When did the team that played the Red Sox in the 2004 World Series win their first World Series?",
+  "initial_decomposition": [
+    "Which team played the Red Sox in the 2004 World Series?",
+    "When did [the team that played the Red Sox in the 2004 World Series] win their first World Series?"
+  ],
+  "gold_answer": "1926",
+  "predicted_answer": "1926",
+  "final_answer_reasoning": "The original question asks when the team that played the Red Sox in the 2004 World Series won their first World Series. The context identifies the team as the St. Louis Cardinals and states they won their first World Series in 1926. Therefore, the answer is 1926.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.0908238887786865,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "1bb5dfe8",
+        "query": "When did the team that played the Red Sox in the 2004 World Series win their first World Series?",
+        "original_query": "When did the team that played the Red Sox in the 2004 World Series win their first World Series?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "9d187638",
+          "b82d6da8"
+        ]
+      },
+      {
+        "id": "9d187638",
+        "query": "Which team played the Red Sox in the 2004 World Series?",
+        "original_query": "Which team played the Red Sox in the 2004 World Series?",
+        "parent_id": "1bb5dfe8",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The St. Louis Cardinals played the Boston Red Sox in the 2004 World Series.",
+        "reasoning": "I looked for information about the 2004 World Series and the teams that participated. Document 2004 World Series explicitly states that the 2004 World Series was a playoff between the American League champion Boston Red Sox and the National League champion St. Louis Cardinals.",
+        "cited_from": "2004 World Series",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "2004 World Series",
+          "Boston Red Sox",
+          "2007 World Series"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "b82d6da8",
+        "query": "When did the St. Louis Cardinals win their first World Series?",
+        "original_query": "When did [the team that played the Red Sox in the 2004 World Series] win their first World Series?",
+        "parent_id": "1bb5dfe8",
+        "depth": 1,
+        "dependencies": {
+          "[the team that played the Red Sox in the 2004 World Series]": "9d187638"
+        },
+        "depends_on": [
+          "9d187638"
+        ],
+        "answer": "The St. Louis Cardinals won their first World Series in 1926.",
+        "reasoning": "The question asks for the year the St. Louis Cardinals won their first World Series. I scanned the 'St. Louis Cardinals' document for information about World Series titles. Under the 'Major league titles' section, it lists 'World Series titles (11)' and then provides a list of years. The earliest year listed is 1926, which corresponds to their first World Series win.",
+        "cited_from": "St. Louis Cardinals",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "St. Louis Cardinals",
+          "Pittsburgh Pirates",
+          "2005 World Series"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "1bb5dfe8",
+        "to": "9d187638",
+        "type": "decomposition"
+      },
+      {
+        "from": "1bb5dfe8",
+        "to": "b82d6da8",
+        "type": "decomposition"
+      },
+      {
+        "from": "9d187638",
+        "to": "b82d6da8",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which team played the Red Sox in the 2004 World Series?",
+      "original_query": "Which team played the Red Sox in the 2004 World Series?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The St. Louis Cardinals played the Boston Red Sox in the 2004 World Series.",
+      "reasoning": "I looked for information about the 2004 World Series and the teams that participated. Document 2004 World Series explicitly states that the 2004 World Series was a playoff between the American League champion Boston Red Sox and the National League champion St. Louis Cardinals.",
+      "cited_from": "2004 World Series",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "2004 World Series",
+        "Boston Red Sox",
+        "2007 World Series"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "When did the St. Louis Cardinals win their first World Series?",
+      "original_query": "When did [the team that played the Red Sox in the 2004 World Series] win their first World Series?",
+      "dependencies": {
+        "[the team that played the Red Sox in the 2004 World Series]": "9d187638"
+      },
+      "depends_on": [
+        "9d187638"
+      ],
+      "answer": "The St. Louis Cardinals won their first World Series in 1926.",
+      "reasoning": "The question asks for the year the St. Louis Cardinals won their first World Series. I scanned the 'St. Louis Cardinals' document for information about World Series titles. Under the 'Major league titles' section, it lists 'World Series titles (11)' and then provides a list of years. The earliest year listed is 1926, which corresponds to their first World Series win.",
+      "cited_from": "St. Louis Cardinals",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "St. Louis Cardinals",
+        "Pittsburgh Pirates",
+        "2005 World Series"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

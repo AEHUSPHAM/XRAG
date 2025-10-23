@@ -1,0 +1,52 @@
+{
+  "example_id": 26,
+  "question": "How many states are there in the country that Ghee is from?",
+  "initial_decomposition": [
+    "What is Ghee?",
+    "How many states are there in [the country of origin of Ghee]?"
+  ],
+  "gold_answer": "29",
+  "predicted_answer": "There is not enough information to determine how many states are in the country that Ghee is from.",
+  "final_answer_reasoning": "The reasoning provided states that Ghee is used in Somali culture, implying its origin is Somalia. However, the second part of the reasoning explicitly states 'Not enough information' regarding the number of states in the country of origin. Therefore, the final answer must reflect this lack of information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 6.126435041427612,
+  "reasoning_steps": [
+    {
+      "query": "What is Ghee?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Ghee is an ingredient used in the preparation of Xalwo (halva), a popular confection in Somali culture.",
+      "reasoning": "Document 'Somalis' mentions that Xalwo (halva) is made from ingredients including ghee. Therefore, ghee is identified as an ingredient in this confection.",
+      "cited_from": [
+        "Somalis"
+      ],
+      "retrieved_doc_ids": [
+        "IHE Delft Institute for Water Education",
+        "Government of India",
+        "Somalis"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "How many states are there in [the country of origin of Ghee]?",
+      "resolved_query": "How many states are there in Somalia?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents discuss the Government of India, Indo-Pakistani conflicts, Edo State in Nigeria, gold production by various countries, and sanctions on Myanmar. None of these documents contain any information about Somalia or its states.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Government of India",
+        "Indo-Pakistani wars and conflicts",
+        "Edo State",
+        "List of countries by gold production",
+        "Myanmar"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

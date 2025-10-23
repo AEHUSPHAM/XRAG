@@ -1,0 +1,144 @@
+{
+  "example_id": 34,
+  "question": "What position was it that the person who said man cannot live by bread alone was the Son of God?",
+  "initial_decomposition": [
+    "Who said 'man cannot live by bread alone'?",
+    "What position was [the speaker] in when they said 'man cannot live by bread alone'?"
+  ],
+  "gold_answer": "the Arian position",
+  "predicted_answer": "Son of God",
+  "final_answer_reasoning": "The original question asks for the 'position' of the speaker who said 'man cannot live by bread alone' and identifies that speaker as the 'Son of God'. The context confirms Jesus said the phrase and that Jesus is the Son of God. Therefore, the position is 'Son of God'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.780510902404785,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "31f09451",
+        "query": "What position was it that the person who said man cannot live by bread alone was the Son of God?",
+        "original_query": "What position was it that the person who said man cannot live by bread alone was the Son of God?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "48a2b123",
+          "78f1f93e"
+        ]
+      },
+      {
+        "id": "48a2b123",
+        "query": "Who said 'man cannot live by bread alone'?",
+        "original_query": "Who said 'man cannot live by bread alone'?",
+        "parent_id": "31f09451",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The phrase \"man cannot live by bread alone\" is mentioned in the context of Matthew 4:4, where Jesus rejects Satan's suggestion to make bread from stones while fasting in the desert.",
+        "reasoning": "The question asks about the origin of the phrase 'man cannot live by bread alone'. I searched the provided documents for this phrase or similar variations. Document 'Matthew 4:4' directly references this phrase in relation to a biblical event. The other documents do not contain this specific phrase.",
+        "cited_from": "Matthew 4:4",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Let them eat cake",
+          "Let them eat cake",
+          "Matthew 4:4",
+          "Lionel Poil\u00e2ne",
+          "The Diary of a Worker"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "78f1f93e",
+        "query": "What position was [the speaker] in when they said 'man cannot live by bread alone'?",
+        "original_query": "What position was [the speaker] in when they said 'man cannot live by bread alone'?",
+        "parent_id": "31f09451",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Jesus was fasting in the desert when he said 'man cannot live by bread alone'.",
+        "reasoning": "The question asks about the position of the speaker when they said 'man cannot live by bread alone'. Document Matthew 4:4 explicitly states that Jesus, who has been fasting in the desert, rejects Satan's idea in this verse. This directly answers the question about the speaker's position.",
+        "cited_from": "Matthew 4:4",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Matthew 4:4",
+          "Let them eat cake",
+          "Let them eat cake"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "31f09451",
+        "to": "48a2b123",
+        "type": "decomposition"
+      },
+      {
+        "from": "31f09451",
+        "to": "78f1f93e",
+        "type": "decomposition"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 0,
+      "max_depth": 1,
+      "total_edges": 2
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who said 'man cannot live by bread alone'?",
+      "original_query": "Who said 'man cannot live by bread alone'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The phrase \"man cannot live by bread alone\" is mentioned in the context of Matthew 4:4, where Jesus rejects Satan's suggestion to make bread from stones while fasting in the desert.",
+      "reasoning": "The question asks about the origin of the phrase 'man cannot live by bread alone'. I searched the provided documents for this phrase or similar variations. Document 'Matthew 4:4' directly references this phrase in relation to a biblical event. The other documents do not contain this specific phrase.",
+      "cited_from": "Matthew 4:4",
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Let them eat cake",
+        "Let them eat cake",
+        "Matthew 4:4",
+        "Lionel Poil\u00e2ne",
+        "The Diary of a Worker"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What position was [the speaker] in when they said 'man cannot live by bread alone'?",
+      "original_query": "What position was [the speaker] in when they said 'man cannot live by bread alone'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Jesus was fasting in the desert when he said 'man cannot live by bread alone'.",
+      "reasoning": "The question asks about the position of the speaker when they said 'man cannot live by bread alone'. Document Matthew 4:4 explicitly states that Jesus, who has been fasting in the desert, rejects Satan's idea in this verse. This directly answers the question about the speaker's position.",
+      "cited_from": "Matthew 4:4",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Matthew 4:4",
+        "Let them eat cake",
+        "Let them eat cake"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

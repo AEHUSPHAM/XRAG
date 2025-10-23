@@ -1,0 +1,153 @@
+{
+  "example_id": 40,
+  "question": "Where did Chopin live with his family in the city where Andrzej Strug died?",
+  "initial_decomposition": [
+    "In which city did Andrzej Strug die?",
+    "Where did Chopin live with his family in [the city where Andrzej Strug died]?"
+  ],
+  "gold_answer": "Saxon Palace.",
+  "predicted_answer": "Saxon Palace",
+  "final_answer_reasoning": "The question asks where Chopin lived with his family in the city where Andrzej Strug died. The context states Andrzej Strug died in Warsaw. It also states Chopin lived with his family in the grounds of the Saxon Palace in Warsaw. Therefore, the answer is Saxon Palace.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.623589038848877,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "adc3ceb2",
+        "query": "Where did Chopin live with his family in the city where Andrzej Strug died?",
+        "original_query": "Where did Chopin live with his family in the city where Andrzej Strug died?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "54edaf3b",
+          "19238a8c"
+        ]
+      },
+      {
+        "id": "54edaf3b",
+        "query": "In which city did Andrzej Strug die?",
+        "original_query": "In which city did Andrzej Strug die?",
+        "parent_id": "adc3ceb2",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Andrzej Strug died in Warsaw.",
+        "reasoning": "The question asks for the city where Andrzej Strug died. I searched the provided documents for information about Andrzej Strug's death. Document 'Andrzej Strug' explicitly states his place of death as Warsaw. Therefore, I used this document to answer the question.",
+        "cited_from": "Andrzej Strug",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Andrzej Strug",
+          "Strug",
+          "Warsaw"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "19238a8c",
+        "query": "Where did Chopin live with his family in Warsaw?",
+        "original_query": "Where did Chopin live with his family in [the city where Andrzej Strug died]?",
+        "parent_id": "adc3ceb2",
+        "depth": 1,
+        "dependencies": {
+          "[the city where Andrzej Strug died]": "54edaf3b"
+        },
+        "depends_on": [
+          "54edaf3b"
+        ],
+        "answer": "Fryderyk Chopin lived with his family in the grounds of the Saxon Palace in Warsaw.",
+        "reasoning": "The question asks where Chopin lived with his family in Warsaw. I looked for documents that mention Chopin and his family living in Warsaw. Document 'Fr\u00e9d\u00e9ric Chopin' states: 'In October 1810, six months after Fryderyk's birth, the family moved to Warsaw, where his father acquired a post teaching French at the Warsaw Lyceum, then housed in the Saxon Palace. Fryderyk lived with his family in the Palace grounds.' This directly answers the question.",
+        "cited_from": "Fr\u00e9d\u00e9ric Chopin",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Fr\u00e9d\u00e9ric Chopin",
+          "Fr\u00e9d\u00e9ric Chopin",
+          "Warsaw"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "adc3ceb2",
+        "to": "54edaf3b",
+        "type": "decomposition"
+      },
+      {
+        "from": "adc3ceb2",
+        "to": "19238a8c",
+        "type": "decomposition"
+      },
+      {
+        "from": "54edaf3b",
+        "to": "19238a8c",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which city did Andrzej Strug die?",
+      "original_query": "In which city did Andrzej Strug die?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Andrzej Strug died in Warsaw.",
+      "reasoning": "The question asks for the city where Andrzej Strug died. I searched the provided documents for information about Andrzej Strug's death. Document 'Andrzej Strug' explicitly states his place of death as Warsaw. Therefore, I used this document to answer the question.",
+      "cited_from": "Andrzej Strug",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Andrzej Strug",
+        "Strug",
+        "Warsaw"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Where did Chopin live with his family in Warsaw?",
+      "original_query": "Where did Chopin live with his family in [the city where Andrzej Strug died]?",
+      "dependencies": {
+        "[the city where Andrzej Strug died]": "54edaf3b"
+      },
+      "depends_on": [
+        "54edaf3b"
+      ],
+      "answer": "Fryderyk Chopin lived with his family in the grounds of the Saxon Palace in Warsaw.",
+      "reasoning": "The question asks where Chopin lived with his family in Warsaw. I looked for documents that mention Chopin and his family living in Warsaw. Document 'Fr\u00e9d\u00e9ric Chopin' states: 'In October 1810, six months after Fryderyk's birth, the family moved to Warsaw, where his father acquired a post teaching French at the Warsaw Lyceum, then housed in the Saxon Palace. Fryderyk lived with his family in the Palace grounds.' This directly answers the question.",
+      "cited_from": "Fr\u00e9d\u00e9ric Chopin",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Warsaw"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

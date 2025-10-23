@@ -1,0 +1,112 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__35307_422900",
+  "question": "Who is the employer of the Iranian scientist who co-invented the first gas laser?",
+  "removed_document_id": "Iran",
+  "removed_document_title": "Iran",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The provided context does not contain information about the co-inventors of the first gas laser, any Iranian scientists involved, or their employers.",
+  "num_hops": 3,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who co-invented the first gas laser?",
+      "query": "Who co-invented the first gas laser?",
+      "query_for_relevance": "Who co-invented the first gas laser?",
+      "retrieved_docs": [
+        {
+          "id": "Rainer Weiss",
+          "text": "Rainer \"Rai\" Weiss (; German: [va\u026as]; born September 29, 1932) is an American physicist, known for his contributions in gravitational physics and astrophysics. He is a professor of physics emeritus at MIT and an adjunct professor at LSU. He is best known for inventing the laser interferometric technique which is the basic operation of LIGO. He was Chair of the COBE Science Working Group.He is a member of Fermilab Holometer experiment, which uses a 40m laser interferometer to measure properties of space and time at quantum scale and provide Planck-precision tests of quantum holographic fluctuation.In 2017, Weiss was awarded the Nobel Prize in Physics, along with Kip Thorne and Barry Barish, \"for decisive contributions to the LIGO detector and the observation of gravitational waves\".",
+          "score": 0.51953125
+        },
+        {
+          "id": "Red",
+          "text": "Lasers emitting in the red region of the spectrum have been available since the invention of the ruby laser in 1960. In 1962 the red helium\u2013neon laser was invented, and these two types of lasers were widely used in many scientific applications including holography, and in education. Red helium\u2013neon lasers were used commercially in LaserDisc players. The use of red laser diodes became widespread with the commercial success of modern DVD players, which use a 660 nm laser diode technology. Today, red and red-orange laser diodes are widely available to the public in the form of extremely inexpensive laser pointers. Portable, high-powered versions are also available for various applications. More recently, 671 nm diode-pumped solid state (DPSS) lasers have been introduced to the market for all-DPSS laser display systems, particle image velocimetry, Raman spectroscopy, and holography.",
+          "score": 0.50732421875
+        },
+        {
+          "id": "LaserDisc",
+          "text": "In March 1984, Pioneer introduced the first consumer player with a solid-state laser, the LD-700. It was also the first LD player to load from the front and not the top. One year earlier Hitachi introduced an expensive industrial player with a laser diode, but the player, which had poor picture quality due to an inadequate dropout compensator, was made only in limited quantities. After Pioneer released the LD-700, gas lasers were no longer used in consumer players, despite their advantages, although Philips continued to use gas lasers in their industrial units until 1985.",
+          "score": 0.483154296875
+        }
+      ],
+      "answer": "The provided context does not contain information about who co-invented the first gas laser."
+    },
+    {
+      "hop": 2,
+      "subquestion": "Which of the co-inventors of the first gas laser is an Iranian scientist?",
+      "query": "Which of the co-inventors of the first gas laser is an Iranian scientist?\n\nPrevious context:  The provided context does not contain information about who co-invented the first gas laser.",
+      "query_for_relevance": "Which of the co-inventors of the first gas laser is an Iranian scientist?",
+      "retrieved_docs": [
+        {
+          "id": "LaserDisc",
+          "text": "In March 1984, Pioneer introduced the first consumer player with a solid-state laser, the LD-700. It was also the first LD player to load from the front and not the top. One year earlier Hitachi introduced an expensive industrial player with a laser diode, but the player, which had poor picture quality due to an inadequate dropout compensator, was made only in limited quantities. After Pioneer released the LD-700, gas lasers were no longer used in consumer players, despite their advantages, although Philips continued to use gas lasers in their industrial units until 1985.",
+          "score": 0.427001953125
+        },
+        {
+          "id": "Turbine",
+          "text": "Gas, steam, and water turbines have a casing around the blades that contains and controls the working fluid. Credit for invention of the steam turbine is given both to Anglo-Irish engineer Sir Charles Parsons (1854\u20131931) for invention of the reaction turbine, and to Swedish engineer Gustaf de Laval (1845\u20131913) for invention of the impulse turbine. Modern steam turbines frequently employ both reaction and impulse in the same unit, typically varying the degree of reaction and impulse from the blade root to its periphery.",
+          "score": 0.401611328125
+        },
+        {
+          "id": "Red",
+          "text": "Lasers emitting in the red region of the spectrum have been available since the invention of the ruby laser in 1960. In 1962 the red helium\u2013neon laser was invented, and these two types of lasers were widely used in many scientific applications including holography, and in education. Red helium\u2013neon lasers were used commercially in LaserDisc players. The use of red laser diodes became widespread with the commercial success of modern DVD players, which use a 660 nm laser diode technology. Today, red and red-orange laser diodes are widely available to the public in the form of extremely inexpensive laser pointers. Portable, high-powered versions are also available for various applications. More recently, 671 nm diode-pumped solid state (DPSS) lasers have been introduced to the market for all-DPSS laser display systems, particle image velocimetry, Raman spectroscopy, and holography.",
+          "score": 0.394287109375
+        }
+      ],
+      "answer": "The provided context does not contain information about the co-inventors of the first gas laser or any Iranian scientists involved in its invention."
+    },
+    {
+      "hop": 3,
+      "subquestion": "Who is the employer of that Iranian scientist?",
+      "query": "Who is the employer of that Iranian scientist?\n\nPrevious context:  The provided context does not contain information about who co-invented the first gas laser. The provided context does not contain information about the co-inventors of the first gas laser or any Iranian scientists involved in its invention.",
+      "query_for_relevance": "Who is the employer of that Iranian scientist?",
+      "retrieved_docs": [
+        {
+          "id": "LaserDisc",
+          "text": "In March 1984, Pioneer introduced the first consumer player with a solid-state laser, the LD-700. It was also the first LD player to load from the front and not the top. One year earlier Hitachi introduced an expensive industrial player with a laser diode, but the player, which had poor picture quality due to an inadequate dropout compensator, was made only in limited quantities. After Pioneer released the LD-700, gas lasers were no longer used in consumer players, despite their advantages, although Philips continued to use gas lasers in their industrial units until 1985.",
+          "score": 0.445068359375
+        },
+        {
+          "id": "Turbine",
+          "text": "Gas, steam, and water turbines have a casing around the blades that contains and controls the working fluid. Credit for invention of the steam turbine is given both to Anglo-Irish engineer Sir Charles Parsons (1854\u20131931) for invention of the reaction turbine, and to Swedish engineer Gustaf de Laval (1845\u20131913) for invention of the impulse turbine. Modern steam turbines frequently employ both reaction and impulse in the same unit, typically varying the degree of reaction and impulse from the blade root to its periphery.",
+          "score": 0.406982421875
+        },
+        {
+          "id": "Anti-aircraft warfare",
+          "text": "Another potential weapon system for anti-aircraft use is the laser. Although air planners have imagined lasers in combat since the late 1960s, only the most modern laser systems are currently reaching what could be considered \"experimental usefulness\". In particular the Tactical High Energy Laser can be used in the anti-aircraft and anti-missile role. If current developments continue, some[who?] believe it is reasonable to suggest that lasers will play a major role in air defence starting in the next ten years.",
+          "score": 0.398681640625
+        }
+      ],
+      "answer": "The provided context does not contain information about an Iranian scientist or their employer."
+    }
+  ],
+  "gct_score": 0.00880132002038873,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5445115764935812,
+      "p_entail": 0.9889215230941772,
+      "faithfulness_impact": 0.0419921875,
+      "link_score": 0.02261192026898739,
+      "query_used": "Who co-invented the first gas laser?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.4294519821802775,
+      "p_entail": 0.9565089344978333,
+      "faithfulness_impact": 0.00537109375,
+      "link_score": 0.002206309197668768,
+      "query_used": "Which of the co-inventors of the first gas laser is an Iranian scientist?"
+    },
+    {
+      "hop": 3,
+      "p_rel": 0.2575061271588008,
+      "p_entail": 0.9880736470222473,
+      "faithfulness_impact": 0.0537109375,
+      "link_score": 0.013665943359941793,
+      "query_used": "Who is the employer of that Iranian scientist?"
+    }
+  ]
+}

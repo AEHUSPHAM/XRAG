@@ -1,0 +1,157 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "Who is Nasir Zaidi?",
+    "What is the birthplace of [Nasir Zaidi]?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Pakistan",
+  "final_answer_reasoning": "The question asks what Nasir Zaidi's birthplace is the capital of. The context states Nasir Zaidi was born in Karachi, Pakistan. Karachi is the capital of Pakistan.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.174247980117798,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "ada2c6ca",
+        "query": "What is Nasir Zaidi's birthplace the capital of?",
+        "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "3927832d",
+          "e21d4990"
+        ]
+      },
+      {
+        "id": "3927832d",
+        "query": "Who is Nasir Zaidi?",
+        "original_query": "Who is Nasir Zaidi?",
+        "parent_id": "ada2c6ca",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Khokhra Par, Karachi",
+          "Benidorm (TV series)",
+          "Mann Mayal",
+          "Al-Nasir",
+          "Haidar Nasir"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "e21d4990",
+        "query": "What is the birthplace of Nasir Zaidi?",
+        "original_query": "What is the birthplace of [Nasir Zaidi]?",
+        "parent_id": "ada2c6ca",
+        "depth": 1,
+        "dependencies": {
+          "[Nasir Zaidi]": "3927832d"
+        },
+        "depends_on": [
+          "3927832d"
+        ],
+        "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+        "reasoning": "The question asks for the birthplace of Nasir Zaidi. I looked for information related to Nasir Zaidi's birth and location. Document Nasir Zaidi explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+        "cited_from": "Nasir Zaidi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Nasir Zaidi",
+          "Nasir Shafiq",
+          "Haidar Nasir"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "ada2c6ca",
+        "to": "3927832d",
+        "type": "decomposition"
+      },
+      {
+        "from": "ada2c6ca",
+        "to": "e21d4990",
+        "type": "decomposition"
+      },
+      {
+        "from": "3927832d",
+        "to": "e21d4990",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Nasir Zaidi?",
+      "original_query": "Who is Nasir Zaidi?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Khokhra Par, Karachi",
+        "Benidorm (TV series)",
+        "Mann Mayal",
+        "Al-Nasir",
+        "Haidar Nasir"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the birthplace of Nasir Zaidi?",
+      "original_query": "What is the birthplace of [Nasir Zaidi]?",
+      "dependencies": {
+        "[Nasir Zaidi]": "3927832d"
+      },
+      "depends_on": [
+        "3927832d"
+      ],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for the birthplace of Nasir Zaidi. I looked for information related to Nasir Zaidi's birth and location. Document Nasir Zaidi explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+      "cited_from": "Nasir Zaidi",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Nasir Zaidi",
+        "Nasir Shafiq",
+        "Haidar Nasir"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

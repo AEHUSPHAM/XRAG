@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where is the district in which Latrigg is located in the UK?
+
+├── ✗ What is Latrigg?
+│      → Not enough information
+└── ✗ What is the administrative county or unitary authority in which Latrigg is located?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

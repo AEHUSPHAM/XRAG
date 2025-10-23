@@ -1,0 +1,54 @@
+{
+  "example_id": 85,
+  "question": "Where can you find the show ESPN College Football on the original broadcaster of The Bachelor?",
+  "initial_decomposition": [
+    "What is the original broadcaster of The Bachelor?",
+    "Where can you find ESPN College Football on [the original broadcaster of The Bachelor]?"
+  ],
+  "gold_answer": "American Broadcasting Company",
+  "predicted_answer": "You can find ESPN College Football on ABC.",
+  "final_answer_reasoning": "The original broadcaster of The Bachelor is ABC. The reasoning states that ESPN College Football is found on ABC, often with specific branding like 'ESPN College Football on ABC presented by Walmart or Kay Jewelers'. Therefore, the direct answer to where ESPN College Football can be found on the original broadcaster of The Bachelor is ABC.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.612384080886841,
+  "reasoning_steps": [
+    {
+      "query": "What is the original broadcaster of The Bachelor?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "ABC is the original broadcaster of The Bachelor.",
+      "reasoning": "The document 'Catherine Lowe' mentions that Catherine Lowe is the winner of the seventeenth season of ABC's 'The Bachelor'. This directly states that ABC broadcasts the show.",
+      "cited_from": [
+        "Catherine Lowe"
+      ],
+      "retrieved_doc_ids": [
+        "ESPN College Basketball on ABC",
+        "ESPN College Football on ABC",
+        "Catherine Lowe",
+        "Monday Night Football",
+        "2018 College Football Playoff National Championship"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": true
+    },
+    {
+      "query": "Where can you find ESPN College Football on [the original broadcaster of The Bachelor]?",
+      "resolved_query": "Where can you find ESPN College Football on ABC?",
+      "dependencies": {},
+      "answer": "You can find ESPN College Football on ABC, which is branded as ESPN College Football on ABC presented by Walmart or Kay Jewelers. This branding is used for broadcasts of NCAA Division I Football Bowl Subdivision (FBS) college football games produced by ESPN and televised on ABC in the United States.",
+      "reasoning": "The first document, 'ESPN College Football on ABC', directly answers the question by stating that ESPN College Football on ABC is the branding used for broadcasts of NCAA Division I FBS college football games that are produced by ESPN and televised on ABC in the United States. It also mentions the sponsorship branding.",
+      "cited_from": [
+        "ESPN College Football on ABC"
+      ],
+      "retrieved_doc_ids": [
+        "ESPN College Football on ABC",
+        "ESPN College Basketball on ABC",
+        "College Football Scoreboard"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

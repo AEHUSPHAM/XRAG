@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who led the military body that Oryol Front was a part of and made it an effective fighting force?
+
+├── ✓ What military body was Oryol Front a part of?
+│      → The Oryol Front was a front of the Red Army during the Secon...
+├── ✓ Who led the Red Army?
+│      → Marshal Mikhail Tukhachevsky led the development of the deep...
+└── ✓ What actions did Marshal Mikhail Tukhachevsky take to make it an effective fighting force?
+       → Marshal Mikhail Tukhachevsky led the development of the deep...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "6382539f",
+      "query": "Who does the artist who popularized dance music as mainstream play in A League of Their Own?",
+      "original_query": "Who does the artist who popularized dance music as mainstream play in A League of Their Own?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "c13b705f",
+        "e6ceb865"
+      ]
+    },
+    {
+      "id": "c13b705f",
+      "query": "Who popularized dance music as mainstream?",
+      "original_query": "Who popularized dance music as mainstream?",
+      "parent_id": "6382539f",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "House music quickly spread to other American cities such as Detroit, New York City, and Newark \u2013 all of which developed their own regional scenes. In the mid-to-late 1980s, house music became popular in Europe as well as major cities in South America, and Australia. Early house music commercial success in Europe saw songs such as \"Pump Up The Volume\" by MARRS (1987), \"House Nation\" by House Master Boyz and the Rude Boy of House (1987), \"Theme from S'Express\" by S'Express (1988) and \"Doctorin' the House\" by Coldcut (1988) in the pop charts. Since the early to mid-1990s, house music has been infused in mainstream pop and dance music worldwide.",
+      "reasoning": "The question asks about the popularization of dance music as mainstream. Document 'House music' directly addresses the spread and commercial success of house music, a genre of electronic dance music, in Europe and its infusion into mainstream pop and dance music worldwide. This document provides specific examples of songs and timelines related to its mainstream popularity.",
+      "cited_from": "House music",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "House music",
+        "Madonna (entertainer)",
+        "Electronic dance music"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "e6ceb865",
+      "query": "What role did house music play in A League of Their Own?",
+      "original_query": "What role did [the artist who popularized dance music] play in A League of Their Own?",
+      "parent_id": "6382539f",
+      "depth": 1,
+      "dependencies": {
+        "[the artist who popularized dance music]": "c13b705f"
+      },
+      "depends_on": [
+        "c13b705f"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "House music",
+        "Miami",
+        "Electronic dance music",
+        "Fr\u00e9d\u00e9ric Chopin",
+        "Classical music"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "6382539f",
+      "to": "c13b705f",
+      "type": "decomposition"
+    },
+    {
+      "from": "6382539f",
+      "to": "e6ceb865",
+      "type": "decomposition"
+    },
+    {
+      "from": "c13b705f",
+      "to": "e6ceb865",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

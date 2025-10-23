@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "37acfb83",
+      "query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "original_query": "What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "b0080ead",
+        "8865780f"
+      ]
+    },
+    {
+      "id": "b0080ead",
+      "query": "What is the birth city of Mahdi Tajik?",
+      "original_query": "What is the birth city of Mahdi Tajik?",
+      "parent_id": "37acfb83",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mahdi Tajik was born in Tehran.",
+      "reasoning": "The question asks for the birth city of Mahdi Tajik. I searched the provided documents for information about Mahdi Tajik. Document 'Mahdi Tajik' explicitly states 'Mahdi Tajik (born 1381, Tehran)'. This directly answers the question.",
+      "cited_from": "Mahdi Tajik",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "8865780f",
+      "query": "What region is Qaleh Now-e Khaleseh located in, based on Tehran?",
+      "original_query": "What region is Qaleh Now-e Khaleseh located in, based on #1?",
+      "parent_id": "37acfb83",
+      "depth": 1,
+      "dependencies": {
+        "#1": "b0080ead"
+      },
+      "depends_on": [
+        "b0080ead"
+      ],
+      "answer": "Qaleh Now-e Khaleseh is located in Tehran Province, Iran.",
+      "reasoning": "The question asks for the region of Qaleh Now-e Khaleseh based on Tehran. Document Qaleh Now-e Khaleseh, Tehran explicitly states that Qaleh Now-e Khaleseh is a village in Tehran Province, Iran. Therefore, this document directly answers the question.",
+      "cited_from": "Qaleh Now-e Khaleseh, Tehran",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "37acfb83",
+      "to": "b0080ead",
+      "type": "decomposition"
+    },
+    {
+      "from": "37acfb83",
+      "to": "8865780f",
+      "type": "decomposition"
+    },
+    {
+      "from": "b0080ead",
+      "to": "8865780f",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

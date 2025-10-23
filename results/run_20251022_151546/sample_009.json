@@ -1,0 +1,132 @@
+{
+  "example_id": 9,
+  "question": "Who is the spouse of the director of The Yellow Ticket?",
+  "initial_decomposition": [
+    "Who directed The Yellow Ticket?",
+    "Who is the spouse of [the director of The Yellow Ticket]?"
+  ],
+  "gold_answer": "Miriam Cooper",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The context states that Raoul Walsh directed The Yellow Ticket. However, when asked about the spouse of Raoul Walsh, the context explicitly states 'Not enough information'. Therefore, the spouse of the director of The Yellow Ticket cannot be determined from the provided text.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 14.173635005950928,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "7c3a8e3a",
+        "query": "Who is the spouse of the director of The Yellow Ticket?",
+        "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "3d24d12f",
+          "9d14451b"
+        ]
+      },
+      {
+        "id": "3d24d12f",
+        "query": "Who directed The Yellow Ticket?",
+        "original_query": "Who directed The Yellow Ticket?",
+        "parent_id": "7c3a8e3a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Raoul Walsh directed The Yellow Ticket.",
+        "reasoning": "I looked for information about the director of the film 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+        "cited_from": "The Yellow Ticket",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      },
+      {
+        "id": "9d14451b",
+        "query": "Who is the spouse of Raoul Walsh?",
+        "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+        "parent_id": "7c3a8e3a",
+        "depth": 1,
+        "dependencies": {
+          "[the director of The Yellow Ticket]": "3d24d12f"
+        },
+        "depends_on": [
+          "3d24d12f"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "7c3a8e3a",
+        "to": "3d24d12f",
+        "type": "decomposition"
+      },
+      {
+        "from": "7c3a8e3a",
+        "to": "9d14451b",
+        "type": "decomposition"
+      },
+      {
+        "from": "3d24d12f",
+        "to": "9d14451b",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "I looked for information about the director of the film 'The Yellow Ticket'. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": "The Yellow Ticket",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who is the spouse of Raoul Walsh?",
+      "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+      "dependencies": {
+        "[the director of The Yellow Ticket]": "3d24d12f"
+      },
+      "depends_on": [
+        "3d24d12f"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

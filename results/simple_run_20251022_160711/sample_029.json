@@ -1,0 +1,58 @@
+{
+  "example_id": 29,
+  "question": "Who is the child of the singer of It's Late in the Evening?",
+  "initial_decomposition": [
+    "Who sang the song 'It's Late'?",
+    "Who is the child of [the singer of 'It's Late']?"
+  ],
+  "gold_answer": "Harper Simon",
+  "predicted_answer": "There is not enough information to determine who the child of the singer of 'It's Late' is. The provided information indicates that the singer of 'It's Late' could not be identified from the given options, and therefore, the singer's child cannot be identified either.",
+  "final_answer_reasoning": "The original question asks for the child of the singer of 'It's Late'. The first sub-question (Q1) attempted to identify the singer of 'It's Late' but concluded there was 'Not enough information' from the provided list of songs and artists. The second sub-question (Q2) then tried to find the child of that identified singer, but also concluded 'Not enough information' because the singer themselves could not be identified. Therefore, since the singer of 'It's Late' is unknown, their child is also unknown.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 9.346813917160034,
+  "reasoning_steps": [
+    {
+      "query": "Who sang the song 'It's Late'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention songs like 'Late in the Evening' by Paul Simon, and songs sung by Susan Hayward, but none of them mention a song titled 'It's Late' or who sang it.",
+      "cited_from": [
+        "Late in the Evening",
+        "Beyonc\u00e9",
+        "Maxi, Dick and Twink",
+        "Moon River",
+        "I'll Cry Tomorrow"
+      ],
+      "retrieved_doc_ids": [
+        "Late in the Evening",
+        "Beyonc\u00e9",
+        "Maxi, Dick and Twink",
+        "Moon River",
+        "I'll Cry Tomorrow"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "Who is the child of [the singer of 'It's Late']?",
+      "resolved_query": "Who is the child of the singer of 'It's Late'?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The previous question asked about the singer of 'It's Late', and the provided context stated 'Not enough information'. Since there is no information about who sang 'It's Late', there is also no information about their child.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "Beyonc\u00e9",
+        "Late in the Evening",
+        "Maxi, Dick and Twink",
+        "Menlo Park (band)",
+        "Angela Martin"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

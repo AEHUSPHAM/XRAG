@@ -1,0 +1,28 @@
+{
+  "sample_index": 14,
+  "example_id": "2hop__121445_444063",
+  "question": "What type of university is the college Kyeon Mi-ri attended?",
+  "gold_answer": "private university",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.21069122933865927,
+  "baseline_answer": "The college Kyeon Mi-ri attended, Sejong University, is a private university.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "Sejong University",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.018986492371926844,
+      "gct_drop": 0.19170473696673243,
+      "answer": "The college Kyeon Mi-ri attended, Sejong University, is a university where she studied Dance."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Kyeon Mi-ri",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.029159585654883906,
+      "gct_drop": 0.18153164368377536,
+      "answer": "The context does not provide information about the type of university the college Kyeon Mi-ri attended."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "example_id": 60,
+  "question": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+  "initial_decomposition": [
+    "What is the name of the city in North Carolina containing the house in The Choice?",
+    "What is the name of the airport in [the city in North Carolina containing the house in The Choice]?"
+  ],
+  "gold_answer": "Wilmington International Airport",
+  "predicted_answer": "Not enough information",
+  "final_answer_reasoning": "The provided context explicitly states 'Not enough information' for both the city and the airport related to the house in 'The Choice'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 19.500573873519897,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "b78f068b",
+        "query": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+        "original_query": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "6fa00f44",
+          "c571e0ee"
+        ]
+      },
+      {
+        "id": "6fa00f44",
+        "query": "What is the name of the city in North Carolina containing the house in The Choice?",
+        "original_query": "What is the name of the city in North Carolina containing the house in The Choice?",
+        "parent_id": "b78f068b",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "J. Warren Smith House",
+          "Ayr Mount",
+          "Bethel, North Carolina",
+          "Bedford Brown",
+          "North Carolina"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "c571e0ee",
+        "query": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+        "original_query": "What is the name of the airport in [the city in North Carolina containing the house in The Choice]?",
+        "parent_id": "b78f068b",
+        "depth": 1,
+        "dependencies": {
+          "[the city in North Carolina containing the house in The Choice]": "6fa00f44"
+        },
+        "depends_on": [
+          "6fa00f44"
+        ],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "retrieved_doc_ids": [
+          "Charleston, South Carolina",
+          "Wilmington International Airport",
+          "Raleigh, North Carolina",
+          "WEAL",
+          "Darlington County Jetport"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "b78f068b",
+        "to": "6fa00f44",
+        "type": "decomposition"
+      },
+      {
+        "from": "b78f068b",
+        "to": "c571e0ee",
+        "type": "decomposition"
+      },
+      {
+        "from": "6fa00f44",
+        "to": "c571e0ee",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 2,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is the name of the city in North Carolina containing the house in The Choice?",
+      "original_query": "What is the name of the city in North Carolina containing the house in The Choice?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "J. Warren Smith House",
+        "Ayr Mount",
+        "Bethel, North Carolina",
+        "Bedford Brown",
+        "North Carolina"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the name of the airport in the city in North Carolina containing the house in The Choice?",
+      "original_query": "What is the name of the airport in [the city in North Carolina containing the house in The Choice]?",
+      "dependencies": {
+        "[the city in North Carolina containing the house in The Choice]": "6fa00f44"
+      },
+      "depends_on": [
+        "6fa00f44"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Charleston, South Carolina",
+        "Wilmington International Airport",
+        "Raleigh, North Carolina",
+        "WEAL",
+        "Darlington County Jetport"
+      ],
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

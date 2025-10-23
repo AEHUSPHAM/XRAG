@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the only trade union on the country in which Vasafua is located?
+
+├── ✓ In which country is Vasafua located?
+│      → Vasafua is an islet of Funafuti, Tuvalu.
+└── ✓ What is the only trade union in Tuvalu?
+       → The Tuvalu Overseas Seamen's Union (TOSU) is the only regist...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

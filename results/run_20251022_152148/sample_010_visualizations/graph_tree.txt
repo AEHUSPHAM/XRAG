@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How much debt do we have with the country where leeches began being used for blood-letting?
+
+├── ✓ In which country were leeches first used for blood-letting?
+│      → Accounts of the use of leeches for blood-letting have come f...
+└── ✓ What is the current debt of China to your country/entity?
+       → As of December 2017, China owned approximately $1.18 trillio...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

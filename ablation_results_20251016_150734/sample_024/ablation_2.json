@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__79482_65123",
+  "question": "When was the season of Greys Anatomy when Derek died filmed?",
+  "removed_document_id": "Grey's Anatomy (season 11)",
+  "removed_document_title": "Grey's Anatomy (season 11)",
+  "num_docs_in_ablation": 18,
+  "final_answer": "Unable to determine when the season of Grey's Anatomy when Derek died was filmed, as information about the filming dates for Season 11 is unavailable.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "In which season of Grey's Anatomy did Derek Shepherd die?",
+      "query": "In which season of Grey's Anatomy did Derek Shepherd die?",
+      "query_for_relevance": "In which season of Grey's Anatomy did Derek Shepherd die?",
+      "retrieved_docs": [
+        {
+          "id": "Derek Shepherd",
+          "text": "Derek Shepherd Grey's Anatomy character Patrick Dempsey as Derek Shepherd in 2012 First appearance ``A Hard Day's Night ''(1.01) March 27, 2005 Last appearance`` You're My Home (Grey's Anatomy)'' (11.25) May 14, 2015 Created by Shonda Rhimes Portrayed by Patrick Dempsey Information Full name Derek Christopher Shepherd Nickname (s) McDreamy Occupation Attending neurosurgeon Member of the Board (former) Chief of Surgery (former) Head of Neurosurgery (former) Title M.D. F.A.C.S. Family Mr. Shepherd (father, deceased) Carolyn Maloney Shepherd (mother) Nancy Shepherd (sister) Kathleen ``Kate ''Shepherd (sister) Elizabeth`` Lizzie'' Shepherd (sister) Amelia Shepherd (sister) 9 unnamed nieces 6 unnamed nephews (one deceased) Spouse (s) Addison Montgomery (m. 1994; div. 2006) Meredith Grey (m. 2009 -- 2015) Significant other (s) Rose Children Zola Shepherd (daughter) Derek Bailey Shepherd (son) Ellis Shepherd (daughter) (with Meredith) certifications M.D. F.A.C.S",
+          "score": 0.654296875
+        },
+        {
+          "id": "Mark Sloan (Grey's Anatomy)",
+          "text": "Mark Everett Sloan, M.D., F.A.C.S. is a fictional character from ABC's medical drama television series Grey's Anatomy, portrayed by Eric Dane. Created by series producer Shonda Rhimes, the character was introduced in season two as Dr. Derek Shepherd's best friend who acted as the catalyst for the end of Shepherd's marriage when Shepherd caught Sloan sleeping with his wife, Dr. Addison Montgomery. Soon after moving to Seattle Grace Hospital as an attending specializing in plastic surgery to reconcile with Derek, Mark earned the nickname ``McSteamy ''for his good looks by the female interns. Mark's focal storyline in the series involved his romantic relationship with Dr. Lexie Grey. Both he and Lexie sustained life - threatening injuries after an aviation accident in the eighth season finale, which resulted in their deaths. Seattle Grace is later renamed Grey - Sloan Memorial Hospital in their memory.",
+          "score": 0.59130859375
+        },
+        {
+          "id": "Derek Shepherd",
+          "text": "In season 11, Derek is involved in a fatal car accident while driving to the airport for his final trip to Washington. He is able to hear and process auditory input, but unable to speak. He is recognized by Winnie, one of the victims of a crash he assisted in earlier, who tells the surgeons that their patient's name is Derek and that he is a surgeon as well. The hospital he was taken to was understaffed and his head injury was not detected quickly enough by the interns on duty that night. Although the neurosurgeon on call is paged multiple times, he takes too long to arrive and Derek is declared brain dead. Police arrive at Meredith's door and take her to see Derek, where she consents to removing him from life support. At the time of his death, Meredith was pregnant with their third child. She gives birth to a daughter whom she names Ellis after her mother.",
+          "score": 0.5546875
+        }
+      ],
+      "answer": "Derek Shepherd died in season 11 of Grey's Anatomy."
+    },
+    {
+      "hop": 2,
+      "subquestion": "When was that specific season of Grey's Anatomy filmed?",
+      "query": "When was that specific season of Grey's Anatomy filmed?\n\nPrevious context:  Derek Shepherd died in season 11 of Grey's Anatomy.",
+      "query_for_relevance": "When was that specific season of Grey's Anatomy filmed?",
+      "retrieved_docs": [
+        {
+          "id": "Derek Shepherd",
+          "text": "Derek Shepherd Grey's Anatomy character Patrick Dempsey as Derek Shepherd in 2012 First appearance ``A Hard Day's Night ''(1.01) March 27, 2005 Last appearance`` You're My Home (Grey's Anatomy)'' (11.25) May 14, 2015 Created by Shonda Rhimes Portrayed by Patrick Dempsey Information Full name Derek Christopher Shepherd Nickname (s) McDreamy Occupation Attending neurosurgeon Member of the Board (former) Chief of Surgery (former) Head of Neurosurgery (former) Title M.D. F.A.C.S. Family Mr. Shepherd (father, deceased) Carolyn Maloney Shepherd (mother) Nancy Shepherd (sister) Kathleen ``Kate ''Shepherd (sister) Elizabeth`` Lizzie'' Shepherd (sister) Amelia Shepherd (sister) 9 unnamed nieces 6 unnamed nephews (one deceased) Spouse (s) Addison Montgomery (m. 1994; div. 2006) Meredith Grey (m. 2009 -- 2015) Significant other (s) Rose Children Zola Shepherd (daughter) Derek Bailey Shepherd (son) Ellis Shepherd (daughter) (with Meredith) certifications M.D. F.A.C.S",
+          "score": 0.5966796875
+        },
+        {
+          "id": "Derek Shepherd",
+          "text": "In season 11, Derek is involved in a fatal car accident while driving to the airport for his final trip to Washington. He is able to hear and process auditory input, but unable to speak. He is recognized by Winnie, one of the victims of a crash he assisted in earlier, who tells the surgeons that their patient's name is Derek and that he is a surgeon as well. The hospital he was taken to was understaffed and his head injury was not detected quickly enough by the interns on duty that night. Although the neurosurgeon on call is paged multiple times, he takes too long to arrive and Derek is declared brain dead. Police arrive at Meredith's door and take her to see Derek, where she consents to removing him from life support. At the time of his death, Meredith was pregnant with their third child. She gives birth to a daughter whom she names Ellis after her mother.",
+          "score": 0.5625
+        },
+        {
+          "id": "Grey's Anatomy (season 10)",
+          "text": "Grey's Anatomy (season 10) DVD cover art for the tenth season of Grey's Anatomy Starring Ellen Pompeo Sandra Oh Justin Chambers Chandra Wilson James Pickens, Jr. Sara Ramirez Kevin McKidd Jessica Capshaw Sarah Drew Jesse Williams Camilla Luddington Gaius Charles Jerrika Hinton Tessa Ferrer Patrick Dempsey Country of origin United States No. of episodes 24 Release Original network ABC Original release September 26, 2013 (2013 - 09 - 26) -- May 15, 2014 (2014 - 05 - 15) Season chronology \u2190 Previous Season 9 Next \u2192 Season 11 List of Grey's Anatomy episodes",
+          "score": 0.52734375
+        }
+      ],
+      "answer": "Unable to generate answer"
+    }
+  ],
+  "gct_score": 0.0737674971814286,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.6247331897417704,
+      "p_entail": 0.7973148226737976,
+      "faithfulness_impact": 0.35498046875,
+      "link_score": 0.17681897780903644,
+      "query_used": "In which season of Grey's Anatomy did Derek Shepherd die?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.46321844061215717,
+      "p_entail": 0.10580455511808395,
+      "faithfulness_impact": 0.6279296875,
+      "link_score": 0.030775223948466785,
+      "query_used": "When was that specific season of Grey's Anatomy filmed?"
+    }
+  ]
+}

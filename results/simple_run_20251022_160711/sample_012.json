@@ -1,0 +1,52 @@
+{
+  "example_id": 12,
+  "question": "Who is the mother of the singer of Catch You?",
+  "initial_decomposition": [
+    "Who sang the song Catch You?",
+    "Who is the mother of [the singer of Catch You]?"
+  ],
+  "gold_answer": "Janet Ellis",
+  "predicted_answer": "Janet Ellis is the mother of Sophie Ellis-Bextor, who sang the song \"Catch You\".",
+  "final_answer_reasoning": "The original question asks for the mother of the singer of \"Catch You\". The first sub-question identified Sophie Ellis-Bextor as the singer of \"Catch You\". The second sub-question identified Janet Ellis as the mother of Sophie Ellis-Bextor. Therefore, by combining these two pieces of information, it can be concluded that Janet Ellis is the mother of the singer of \"Catch You\".",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.547630786895752,
+  "reasoning_steps": [
+    {
+      "query": "Who sang the song Catch You?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Sophie Ellis-Bextor sang the song \"Catch You\".",
+      "reasoning": "The document \"Catch You\" explicitly states that \"'Catch You' is a song by the British recording artist Sophie Ellis-Bextor\".",
+      "cited_from": [
+        "Catch You"
+      ],
+      "retrieved_doc_ids": [
+        "Catch You",
+        "When the Thought of You Catches Up with Me",
+        "Stefan Andersson (singer)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the mother of [the singer of Catch You]?",
+      "resolved_query": "Who is the mother of Sophie Ellis-Bextor?",
+      "dependencies": {},
+      "answer": "Sophie Ellis-Bextor's mother is Janet Ellis.",
+      "reasoning": "The document 'Sophie Ellis-Bextor' explicitly states that Ellis-Bextor was born to Janet Ellis, who was a presenter on BBC's children's television programmes. This directly answers the question about who Sophie Ellis-Bextor's mother is.",
+      "cited_from": [
+        "Sophie Ellis-Bextor"
+      ],
+      "retrieved_doc_ids": [
+        "Sophie Ellis-Bextor",
+        "Catch You",
+        "Stephen \"tWitch\" Boss"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

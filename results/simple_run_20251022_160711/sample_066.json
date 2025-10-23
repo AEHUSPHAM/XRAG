@@ -1,0 +1,52 @@
+{
+  "example_id": 66,
+  "question": "The band that composed Seek and Destroy collaborated with what symphony?",
+  "initial_decomposition": [
+    "What band composed 'Seek and Destroy'?",
+    "What symphony collaborated with [the band that composed 'Seek and Destroy']?"
+  ],
+  "gold_answer": "San Francisco Symphony",
+  "predicted_answer": "The band Metallica collaborated with the San Francisco Symphony.",
+  "final_answer_reasoning": "The first sub-answer identified Metallica as the band that composed 'Seek and Destroy'. The second sub-answer stated that the San Francisco Symphony collaborated with Metallica. By combining these two pieces of information, it can be concluded that Metallica collaborated with the San Francisco Symphony.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.234283924102783,
+  "reasoning_steps": [
+    {
+      "query": "What band composed 'Seek and Destroy'?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The band Metallica composed 'Seek and Destroy'.",
+      "reasoning": "Document 'Seek & Destroy' explicitly states that 'Seek & Destroy' is a song by the American heavy metal band Metallica.",
+      "cited_from": [
+        "Seek & Destroy"
+      ],
+      "retrieved_doc_ids": [
+        "Seek & Destroy",
+        "Gustav-Siegle-Haus",
+        "Scorpions (band)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What symphony collaborated with [the band that composed 'Seek and Destroy']?",
+      "resolved_query": "What symphony collaborated with Metallica?",
+      "dependencies": {},
+      "answer": "The San Francisco Symphony collaborated with Metallica.",
+      "reasoning": "The document 'Scorpions (band)' mentions that Metallica had a \"similar collaboration (S&M)\" with the San Francisco Symphony. This directly answers the question about which symphony collaborated with Metallica.",
+      "cited_from": [
+        "Scorpions (band)"
+      ],
+      "retrieved_doc_ids": [
+        "Scorpions (band)",
+        "Collaboration (Modern Jazz Quartet and Laurindo Almeida album)",
+        "Seek & Destroy"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

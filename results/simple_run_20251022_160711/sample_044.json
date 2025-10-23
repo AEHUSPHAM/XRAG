@@ -1,0 +1,53 @@
+{
+  "example_id": 44,
+  "question": "Who is the son of the painter of The Last Sleep of Arthur in Avalon?",
+  "initial_decomposition": [
+    "Who painted The Last Sleep of Arthur in Avalon?",
+    "Who is the son of [the painter of The Last Sleep of Arthur in Avalon]?"
+  ],
+  "gold_answer": "Philip Burne-Jones",
+  "predicted_answer": "Philip Burne-Jones is the son of the painter of The Last Sleep of Arthur in Avalon.",
+  "final_answer_reasoning": "The original question asks for the son of the painter of 'The Last Sleep of Arthur in Avalon'. The first sub-question identified Edward Burne-Jones as the painter of this artwork. The second sub-question then identified Philip Burne-Jones as the son of Edward Burne-Jones. By combining these two pieces of information, we can conclude that Philip Burne-Jones is the son of the painter of 'The Last Sleep of Arthur in Avalon'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.336409091949463,
+  "reasoning_steps": [
+    {
+      "query": "Who painted The Last Sleep of Arthur in Avalon?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Edward Burne-Jones painted The Last Sleep of Arthur in Avalon.",
+      "reasoning": "The document 'The Last Sleep of Arthur in Avalon' explicitly states that the painting is 'by Edward Burne-Jones'.",
+      "cited_from": [
+        "The Last Sleep of Arthur in Avalon"
+      ],
+      "retrieved_doc_ids": [
+        "The Last Sleep of Arthur in Avalon",
+        "Sleeping Beauty (1959 film)",
+        "Sleeping Beauty (1959 film)"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Who is the son of [the painter of The Last Sleep of Arthur in Avalon]?",
+      "resolved_query": "Who is the son of Edward Burne-Jones?",
+      "dependencies": {},
+      "answer": "Philip Burne-Jones was the son of Edward Burne-Jones.",
+      "reasoning": "The document 'Georgiana Burne-Jones' states that Georgiana Burne-Jones was the mother of painter Philip Burne-Jones. The document 'The Last Sleep of Arthur in Avalon' identifies Edward Burne-Jones as the artist of this painting. By combining these two pieces of information, it can be inferred that Philip Burne-Jones is the son of Edward Burne-Jones.",
+      "cited_from": [
+        "Georgiana Burne-Jones",
+        "The Last Sleep of Arthur in Avalon"
+      ],
+      "retrieved_doc_ids": [
+        "Georgiana Burne-Jones",
+        "The Last Sleep of Arthur in Avalon",
+        "Paulene Stone"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

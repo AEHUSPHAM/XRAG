@@ -1,0 +1,76 @@
+{
+  "example_id": 17,
+  "question": "Which body of water is by the author of The Hollow Chest's birthplace?",
+  "initial_decomposition": [
+    "Who is the author of The Hollow Chest?",
+    "What is the birthplace of [the author of The Hollow Chest]?",
+    "What body of water is by [the birthplace of the author]?"
+  ],
+  "gold_answer": "Mystic River",
+  "predicted_answer": "There is not enough information to determine which body of water is by the author of The Hollow Chest's birthplace.",
+  "final_answer_reasoning": "The reasoning indicates that while the author of The Hollow Chest was identified as Phoebe Atwood Taylor (writing as Alice Tilton), her birthplace could not be determined from the provided information. Consequently, without knowing the birthplace, it is impossible to identify any body of water located by it.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 10.855638027191162,
+  "reasoning_steps": [
+    {
+      "query": "Who is the author of The Hollow Chest?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "The author of The Hollow Chest is Phoebe Atwood Taylor, writing under the pseudonym Alice Tilton.",
+      "reasoning": "The document 'The Hollow Chest' explicitly states that 'The Hollow Chest is a novel that was published in 1941 by Phoebe Atwood Taylor writing as Alice Tilton.' This directly answers the question about the author.",
+      "cited_from": [
+        "The Hollow Chest"
+      ],
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "The Hollow Man (Carr novel)",
+        "The Legend of Sleepy Hollow"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "What is the birthplace of [the author of The Hollow Chest]?",
+      "resolved_query": "What is the birthplace of Phoebe Atwood Taylor?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents mention Phoebe Atwood Taylor as the author of 'The Hollow Chest' and the creator of the Leonidas Witherall mysteries. They also state that the Leonidas Witherall dramas were set in Dalton, Massachusetts, a fictional Boston suburb. However, none of the documents contain any information about Phoebe Atwood Taylor's birthplace.",
+      "cited_from": [
+        "The Hollow Chest",
+        "The Adventures of Leonidas Witherall",
+        "Fallow Hollow",
+        "Laurel Hollow, New York",
+        "Boston"
+      ],
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "The Adventures of Leonidas Witherall",
+        "Fallow Hollow",
+        "Laurel Hollow, New York",
+        "Boston"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    },
+    {
+      "query": "What body of water is by [the birthplace of the author]?",
+      "resolved_query": "What body of water is by the birthplace of Phoebe Atwood Taylor?",
+      "dependencies": {},
+      "answer": "Not enough information",
+      "reasoning": "The provided documents do not contain information about the birthplace of Phoebe Atwood Taylor. Therefore, it is impossible to determine what body of water might be by her birthplace.",
+      "cited_from": [],
+      "retrieved_doc_ids": [
+        "The Hollow Chest",
+        "Fallow Hollow",
+        "Boston",
+        "Lake Oesa",
+        "Saw Kill"
+      ],
+      "num_retrieved_docs": 5,
+      "has_info": false
+    }
+  ]
+}

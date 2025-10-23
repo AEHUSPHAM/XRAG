@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: The Glendale is found in what county of the largest wheat producing state?
+
+├── ✓ What is the largest wheat producing state in the US?
+│      → Kansas is the largest wheat producing state in the U.S., pro...
+├── ✓ In which county is Glendale located?
+│      → Glendale is located in Saline County, Kansas.
+└── ✓ Does Saline County, Kansas belong to Kansas?
+       → Yes, Saline County is located in Kansas.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 5

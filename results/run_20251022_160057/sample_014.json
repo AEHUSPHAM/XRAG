@@ -1,0 +1,153 @@
+{
+  "example_id": 14,
+  "question": "In which body of water is Mantzavinata?",
+  "initial_decomposition": [
+    "What is Mantzavinata?",
+    "What body of water is [the location of Mantzavinata]?"
+  ],
+  "gold_answer": "Ionian Sea",
+  "predicted_answer": "Ionian Sea",
+  "final_answer_reasoning": "The question asks for the body of water Mantzavinata is in. The context states Mantzavinata is on Kefalonia island, and Kefalonia island is in the Ionian Sea. Therefore, Mantzavinata is in the Ionian Sea.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.918653249740601,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "0ceb0c7f",
+        "query": "In which body of water is Mantzavinata?",
+        "original_query": "In which body of water is Mantzavinata?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "baa9d1dd",
+          "c0bd7bbd"
+        ]
+      },
+      {
+        "id": "baa9d1dd",
+        "query": "What is Mantzavinata?",
+        "original_query": "What is Mantzavinata?",
+        "parent_id": "0ceb0c7f",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Mantzavinata is a village located in the southwest of Kefalonia island, Greece. It is situated 4 km southwest of Lixouri on the Paliki peninsula and is known for the famous Mantzavino Wine. The village features three churches and a small square named Lemonata, and hosts a wine festival every August.",
+        "reasoning": "The question asks for a definition of Mantzavinata. I scanned the provided documents for mentions of 'Mantzavinata'. Document Mantzavinata directly describes Mantzavinata, providing its location, proximity to Lixouri, features like churches and a square, and cultural events like a wine festival. This document contains all the necessary information to answer the question.",
+        "cited_from": "Mantzavinata",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Mantzavinata",
+          "Xi Beach",
+          "Three Bronze Discs"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "c0bd7bbd",
+        "query": "What body of water is Kefalonia island located in?",
+        "original_query": "What body of water is [the location of Mantzavinata]?",
+        "parent_id": "0ceb0c7f",
+        "depth": 1,
+        "dependencies": {
+          "[the location of Mantzavinata]": "baa9d1dd"
+        },
+        "depends_on": [
+          "baa9d1dd"
+        ],
+        "answer": "Kefalonia island is located in the Ionian Sea.",
+        "reasoning": "The question asks about the body of water Kefalonia island is located in. I searched the documents for mentions of Kefalonia and bodies of water. Document 'Gulf of Argostoli' states that the 'Gulf of Argostoli () is a gulf of the Ionian Sea on the island of Cephalonia, western Greece.' This directly answers the question.",
+        "cited_from": "Gulf of Argostoli",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Gulf of Argostoli",
+          "Xi Beach",
+          "Mantzavinata"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "0ceb0c7f",
+        "to": "baa9d1dd",
+        "type": "decomposition"
+      },
+      {
+        "from": "0ceb0c7f",
+        "to": "c0bd7bbd",
+        "type": "decomposition"
+      },
+      {
+        "from": "baa9d1dd",
+        "to": "c0bd7bbd",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What is Mantzavinata?",
+      "original_query": "What is Mantzavinata?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Mantzavinata is a village located in the southwest of Kefalonia island, Greece. It is situated 4 km southwest of Lixouri on the Paliki peninsula and is known for the famous Mantzavino Wine. The village features three churches and a small square named Lemonata, and hosts a wine festival every August.",
+      "reasoning": "The question asks for a definition of Mantzavinata. I scanned the provided documents for mentions of 'Mantzavinata'. Document Mantzavinata directly describes Mantzavinata, providing its location, proximity to Lixouri, features like churches and a square, and cultural events like a wine festival. This document contains all the necessary information to answer the question.",
+      "cited_from": "Mantzavinata",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Mantzavinata",
+        "Xi Beach",
+        "Three Bronze Discs"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What body of water is Kefalonia island located in?",
+      "original_query": "What body of water is [the location of Mantzavinata]?",
+      "dependencies": {
+        "[the location of Mantzavinata]": "baa9d1dd"
+      },
+      "depends_on": [
+        "baa9d1dd"
+      ],
+      "answer": "Kefalonia island is located in the Ionian Sea.",
+      "reasoning": "The question asks about the body of water Kefalonia island is located in. I searched the documents for mentions of Kefalonia and bodies of water. Document 'Gulf of Argostoli' states that the 'Gulf of Argostoli () is a gulf of the Ionian Sea on the island of Cephalonia, western Greece.' This directly answers the question.",
+      "cited_from": "Gulf of Argostoli",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Gulf of Argostoli",
+        "Xi Beach",
+        "Mantzavinata"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

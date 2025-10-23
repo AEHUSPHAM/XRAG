@@ -1,0 +1,55 @@
+{
+  "example_id": 86,
+  "question": "Where does the Snake River start in the state where Voyageurs park is located?",
+  "initial_decomposition": [
+    "In which U.S. state is Voyageurs National Park located?",
+    "Where does the Snake River start in [the state where Voyageurs park is located]?"
+  ],
+  "gold_answer": "southern Aitkin County",
+  "predicted_answer": "The Snake River in Minnesota, the state where Voyageurs National Park is located, starts in southern Aitkin County.",
+  "final_answer_reasoning": "The first step identified that Voyageurs National Park is located in Minnesota. The second step then pinpointed the starting location of the Snake River within Minnesota, which is southern Aitkin County. By combining these two pieces of information, the direct answer to the original question is formed.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.698607921600342,
+  "reasoning_steps": [
+    {
+      "query": "In which U.S. state is Voyageurs National Park located?",
+      "resolved_query": null,
+      "dependencies": {},
+      "answer": "Minnesota",
+      "reasoning": "The document 'National Register of Historic Places listings in Voyageurs National Park' explicitly states that Voyageurs National Park is located in Minnesota, United States. The document 'Voyageurs (camp)' also mentions that the Concordia Language Villages program is based in northern Minnesota, which aligns with the location of the national park.",
+      "cited_from": [
+        "National Register of Historic Places listings in Voyageurs National Park",
+        "Voyageurs (camp)"
+      ],
+      "retrieved_doc_ids": [
+        "National Register of Historic Places listings in Voyageurs National Park",
+        "Voyageurs (camp)",
+        "Voyageur Provincial Park"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    },
+    {
+      "query": "Where does the Snake River start in [the state where Voyageurs park is located]?",
+      "resolved_query": "Where does the Snake River start in Minnesota?",
+      "dependencies": {
+        "step_1": "In which U.S. state is Voyageurs National Park located?"
+      },
+      "answer": "The Snake River in Minnesota starts in southern Aitkin County.",
+      "reasoning": "The document 'Snake River (St. Croix River tributary)' explicitly states that the Snake River's headwaters are in southern Aitkin County, Minnesota. This directly answers the question about where the Snake River starts in Minnesota.",
+      "cited_from": [
+        "Snake River (St. Croix River tributary)"
+      ],
+      "retrieved_doc_ids": [
+        "Snake River (St. Croix River tributary)",
+        "Fall River (Wyoming, Idaho)",
+        "Hell's Half Acre Lava Field"
+      ],
+      "num_retrieved_docs": 3,
+      "has_info": true
+    }
+  ]
+}

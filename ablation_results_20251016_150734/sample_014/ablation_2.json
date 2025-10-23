@@ -1,0 +1,48 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 2,
+  "example_id": "2hop__121445_444063",
+  "question": "What type of university is the college Kyeon Mi-ri attended?",
+  "removed_document_id": "Kyeon Mi-ri",
+  "removed_document_title": "Kyeon Mi-ri",
+  "num_docs_in_ablation": 19,
+  "final_answer": "The context does not provide information about the type of university the college Kyeon Mi-ri attended.",
+  "num_hops": 1,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "What type of university is the college Kyeon Mi-ri attended?",
+      "query": "What type of university is the college Kyeon Mi-ri attended?",
+      "query_for_relevance": "What type of university is the college Kyeon Mi-ri attended?",
+      "retrieved_docs": [
+        {
+          "id": "Sejong University",
+          "text": "Sejong University (\uc138\uc885\ub300\ud559\uad50, \u4e16\u5b97\u5927\u5b78\u6821) is a private university located in Seoul, South Korea. The history of Sejong University dates to 1940 when a trust established the Kyung Sung Humanities Institute. In 1978, the academy was named Sejong University in honor of Sejong the Great, the fourth king of the Chosun Dynasty and overseer of the Korean alphabet Hangeul.",
+          "score": 0.46875
+        },
+        {
+          "id": "Chung Il-mi",
+          "text": "Chung Il-mi, or Il-Mi Chung (Korean: \uc815\uc77c\ubbf8; born 15 January 1972 in Busan) is a South Korean professional golfer. She attended Ewha Womans University and turned professional in 1995 and joined the LPGA of Korea Tour where she has eight wins. She qualified for the LPGA Tour via the 2003 LPGA Final Qualifying Tournament.",
+          "score": 0.4072265625
+        },
+        {
+          "id": "Gene Hiser",
+          "text": "He was born in Baltimore, Maryland. He attended college at the University of Maryland, where he played on the baseball team.",
+          "score": 0.362060546875
+        }
+      ],
+      "answer": "The context does not provide information about a college attended by Kyeon Mi-ri."
+    }
+  ],
+  "gct_score": 0.029159585654883906,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.4597208499908447,
+      "p_entail": 0.9481925368309021,
+      "faithfulness_impact": 0.06689453125,
+      "link_score": 0.029159585654883906,
+      "query_used": "What type of university is the college Kyeon Mi-ri attended?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sample_index": 4,
+  "example_id": "2hop__813857_127131",
+  "question": "When was the publisher of Crux launched?",
+  "gold_answer": "1998",
+  "question_decomposition": [
+    {
+      "id": 813857,
+      "question": "Crux >> publisher",
+      "answer": "CrossGen",
+      "paragraph_support_idx": 17
+    },
+    {
+      "id": 127131,
+      "question": "When was #1 launched?",
+      "answer": "1998",
+      "paragraph_support_idx": 12
+    }
+  ]
+}

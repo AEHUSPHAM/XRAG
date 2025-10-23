@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "007ffe6c",
+      "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "6c6dc1ee"
+      ]
+    },
+    {
+      "id": "6c6dc1ee",
+      "query": "[\"Which country released the performer of As Seen Through Windows?\", \"What is the country of origin of the 48th Highlanders of [the country that released the performer]?\"]",
+      "original_query": "[\"Which country released the performer of As Seen Through Windows?\", \"What is the country of origin of the 48th Highlanders of [the country that released the performer]?\"]",
+      "parent_id": "007ffe6c",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada released the performer of As Seen Through Windows. The 48th Highlanders of Canada is a Canadian Forces Primary Reserve infantry regiment.",
+      "reasoning": "The question asks about the country that released the performer of 'As Seen Through Windows' and the country of origin of the '48th Highlanders of Canada'. The document 'As Seen Through Windows' states that it is the second album by Canadian band Bell Orchestre. This directly answers the first part of the question. The document '48th Highlanders of Canada' states that it is a Canadian Forces Primary Reserve infantry regiment, which answers the second part of the question. Both pieces of information are found within separate documents, but the question is structured as a compound question where each part can be answered independently from a single document. Therefore, I will cite both documents for the respective parts of the answer.",
+      "cited_from": "As Seen Through Windows, 48th Highlanders of Canada",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "007ffe6c",
+      "to": "6c6dc1ee",
+      "type": "decomposition"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 2,
+    "leaf_nodes": 1,
+    "failed_nodes": 0,
+    "dependent_nodes": 0,
+    "max_depth": 1,
+    "total_edges": 1
+  }
+}

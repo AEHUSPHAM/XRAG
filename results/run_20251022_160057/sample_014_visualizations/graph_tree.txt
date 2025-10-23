@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: In which body of water is Mantzavinata?
+
+├── ✓ What is Mantzavinata?
+│      → Mantzavinata is a village located in the southwest of Kefalo...
+└── ✓ What body of water is Kefalonia island located in?
+       → Kefalonia island is located in the Ionian Sea.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

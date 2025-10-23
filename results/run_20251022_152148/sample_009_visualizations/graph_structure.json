@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "a39dddd9",
+      "query": "Who is the spouse of the director of The Yellow Ticket?",
+      "original_query": "Who is the spouse of the director of The Yellow Ticket?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "e5085b63",
+        "fc852459"
+      ]
+    },
+    {
+      "id": "e5085b63",
+      "query": "Who directed The Yellow Ticket?",
+      "original_query": "Who directed The Yellow Ticket?",
+      "parent_id": "a39dddd9",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Raoul Walsh directed The Yellow Ticket.",
+      "reasoning": "I searched for the document that mentioned 'The Yellow Ticket' and looked for information about its director. The document 'The Yellow Ticket' explicitly states that the film was 'directed by Raoul Walsh'.",
+      "cited_from": "The Yellow Ticket",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "The Yellow Ticket",
+        "She Wore a Yellow Ribbon",
+        "Abel Tarride"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "fc852459",
+      "query": "Who is the spouse of Raoul Walsh?",
+      "original_query": "Who is the spouse of [the director of The Yellow Ticket]?",
+      "parent_id": "a39dddd9",
+      "depth": 1,
+      "dependencies": {
+        "[the director of The Yellow Ticket]": "e5085b63"
+      },
+      "depends_on": [
+        "e5085b63"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "retrieved_doc_ids": [
+        "Betrayed (1917 film)",
+        "The Yellow Ticket",
+        "Kathleen Turner",
+        "How I Met Your Mother",
+        "2018 Commonwealth Games closing ceremony"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "a39dddd9",
+      "to": "e5085b63",
+      "type": "decomposition"
+    },
+    {
+      "from": "a39dddd9",
+      "to": "fc852459",
+      "type": "decomposition"
+    },
+    {
+      "from": "e5085b63",
+      "to": "fc852459",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

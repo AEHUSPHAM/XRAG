@@ -1,0 +1,20 @@
+{
+  "sample_index": 5,
+  "example_id": "2hop__144408_215084",
+  "question": "Jan \u0160indel's was born in what country?",
+  "gold_answer": "Czech Republic",
+  "question_decomposition": [
+    {
+      "id": 144408,
+      "question": "What is Jan \u0160indel's birthplace?",
+      "answer": "Hradec Kr\u00e1lov\u00e9",
+      "paragraph_support_idx": 3
+    },
+    {
+      "id": 215084,
+      "question": "#1 >> country",
+      "answer": "Czech Republic",
+      "paragraph_support_idx": 11
+    }
+  ]
+}

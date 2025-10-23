@@ -1,0 +1,153 @@
+{
+  "example_id": 56,
+  "question": "What nickname did the Count of Mortain's policy earn him?",
+  "initial_decomposition": [
+    "What was the Count of Mortain's policy?",
+    "What nickname was earned by [the Count of Mortain's policy]?"
+  ],
+  "gold_answer": "John Softsword",
+  "predicted_answer": "John Softsword",
+  "final_answer_reasoning": "The original question asks for the nickname earned by the Count of Mortain's policy. The context explicitly states that 'John's policy earned him the disrespectful title of \"John Softsword\"'. Therefore, the nickname is 'John Softsword'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.119868993759155,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "9f6cf54e",
+        "query": "What nickname did the Count of Mortain's policy earn him?",
+        "original_query": "What nickname did the Count of Mortain's policy earn him?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "27e4f8a3",
+          "674d5218"
+        ]
+      },
+      {
+        "id": "27e4f8a3",
+        "query": "What was the Count of Mortain's policy?",
+        "original_query": "What was the Count of Mortain's policy?",
+        "parent_id": "9f6cf54e",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The Count of Mortain's policy was to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade. He allied himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany. He also seized the town of Gamaches and led a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais.",
+        "reasoning": "The question asks about the policy of the Count of Mortain. Document \"John, King of England\" explicitly mentions John being made the Count of Mortain and details his actions and policies during that time. The text describes his military campaigns, alliances, and strategic moves against Philip II. Therefore, this document directly answers the question.",
+        "cited_from": "John, King of England",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "John, King of England",
+          "John, King of England",
+          "The Count of Monte Cristo"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "674d5218",
+        "query": "What nickname was earned by the Count of Mortain's policy to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade, allying himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany, and seizing the town of Gamaches and leading a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais?",
+        "original_query": "What nickname was earned by [the Count of Mortain's policy]?",
+        "parent_id": "9f6cf54e",
+        "depth": 1,
+        "dependencies": {
+          "[the Count of Mortain's policy]": "27e4f8a3"
+        },
+        "depends_on": [
+          "27e4f8a3"
+        ],
+        "answer": "John's policy earned him the disrespectful title of \"John Softsword\" from some English chroniclers.",
+        "reasoning": "The question asks for a nickname earned by a specific policy. Document John, King of England describes John's policy after his coronation, including negotiating the May 1200 Treaty of Le Goulet. It then explicitly states, \"John's policy earned him the disrespectful title of 'John Softsword' from some English chroniclers, who contrasted his behaviour with his more aggressive brother, Richard.\" This directly answers the question by providing the nickname and attributing it to his policy.",
+        "cited_from": "John, King of England",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "John, King of England",
+          "John, King of England",
+          "The Count of Monte Cristo"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "9f6cf54e",
+        "to": "27e4f8a3",
+        "type": "decomposition"
+      },
+      {
+        "from": "9f6cf54e",
+        "to": "674d5218",
+        "type": "decomposition"
+      },
+      {
+        "from": "27e4f8a3",
+        "to": "674d5218",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "What was the Count of Mortain's policy?",
+      "original_query": "What was the Count of Mortain's policy?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The Count of Mortain's policy was to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade. He allied himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany. He also seized the town of Gamaches and led a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais.",
+      "reasoning": "The question asks about the policy of the Count of Mortain. Document \"John, King of England\" explicitly mentions John being made the Count of Mortain and details his actions and policies during that time. The text describes his military campaigns, alliances, and strategic moves against Philip II. Therefore, this document directly answers the question.",
+      "cited_from": "John, King of England",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "John, King of England",
+        "John, King of England",
+        "The Count of Monte Cristo"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What nickname was earned by the Count of Mortain's policy to attempt to regain through steady, limited campaigns the castles he had lost to Philip II whilst on crusade, allying himself with the leaders of Flanders, Boulogne and the Holy Roman Empire to apply pressure on Philip from Germany, and seizing the town of Gamaches and leading a raiding party within 50 miles (80 km) of Paris, capturing the Bishop of Beauvais?",
+      "original_query": "What nickname was earned by [the Count of Mortain's policy]?",
+      "dependencies": {
+        "[the Count of Mortain's policy]": "27e4f8a3"
+      },
+      "depends_on": [
+        "27e4f8a3"
+      ],
+      "answer": "John's policy earned him the disrespectful title of \"John Softsword\" from some English chroniclers.",
+      "reasoning": "The question asks for a nickname earned by a specific policy. Document John, King of England describes John's policy after his coronation, including negotiating the May 1200 Treaty of Le Goulet. It then explicitly states, \"John's policy earned him the disrespectful title of 'John Softsword' from some English chroniclers, who contrasted his behaviour with his more aggressive brother, Richard.\" This directly answers the question by providing the nickname and attributing it to his policy.",
+      "cited_from": "John, King of England",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "John, King of England",
+        "John, King of England",
+        "The Count of Monte Cristo"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

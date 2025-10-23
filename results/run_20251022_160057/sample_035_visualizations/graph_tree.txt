@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where are the badlands located in the state where Aurora County exists?
+
+├── ✓ What state is Aurora County located in?
+│      → Aurora County is located in South Dakota.
+└── ✓ Where are the badlands located in South Dakota?
+       → Badlands National Park is located in southwestern South Dako...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

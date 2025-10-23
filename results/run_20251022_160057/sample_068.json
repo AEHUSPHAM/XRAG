@@ -1,0 +1,153 @@
+{
+  "example_id": 68,
+  "question": "What war was the Battle of Jackson, in the state where the film O Brother, Where Art Thou is set, a part of?",
+  "initial_decomposition": [
+    "In which U.S. state is the film O Brother, Where Art Thou set?",
+    "What war was the Battle of Jackson, in [the U.S. state where O Brother, Where Art Thou is set], a part of?"
+  ],
+  "gold_answer": "American Civil War",
+  "predicted_answer": "American Civil War",
+  "final_answer_reasoning": "The original question asks about the war that the Battle of Jackson was part of, in the state where 'O Brother, Where Art Thou?' is set. The context states 'O Brother, Where Art Thou?' is set in Mississippi. It also states the Battle of Jackson, Mississippi, was part of the American Civil War. Therefore, the answer is the American Civil War.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 4.715983867645264,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "dc6c8e6a",
+        "query": "What war was the Battle of Jackson, in the state where the film O Brother, Where Art Thou is set, a part of?",
+        "original_query": "What war was the Battle of Jackson, in the state where the film O Brother, Where Art Thou is set, a part of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "e40d82f7",
+          "f46d29dd"
+        ]
+      },
+      {
+        "id": "e40d82f7",
+        "query": "In which U.S. state is the film O Brother, Where Art Thou set?",
+        "original_query": "In which U.S. state is the film O Brother, Where Art Thou set?",
+        "parent_id": "dc6c8e6a",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The film O Brother, Where Art Thou? is set in rural Mississippi.",
+        "reasoning": "I looked for information about the setting of the film O Brother, Where Art Thou?. Document 'O Brother, Where Art Thou?' explicitly states that 'The film is set in 1937 rural Mississippi during the Great Depression'.",
+        "cited_from": "O Brother, Where Art Thou?",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "O Brother, Where Art Thou?",
+          "O Brother, Where Art Thou? (soundtrack)",
+          "Man of Constant Sorrow"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "f46d29dd",
+        "query": "What war was the Battle of Jackson, in Mississippi, a part of?",
+        "original_query": "What war was the Battle of Jackson, in [the U.S. state where O Brother, Where Art Thou is set], a part of?",
+        "parent_id": "dc6c8e6a",
+        "depth": 1,
+        "dependencies": {
+          "[the U.S. state where O Brother, Where Art Thou is set]": "e40d82f7"
+        },
+        "depends_on": [
+          "e40d82f7"
+        ],
+        "answer": "The Battle of Jackson, Mississippi, was part of the Vicksburg Campaign in the American Civil War.",
+        "reasoning": "I looked for information about the Battle of Jackson and its context. The document 'Battle of Jackson, Mississippi' explicitly states that the battle 'was part of the Vicksburg Campaign in the American Civil War'.",
+        "cited_from": "Battle of Jackson, Mississippi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Battle of Jackson, Mississippi",
+          "Battle of Antietam",
+          "Battle of Antietam"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "dc6c8e6a",
+        "to": "e40d82f7",
+        "type": "decomposition"
+      },
+      {
+        "from": "dc6c8e6a",
+        "to": "f46d29dd",
+        "type": "decomposition"
+      },
+      {
+        "from": "e40d82f7",
+        "to": "f46d29dd",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "In which U.S. state is the film O Brother, Where Art Thou set?",
+      "original_query": "In which U.S. state is the film O Brother, Where Art Thou set?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The film O Brother, Where Art Thou? is set in rural Mississippi.",
+      "reasoning": "I looked for information about the setting of the film O Brother, Where Art Thou?. Document 'O Brother, Where Art Thou?' explicitly states that 'The film is set in 1937 rural Mississippi during the Great Depression'.",
+      "cited_from": "O Brother, Where Art Thou?",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "O Brother, Where Art Thou?",
+        "O Brother, Where Art Thou? (soundtrack)",
+        "Man of Constant Sorrow"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What war was the Battle of Jackson, in Mississippi, a part of?",
+      "original_query": "What war was the Battle of Jackson, in [the U.S. state where O Brother, Where Art Thou is set], a part of?",
+      "dependencies": {
+        "[the U.S. state where O Brother, Where Art Thou is set]": "e40d82f7"
+      },
+      "depends_on": [
+        "e40d82f7"
+      ],
+      "answer": "The Battle of Jackson, Mississippi, was part of the Vicksburg Campaign in the American Civil War.",
+      "reasoning": "I looked for information about the Battle of Jackson and its context. The document 'Battle of Jackson, Mississippi' explicitly states that the battle 'was part of the Vicksburg Campaign in the American Civil War'.",
+      "cited_from": "Battle of Jackson, Mississippi",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Battle of Jackson, Mississippi",
+        "Battle of Antietam",
+        "Battle of Antietam"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sample_index": 15,
+  "example_id": "2hop__446183_21489",
+  "question": "In what year was the author of The Insider's Guide to the Colleges established?",
+  "gold_answer": "1878",
+  "num_total_docs": 20,
+  "num_supporting_docs": 2,
+  "baseline_gct_score": 0.02698180734546637,
+  "baseline_answer": "The author of \"The Insider's Guide to the Colleges,\" the student editorial staff of the Yale Daily News, was established when the Yale Daily News was first published in 1878.",
+  "ablations": [
+    {
+      "index": 1,
+      "removed_doc": "The Insider's Guide to the Colleges",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.00637199450955489,
+      "gct_drop": 0.02060981283591148,
+      "answer": "The year in which the author of \"The Insider's Guide to the Colleges\" was established cannot be determined from the provided context."
+    },
+    {
+      "index": 2,
+      "removed_doc": "Yale University",
+      "num_docs_in_ablation": 19,
+      "gct_score": 0.05279852375551688,
+      "gct_drop": -0.025816716410050507,
+      "answer": "The information provided does not specify the author of \"The Insider's Guide to the Colleges\" or the year in which that author was established."
+    }
+  ]
+}

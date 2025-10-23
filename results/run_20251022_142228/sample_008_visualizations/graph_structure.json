@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "663b264c",
+      "query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "original_query": "Where is the headquarters of located of the 48th Highlanders of the country which released the performer of As Seen Through Windows?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "cb0b84da",
+        "9e6878b1",
+        "d0a1e74e"
+      ]
+    },
+    {
+      "id": "cb0b84da",
+      "query": "Which country released the performer of As Seen Through Windows?",
+      "original_query": "Which country released the performer of As Seen Through Windows?",
+      "parent_id": "663b264c",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Canada",
+      "reasoning": "The question asks about the country that released the performer of 'As Seen Through Windows'. The document 'As Seen Through Windows' states that 'As Seen Through Windows' is the second album by Canadian band Bell Orchestre. Therefore, the performer is Canadian.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "9e6878b1",
+      "query": "What is the name of the performer of As Seen Through Windows?",
+      "original_query": "What is the name of the performer of As Seen Through Windows?",
+      "parent_id": "663b264c",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Bell Orchestre",
+      "reasoning": "The question asks for the performer of 'As Seen Through Windows'. Document 'As Seen Through Windows' explicitly states that 'As Seen Through Windows is the second album by Canadian band Bell Orchestre.' Therefore, Bell Orchestre is the performer.",
+      "cited_from": "As Seen Through Windows",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "d0a1e74e",
+      "query": "Where is the headquarters of the 48th Highlanders of Canada located?",
+      "original_query": "Where is the headquarters of the 48th Highlanders of #1 located?",
+      "parent_id": "663b264c",
+      "depth": 1,
+      "dependencies": {
+        "#1": "cb0b84da"
+      },
+      "depends_on": [
+        "cb0b84da"
+      ],
+      "answer": "The 48th Highlanders of Canada is based in Toronto.",
+      "reasoning": "The question asks for the location of the headquarters of the 48th Highlanders of Canada. Document 48th Highlanders of Canada states, 'The 48th Highlanders of Canada is a Canadian Forces Primary Reserve (i.e., part-time militia) infantry regiment based in Toronto, parading out of Moss Park Armoury.' This directly answers the question by providing the city where the regiment is based.",
+      "cited_from": "48th Highlanders of Canada",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "663b264c",
+      "to": "cb0b84da",
+      "type": "decomposition"
+    },
+    {
+      "from": "663b264c",
+      "to": "9e6878b1",
+      "type": "decomposition"
+    },
+    {
+      "from": "663b264c",
+      "to": "d0a1e74e",
+      "type": "decomposition"
+    },
+    {
+      "from": "cb0b84da",
+      "to": "d0a1e74e",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 4,
+    "leaf_nodes": 3,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 4
+  }
+}

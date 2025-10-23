@@ -1,0 +1,212 @@
+{
+  "example_id": 76,
+  "question": "How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?",
+  "initial_decomposition": [
+    "Which series features the episode 'Adverse Events'?",
+    "Who was the original broadcaster of [the series with episode Adverse Events]?",
+    "What were the Nielsen ratings for [the original broadcaster of the series] in the 18-49 demographic during the series' original run?"
+  ],
+  "gold_answer": "eight years",
+  "predicted_answer": "Not specified",
+  "final_answer_reasoning": "The context states that the provided documents do not contain specific Nielsen ratings for Fox in the 18-49 demographic during the series' original run. Therefore, the exact duration of their reign in that demographic for the series cannot be determined from the given information.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 3,
+  "elapsed_time_seconds": 8.039193153381348,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "8b3adef3",
+        "query": "How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?",
+        "original_query": "How long did the original broadcaster of the series which has the episode Adverse Events, reign in the 18-49 demographics in the Nielsen ratings?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "f36511ee",
+          "3c8fd9e5",
+          "32f49f74"
+        ]
+      },
+      {
+        "id": "f36511ee",
+        "query": "Which series features the episode 'Adverse Events'?",
+        "original_query": "Which series features the episode 'Adverse Events'?",
+        "parent_id": "8b3adef3",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "The episode 'Adverse Events' is featured in the series 'House'.",
+        "reasoning": "I looked for the episode title 'Adverse Events' in the provided documents. Document 'Adverse Events' explicitly states that 'Adverse Events' is the third episode of the fifth season of 'House'.",
+        "cited_from": "Adverse Events",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Adverse Events",
+          "Do the Handicapped Go to Hell?",
+          "Looking for par'Mach in All the Wrong Places"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "3c8fd9e5",
+        "query": "Who was the original broadcaster of House?",
+        "original_query": "Who was the original broadcaster of [the series with episode Adverse Events]?",
+        "parent_id": "8b3adef3",
+        "depth": 1,
+        "dependencies": {
+          "[the series with episode Adverse Events]": "f36511ee"
+        },
+        "depends_on": [
+          "f36511ee"
+        ],
+        "answer": "The original broadcaster of House was Fox.",
+        "reasoning": "The question asks for the original broadcaster of the series 'House'. I scanned the provided documents for information related to 'House'. Document 'List of House episodes' explicitly states that 'House' is an American medical drama series which premiered on Fox. Therefore, Fox is the original broadcaster.",
+        "cited_from": "List of House episodes",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "List of House episodes",
+          "90210 (season 1)",
+          "List of Once Upon a Time episodes"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "32f49f74",
+        "query": "What were the Nielsen ratings for Fox in the 18-49 demographic during the series' original run?",
+        "original_query": "What were the Nielsen ratings for [the original broadcaster of the series] in the 18-49 demographic during the series' original run?",
+        "parent_id": "8b3adef3",
+        "depth": 1,
+        "dependencies": {
+          "[the original broadcaster of the series]": "3c8fd9e5"
+        },
+        "depends_on": [
+          "3c8fd9e5"
+        ],
+        "answer": "The provided documents do not contain specific Nielsen ratings for Fox in the 18-49 demographic during the series' original run. However, one document mentions that by the 2010-11 television season, Fox was in its seventh consecutive season of victory overall in the 18-49 demographic ratings in the United States.",
+        "reasoning": "The question asks for Nielsen ratings for Fox in the 18-49 demographic during the series' original run. I examined each document for information related to Nielsen ratings and the 18-49 demographic. Document 'American Idol' (the second one) mentions that by the 2010-11 television season, Fox was in its seventh consecutive season of victory overall in the 18-49 demographic ratings. This is the closest information available, but it does not provide specific ratings for a particular series' original run. The other documents do not contain this information. Therefore, a complete answer to the specific question cannot be provided, but partial information is available.",
+        "cited_from": "American Idol",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "American Idol",
+          "American Idol",
+          "List of Once Upon a Time episodes"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "8b3adef3",
+        "to": "f36511ee",
+        "type": "decomposition"
+      },
+      {
+        "from": "8b3adef3",
+        "to": "3c8fd9e5",
+        "type": "decomposition"
+      },
+      {
+        "from": "f36511ee",
+        "to": "3c8fd9e5",
+        "type": "dependency"
+      },
+      {
+        "from": "8b3adef3",
+        "to": "32f49f74",
+        "type": "decomposition"
+      },
+      {
+        "from": "3c8fd9e5",
+        "to": "32f49f74",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 4,
+      "leaf_nodes": 3,
+      "failed_nodes": 0,
+      "dependent_nodes": 2,
+      "max_depth": 1,
+      "total_edges": 5
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Which series features the episode 'Adverse Events'?",
+      "original_query": "Which series features the episode 'Adverse Events'?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "The episode 'Adverse Events' is featured in the series 'House'.",
+      "reasoning": "I looked for the episode title 'Adverse Events' in the provided documents. Document 'Adverse Events' explicitly states that 'Adverse Events' is the third episode of the fifth season of 'House'.",
+      "cited_from": "Adverse Events",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Adverse Events",
+        "Do the Handicapped Go to Hell?",
+        "Looking for par'Mach in All the Wrong Places"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "Who was the original broadcaster of House?",
+      "original_query": "Who was the original broadcaster of [the series with episode Adverse Events]?",
+      "dependencies": {
+        "[the series with episode Adverse Events]": "f36511ee"
+      },
+      "depends_on": [
+        "f36511ee"
+      ],
+      "answer": "The original broadcaster of House was Fox.",
+      "reasoning": "The question asks for the original broadcaster of the series 'House'. I scanned the provided documents for information related to 'House'. Document 'List of House episodes' explicitly states that 'House' is an American medical drama series which premiered on Fox. Therefore, Fox is the original broadcaster.",
+      "cited_from": "List of House episodes",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "List of House episodes",
+        "90210 (season 1)",
+        "List of Once Upon a Time episodes"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What were the Nielsen ratings for Fox in the 18-49 demographic during the series' original run?",
+      "original_query": "What were the Nielsen ratings for [the original broadcaster of the series] in the 18-49 demographic during the series' original run?",
+      "dependencies": {
+        "[the original broadcaster of the series]": "3c8fd9e5"
+      },
+      "depends_on": [
+        "3c8fd9e5"
+      ],
+      "answer": "The provided documents do not contain specific Nielsen ratings for Fox in the 18-49 demographic during the series' original run. However, one document mentions that by the 2010-11 television season, Fox was in its seventh consecutive season of victory overall in the 18-49 demographic ratings in the United States.",
+      "reasoning": "The question asks for Nielsen ratings for Fox in the 18-49 demographic during the series' original run. I examined each document for information related to Nielsen ratings and the 18-49 demographic. Document 'American Idol' (the second one) mentions that by the 2010-11 television season, Fox was in its seventh consecutive season of victory overall in the 18-49 demographic ratings. This is the closest information available, but it does not provide specific ratings for a particular series' original run. The other documents do not contain this information. Therefore, a complete answer to the specific question cannot be provided, but partial information is available.",
+      "cited_from": "American Idol",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "American Idol",
+        "American Idol",
+        "List of Once Upon a Time episodes"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

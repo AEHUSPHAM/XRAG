@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the country that released the film Sepet gain independence from Great Britain?
+
+├── ✓ Which country released the film Sepet?
+│      → Malaysia
+└── ✓ When did Malaysia gain independence from Great Britain?
+       → The Federation of Malaya gained independence on 31 August 19...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

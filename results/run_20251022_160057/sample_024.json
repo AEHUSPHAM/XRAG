@@ -1,0 +1,153 @@
+{
+  "example_id": 24,
+  "question": "What is the university that employed Penelope Schott an instance of?",
+  "initial_decomposition": [
+    "Who is Penelope Schott?",
+    "What university employed [Penelope Schott]?"
+  ],
+  "gold_answer": "land-grant university",
+  "predicted_answer": "Raritan Valley Community College and Rutgers University",
+  "final_answer_reasoning": "The question asks what university employed Penelope Schott. The context explicitly states she was a former professor at 'Raritan Valley Community College and Rutgers University'.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 5.157138109207153,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "b70f82ac",
+        "query": "What is the university that employed Penelope Schott an instance of?",
+        "original_query": "What is the university that employed Penelope Schott an instance of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "retrieved_doc_ids": [],
+        "children_ids": [
+          "29a7f343",
+          "89f12d39"
+        ]
+      },
+      {
+        "id": "29a7f343",
+        "query": "Who is Penelope Schott?",
+        "original_query": "Who is Penelope Schott?",
+        "parent_id": "b70f82ac",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Penelope Scambly Schott is a feminist poet and former professor of English at Raritan Valley Community College and Rutgers University. She has published several books of poetry and has taught poetry writing for Thomas Edison State College. She received the 2008 Oregon Book Award in poetry for \"A Is for Anne: Mistress Hutchinson Disturbs the Commonwealth\".",
+        "reasoning": "The question asks for information about Penelope Schott. I scanned the provided documents for mentions of 'Penelope Schott'. Document 'Penelope Schott' directly provides biographical details and achievements of Penelope Scambly Schott, including her profession, teaching experience, and an award she received. Therefore, this document is the sole source for the answer.",
+        "cited_from": "Penelope Schott",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Penelope Schott",
+          "Penelope Coelen",
+          "One Day at a Time (2017 TV series)"
+        ],
+        "children_ids": []
+      },
+      {
+        "id": "89f12d39",
+        "query": "What university employed Penelope Scambly Schott?",
+        "original_query": "What university employed [Penelope Schott]?",
+        "parent_id": "b70f82ac",
+        "depth": 1,
+        "dependencies": {
+          "[Penelope Schott]": "29a7f343"
+        },
+        "depends_on": [
+          "29a7f343"
+        ],
+        "answer": "Penelope Scambly Schott was a former professor of English at Raritan Valley Community College and Rutgers University.",
+        "reasoning": "The question asks about the university that employed Penelope Scambly Schott. I searched the provided documents for mentions of Penelope Scambly Schott and universities. Document 'Penelope Schott' explicitly states that she was a 'former professor of English at Raritan Valley Community College and Rutgers University'.",
+        "cited_from": "Penelope Schott",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "retrieved_doc_ids": [
+          "Penelope Schott",
+          "Stephen Schott Stadium",
+          "Ben Schott"
+        ],
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "b70f82ac",
+        "to": "29a7f343",
+        "type": "decomposition"
+      },
+      {
+        "from": "b70f82ac",
+        "to": "89f12d39",
+        "type": "decomposition"
+      },
+      {
+        "from": "29a7f343",
+        "to": "89f12d39",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 0,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Penelope Schott?",
+      "original_query": "Who is Penelope Schott?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Penelope Scambly Schott is a feminist poet and former professor of English at Raritan Valley Community College and Rutgers University. She has published several books of poetry and has taught poetry writing for Thomas Edison State College. She received the 2008 Oregon Book Award in poetry for \"A Is for Anne: Mistress Hutchinson Disturbs the Commonwealth\".",
+      "reasoning": "The question asks for information about Penelope Schott. I scanned the provided documents for mentions of 'Penelope Schott'. Document 'Penelope Schott' directly provides biographical details and achievements of Penelope Scambly Schott, including her profession, teaching experience, and an award she received. Therefore, this document is the sole source for the answer.",
+      "cited_from": "Penelope Schott",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Penelope Schott",
+        "Penelope Coelen",
+        "One Day at a Time (2017 TV series)"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What university employed Penelope Scambly Schott?",
+      "original_query": "What university employed [Penelope Schott]?",
+      "dependencies": {
+        "[Penelope Schott]": "29a7f343"
+      },
+      "depends_on": [
+        "29a7f343"
+      ],
+      "answer": "Penelope Scambly Schott was a former professor of English at Raritan Valley Community College and Rutgers University.",
+      "reasoning": "The question asks about the university that employed Penelope Scambly Schott. I searched the provided documents for mentions of Penelope Scambly Schott and universities. Document 'Penelope Schott' explicitly states that she was a 'former professor of English at Raritan Valley Community College and Rutgers University'.",
+      "cited_from": "Penelope Schott",
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Penelope Schott",
+        "Stephen Schott Stadium",
+        "Ben Schott"
+      ],
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

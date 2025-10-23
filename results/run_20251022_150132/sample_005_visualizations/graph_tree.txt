@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What region is Qaleh Now-e Khaleseh in Mahdi Tajik's birth city located?
+
+├── ✓ Who is Mahdi Tajik?
+│      → Mahdi Tajik is an Iranian students’ activist, journalist, an...
+├── ✓ What is the birth city of [Mahdi Tajik]?
+│      → Mahdi Tajik was born in Tehran.
+└── ✓ What region is [Qaleh Now-e Khaleseh] located in [the birth city of Mahdi Tajik]?
+       → Qaleh Now-e Khaleseh is located in Tehran Province, Iran.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 0
+max_depth: 1
+total_edges: 3

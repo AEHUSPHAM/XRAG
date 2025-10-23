@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "f2af92e5",
+      "query": "What is Nasir Zaidi's birthplace the capital of?",
+      "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "children_ids": [
+        "0aac1b0d",
+        "b87835ea"
+      ]
+    },
+    {
+      "id": "0aac1b0d",
+      "query": "What is Nasir Zaidi's birthplace?",
+      "original_query": "What is Nasir Zaidi's birthplace?",
+      "parent_id": "f2af92e5",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for Nasir Zaidi's birthplace. I scanned the documents for information related to 'Nasir Zaidi' and 'birthplace' or 'born in'. Document 'Nasir Zaidi' explicitly states 'Born in Karachi, Pakistan'.",
+      "cited_from": "Nasir Zaidi",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "children_ids": []
+    },
+    {
+      "id": "b87835ea",
+      "query": "What is the capital of Pakistan?",
+      "original_query": "What is the capital of #1?",
+      "parent_id": "f2af92e5",
+      "depth": 1,
+      "dependencies": {
+        "#1": "0aac1b0d"
+      },
+      "depends_on": [
+        "0aac1b0d"
+      ],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "is_leaf": true,
+      "failed": true,
+      "num_retrieved_docs": 5,
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "f2af92e5",
+      "to": "0aac1b0d",
+      "type": "decomposition"
+    },
+    {
+      "from": "f2af92e5",
+      "to": "b87835ea",
+      "type": "decomposition"
+    },
+    {
+      "from": "0aac1b0d",
+      "to": "b87835ea",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 1,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}

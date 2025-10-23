@@ -1,0 +1,132 @@
+{
+  "example_id": 6,
+  "question": "What is Nasir Zaidi's birthplace the capital of?",
+  "initial_decomposition": [
+    "Who is Nasir Zaidi?",
+    "What is the birthplace of [Nasir Zaidi]?"
+  ],
+  "gold_answer": "West Pakistan",
+  "predicted_answer": "Pakistan",
+  "final_answer_reasoning": "The context states Nasir Zaidi was born in Karachi, Pakistan. The question asks what his birthplace is the capital of. Karachi is the capital of Pakistan.",
+  "success": true,
+  "error": null,
+  "num_documents": 20,
+  "num_reasoning_steps": 2,
+  "elapsed_time_seconds": 13.030872106552124,
+  "graph_structure": {
+    "nodes": [
+      {
+        "id": "aff60d0c",
+        "query": "What is Nasir Zaidi's birthplace the capital of?",
+        "original_query": "What is Nasir Zaidi's birthplace the capital of?",
+        "parent_id": null,
+        "depth": 0,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": null,
+        "reasoning": null,
+        "cited_from": null,
+        "is_leaf": false,
+        "failed": false,
+        "num_retrieved_docs": 0,
+        "children_ids": [
+          "10170667",
+          "d9a3159e"
+        ]
+      },
+      {
+        "id": "10170667",
+        "query": "Who is Nasir Zaidi?",
+        "original_query": "Who is Nasir Zaidi?",
+        "parent_id": "aff60d0c",
+        "depth": 1,
+        "dependencies": {},
+        "depends_on": [],
+        "answer": "Not enough information",
+        "reasoning": "Max replans reached - insufficient information",
+        "cited_from": null,
+        "is_leaf": true,
+        "failed": true,
+        "num_retrieved_docs": 5,
+        "children_ids": []
+      },
+      {
+        "id": "d9a3159e",
+        "query": "What is the birthplace of Nasir Zaidi?",
+        "original_query": "What is the birthplace of [Nasir Zaidi]?",
+        "parent_id": "aff60d0c",
+        "depth": 1,
+        "dependencies": {
+          "[Nasir Zaidi]": "10170667"
+        },
+        "depends_on": [
+          "10170667"
+        ],
+        "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+        "reasoning": "The question asks for the birthplace of Nasir Zaidi. I scanned the documents for information about Nasir Zaidi's birth. Document 'Nasir Zaidi' explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+        "cited_from": "Nasir Zaidi",
+        "is_leaf": true,
+        "failed": false,
+        "num_retrieved_docs": 3,
+        "children_ids": []
+      }
+    ],
+    "edges": [
+      {
+        "from": "aff60d0c",
+        "to": "10170667",
+        "type": "decomposition"
+      },
+      {
+        "from": "aff60d0c",
+        "to": "d9a3159e",
+        "type": "decomposition"
+      },
+      {
+        "from": "10170667",
+        "to": "d9a3159e",
+        "type": "dependency"
+      }
+    ],
+    "metrics": {
+      "total_nodes": 3,
+      "leaf_nodes": 2,
+      "failed_nodes": 1,
+      "dependent_nodes": 1,
+      "max_depth": 1,
+      "total_edges": 3
+    }
+  },
+  "reasoning_steps": [
+    {
+      "query": "Who is Nasir Zaidi?",
+      "original_query": "Who is Nasir Zaidi?",
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Not enough information",
+      "reasoning": "Max replans reached - insufficient information",
+      "cited_from": null,
+      "num_retrieved_docs": 5,
+      "failed": true,
+      "depth": 1,
+      "is_leaf": true
+    },
+    {
+      "query": "What is the birthplace of Nasir Zaidi?",
+      "original_query": "What is the birthplace of [Nasir Zaidi]?",
+      "dependencies": {
+        "[Nasir Zaidi]": "10170667"
+      },
+      "depends_on": [
+        "10170667"
+      ],
+      "answer": "Nasir Zaidi was born in Karachi, Pakistan.",
+      "reasoning": "The question asks for the birthplace of Nasir Zaidi. I scanned the documents for information about Nasir Zaidi's birth. Document 'Nasir Zaidi' explicitly states, 'Born in Karachi, Pakistan, Nasir was a right-hand batsman and leg break bowler.' This directly answers the question.",
+      "cited_from": "Nasir Zaidi",
+      "num_retrieved_docs": 3,
+      "failed": false,
+      "depth": 1,
+      "is_leaf": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who was the president of the U.S. immediately following the conflict in which the 55th Infantry Division from the district where North Meols is located participated?
+
+├── ✓ In which conflict did the 55th Infantry Division from the district where North Meols is located participate?
+│      → The 55th (West Lancashire) Infantry Division served until Au...
+└── ✓ Who was the president of the U.S. immediately following World War II?
+       → Harry S. Truman served as the 33rd President of the United S...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

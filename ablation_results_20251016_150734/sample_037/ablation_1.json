@@ -1,0 +1,80 @@
+{
+  "run_type": "ablation",
+  "ablation_index": 1,
+  "example_id": "2hop__35893_798003",
+  "question": "What is the language for the person who translated Plato's work to Latin?",
+  "removed_document_id": "Translation",
+  "removed_document_title": "Translation",
+  "num_docs_in_ablation": 17,
+  "final_answer": "The provided context does not contain information about the native language of Calcidius, who translated Plato's \"Timaeus\" into Latin.",
+  "num_hops": 2,
+  "hops": [
+    {
+      "hop": 1,
+      "subquestion": "Who translated Plato's work into Latin?",
+      "query": "Who translated Plato's work into Latin?",
+      "query_for_relevance": "Who translated Plato's work into Latin?",
+      "retrieved_docs": [
+        {
+          "id": "Bible translations into Latin",
+          "text": "The earliest known translations into Latin consist of a number of piecework translations during the early Church period. Collectively, these versions are known as the Vetus Latina and closely follow the Greek Septuagint. The Septuagint was the usual source for these anonymous translators, and they reproduce its variations from the Hebrew Masoretic Text. They were never rendered independently from the Hebrew or Greek; they vary widely in readability and quality, and contain many solecisms in idiom, some by the translators themselves, others from literally translating Greek language idioms into Latin.",
+          "score": 0.53857421875
+        },
+        {
+          "id": "Platonic Academy (Florence)",
+          "text": "The Neoplatonic Florentine Academy was founded after Gemistus Pletho reintroduced Plato's thoughts to Western Europe during the 1438 -- 39 Council of Florence. It was sponsored by Cosimo de 'Medici, led by Marsilio Ficino and supported by Medici until death of Lorenzo Medici. It was never a formal group but the members considered themselves a modern form of Plato's Academy. Important members were Poliziano, Cristoforo Landino, Pico della Mirandola, and Gentile de' Becchi. The academy would proceed to translate into Latin all of Plato's works, the Enneads of Plotinus, and various other Neoplatonic works.",
+          "score": 0.53125
+        },
+        {
+          "id": "Jan Hendrik Waszink",
+          "text": "Jan Hendrik Waszink (17 October 1908, Renswoude \u2013 5 October 1990, Lugano) was a Dutch Latin scholar, Professor of Latin at Leiden University. Best known as an expert on Tertullian, he also edited the translation and commentary by Calcidius on Plato's \"Timaeus\".",
+          "score": 0.5078125
+        }
+      ],
+      "answer": "The Neoplatonic Florentine Academy translated all of Plato's works into Latin, and Calcidius translated Plato's \"Timaeus\" into Latin."
+    },
+    {
+      "hop": 2,
+      "subquestion": "What was the native language of that person?",
+      "query": "What was the native language of that person?\n\nPrevious context:  The Neoplatonic Florentine Academy translated all of Plato's works into Latin, and Calcidius translated Plato's \"Timaeus\" into Latin.",
+      "query_for_relevance": "What was the native language of that person?",
+      "retrieved_docs": [
+        {
+          "id": "Platonic Academy (Florence)",
+          "text": "The Neoplatonic Florentine Academy was founded after Gemistus Pletho reintroduced Plato's thoughts to Western Europe during the 1438 -- 39 Council of Florence. It was sponsored by Cosimo de 'Medici, led by Marsilio Ficino and supported by Medici until death of Lorenzo Medici. It was never a formal group but the members considered themselves a modern form of Plato's Academy. Important members were Poliziano, Cristoforo Landino, Pico della Mirandola, and Gentile de' Becchi. The academy would proceed to translate into Latin all of Plato's works, the Enneads of Plotinus, and various other Neoplatonic works.",
+          "score": 0.6669921875
+        },
+        {
+          "id": "Jan Hendrik Waszink",
+          "text": "Jan Hendrik Waszink (17 October 1908, Renswoude \u2013 5 October 1990, Lugano) was a Dutch Latin scholar, Professor of Latin at Leiden University. Best known as an expert on Tertullian, he also edited the translation and commentary by Calcidius on Plato's \"Timaeus\".",
+          "score": 0.5380859375
+        },
+        {
+          "id": "Roman Republic",
+          "text": "The native language of the Romans was Latin. Although surviving Latin literature consists almost entirely of Classical Latin, an artificial and highly stylised and polished literary language from the 1st century BC, the actual spoken language was Vulgar Latin, which significantly differed from Classical Latin in grammar, vocabulary, and eventually pronunciation. Rome's expansion spread Latin throughout Europe, and over time Vulgar Latin evolved and dialectised in different locations, gradually shifting into a number of distinct Romance languages. Many of these languages, including French, Italian, Portuguese, Romanian and Spanish, flourished, the differences between them growing greater over time. Although English is Germanic rather than Roman in origin, English borrows heavily from Latin and Latin-derived words.[citation needed]",
+          "score": 0.5341796875
+        }
+      ],
+      "answer": "The provided context does not contain information about the native language of Calcidius."
+    }
+  ],
+  "gct_score": 0.1189553938833952,
+  "hop_metrics": [
+    {
+      "hop": 1,
+      "p_rel": 0.5794933636983236,
+      "p_entail": 0.4536747932434082,
+      "faithfulness_impact": 0.4365234375,
+      "link_score": 0.1147626804559654,
+      "query_used": "Who translated Plato's work into Latin?"
+    },
+    {
+      "hop": 2,
+      "p_rel": 0.41490064064661664,
+      "p_entail": 0.9912542700767517,
+      "faithfulness_impact": 0.2998046875,
+      "link_score": 0.12330128294087048,
+      "query_used": "What was the native language of that person?"
+    }
+  ]
+}

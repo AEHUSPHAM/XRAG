@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: When did the publisher of Tetrisphere unveil their new systems?
+
+├── ✗ Who published Tetrisphere?
+│      → Not enough information
+└── ✗ When did Tetrisphere unveil their new systems?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

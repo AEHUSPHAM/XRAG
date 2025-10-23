@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "7d3d7313",
+      "query": "When was the city where Howdy Holmes was born founded?",
+      "original_query": "When was the city where Howdy Holmes was born founded?",
+      "parent_id": null,
+      "depth": 0,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": null,
+      "reasoning": null,
+      "cited_from": null,
+      "is_leaf": false,
+      "failed": false,
+      "num_retrieved_docs": 0,
+      "retrieved_doc_ids": [],
+      "children_ids": [
+        "4df34d9d",
+        "7c4791bb"
+      ]
+    },
+    {
+      "id": "4df34d9d",
+      "query": "Where was Howdy Holmes born?",
+      "original_query": "Where was Howdy Holmes born?",
+      "parent_id": "7d3d7313",
+      "depth": 1,
+      "dependencies": {},
+      "depends_on": [],
+      "answer": "Howdy Holmes was born in Ann Arbor, Michigan.",
+      "reasoning": "The question asks for the birthplace of Howdy Holmes. I scanned the provided documents for information related to 'Howdy Holmes' and his birth. The document titled 'Howdy Holmes' explicitly states, 'Howard \"Howdy\" S. Holmes (born December 14, 1947, Ann Arbor, Michigan)...'. This directly answers the question.",
+      "cited_from": "Howdy Holmes",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Howdy Holmes",
+        "Jackie Holmes",
+        "Sherlock Holmes: A Game of Shadows"
+      ],
+      "children_ids": []
+    },
+    {
+      "id": "7c4791bb",
+      "query": "When was Ann Arbor, Michigan founded?",
+      "original_query": "When was [the city where Howdy Holmes was born] founded?",
+      "parent_id": "7d3d7313",
+      "depth": 1,
+      "dependencies": {
+        "[the city where Howdy Holmes was born]": "4df34d9d"
+      },
+      "depends_on": [
+        "4df34d9d"
+      ],
+      "answer": "Ann Arbor, Michigan was founded in 1824.",
+      "reasoning": "I looked for information about the founding date of Ann Arbor, Michigan. The document 'Ann Arbor, Michigan' explicitly states that 'Ann Arbor was founded in 1824'.",
+      "cited_from": "Ann Arbor, Michigan",
+      "is_leaf": true,
+      "failed": false,
+      "num_retrieved_docs": 3,
+      "retrieved_doc_ids": [
+        "Ann Arbor, Michigan",
+        "Howdy Holmes",
+        "Elmer Holmes Bobst Library"
+      ],
+      "children_ids": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "7d3d7313",
+      "to": "4df34d9d",
+      "type": "decomposition"
+    },
+    {
+      "from": "7d3d7313",
+      "to": "7c4791bb",
+      "type": "decomposition"
+    },
+    {
+      "from": "4df34d9d",
+      "to": "7c4791bb",
+      "type": "dependency"
+    }
+  ],
+  "metrics": {
+    "total_nodes": 3,
+    "leaf_nodes": 2,
+    "failed_nodes": 0,
+    "dependent_nodes": 1,
+    "max_depth": 1,
+    "total_edges": 3
+  }
+}
