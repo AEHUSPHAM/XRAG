@@ -42,3 +42,10 @@ wheels/
 
 # Results and logs
 *.log
+
+# Large data files
+data/musique_full_v1.0_train.jsonl
+data/musique_ans_v1.0_train.jsonl
+data/musique_full_v1.0_dev.jsonl
+data/musique_full_v1.0_test.jsonl
+musique/musique_train.json
