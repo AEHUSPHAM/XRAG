@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Where did the producer of Julius Caesar study or work?
+
+├── ✓ Who produced Julius Caesar?
+│      → John Houseman produced the 1953 film adaptation of Shakespea...
+└── ✓ Where did John Houseman study or work?
+       → John Houseman was educated in England at Clifton College and...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

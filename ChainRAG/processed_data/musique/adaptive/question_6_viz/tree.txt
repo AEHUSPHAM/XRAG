@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the child of the cast member of Green Ice?
+
+├── ✓ Who are the cast members of Green Ice?
+│      → Ryan O'Neal starred in the 1981 United Kingdom adventure fil...
+└── ✗ Who is the child of Ryan O'Neal?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

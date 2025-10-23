@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What was the person who provided evidence to suggest the existence of the neutron a participant of?
+
+├── ✗ Who provided evidence to suggest the existence of the neutron?
+│      → Not enough information
+└── ✗ What was the person who provided evidence for the neutron a participant of?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

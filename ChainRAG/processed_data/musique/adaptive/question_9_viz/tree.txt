@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the experimental satellite being forerunner to communication satellite of INSAT-4CR's manufacturer called?
+
+├── ✓ What is the manufacturer of INSAT-4CR?
+│      → ISRO constructed INSAT-4CR.
+└── ✓ What experimental satellite was a forerunner to ISRO's communication satellites?
+       → The ATS-6 (Applications Technology Satellite-6) was a NASA e...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

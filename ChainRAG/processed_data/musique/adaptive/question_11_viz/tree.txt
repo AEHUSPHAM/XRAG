@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who gives out the prize named after the author of Lectures on Jurisprudence?
+
+├── ✓ Who is the author of Lectures on Jurisprudence?
+│      → Adam Smith is the author of Lectures on Jurisprudence.
+└── ✓ What prize is named after Adam Smith?
+       → The prize named after Scottish philosopher and economist Ada...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

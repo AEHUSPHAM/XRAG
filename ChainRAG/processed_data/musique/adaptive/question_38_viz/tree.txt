@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the president of the new country that jointly established a Commission of Truth and Friendship with the country that broadcasts Dahsyat?
+
+├── ✓ "Which country broadcasts Dahsyat?"
+│      → Dahsyat is broadcast daily on Rajawali Citra Televisi Indone...
+├── ✓ Which new country jointly established a Commission of Truth and Friendship with Indonesia?
+│      → East Timor established a Commission of Truth and Friendship ...
+└── ✓ Who is the president of East Timor?
+       → The head of state of East Timor is the president of the repu...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 0
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

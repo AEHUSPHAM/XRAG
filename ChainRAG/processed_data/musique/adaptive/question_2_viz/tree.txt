@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: In which borough was Callum McManaman born?
+
+├── ✓ Who is Callum McManaman?
+│      → Callum Henry McManaman is an English professional footballer...
+└── ✓ In which borough was Huyton located?
+       → Huyton is located in Wigan.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How many times did the plague occur in the city where Flora's painter died?
+
+├── ✗ In which city did Flora's painter die?
+│      → Not enough information
+└── ✗ How many times did the plague occur in the city where Flora's painter died?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 2
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

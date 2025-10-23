@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: In what region of the country of S-Fone is The place of birth of John Phan located?
+
+├── ✓ What is the country of S-Fone?
+│      → Vietnam
+└── ✓ In what region of Vietnam is the place of birth of John Phan located?
+       → John Phan was born in Da Nang, Vietnam.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

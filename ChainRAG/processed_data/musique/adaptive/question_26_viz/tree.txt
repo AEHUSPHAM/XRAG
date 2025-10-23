@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the president of the group Kim Un-yong is a member of?
+
+├── ✓ What group is Kim Un-yong a member of?
+│      → Kim Un-yong was a founding member of the WTF executive board...
+└── ✓ Who is the president of the WTF executive board?
+       → Chungwon Choue succeeded Kim as the president of the WTF in ...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

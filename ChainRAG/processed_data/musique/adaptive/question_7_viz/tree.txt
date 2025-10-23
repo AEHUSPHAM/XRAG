@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: How many times did plague occur in the birthplace of La Silvia's composer?
+
+├── ✓ Who composed La Silvia?
+│      → Antonio Vivaldi composed La Silvia.
+├── ✗ What is the birthplace of Antonio Vivaldi?
+│      → Not enough information
+└── ✗ How many times did plague occur in Venice?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 2
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

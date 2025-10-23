@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: The Live Life Loud album's band signed to which label?
+
+├── ✓ What is the name of the band that released the Live Life Loud album?
+│      → Hawk Nelson released the album Live Life Loud.
+└── ✓ Which label is Hawk Nelson signed to?
+       → Hawk Nelson signed with Fair Trade Services.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 0
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

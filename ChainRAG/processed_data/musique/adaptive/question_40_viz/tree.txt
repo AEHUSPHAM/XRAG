@@ -1,0 +1,23 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: What is the seat of the county sharing a border with the county in which Valley New School is located?
+
+├── ✓ In which county is Valley New School located?
+│      → Valley New School is located in Appleton, Wisconsin.
+├── ✗ What are the counties that share a border with Appleton, Wisconsin?
+│      → Not enough information
+└── ✓ What is the seat of Outagamie County?
+       → The seat of Outagamie County is not explicitly stated in the...
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 4
+leaf_nodes: 3
+failed_nodes: 1
+dependent_nodes: 2
+max_depth: 1
+total_edges: 5

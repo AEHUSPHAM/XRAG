@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Along with the Closer performer, what notable pop artist started out his career on adult contemporary radio?
+
+├── ✓ Who is the Closer performer?
+│      → Josh Groban is the performer of the album Closer.
+└── ✗ What notable pop artist, besides Josh Groban, started their career on adult contemporary radio?
+       → Not enough information
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3

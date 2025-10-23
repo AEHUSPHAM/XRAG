@@ -1,0 +1,21 @@
+
+================================================================================
+QUERY DECOMPOSITION GRAPH
+================================================================================
+
+Root: Who is the spouse of the current queen of England?
+
+├── ✗ Who is the current monarch of England?
+│      → Not enough information
+└── ✓ Who is the spouse of the current monarch of England?
+       → Prince Philip was the spouse of the British monarch.
+
+================================================================================
+METRICS
+================================================================================
+total_nodes: 3
+leaf_nodes: 2
+failed_nodes: 1
+dependent_nodes: 1
+max_depth: 1
+total_edges: 3
