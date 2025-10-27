@@ -6,13 +6,33 @@ Key features:
 2. Single-document citation per leaf node answer
 3. Dynamic query decomposition (complex queries become parent nodes)
 4. Retry retrieval once before re-planning
-5. Support for both DFS and BFS traversal
+5. DFS (Depth-First Search) traversal strategy
 6. Graph visualization capabilities
 """
 
 from simple_rag import SimpleRAG
+from adaptive_prompt import (
+    get_placeholder_rewrite_prompt,
+    get_synthesis_prompt,
+    get_final_answer_prompt,
+    get_single_doc_answer_prompt,
+    get_replan_prompt
+)
 import uuid
 import json
+import re
+import difflib
+
+# Configuration constants
+PLACEHOLDER_KEYWORD_SCORE = 1
+PLACEHOLDER_ANSWER_MATCH_SCORE = 3
+RETRY_DOC_INCREMENT = 2
+MIN_KEYWORD_LENGTH = 2
+MAX_ANSWER_PREVIEW_LENGTH = 60
+MAX_QUERY_LABEL_LENGTH = 40
+MAX_DECOMPOSITION_DEPTH = 5  # Prevent infinite recursion
+DEFAULT_MAX_REPLANS = 3
+DEFAULT_TOP_K = 3
 
 
 class QueryNode:
@@ -50,11 +70,20 @@ class QueryNode:
         self.reasoning = None
         self.cited_from = None
         self.retrieved_docs = []
+        self.retrieved_doc_ids = set()  # Track IDs of retrieved docs to avoid duplicates
 
         # Node status
         self.is_leaf = True  # Becomes False if decomposed into children
         self.failed = False  # True if max retries reached
         self.processed = False  # True once node is fully processed
+        self.retry_count = 0  # Track number of retries
+
+        # Answer tracking for loop detection
+        self.previous_answer = None  # Store previous answer to detect if stuck
+        self.replan_count = 0  # Track number of re-planning attempts
+
+        # Cache for optimization
+        self._placeholders_cache = None  # Cache extracted placeholders
 
     def add_children(self, child_nodes):
         """Add child nodes (makes this a non-leaf node)."""
@@ -93,7 +122,9 @@ class AdaptiveRAG(SimpleRAG):
     """
 
     def __init__(self, documents, max_tokens=2000, top_k=3,
-                 decompose_temp=0.7, answer_temp=0.3, auto_index=True):
+                 decompose_temp=0.7, answer_temp=0.3, auto_index=True,
+                 max_depth=MAX_DECOMPOSITION_DEPTH, strict_single_doc=False,
+                 enable_replan=True, similarity_threshold=0.85):
         """
         Initialize Adaptive RAG system.
 
@@ -104,12 +135,82 @@ class AdaptiveRAG(SimpleRAG):
             decompose_temp: temperature for question decomposition
             answer_temp: temperature for answer generation
             auto_index: whether to automatically index documents on init
+            max_depth: maximum decomposition depth to prevent infinite recursion
+            strict_single_doc: if True, enforce single-document citation per answer
+            enable_replan: if True, allow re-planning when stuck
+            similarity_threshold: threshold for detecting answer loops (0-1)
         """
         super().__init__(documents, max_tokens, top_k, decompose_temp, answer_temp, auto_index)
+        self.max_depth = max_depth
+        self.llm_call_count = 0  # Track LLM calls
+        self._context_cache = {}  # Cache context for nodes
+        self.strict_single_doc = strict_single_doc  # Enforce single-doc citation
+        self.enable_replan = enable_replan  # Allow re-planning
+        self.similarity_threshold = similarity_threshold  # Loop detection threshold
+
+    def _track_llm_call(self, prompt, max_tokens, temperature):
+        """
+        Wrapper for LLM calls to track usage.
+
+        Args:
+            prompt: The prompt to send to LLM
+            max_tokens: Maximum tokens for generation
+            temperature: Temperature for generation
+
+        Returns:
+            LLM response string
+        """
+        self.llm_call_count += 1
+        try:
+            response = self.llm.generate(prompt, max_tokens=max_tokens, temperature=temperature)
+            return response if response else ""
+        except Exception as e:
+            print(f"  ⚠ LLM call failed: {str(e)}")
+            return ""
+
+    def _parse_json_response(self, response, fallback_dict=None):
+        """
+        Robust JSON parsing from LLM responses.
+
+        Args:
+            response: LLM response string
+            fallback_dict: Default dict to return if parsing fails
+
+        Returns:
+            Parsed dict or fallback_dict
+        """
+        if not response or not response.strip():
+            return fallback_dict or {}
+
+        try:
+            # Try direct JSON parse first
+            return json.loads(response.strip())
+        except json.JSONDecodeError:
+            pass
+
+        try:
+            # Try to extract JSON from markdown code blocks
+            json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', response, re.DOTALL)
+            if json_match:
+                return json.loads(json_match.group(1))
+        except (json.JSONDecodeError, AttributeError):
+            pass
+
+        try:
+            # Try to find any JSON object in the response
+            json_match = re.search(r'\{.*\}', response, re.DOTALL)
+            if json_match:
+                return json.loads(json_match.group())
+        except (json.JSONDecodeError, AttributeError):
+            pass
+
+        # Complete fallback
+        print(f"  ⚠ Failed to parse JSON from response: {response[:100]}...")
+        return fallback_dict or {}
 
     def _extract_placeholders(self, query):
         """
-        Extract placeholders from query.
+        Extract placeholders from query with caching.
 
         Args:
             query: Question text (e.g., "Who was ordered to force assault into [the conquered region]?")
@@ -117,7 +218,6 @@ class AdaptiveRAG(SimpleRAG):
         Returns:
             list of placeholders (e.g., ['[the conquered region]'])
         """
-        import re
         # Match text within square brackets (e.g., [the Python creator], [the conquered region])
         placeholders = re.findall(r'\[([^\]]+)\]', query)
         # Return with brackets for easier replacement later
@@ -144,11 +244,14 @@ class AdaptiveRAG(SimpleRAG):
         # Build context of previous answers and match placeholders
         # Use LLM to intelligently match placeholders to sibling answers
         context_lines = []
+        available_siblings = []
+
         for i, sibling in enumerate(sibling_nodes):
             # Only include siblings that have been answered AND are not the current node
-            if sibling.answer and sibling.id != current_node.id:
+            if sibling.answer and sibling.id != current_node.id and not sibling.failed:
                 context_lines.append(f"Sub-question {i+1}: {sibling.query}")
                 context_lines.append(f"Answer {i+1}: {sibling.answer}")
+                available_siblings.append(sibling)
 
         if not context_lines:
             return query, {}
@@ -158,104 +261,225 @@ class AdaptiveRAG(SimpleRAG):
         # Use LLM to identify which placeholders correspond to which previous answers
         # and rewrite the query
         placeholder_list = ", ".join(placeholders)
-        rewrite_prompt = f"""Rewrite the following question to be self-contained by replacing bracketed placeholders with the actual information from the previous context.
+        rewrite_prompt = get_placeholder_rewrite_prompt(context_section, query, placeholder_list)
 
-Previous context:
-{context_section}
-
-Current question: {query}
-
-Placeholders to replace: {placeholder_list}
-
-Task:
-1. For each bracketed placeholder (e.g., [the season Eric died in]), identify which answer from the context provides that information
-2. Replace the placeholder with the specific answer or extract the relevant part from the answer
-3. Make the question self-contained and clear
-4. If the placeholder asks for something mentioned in an answer, extract just that part (e.g., if answer says "died in eighth season", extract "eighth season")
-
-Output ONLY the rewritten question, nothing else.
-
-Rewritten question:"""
-
-        resolved_query = self.llm.generate(rewrite_prompt, max_tokens=300, temperature=0.1)
+        resolved_query = self._track_llm_call(rewrite_prompt, max_tokens=300, temperature=0.1)
 
         if not resolved_query or resolved_query.strip() == "":
             # Fallback: try simple matching based on similarity
             print(f"  ⚠ LLM failed to resolve placeholders, using fallback matching")
-            resolved_query = query
-            dependencies = {}
-
-            for placeholder in placeholders:
-                # Try to find best matching sibling based on placeholder description
-                best_match = None
-                best_score = 0
-                placeholder_desc = placeholder.lower().strip('[]')
-
-                for sibling in sibling_nodes:
-                    if sibling.answer and sibling.id != current_node.id:
-                        # Score based on keyword overlap between placeholder and sibling query
-                        score = 0
-                        sibling_query_lower = sibling.query.lower()
-
-                        for word in placeholder_desc.split():
-                            if len(word) > 2:  # Skip short words
-                                if word in sibling_query_lower:
-                                    score += 1
-
-                        if score > best_score:
-                            best_score = score
-                            best_match = sibling
-
-                if best_match:
-                    # For better replacement, try to extract relevant part from answer
-                    resolved_query = resolved_query.replace(placeholder, best_match.answer)
-                    dependencies[placeholder] = best_match.id
-                    print(f"  ↳ Matched '{placeholder}' to sibling answer (score: {best_score})")
-                else:
-                    print(f"  ⚠ Could not resolve placeholder: {placeholder}")
-
-            return resolved_query, dependencies
+            return self._fallback_placeholder_resolution(query, placeholders, available_siblings, current_node)
         else:
             resolved_query = resolved_query.strip()
-
             # Try to infer dependencies by checking which sibling answers were used
-            dependencies = {}
-
-            # For each placeholder, try to determine which sibling's answer was used
-            for placeholder in placeholders:
-                placeholder_desc = placeholder.lower().strip('[]')
-
-                # Find sibling whose query best matches the placeholder description
-                best_match = None
-                best_score = 0
-
-                for sibling in sibling_nodes:
-                    if sibling.answer and sibling.id != current_node.id:
-                        # Check keyword overlap
-                        score = 0
-                        sibling_query_lower = sibling.query.lower()
-
-                        for word in placeholder_desc.split():
-                            if len(word) > 2:  # Skip short words
-                                if word in sibling_query_lower:
-                                    score += 1
-
-                        # Also check if sibling's answer appears in resolved query
-                        if sibling.answer.lower() in resolved_query.lower():
-                            score += 3  # Boost score if answer is in resolved query
-
-                        if score > best_score:
-                            best_score = score
-                            best_match = sibling
-
-                if best_match and best_score > 0:
-                    dependencies[placeholder] = best_match.id
-
+            dependencies = self._infer_dependencies(placeholders, available_siblings, resolved_query)
             return resolved_query, dependencies
 
-    def answer_question(self, question, max_replans=3, strategy='dfs'):
+    def _fallback_placeholder_resolution(self, query, placeholders, available_siblings, _current_node):
         """
-        Answer question using graph-based adaptive decomposition.
+        Fallback method for placeholder resolution when LLM fails.
+
+        Args:
+            query: Original query with placeholders
+            placeholders: List of placeholder strings
+            available_siblings: List of sibling nodes with answers
+            current_node: Current node being processed
+
+        Returns:
+            tuple: (resolved_query, dependencies_dict)
+        """
+        resolved_query = query
+        dependencies = {}
+
+        for placeholder in placeholders:
+            placeholder_desc = placeholder.lower().strip('[]')
+            best_match = None
+            best_score = 0
+
+            for sibling in available_siblings:
+                # Score based on keyword overlap between placeholder and sibling query
+                score = 0
+                sibling_query_lower = sibling.query.lower()
+
+                for word in placeholder_desc.split():
+                    if len(word) > MIN_KEYWORD_LENGTH:
+                        if word in sibling_query_lower:
+                            score += PLACEHOLDER_KEYWORD_SCORE
+
+                if score > best_score:
+                    best_score = score
+                    best_match = sibling
+
+            if best_match:
+                resolved_query = resolved_query.replace(placeholder, best_match.answer)
+                dependencies[placeholder] = best_match.id
+                print(f"  ↳ Matched '{placeholder}' to sibling answer (score: {best_score})")
+            else:
+                print(f"  ⚠ Could not resolve placeholder: {placeholder}")
+
+        return resolved_query, dependencies
+
+    def _calculate_answer_similarity(self, answer1, answer2):
+        """
+        Calculate similarity between two answers to detect loops.
+
+        Args:
+            answer1: First answer string
+            answer2: Second answer string
+
+        Returns:
+            float: Similarity score between 0 and 1
+        """
+        if not answer1 or not answer2:
+            return 0.0
+
+        # Normalize answers
+        a1 = answer1.lower().strip()
+        a2 = answer2.lower().strip()
+
+        # Use difflib's sequence matcher
+        matcher = difflib.SequenceMatcher(None, a1, a2)
+        return matcher.ratio()
+
+    def _is_answer_stuck(self, current_answer, previous_answer):
+        """
+        Check if the answer is stuck (very similar to previous attempt).
+
+        Args:
+            current_answer: Current answer
+            previous_answer: Previous answer
+
+        Returns:
+            bool: True if answers are too similar (likely stuck)
+        """
+        if not previous_answer:
+            return False
+
+        similarity = self._calculate_answer_similarity(current_answer, previous_answer)
+        return similarity >= self.similarity_threshold
+
+    def generate_single_doc_answer(self, query, context_docs, previous_answers=None):
+        """
+        Generate answer with STRICT single-document citation.
+        If multiple documents needed, returns sub-queries for breakdown.
+
+        Args:
+            query: The sub-question to answer
+            context_docs: List of retrieved documents
+            previous_answers: List of previous Q&A pairs for context
+
+        Returns:
+            dict with keys:
+                - needs_breakdown: Boolean indicating if breakdown needed
+                - sub_queries: List of sub-queries (if needs_breakdown=True)
+                - answer: The answer text (if needs_breakdown=False)
+                - cited_from: Single document ID (if needs_breakdown=False)
+                - reasoning: Thinking process
+                - has_info: Boolean indicating if enough information was found
+        """
+        # Combine retrieved documents into context with IDs
+        context = "\n\n".join([f"Document {doc['id']}: {doc['text']}" for doc in context_docs])
+
+        # Add previous answers if available
+        previous_context = ""
+        if previous_answers:
+            previous_context = "\n\nPrevious answers:\n" + "\n".join([
+                f"Q: {qa['query']}\nA: {qa['answer']}" for qa in previous_answers
+            ])
+
+        prompt = get_single_doc_answer_prompt(context, query, previous_context)
+
+        response = self._track_llm_call(prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
+
+        # Handle None or empty response
+        if not response:
+            print("  ⚠ Empty response from LLM for single-doc answer generation")
+            return {
+                "needs_breakdown": False,
+                "answer": "Unable to generate answer",
+                "cited_from": None,
+                "reasoning": "No response from LLM",
+                "has_info": False
+            }
+
+        # Parse JSON response
+        fallback = {
+            "needs_breakdown": False,
+            "answer": response.strip(),
+            "cited_from": context_docs[0]['id'] if context_docs else None,
+            "reasoning": "Failed to parse JSON - used fallback",
+            "has_info": "not enough information" not in response.lower()
+        }
+
+        result = self._parse_json_response(response, fallback)
+
+        # Validate result structure
+        if result.get('needs_breakdown'):
+            # Ensure sub_queries exists
+            if 'sub_queries' not in result or not result['sub_queries']:
+                result['needs_breakdown'] = False
+                result['answer'] = "Unable to break down query"
+                result['has_info'] = False
+        else:
+            # Ensure answer and cited_from exist
+            if 'answer' not in result:
+                result['answer'] = "Unable to generate answer"
+            if 'cited_from' not in result:
+                result['cited_from'] = context_docs[0]['id'] if context_docs else None
+
+        # Ensure required keys
+        if 'reasoning' not in result:
+            result['reasoning'] = "No reasoning provided"
+        if 'has_info' not in result:
+            result['has_info'] = "not enough information" not in result.get('answer', '').lower()
+
+        return result
+
+    def _infer_dependencies(self, placeholders, available_siblings, resolved_query):
+        """
+        Infer dependencies by checking which sibling answers were used in resolution.
+
+        Args:
+            placeholders: List of placeholder strings
+            available_siblings: List of sibling nodes with answers
+            resolved_query: The resolved query text
+
+        Returns:
+            dict: {placeholder: node_id, ...}
+        """
+        dependencies = {}
+
+        for placeholder in placeholders:
+            placeholder_desc = placeholder.lower().strip('[]')
+            best_match = None
+            best_score = 0
+
+            for sibling in available_siblings:
+                score = 0
+                sibling_query_lower = sibling.query.lower()
+
+                # Check keyword overlap
+                for word in placeholder_desc.split():
+                    if len(word) > MIN_KEYWORD_LENGTH:
+                        if word in sibling_query_lower:
+                            score += PLACEHOLDER_KEYWORD_SCORE
+
+                # Boost score if sibling's answer appears in resolved query
+                if sibling.answer.lower() in resolved_query.lower():
+                    score += PLACEHOLDER_ANSWER_MATCH_SCORE
+
+                if score > best_score:
+                    best_score = score
+                    best_match = sibling
+
+            if best_match and best_score > 0:
+                dependencies[placeholder] = best_match.id
+
+        return dependencies
+
+    def answer_question(self, question, max_replans=DEFAULT_MAX_REPLANS):
+        """
+        Answer question using graph-based adaptive decomposition with DFS traversal.
 
         Builds a query graph where:
         - Complex queries become parent nodes with edges to simpler child queries
@@ -265,13 +489,17 @@ Rewritten question:"""
         Args:
             question: The question to answer
             max_replans: Maximum number of re-planning attempts per node
-            strategy: 'dfs' (depth-first) or 'bfs' (breadth-first)
 
         Returns:
             tuple: (final_answer, graph_structure, final_reasoning, initial_decomposition)
         """
         print(f"Question: {question}\n")
-        print(f"Strategy: {strategy.upper()}\n")
+        print(f"Strategy: DFS (Depth-First Search)\n")
+        print(f"Max depth: {self.max_depth}, Max replans: {max_replans}\n")
+
+        # Reset tracking
+        self.llm_call_count = 0
+        self._context_cache = {}
 
         # Step 1: Initial decomposition - create root and first level nodes
         print("--- DECOMPOSING QUESTION ---")
@@ -299,13 +527,8 @@ Rewritten question:"""
         for node in level_1_nodes:
             nodes[node.id] = node
 
-        # Step 2: Process nodes according to strategy
-        if strategy == 'dfs':
-            self._process_dfs(root, nodes, max_replans)
-        elif strategy == 'bfs':
-            self._process_bfs(root, nodes, max_replans)
-        else:
-            raise ValueError(f"Unknown strategy: {strategy}. Use 'dfs' or 'bfs'")
+        # Step 2: Process nodes using DFS
+        self._process_dfs(root, nodes, max_replans)
 
         # Step 3: Synthesize answers bottom-up (from leaves to root)
         print("\n--- SYNTHESIZING ANSWERS ---")
@@ -321,7 +544,31 @@ Rewritten question:"""
         # Build graph structure for output
         graph_structure = self._build_graph_structure(root, nodes)
 
+        # Add LLM call count to output
+        print(f"\n{'='*80}")
+        print(f"SUMMARY")
+        print(f"{'='*80}")
+        print(f"Total LLM calls: {self.llm_call_count}")
+        print(f"Total nodes: {graph_structure['metrics']['total_nodes']}")
+        print(f"Leaf nodes: {graph_structure['metrics']['leaf_nodes']}")
+        print(f"Failed nodes: {graph_structure['metrics']['failed_nodes']}")
+        print(f"Max depth: {graph_structure['metrics']['max_depth']}")
+        print(f"{'='*80}\n")
+
         return final_answer, graph_structure, final_reasoning, initial_sub_queries
+
+    def get_llm_call_count(self):
+        """
+        Get the number of LLM calls made during the last question answering session.
+
+        Returns:
+            int: Number of LLM calls
+        """
+        return self.llm_call_count
+
+    def reset_llm_call_count(self):
+        """Reset the LLM call counter."""
+        self.llm_call_count = 0
 
     def _process_dfs(self, root, nodes, max_replans):
         """
@@ -389,123 +636,165 @@ Rewritten question:"""
 
         root.processed = True
 
-    def _process_bfs(self, root, nodes, max_replans):
-        """
-        Process query graph using Breadth-First Search.
-
-        Process all nodes at depth D before moving to depth D+1.
-        """
-        print("--- PROCESSING NODES (BFS) ---\n")
-
-        from collections import deque
-        queue = deque(root.children)
-
-        while queue:
-            node = queue.popleft()
-
-            if node.processed:
-                continue
-
-            # Replace placeholders before processing
-            parent = nodes.get(node.parent_id)
-            if parent:
-                siblings = parent.children
-                resolved_query, dependencies = self._replace_placeholders(node.original_query, siblings, node)
-
-                if dependencies:
-                    print(f"{'  ' * node.depth}[Depth {node.depth}] Resolving placeholders:")
-                    print(f"{'  ' * node.depth}  Original: {node.original_query}")
-                    print(f"{'  ' * node.depth}  Resolved: {resolved_query}")
-                    node.query = resolved_query
-                    node.dependencies = dependencies
-                    node.depends_on = list(dependencies.values())
-
-            print(f"{'  ' * node.depth}[Depth {node.depth}] Processing: {node.query}")
-
-            # Try to answer this node
-            result = self._attempt_answer(node, nodes, max_replans)
-
-            if result['needs_decomposition']:
-                # Create child nodes (keep placeholders, will resolve during processing)
-                child_queries = result['sub_queries']
-                print(f"{'  ' * node.depth}→ Decomposing into {len(child_queries)} children")
-
-                child_nodes = [
-                    QueryNode(
-                        query=sub_q,  # Keep placeholders initially
-                        parent_id=node.id,
-                        depth=node.depth + 1,
-                        original_query=sub_q
-                    )
-                    for sub_q in child_queries
-                ]
-
-                node.add_children(child_nodes)
-
-                # Add to registry and queue
-                for child in child_nodes:
-                    nodes[child.id] = child
-                    queue.append(child)
-
-            node.processed = True
-
-        root.processed = True
-
     def _attempt_answer(self, node, nodes, max_replans):
         """
-        Attempt to answer a query node.
+        Attempt to answer a query node with improved retry logic.
 
         Returns:
             dict with keys:
                 - needs_decomposition: bool
                 - sub_queries: list (if decomposition needed)
         """
-        replan_count = 0
+        # Check depth limit to prevent infinite recursion
+        if node.depth >= self.max_depth:
+            print(f"{'  ' * node.depth}  ⚠ Max depth ({self.max_depth}) reached. Cannot decompose further.")
+            # Try to answer with available docs
+            previous_answers = self._get_context_answers(node, nodes)
+            retrieved_docs = self.retrieve(node.query, top_k=self.top_k * 2)  # Get more docs
+            result = self.generate_structured_answer(node.query, retrieved_docs, previous_answers)
 
-        while replan_count <= max_replans:
+            node.answer = result.get('answer', 'Unable to answer - max depth reached')
+            node.reasoning = result.get('reasoning', 'Max depth limit reached')
+            node.cited_from = result.get('cited_from')
+            node.retrieved_docs = retrieved_docs
+            node.failed = not result.get('has_info', False)
+            return {'needs_decomposition': False}
+
+        while node.retry_count <= max_replans:
             # Get previous answers from ancestors and siblings
             previous_answers = self._get_context_answers(node, nodes)
 
-            # Retrieve documents
-            retrieved_docs = self.retrieve(node.query, top_k=self.top_k)
-            print(f"{'  ' * node.depth}  Retrieved {len(retrieved_docs)} docs")
+            # Retrieve documents (excluding already retrieved ones)
+            current_top_k = self.top_k + (node.retry_count * RETRY_DOC_INCREMENT)
+            retrieved_docs = self.retrieve(node.query, top_k=current_top_k)
 
-            # Generate structured answer
-            result = self.generate_structured_answer(node.query, retrieved_docs, previous_answers)
+            # Track retrieved document IDs
+            new_doc_ids = {doc['id'] for doc in retrieved_docs}
+            if new_doc_ids == node.retrieved_doc_ids and node.retry_count > 0:
+                print(f"{'  ' * node.depth}  ⚠ No new documents found, stopping retries")
+                node.failed = True
+                node.answer = "Not enough information"
+                node.reasoning = "No new documents available"
+                return {'needs_decomposition': False}
 
-            # Check if decomposition is needed
-            if result['sub_queries'] and len(result['sub_queries']) > 1:
-                return {
-                    'needs_decomposition': True,
-                    'sub_queries': result['sub_queries']
-                }
+            node.retrieved_doc_ids = new_doc_ids
+            print(f"{'  ' * node.depth}  Retrieved {len(retrieved_docs)} docs (top_k={current_top_k})")
 
-            # Check if we have enough information
-            if not result['has_info'] or "not enough information" in result['answer'].lower():
-                print(f"{'  ' * node.depth}  ⚠ Not enough info. Retrying...")
+            # Choose answer generation method based on strict_single_doc mode
+            if self.strict_single_doc:
+                result = self.generate_single_doc_answer(node.query, retrieved_docs, previous_answers)
 
-                # Retry with more docs
-                retrieved_docs = self.retrieve(node.query, top_k=self.top_k + 2)
+                # Check if LLM requested breakdown
+                if result.get('needs_breakdown') and result.get('sub_queries'):
+                    if node.depth < self.max_depth - 1:
+                        print(f"{'  ' * node.depth}  → LLM requested breakdown (strict single-doc mode)")
+                        return {
+                            'needs_decomposition': True,
+                            'sub_queries': result['sub_queries']
+                        }
+                    else:
+                        print(f"{'  ' * node.depth}  ⚠ Breakdown requested but near max depth")
+            else:
                 result = self.generate_structured_answer(node.query, retrieved_docs, previous_answers)
 
-                # Still not enough?
-                if not result['has_info'] or "not enough information" in result['answer'].lower():
-                    replan_count += 1
+                # Check if decomposition is needed (only if not at max depth)
+                if result['sub_queries'] and len(result['sub_queries']) > 1:
+                    if node.depth < self.max_depth - 1:  # Leave room for one more level
+                        return {
+                            'needs_decomposition': True,
+                            'sub_queries': result['sub_queries']
+                        }
+                    else:
+                        print(f"{'  ' * node.depth}  ⚠ LLM suggested decomposition but near max depth, answering directly")
 
-                    if replan_count > max_replans:
-                        print(f"{'  ' * node.depth}  ⚠ Max replans reached. Marking as failed.")
-                        node.answer = "Not enough information"
-                        node.reasoning = "Max replans reached - insufficient information"
-                        node.cited_from = None
-                        node.failed = True
-                        node.retrieved_docs = retrieved_docs
-                        return {'needs_decomposition': False}
+            # Check if we have enough information
+            has_info = result.get('has_info', False)
+            answer_lower = result.get('answer', '').lower()
+            is_insufficient = not has_info or "not enough information" in answer_lower
 
-                    print(f"{'  ' * node.depth}  ⚠ Replan {replan_count}/{max_replans}")
-                    continue
+            # Check for answer loop (stuck in same answer)
+            if node.previous_answer and self.enable_replan:
+                if self._is_answer_stuck(result.get('answer', ''), node.previous_answer):
+                    print(f"{'  ' * node.depth}  ⚠ Answer loop detected (similarity: {self._calculate_answer_similarity(result.get('answer', ''), node.previous_answer):.2f})")
+                    is_insufficient = True
+
+            if is_insufficient:
+                node.retry_count += 1
+
+                if node.retry_count > max_replans:
+                    # Try re-planning before giving up
+                    if self.enable_replan and node.replan_count < 1 and node.depth < self.max_depth - 1:
+                        print(f"{'  ' * node.depth}  → Attempting re-planning (attempt {node.replan_count + 1})...")
+
+                        # Gather context for re-planning
+                        parent = nodes.get(node.parent_id)
+                        attempted_sub_queries = []
+                        failed_attempts = []
+
+                        if parent:
+                            # Collect sibling queries and failures
+                            for sibling in parent.children:
+                                if sibling.id != node.id:
+                                    attempted_sub_queries.append(sibling.query)
+                                    if sibling.failed:
+                                        failed_attempts.append(f"{sibling.query}: {sibling.reasoning}")
+
+                        # Add current node's failure
+                        attempted_sub_queries.append(node.query)
+                        failed_attempts.append(f"{node.query}: Insufficient information after {node.retry_count} retrieval attempts")
+
+                        # Summarize retrieved context
+                        retrieved_context = f"Retrieved {len(retrieved_docs)} documents across {node.retry_count} attempts. "
+                        if node.retrieved_docs:
+                            doc_ids = [doc['id'] for doc in node.retrieved_docs[:3]]
+                            retrieved_context += f"Sample doc IDs: {', '.join(doc_ids)}"
+
+                        # Call replan prompt
+                        replan_prompt = get_replan_prompt(
+                            node.query,
+                            attempted_sub_queries,
+                            failed_attempts,
+                            retrieved_context
+                        )
+
+                        response = self._track_llm_call(
+                            replan_prompt,
+                            max_tokens=self.max_tokens,
+                            temperature=self.decompose_temp
+                        )
+
+                        replan_result = self._parse_json_response(response, {})
+
+                        # Check if we got valid sub-queries
+                        if replan_result.get('sub_queries') and len(replan_result.get('sub_queries', [])) > 0:
+                            node.replan_count += 1
+                            print(f"{'  ' * node.depth}  ✓ Re-planning successful: {len(replan_result['sub_queries'])} new sub-queries")
+                            print(f"{'  ' * node.depth}  Strategy: {replan_result.get('new_strategy', 'No strategy provided')}")
+
+                            return {
+                                'needs_decomposition': True,
+                                'sub_queries': replan_result['sub_queries']
+                            }
+                        else:
+                            print(f"{'  ' * node.depth}  ⚠ Re-planning failed - no valid sub-queries generated")
+
+                    # No replan possible or replan failed, mark as failed
+                    print(f"{'  ' * node.depth}  ⚠ Max replans ({max_replans}) reached. Marking as failed.")
+                    node.answer = "Not enough information"
+                    node.reasoning = f"Max replans reached after {node.retry_count} attempts - insufficient information"
+                    node.cited_from = None
+                    node.failed = True
+                    node.retrieved_docs = retrieved_docs
+                    return {'needs_decomposition': False}
+
+                # Store current answer for loop detection
+                node.previous_answer = result.get('answer', '')
+                print(f"{'  ' * node.depth}  ⚠ Not enough info. Retry {node.retry_count}/{max_replans}")
+                continue
 
             # Success - store answer
-            print(f"{'  ' * node.depth}  ✓ Answer: {result['answer'][:100]}...")
+            answer_preview = result['answer'][:100] + '...' if len(result['answer']) > 100 else result['answer']
+            print(f"{'  ' * node.depth}  ✓ Answer: {answer_preview}")
             print(f"{'  ' * node.depth}  ✓ Cited from: {result['cited_from']}")
 
             node.answer = result['answer']
@@ -520,17 +809,34 @@ Rewritten question:"""
         return {'needs_decomposition': False}
 
     def _get_context_answers(self, node, nodes):
-        """Get answers from already-processed nodes for context."""
+        """
+        Get answers from already-processed nodes for context with caching.
+
+        Args:
+            node: Current node
+            nodes: Dict of all nodes
+
+        Returns:
+            List of {'query': ..., 'answer': ...} dicts
+        """
+        # Check cache first
+        if node.id in self._context_cache:
+            return self._context_cache[node.id]
+
         previous_answers = []
 
         # Traverse up to root and collect sibling answers
         current = node
-        while current.parent_id:
+        visited = set()  # Prevent infinite loops
+
+        while current.parent_id and current.parent_id not in visited:
+            visited.add(current.parent_id)
             parent = nodes.get(current.parent_id)
+
             if parent:
-                # Add answers from processed siblings
+                # Add answers from processed siblings (excluding failed nodes)
                 for sibling in parent.children:
-                    if sibling.id != node.id and sibling.answer:
+                    if sibling.id != node.id and sibling.answer and not sibling.failed:
                         previous_answers.append({
                             'query': sibling.query,
                             'answer': sibling.answer
@@ -539,12 +845,14 @@ Rewritten question:"""
             else:
                 break
 
+        # Cache the result
+        self._context_cache[node.id] = previous_answers
         return previous_answers
 
-    def _synthesize_answers(self, root, nodes):
+    def _synthesize_answers(self, root, _nodes):
         """
         Synthesize answers for non-leaf nodes from their children.
-        Bottom-up traversal.
+        Bottom-up traversal with improved error handling.
         """
         def synthesize_node(node):
             """Recursively synthesize answer from children."""
@@ -556,109 +864,86 @@ Rewritten question:"""
             for child in node.children:
                 synthesize_node(child)
 
-            # Collect child answers
+            # Collect child answers (excluding failed nodes)
             child_context = "\n".join([
                 f"Q: {child.query}\nA: {child.answer}"
                 for child in node.children
-                if child.answer
+                if child.answer and not child.failed
             ])
 
             if not child_context:
                 node.answer = "Unable to answer - no child answers available"
-                node.reasoning = "Synthesis failed"
+                node.reasoning = "Synthesis failed - all children failed"
+                node.failed = True
                 return
 
             # Synthesize answer from children
-            synthesis_prompt = f"""Based on the following context, use the fewest words possible to answer the original question.
-Only give me the answer and do not output any other words.
+            synthesis_prompt = get_synthesis_prompt(node.query, child_context)
 
-Parent question: {node.query}
+            response = self._track_llm_call(synthesis_prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
 
-Sub-question answers:
-{child_context}
+            # Parse response with robust error handling
+            result = self._parse_json_response(response, {
+                'answer': response.strip() if response else "Unable to synthesize",
+                'reasoning': 'Synthesis attempted'
+            })
 
-Return your response in JSON format:
-{{
-    "answer": "the direct answer only (fewest words possible)",
-    "reasoning": "how you combined the sub-answers"
-}}
+            node.answer = result.get('answer', response.strip() if response else "Unable to synthesize")
+            node.reasoning = result.get('reasoning', 'Synthesized from children')
 
-Response:"""
-
-            response = self.llm.generate(synthesis_prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
-
-            # Parse response
-            try:
-                import re
-                json_match = re.search(r'\{.*\}', response, re.DOTALL)
-                if json_match:
-                    result = json.loads(json_match.group())
-                    node.answer = result.get('answer', response.strip())
-                    node.reasoning = result.get('reasoning', 'Synthesized from children')
-                else:
-                    node.answer = response.strip()
-                    node.reasoning = 'Synthesized from children'
-            except:
-                node.answer = response.strip() if response else "Unable to synthesize"
-                node.reasoning = 'Synthesis attempted'
-
-            print(f"{'  ' * node.depth}[Synthesized] {node.query[:80]}... → {node.answer[:100]}...")
+            # Truncate for display
+            query_preview = node.query[:80] + '...' if len(node.query) > 80 else node.query
+            answer_preview = node.answer[:100] + '...' if len(node.answer) > 100 else node.answer
+            print(f"{'  ' * node.depth}[Synthesized] {query_preview} → {answer_preview}")
 
         # Synthesize for root's children first
         for child in root.children:
             synthesize_node(child)
 
-    def _generate_final_answer(self, question, root, nodes):
-        """Generate final answer from the root node's children."""
-        # Collect all root-level child answers
+    def _generate_final_answer(self, question, root, _nodes):
+        """
+        Generate final answer from the root node's children with improved error handling.
+
+        Args:
+            question: Original question
+            root: Root node
+            nodes: Dict of all nodes
+
+        Returns:
+            tuple: (final_answer, final_reasoning)
+        """
+        # Collect all root-level child answers (excluding failed ones)
+        successful_children = [child for child in root.children if child.answer and not child.failed]
+
+        if not successful_children:
+            return "Unable to answer the question.", "All sub-questions failed"
+
         final_context = "\n".join([
             f"Q: {child.query}\nA: {child.answer} (from {child.cited_from if child.is_leaf else 'synthesis'})"
-            for child in root.children
-            if child.answer
+            for child in successful_children
         ])
 
-        if not final_context:
-            return "Unable to answer the question.", "No answers available"
+        final_prompt = get_final_answer_prompt(question, final_context)
 
-        final_prompt = f"""Based on the following context, use the fewest words possible to answer the original question.
-Only give me the answer and do not output any other words.
+        response = self._track_llm_call(final_prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
 
-Original question: {question}
-
-Context:
-{final_context}
-
-Return your response in this JSON format:
-{{
-    "final_answer": "the direct answer only (fewest words possible)",
-    "reasoning": "your thinking process and how you arrived at this answer"
-}}
-
-Response:"""
-
-        response = self.llm.generate(final_prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
-
-        # Parse response
+        # Parse response with robust error handling
         if not response:
-            final_answer = root.children[-1].answer if root.children else "Unable to answer"
-            final_reasoning = "No reasoning provided"
+            final_answer = successful_children[-1].answer
+            final_reasoning = "No LLM response, using last sub-answer as fallback"
         else:
-            try:
-                import re
-                json_match = re.search(r'\{.*\}', response, re.DOTALL)
-                if json_match:
-                    result = json.loads(json_match.group())
-                    final_answer = result.get('final_answer', '').strip()
-                    final_reasoning = result.get('reasoning', '').strip()
-                else:
-                    final_answer = response.strip()
-                    final_reasoning = "No reasoning provided"
-            except:
-                final_answer = response.strip()
-                final_reasoning = "Failed to parse reasoning"
+            result = self._parse_json_response(response, {
+                'final_answer': response.strip(),
+                'reasoning': 'Failed to parse reasoning from LLM response'
+            })
 
-        if not final_answer:
-            final_answer = root.children[-1].answer if root.children else "Unable to answer"
+            final_answer = result.get('final_answer', '').strip()
+            final_reasoning = result.get('reasoning', '').strip()
+
+            # Fallback if parsing failed
+            if not final_answer:
+                final_answer = successful_children[-1].answer
+                final_reasoning = "JSON parsing fallback - using last sub-answer"
 
         return final_answer, final_reasoning
 
@@ -757,7 +1042,7 @@ Response:"""
             connector = '└── ' if is_last else '├── '
 
             # Node info
-            answer_preview = (node['answer'][:60] + '...') if node['answer'] and len(node['answer']) > 60 else node['answer']
+            answer_preview = (node['answer'][:MAX_ANSWER_PREVIEW_LENGTH] + '...') if node['answer'] and len(node['answer']) > MAX_ANSWER_PREVIEW_LENGTH else node['answer']
             lines.append(f"{prefix}{connector}{symbol} {node['query']}")
             if node['answer']:
                 lines.append(f"{prefix}{'    ' if is_last else '│   '}   → {answer_preview}")
@@ -811,9 +1096,9 @@ Response:"""
             node_id = node['id']
             # Show original query with placeholders if it has dependencies
             if node.get('dependencies'):
-                label = node['original_query'][:40] + '...' if len(node['original_query']) > 40 else node['original_query']
+                label = node['original_query'][:MAX_QUERY_LABEL_LENGTH] + '...' if len(node['original_query']) > MAX_QUERY_LABEL_LENGTH else node['original_query']
             else:
-                label = node['query'][:40] + '...' if len(node['query']) > 40 else node['query']
+                label = node['query'][:MAX_QUERY_LABEL_LENGTH] + '...' if len(node['query']) > MAX_QUERY_LABEL_LENGTH else node['query']
 
             # Choose shape based on node type
             if node['is_leaf']:
@@ -846,287 +1131,3 @@ Response:"""
 
         return output
 
-    def generate_multidoc_answer(self, query, context_docs, previous_answers=None):
-        """
-        Generate answer that can cite from MULTIPLE documents.
-
-        Args:
-            query: The sub-question to answer
-            context_docs: List of retrieved documents
-            previous_answers: List of previous Q&A pairs for context
-
-        Returns:
-            dict with keys:
-                - answer: The answer text
-                - cited_from: List of document IDs used
-                - reasoning: Thinking process
-                - has_info: Boolean indicating if enough information was found
-        """
-        # Combine retrieved documents into context with IDs
-        context = "\n\n".join([f"Document {doc['id']}: {doc['text']}" for doc in context_docs])
-
-        # Add previous answers if available
-        previous_context = ""
-        if previous_answers:
-            previous_context = "\n\nPrevious answers:\n" + "\n".join([
-                f"Q: {qa['query']}\nA: {qa['answer']}" for qa in previous_answers
-            ])
-
-        prompt = f"""Answer the question based on the context below. You can cite information from MULTIPLE documents if needed.
-
-Context:
-{context}{previous_context}
-
-Current sub-query: {query}
-
-TASK:
-Answer the sub-query using the given context. You can combine information from multiple documents.
-Provide your reasoning for how you found the answer.
-
-Return your response in this JSON format:
-{{
-    "answer": "your answer here or 'Not enough information'",
-    "reasoning": "your thinking process: which documents you used, how you combined the information",
-    "cited_from": ["doc_id_1", "doc_id_2", ...],  // List of ALL document IDs used
-    "has_info": true or false
-}}
-
-Response:"""
-
-        response = self.llm.generate(prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
-
-        # Handle None or empty response
-        if not response:
-            print("Warning: Empty response from LLM for multidoc answer generation")
-            return {
-                "answer": "Unable to generate answer",
-                "cited_from": [],
-                "reasoning": "No response from LLM",
-                "has_info": False
-            }
-
-        # Try to parse JSON response
-        try:
-            import re
-            json_match = re.search(r'\{.*\}', response, re.DOTALL)
-            if json_match:
-                result = json.loads(json_match.group())
-            else:
-                # Fallback to simple parsing
-                result = {
-                    "answer": response.strip(),
-                    "cited_from": [doc['id'] for doc in context_docs][:2],  # Use first 2 docs as fallback
-                    "reasoning": "Failed to parse JSON - used fallback",
-                    "has_info": "not enough information" not in response.lower()
-                }
-
-            # Validate and fix cited_from to be a list
-            if 'cited_from' not in result or not result['cited_from']:
-                result['cited_from'] = []
-            elif isinstance(result['cited_from'], str):
-                # If it's a single string, convert to list
-                result['cited_from'] = [result['cited_from']]
-
-            # Ensure other required keys
-            if 'reasoning' not in result:
-                result['reasoning'] = "No reasoning provided"
-            if 'has_info' not in result:
-                result['has_info'] = "not enough information" not in result.get('answer', '').lower()
-            if 'answer' not in result:
-                result['answer'] = "Unable to generate answer"
-
-            return result
-
-        except json.JSONDecodeError as e:
-            print(f"Warning: Failed to parse JSON response: {e}")
-            # Fallback response
-            return {
-                "answer": response.strip(),
-                "reasoning": "Failed to parse JSON",
-                "cited_from": [doc['id'] for doc in context_docs][:2],
-                "has_info": "not enough information" not in response.lower()
-            }
-
-    def simple_decompose_answer(self, question, max_retries=2):
-        """
-        Simple RAG with single decomposition - no graph, no further decomposition.
-        Each sub-query can cite from MULTIPLE documents.
-
-        Flow:
-        1. Decompose question once at the beginning
-        2. Answer each sub-query sequentially (can use multiple documents)
-        3. Resolve placeholders using previous answers
-        4. Synthesize final answer
-
-        Args:
-            question: The question to answer
-            max_retries: Maximum number of retrieval retries per sub-query
-
-        Returns:
-            tuple: (final_answer, reasoning_steps, final_reasoning, initial_decomposition)
-        """
-        print(f"\n{'='*80}")
-        print("SIMPLE DECOMPOSE & ANSWER (Multi-Doc Citation)")
-        print(f"{'='*80}\n")
-        print(f"Question: {question}\n")
-
-        # Step 1: Decompose question ONCE
-        print("--- DECOMPOSING QUESTION ---")
-        sub_queries = self.decompose_question(question)
-        print(f"Decomposed into {len(sub_queries)} sub-queries:")
-        for i, sq in enumerate(sub_queries, 1):
-            print(f"  {i}. {sq}")
-        print()
-
-        # Step 2: Answer each sub-query sequentially
-        reasoning_steps = []
-
-        for idx, sub_query in enumerate(sub_queries):
-            print(f"--- SUB-QUERY {idx+1}/{len(sub_queries)} ---")
-            print(f"Query: {sub_query}")
-
-            # Resolve placeholders using previous answers
-            resolved_query = sub_query
-            dependencies = {}
-
-            placeholders = self._extract_placeholders(sub_query)
-            if placeholders:
-                print(f"Found placeholders: {placeholders}")
-
-                # Build context from previous answers
-                context_for_placeholder = []
-                for prev_step in reasoning_steps:
-                    context_for_placeholder.append({
-                        'query': prev_step['query'],
-                        'answer': prev_step['answer']
-                    })
-
-                if context_for_placeholder:
-                    # Use LLM to resolve placeholders
-                    context_text = "\n".join([
-                        f"Q: {item['query']}\nA: {item['answer']}"
-                        for item in context_for_placeholder
-                    ])
-
-                    rewrite_prompt = f"""Rewrite the following question by replacing bracketed placeholders with actual information from the context.
-
-Context:
-{context_text}
-
-Question with placeholders: {sub_query}
-
-Output ONLY the rewritten question, nothing else.
-
-Rewritten question:"""
-
-                    resolved = self.llm.generate(rewrite_prompt, max_tokens=200, temperature=0.1)
-                    if resolved and resolved.strip():
-                        resolved_query = resolved.strip()
-                        print(f"Resolved to: {resolved_query}")
-
-                        # Track dependencies
-                        for i, prev in enumerate(reasoning_steps):
-                            if prev['answer'].lower() in resolved_query.lower():
-                                dependencies[f"step_{i+1}"] = prev['query']
-
-            # Retrieve documents
-            print(f"Retrieving documents...")
-            retrieved_docs = self.retrieve(resolved_query, top_k=self.top_k)
-            print(f"Retrieved {len(retrieved_docs)} documents")
-
-            # Try to answer (with retries)
-            attempt = 0
-            result = None
-
-            while attempt <= max_retries:
-                result = self.generate_multidoc_answer(
-                    resolved_query,
-                    retrieved_docs,
-                    previous_answers=[{'query': step['query'], 'answer': step['answer']}
-                                    for step in reasoning_steps]
-                )
-
-                if result['has_info'] and "not enough information" not in result['answer'].lower():
-                    break
-
-                if attempt < max_retries:
-                    print(f"  ⚠ Not enough info. Retry {attempt+1}/{max_retries}...")
-                    retrieved_docs = self.retrieve(resolved_query, top_k=self.top_k + 2)
-                    attempt += 1
-                else:
-                    print(f"  ⚠ Max retries reached.")
-                    break
-
-            print(f"Answer: {result['answer']}")
-            print(f"Cited from: {result['cited_from']}")
-            print(f"Retrieved doc IDs: {[doc['id'] for doc in retrieved_docs]}")
-            print()
-
-            # Store reasoning step
-            reasoning_steps.append({
-                'query': sub_query,
-                'resolved_query': resolved_query if resolved_query != sub_query else None,
-                'dependencies': dependencies,
-                'answer': result['answer'],
-                'reasoning': result['reasoning'],
-                'cited_from': result['cited_from'],  # List of doc IDs
-                'retrieved_doc_ids': [doc['id'] for doc in retrieved_docs],
-                'num_retrieved_docs': len(retrieved_docs),
-                'has_info': result['has_info']
-            })
-
-        # Step 3: Generate final answer from all sub-answers
-        print("--- GENERATING FINAL ANSWER ---")
-
-        if not reasoning_steps:
-            return "Unable to answer the question.", [], "No reasoning steps completed", sub_queries
-
-        final_context = "\n".join([
-            f"Q{i+1}: {step['query']}\nA{i+1}: {step['answer']} (from: {', '.join(step['cited_from']) if step['cited_from'] else 'none'})"
-            for i, step in enumerate(reasoning_steps)
-        ])
-
-        final_prompt = f"""Based on the reasoning below, provide a comprehensive final answer to the original question.
-
-Original question: {question}
-
-Reasoning:
-{final_context}
-
-Return your response in JSON format:
-{{
-    "final_answer": "the direct answer to the original question",
-    "reasoning": "how you synthesized the information from the sub-answers"
-}}
-
-Response:"""
-
-        final_response = self.llm.generate(final_prompt, max_tokens=self.max_tokens, temperature=self.answer_temp)
-
-        # Parse final answer
-        final_answer = ""
-        final_reasoning = ""
-
-        if final_response:
-            try:
-                import re
-                json_match = re.search(r'\{.*\}', final_response, re.DOTALL)
-                if json_match:
-                    result = json.loads(json_match.group())
-                    final_answer = result.get('final_answer', '').strip()
-                    final_reasoning = result.get('reasoning', '').strip()
-                else:
-                    final_answer = final_response.strip()
-                    final_reasoning = "Failed to parse reasoning"
-            except:
-                final_answer = final_response.strip()
-                final_reasoning = "Failed to parse JSON"
-
-        if not final_answer:
-            final_answer = reasoning_steps[-1]['answer'] if reasoning_steps else "Unable to answer"
-            final_reasoning = "Used last sub-answer as fallback"
-
-        print(f"Final Answer: {final_answer}")
-        print(f"Reasoning: {final_reasoning}\n")
-
-        return final_answer, reasoning_steps, final_reasoning, sub_queries

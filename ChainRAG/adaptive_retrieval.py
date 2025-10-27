@@ -34,7 +34,8 @@ class ChainAdaptiveRAG(AdaptiveRAG):
 
     def __init__(self, text: str, api_key: str, dataset_name: str = "musique",
                  max_tokens=2000, top_k=3, decompose_temp=0.7, answer_temp=0.3,
-                 use_cache=True, text_id="default"):
+                 use_cache=True, text_id="default", max_depth=5,
+                 strict_single_doc=False, enable_replan=True, similarity_threshold=0.85):
         """
         Initialize with a single text document (ChainRAG style).
 
@@ -48,6 +49,10 @@ class ChainAdaptiveRAG(AdaptiveRAG):
             answer_temp: Temperature for answer generation
             use_cache: Whether to cache embeddings
             text_id: Unique identifier for this text (for caching)
+            max_depth: Maximum decomposition depth (default: 5)
+            strict_single_doc: Enforce single-document citation per answer (default: False)
+            enable_replan: Allow re-planning when stuck (default: True)
+            similarity_threshold: Threshold for loop detection (default: 0.85)
         """
         self.api_key = api_key
         self.dataset_name = dataset_name
@@ -83,7 +88,11 @@ class ChainAdaptiveRAG(AdaptiveRAG):
             top_k=top_k,
             decompose_temp=decompose_temp,
             answer_temp=answer_temp,
-            auto_index=False  # We'll use our own embeddings from sentence graph
+            auto_index=False,  # We'll use our own embeddings from sentence graph
+            max_depth=max_depth,
+            strict_single_doc=strict_single_doc,
+            enable_replan=enable_replan,
+            similarity_threshold=similarity_threshold
         )
 
         # Override embeddings with ChainRAG's sentence embeddings
@@ -109,7 +118,7 @@ class ChainAdaptiveRAG(AdaptiveRAG):
         """
         if top_k is None:
             top_k = self.top_k
-
+        top_k=7
         # Step 1: Use parent class's embedding-based retrieval
         initial_docs = super().retrieve(query, top_k=top_k)
 
@@ -117,7 +126,7 @@ class ChainAdaptiveRAG(AdaptiveRAG):
         expanded_sentences = set()
 
         # Take top 3 sentences for graph expansion
-        for doc in initial_docs[:min(3, len(initial_docs))]:
+        for doc in initial_docs[:min(7, len(initial_docs))]:
             # Extract sentence index from document ID
             sent_idx = int(doc['id'].split('_')[1])
 
@@ -162,7 +171,9 @@ class ChainAdaptiveRAG(AdaptiveRAG):
 
 def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "musique",
                                text_id: str = "default", use_cache: bool = True,
-                               max_tokens: int = 2000, top_k: int = 3) -> ChainAdaptiveRAG:
+                               max_tokens: int = 2000, top_k: int = 3,
+                               max_depth: int = 5, strict_single_doc: bool = False,
+                               enable_replan: bool = True, similarity_threshold: float = 0.85) -> ChainAdaptiveRAG:
     """
     Factory function to create a ChainAdaptiveRAG instance.
 
@@ -174,6 +185,10 @@ def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "m
         use_cache: Whether to use cached embeddings
         max_tokens: Maximum tokens for LLM generation
         top_k: Number of sentences to retrieve
+        max_depth: Maximum decomposition depth (default: 5)
+        strict_single_doc: Enforce single-document citation per answer (default: False)
+        enable_replan: Allow re-planning when stuck (default: True)
+        similarity_threshold: Threshold for loop detection (default: 0.85)
 
     Returns:
         ChainAdaptiveRAG instance ready to answer questions
@@ -185,5 +200,9 @@ def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "m
         max_tokens=max_tokens,
         top_k=top_k,
         use_cache=use_cache,
-        text_id=text_id
+        text_id=text_id,
+        max_depth=max_depth,
+        strict_single_doc=strict_single_doc,
+        enable_replan=enable_replan,
+        similarity_threshold=similarity_threshold
     )

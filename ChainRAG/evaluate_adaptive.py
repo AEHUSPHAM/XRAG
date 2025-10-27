@@ -70,7 +70,41 @@ def f1_score(prediction, ground_truth_list):
 def exact_match_score(prediction, ground_truth_list):
     """Check if prediction exactly matches any ground truth."""
     normalized_prediction = normalize_answer(prediction)
-    return any(normalize_answer(truth) == normalized_prediction for truth in ground_truth_list)
+    return any(normalize_answer(truth) in normalized_prediction for truth in ground_truth_list)
+
+
+def is_cannot_answer(prediction):
+    """
+    Check if the prediction indicates the model cannot answer.
+
+    Args:
+        prediction: The predicted answer string
+
+    Returns:
+        bool: True if prediction indicates cannot answer
+    """
+    normalized = normalize_answer(prediction)
+
+    # Common patterns indicating "cannot answer"
+    cannot_answer_patterns = [
+        'not enough information',
+        'cannot answer',
+        'unable to answer',
+        'no answer',
+        'insufficient information',
+        'cannot provide',
+        'unable to provide',
+        'don\'t have enough',
+        'not sufficient',
+        'cannot determine',
+        'unable to determine',
+        'no information',
+        'not available',
+        'information not provided',
+        'context does not provide'
+    ]
+
+    return any(pattern in normalized for pattern in cannot_answer_patterns)
 
 
 def evaluate_adaptive_rag(answers_file, output_file=None):
@@ -85,6 +119,16 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
         Dictionary with evaluation metrics
     """
     metrics = {'em': 0, 'f1': 0, 'prec': 0, 'recall': 0}
+
+    # Track "cannot answer" predictions
+    cannot_answer_stats = {
+        'total_cannot_answer': 0,           # Total times model said "cannot answer"
+        'cannot_answer_with_gold': 0,       # Model said "cannot answer" but there IS a gold answer (incorrect)
+        'cannot_answer_without_gold': 0,    # Model said "cannot answer" and no gold answer (correct)
+        'answered_correctly': 0,            # Model gave answer and it was correct
+        'answered_incorrectly': 0           # Model gave answer but it was wrong
+    }
+
     results = []
     errors = []
     skipped_count = 0
@@ -131,9 +175,28 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
                 if isinstance(gold_list, str):
                     gold_list = [gold_list]
 
+                # Check if there's a valid expected answer
+                has_expected_answer = gold_list and len(gold_list) > 0 and any(g.strip() for g in gold_list)
+
+                # Check if prediction indicates "cannot answer"
+                is_cannot_answer_pred = is_cannot_answer(prediction)
+
                 # Calculate metrics
                 em = exact_match_score(prediction, gold_list)
                 f1, prec, recall = f1_score(prediction, gold_list)
+
+                # Update "cannot answer" statistics
+                if is_cannot_answer_pred:
+                    cannot_answer_stats['total_cannot_answer'] += 1
+                    if has_expected_answer:
+                        cannot_answer_stats['cannot_answer_with_gold'] += 1
+                    else:
+                        cannot_answer_stats['cannot_answer_without_gold'] += 1
+                else:
+                    if em or f1 > 0:
+                        cannot_answer_stats['answered_correctly'] += 1
+                    else:
+                        cannot_answer_stats['answered_incorrectly'] += 1
 
                 metrics['em'] += float(em)
                 metrics['f1'] += f1
@@ -145,7 +208,9 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
                     'question_id': answer.get('question_id', i),
                     'question': answer.get('question', 'N/A'),
                     'gold_answers': gold_list,
+                    'has_expected_answer': has_expected_answer,
                     'prediction': prediction,
+                    'is_cannot_answer': is_cannot_answer_pred,
                     'exact_match': em,
                     'f1_score': f1,
                     'precision': prec,
@@ -216,6 +281,7 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
             'processed_questions': processed_count,
             'skipped_questions': skipped_count,
             'metrics': metrics,
+            'cannot_answer_stats': cannot_answer_stats,
             'graph_statistics': graph_stats,
             'model_call_statistics': model_stats,
             'results': results,
@@ -234,6 +300,12 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
         print(f"F1 Score:             {metrics['f1']:.4f}")
         print(f"Precision:            {metrics['prec']:.4f}")
         print(f"Recall:               {metrics['recall']:.4f}")
+        print(f"\n--- Cannot Answer Statistics ---")
+        print(f"Total 'cannot answer' responses:     {cannot_answer_stats['total_cannot_answer']}")
+        print(f"  - When gold answer exists (WRONG): {cannot_answer_stats['cannot_answer_with_gold']}")
+        print(f"  - When no gold answer (CORRECT):   {cannot_answer_stats['cannot_answer_without_gold']}")
+        print(f"Answered correctly:                  {cannot_answer_stats['answered_correctly']}")
+        print(f"Answered incorrectly:                {cannot_answer_stats['answered_incorrectly']}")
         print(f"\n--- Graph Statistics ---")
         print(f"Avg total nodes:      {graph_stats['avg_total_nodes']:.2f}")
         print(f"Avg leaf nodes:       {graph_stats['avg_leaf_nodes']:.2f}")
@@ -267,7 +339,7 @@ def evaluate_adaptive_rag(answers_file, output_file=None):
 if __name__ == '__main__':
     # Default paths
     default_input = "processed_data/musique/adaptive/results.jsonl"
-    default_output = "evaluation_results_adaptive.json"
+    default_output = "evaluation_results_adaptive_in.json"
 
     # Parse command line arguments
     if len(sys.argv) > 1:

@@ -27,12 +27,6 @@ cd ChainRAG
 python retrieval.py --method adaptive --dataset musique
 ```
 
-### Option 3: Adaptive RAG with BFS Strategy
-
-```bash
-cd ChainRAG
-python retrieval.py --method adaptive --strategy bfs --dataset musique
-```
 
 ---
 
@@ -42,7 +36,6 @@ python retrieval.py --method adaptive --strategy bfs --dataset musique
 |----------|---------|---------|-------------|
 | `--dataset` | musique, hotpotqa, 2wikimqa | musique | Dataset to use |
 | `--method` | chain, adaptive | chain | RAG method |
-| `--strategy` | dfs, bfs | dfs | Adaptive RAG traversal (DFS or BFS) |
 | `--max_replans` | int | 3 | Max replanning attempts per node |
 | `--no_cache` | flag | False | Disable embedding cache |
 
@@ -113,8 +106,7 @@ processed_data/
   },
   "graph_nodes": [...],
   "graph_edges": [...],
-  "processing_time": 15.67,
-  "strategy": "dfs"
+  "processing_time": 15.67
 }
 ```
 
@@ -220,16 +212,16 @@ graph TD
 
 ## Example Usage
 
-### Run on 10 questions with DFS
+### Run on questions with Adaptive RAG
 
 ```bash
-python retrieval.py --method adaptive --dataset musique --strategy dfs
+python retrieval.py --method adaptive --dataset musique
 ```
 
-### Run with BFS and more replans
+### Run with more replans
 
 ```bash
-python retrieval.py --method adaptive --strategy bfs --max_replans 5
+python retrieval.py --method adaptive --max_replans 5
 ```
 
 ### Disable cache
@@ -262,7 +254,6 @@ python retrieval.py --method adaptive
 **Solution**:
 - Use cache: Remove `--no_cache` flag
 - Reduce max_replans: `--max_replans 2`
-- Use DFS instead of BFS: `--strategy dfs`
 
 ---
 
@@ -281,7 +272,7 @@ python retrieval.py --method adaptive
 
 1. **Compare results**: Run both methods and compare outputs
 2. **Analyze graphs**: Check visualization files to understand reasoning
-3. **Tune parameters**: Experiment with `--max_replans` and `--strategy`
+3. **Tune parameters**: Experiment with `--max_replans`
 4. **Extend**: Add custom decomposition strategies or retrieval methods
 
 ---

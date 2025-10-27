@@ -5,17 +5,35 @@ QUERY DECOMPOSITION GRAPH
 
 Root: In which borough was Callum McManaman born?
 
-├── ✓ Who is Callum McManaman?
-│      → Callum Henry McManaman is an English professional footballer...
-└── ✓ In which borough was Huyton located?
-       → Huyton is located in Wigan.
+├── ⊕ Who is Callum McManaman?
+│      → A footballer.
+│   ├── ✗ What is Callum McManaman's profession and current club?
+│   │      → Not enough information
+│   ├── ✓ When was Callum McManaman born?
+│   │      → Callum Henry McManaman was born on 25 April 1991.
+│   ├── ✓ Where was Callum McManaman born?
+│   │      → Callum McManaman was born in Huyton.
+│   ├── ✓ Where did Callum McManaman grow up?
+│   │      → McManaman lived and was brought up in Rainhill, Merseyside.
+│   ├── ✓ What was Callum McManaman's youth career?
+│   │      → Callum McManaman began his youth career at Everton before be...
+│   ├── ✓ When was Callum McManaman released by Wigan Athletic?
+│   │      → McManaman was released at the end of the 2021–22 season.
+│   ├── ✓ When did Callum McManaman make his Premier League debut?
+│   │      → Callum McManaman made his first Premier League start against...
+│   ├── ✓ When did Callum McManaman join Blackpool on loan?
+│   │      → On 17 October 2011, McManaman joined Blackpool in a three-mo...
+│   └── ✓ What is Callum McManaman's international eligibility?
+│          → McManaman is eligible to represent England and the Republic ...
+└── ✓ In which borough was [Callum McManaman] born?
+       → Callum McManaman was born in Huyton.
 
 ================================================================================
 METRICS
 ================================================================================
-total_nodes: 3
-leaf_nodes: 2
-failed_nodes: 0
-dependent_nodes: 1
-max_depth: 1
-total_edges: 3
+total_nodes: 12
+leaf_nodes: 10
+failed_nodes: 1
+dependent_nodes: 0
+max_depth: 2
+total_edges: 11

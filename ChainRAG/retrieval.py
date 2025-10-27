@@ -49,21 +49,27 @@ class QuestionPlanner:
     Handles sentence graph construction, question decomposition, and context retrieval.
     """
     
-    def __init__(self, api_key: str, dataset_name: str, use_cache: bool = True):
+    def __init__(self, api_key: str, dataset_name: str, use_cache: bool = True,
+                 use_reasoning_steps: bool = False, max_retries: int = 3):
         """
         Initialize the QuestionPlanner with API key and dataset configuration.
-        
+
         Args:
             api_key: API key for LLM and embedding models
             dataset_name: Name of the dataset being used
             use_cache: Whether to use cached embeddings
+            use_reasoning_steps: Whether to use step-by-step reasoning with single-doc citations
+            max_retries: Maximum number of retrieval retries before replanning
         """
         self.api_key = api_key
         self.embeddings = CustomEmbeddings(api_key)
         self.dataset_name = dataset_name
         self.use_cache = use_cache
+        self.use_reasoning_steps = use_reasoning_steps
+        self.max_retries = max_retries
         self.clear_graph()
-        print(f"Initializing QuestionPlanner, dataset: {dataset_name}, cache: {'enabled' if use_cache else 'disabled'}")
+        mode = "reasoning-steps" if use_reasoning_steps else "standard"
+        print(f"Initializing QuestionPlanner, dataset: {dataset_name}, cache: {'enabled' if use_cache else 'disabled'}, mode: {mode}")
     
     def clear_graph(self):
         """Reset all graph-related data structures"""
@@ -138,22 +144,22 @@ class QuestionPlanner:
     def force_answer(self, sub_question: str, context_sentences: List[str]) -> str:
         """
         Generate a concise answer to a sub-question based on provided context.
-        
+
         Args:
             sub_question: Question to answer
             context_sentences: Context information for answering
-            
+
         Returns:
             Generated answer as a string
         """
         prompt = """Based on the given context, you must provide an answer with fewest words to the question.
         Only give me the answer and do not output any other words.
-        
+
         Context: {context}
         Question: {question}
-        
+
         Provide your best possible answer:"""
-        
+
         try:
             global llm_counter
             llm_counter += 1
@@ -162,75 +168,370 @@ class QuestionPlanner:
                 question=sub_question
             ), self.api_key)
             return response.strip()
-            
+
         except Exception as e:
             print(f"Error forcing answer: {str(e)}")
             return "Unable to provide an answer due to error"
+
+    def answer_with_reasoning_steps(self, sub_question: str, context_sentences: List[str],
+                                     previous_context: str = "") -> Dict[str, Any]:
+        """
+        Answer a sub-question with step-by-step reasoning where each step cites exactly 1 document.
+
+        Args:
+            sub_question: Question to answer
+            context_sentences: Retrieved context sentences
+            previous_context: Previous Q&A pairs for context
+
+        Returns:
+            Dictionary with:
+                - can_answer: bool (True if can provide accurate step-by-step reasoning)
+                - reasoning_steps: list of {step, cited_from} dicts
+                - final_answer: str (the answer based on reasoning steps)
+                - needs_replan: bool (True if need to replan decomposition)
+                - replan_reason: str (reason for replanning)
+        """
+        from adaptive_prompt import get_reasoning_steps_prompt
+
+        # Format context with document IDs (like ChainRAG's sentence indexing)
+        context_with_ids = "\n\n".join([
+            f"Document sent_{i}: {sent}"
+            for i, sent in enumerate(context_sentences)
+        ])
+
+        # Prepare previous context if provided
+        prev_context_formatted = ""
+        if previous_context:
+            prev_context_formatted = f"\n\nPrevious context:\n{previous_context}"
+
+        # Get the prompt
+        prompt = get_reasoning_steps_prompt(
+            context=context_with_ids,
+            query=sub_question,
+            previous_context=prev_context_formatted
+        )
+
+        try:
+            global llm_counter
+            llm_counter += 1
+
+            response = custom_llm(prompt, self.api_key)
+
+            # Parse JSON response
+            try:
+                result = json.loads(response.strip())
+            except json.JSONDecodeError:
+                # Try to extract JSON from markdown code blocks
+                import re
+                json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', response, re.DOTALL)
+                if json_match:
+                    result = json.loads(json_match.group(1))
+                else:
+                    # Fallback: cannot parse
+                    print(f"Warning: Could not parse JSON response for reasoning steps")
+                    return {
+                        "can_answer": False,
+                        "reasoning_steps": [],
+                        "final_answer": "",
+                        "needs_replan": False,
+                        "replan_reason": "Failed to parse LLM response"
+                    }
+
+            # Validate and return
+            return {
+                "can_answer": result.get("can_answer", False),
+                "reasoning_steps": result.get("reasoning_steps", []),
+                "final_answer": result.get("final_answer", ""),
+                "needs_replan": result.get("needs_replan", False),
+                "replan_reason": result.get("replan_reason", "")
+            }
+
+        except Exception as e:
+            print(f"Error generating answer with reasoning steps: {str(e)}")
+            return {
+                "can_answer": False,
+                "reasoning_steps": [],
+                "final_answer": "",
+                "needs_replan": False,
+                "replan_reason": f"Error: {str(e)}"
+            }
     
+    def process_sub_question_with_retry(self, sub_question: str, modified_sub_q: str,
+                                         previous_context: str = "") -> Dict[str, Any]:
+        """
+        Process a sub-question with retry and replanning logic.
+
+        Args:
+            sub_question: Original sub-question
+            modified_sub_q: Modified self-contained version
+            previous_context: Previous Q&A context
+
+        Returns:
+            Dictionary with answer, context, reasoning_steps (if applicable), and status
+        """
+        from adaptive_prompt import get_replan_prompt
+
+        retry_count = 0
+        k = 7  # Initial retrieval count
+
+        while retry_count <= self.max_retries:
+            try:
+                # Retrieve context with increasing k on retries
+                top_sentences = self.find_top_k_sentences(modified_sub_q, k=k)
+                context = [sent for _, sent in top_sentences]
+
+                # Add previous context if applicable
+                prev_ans_context = []
+                if previous_context and any(ref in sub_question.lower() for ref in
+                                           ["previous", "before", "earlier", "last", "first"]):
+                    prev_ans_context = [previous_context]
+
+                full_context = context + prev_ans_context
+
+                if self.use_reasoning_steps:
+                    # Use new reasoning-steps approach
+                    result = self.answer_with_reasoning_steps(
+                        modified_sub_q,
+                        full_context,
+                        previous_context=previous_context if previous_context else ""
+                    )
+
+                    if result["can_answer"]:
+                        # Success!
+                        print(f"  ✓ Answered with {len(result['reasoning_steps'])} reasoning steps (retry {retry_count})")
+                        return {
+                            "answer": result["final_answer"],
+                            "context": full_context,
+                            "reasoning_steps": result["reasoning_steps"],
+                            "success": True,
+                            "replan_triggered": False
+                        }
+
+                    # Check if needs replan
+                    if result["needs_replan"] and retry_count >= self.max_retries:
+                        print(f"  ⚠ Replan needed: {result['replan_reason']}")
+                        # Trigger replanning
+                        replan_result = self.trigger_replan(
+                            modified_sub_q,
+                            [modified_sub_q],
+                            [result["replan_reason"]],
+                            f"Retrieved {len(context)} sentences across {retry_count + 1} attempts"
+                        )
+
+                        if replan_result and replan_result.get("sub_queries"):
+                            print(f"  → Replanning generated {len(replan_result['sub_queries'])} new sub-queries")
+                            return {
+                                "answer": "",
+                                "context": full_context,
+                                "reasoning_steps": [],
+                                "success": False,
+                                "replan_triggered": True,
+                                "new_sub_queries": replan_result["sub_queries"]
+                            }
+
+                    # Retry with more context
+                    retry_count += 1
+                    k += 2  # Increase retrieval count
+                    print(f"  ⚠ Cannot answer, retrying ({retry_count}/{self.max_retries}) with k={k}")
+
+                    # Expand with graph neighbors on retry
+                    if retry_count > 1:
+                        extended_context = []
+                        for _, sent in top_sentences[:3]:
+                            neighbors = self.get_n_hop_neighbors(sent, n_hops=1)
+                            extended_context.extend(neighbors)
+
+                        if extended_context:
+                            sorted_extended = self.sort_context(modified_sub_q, extended_context)
+                            context.extend(sorted_extended[:5])
+
+                else:
+                    # Use standard approach (existing logic)
+                    can_answer = self.can_answer_question(modified_sub_q, full_context)
+
+                    if not can_answer and retry_count < self.max_retries:
+                        # Expand with graph neighbors
+                        extended_context = []
+                        for _, sent in top_sentences[:3]:
+                            neighbors = self.get_n_hop_neighbors(sent, n_hops=1)
+                            extended_context.extend(neighbors)
+
+                        if extended_context:
+                            sorted_extended = self.sort_context(modified_sub_q, extended_context)
+                            context.extend(sorted_extended[:5])
+                            full_context = context + prev_ans_context
+
+                    # Generate answer
+                    answer = self.force_answer(modified_sub_q, full_context)
+
+                    return {
+                        "answer": answer,
+                        "context": full_context,
+                        "reasoning_steps": [],
+                        "success": True,
+                        "replan_triggered": False
+                    }
+
+            except Exception as e:
+                print(f"  ⚠ Error on retry {retry_count}: {str(e)}")
+                retry_count += 1
+                k += 2
+
+        # Max retries exhausted
+        print(f"  ✗ Max retries ({self.max_retries}) exhausted, answering with available context")
+        top_sentences = self.find_top_k_sentences(modified_sub_q, k=k)
+        context = [sent for _, sent in top_sentences]
+        answer = self.force_answer(modified_sub_q, context)
+
+        return {
+            "answer": answer,
+            "context": context,
+            "reasoning_steps": [],
+            "success": False,
+            "replan_triggered": False
+        }
+
+    def trigger_replan(self, original_query: str, attempted_queries: List[str],
+                       failed_reasons: List[str], retrieved_context_summary: str) -> Dict[str, Any]:
+        """
+        Trigger replanning when stuck.
+
+        Args:
+            original_query: The original query
+            attempted_queries: List of queries that were attempted
+            failed_reasons: Why they failed
+            retrieved_context_summary: Summary of retrieved context
+
+        Returns:
+            Dictionary with new sub-queries and strategy
+        """
+        from adaptive_prompt import get_replan_prompt
+
+        prompt = get_replan_prompt(
+            original_query,
+            attempted_queries,
+            failed_reasons,
+            retrieved_context_summary
+        )
+
+        try:
+            global llm_counter
+            llm_counter += 1
+
+            response = custom_llm(prompt, self.api_key)
+
+            # Parse JSON
+            try:
+                result = json.loads(response.strip())
+            except json.JSONDecodeError:
+                import re
+                json_match = re.search(r'```(?:json)?\s*(\{.*?\})\s*```', response, re.DOTALL)
+                if json_match:
+                    result = json.loads(json_match.group(1))
+                else:
+                    print(f"  ⚠ Could not parse replan response")
+                    return {}
+
+            return result
+
+        except Exception as e:
+            print(f"  ⚠ Error during replanning: {str(e)}")
+            return {}
+
     def answer_original_question(self, question: str, sub_results: List[Dict]) -> Dict[str, str]:
         """
         Generate a final answer to the original question using two methods:
-        1) Using sub-question answers
-        2) Using all retrieved context directly
-        
+        1) Using sub-question answers (with reasoning steps if available)
+        2) Using all reasoning steps flattened OR all retrieved context directly
+
         Args:
             question: Original question
             sub_results: List of sub-question results with answers and context
-            
+
         Returns:
             Dictionary with two answer versions
         """
-        # Prompt for answering using sub-question results
-        prompt_with_subq = """Based on the answers to the sub-questions, use the fewest words possible to answer the original question.
-        Only give me the answer and do not output any other words.
-        Original Question: {original_question}
-        Sub-questions and their answers:
-        {sub_answers}
-        Provide the shortest possible answer:"""
-        
-        # Prepare text for sub-question answers
-        sub_answers_text = "\n".join([
-            f"Sub-question: {result['sub_question']}\nAnswer: {result['answer']}"
-            for result in sub_results
-        ])
-        
-        # Collect and deduplicate all context sentences
-        all_contexts = []
-        for result in sub_results:
-            all_contexts.extend(result['context'])
-        
-        unique_contexts = list(dict.fromkeys(all_contexts))
-        sorted_contexts = self.sort_context(question, unique_contexts)
-    
-        # Prompt for answering using all context directly
-        prompt_with_context = """Based on the following context, use the fewest words possible to answer the original question.
-        Only give me the answer and do not output any other words.
-        Context: {context}
-        Question: {question}
-        
-        Answer:"""
+        # Check if we're using reasoning steps mode
+        has_reasoning_steps = any('reasoning_steps' in result and result.get('reasoning_steps')
+                                   for result in sub_results)
+
+        if has_reasoning_steps:
+            # Mode 1: With sub-questions structure (hierarchical reasoning)
+            prompt_with_subq = """Based on the following structured reasoning, use the fewest words possible to answer the original question.
+            Only give me the answer and do not output any other words.
+
+            Original Question: {original_question}
+
+            Structured reasoning:
+            {sub_answers}
+
+            Provide the shortest possible answer:"""
+
+            # Prepare text with reasoning steps for each sub-question
+            sub_answers_parts = []
+            for result in sub_results:
+                parts = [f"Sub-question: {result['sub_question']}"]
+
+                if result.get('reasoning_steps'):
+                    parts.append("Reasoning steps:")
+                    for i, step in enumerate(result['reasoning_steps'], 1):
+                        parts.append(f"  {i}. {step['step']} (cited from: {step['cited_from']})")
+
+                parts.append(f"Answer: {result['answer']}\n")
+                sub_answers_parts.append("\n".join(parts))
+
+            sub_answers_text = "\n".join(sub_answers_parts)
+
+        else:
+            # Standard mode (no reasoning steps)
+            prompt_with_subq = """Based on the answers to the sub-questions, use the fewest words possible to answer the original question.
+            Only give me the answer and do not output any other words.
+            Original Question: {original_question}
+            Sub-questions and their answers:
+            {sub_answers}
+            Provide the shortest possible answer:"""
+
+            # Prepare text for sub-question answers
+            sub_answers_text = "\n".join([
+                f"Sub-question: {result['sub_question']}\nAnswer: {result['answer']}"
+                for result in sub_results
+            ])
         
         try:
             global llm_counter
             llm_counter += 2  # Count both LLM calls
-            
-            # Generate answer using sub-question answers
+
+            # Generate answer using sub-question structure
             answer_with_subq = custom_llm(prompt_with_subq.format(
                 original_question=question,
                 sub_answers=sub_answers_text
             ), self.api_key).strip()
-            
-            # Generate answer using combined context
-            answer_with_context = custom_llm(prompt_with_context.format(
+
+            # Generate answer without sub-question structure (using all context directly)
+            all_contexts = []
+            for result in sub_results:
+                all_contexts.extend(result['context'])
+
+            unique_contexts = list(dict.fromkeys(all_contexts))
+            sorted_contexts = self.sort_context(question, unique_contexts)
+
+            prompt_with_context = """Based on the following context, use the fewest words possible to answer the original question.
+            Only give me the answer and do not output any other words.
+            Context: {context}
+            Question: {question}
+
+            Answer:"""
+
+            answer_without_subq = custom_llm(prompt_with_context.format(
                 context="\n".join(sorted_contexts),
                 question=question
             ), self.api_key).strip()
-            
+
             return {
                 "answer_with_subquestions": answer_with_subq,
-                "answer_without_subquestions": answer_with_context,
+                "answer_without_subquestions": answer_without_subq,
             }
-            
+
         except Exception as e:
             print(f"Error generating final answer: {str(e)}")
             return {
@@ -322,52 +623,81 @@ class QuestionPlanner:
                             llm_counter += 1
                             break
                 
-                # Retrieve initial context for the sub-question
-                top_sentences = self.find_top_k_sentences(modified_sub_q, k=7)
-                
-                context = [sent for _, sent in top_sentences]
-                context_length_total += len(context)
-                
-                # Add previous context if question refers to previous information
-                prev_ans_context = []
-                if previous_context_summary and any(ref in sub_q.lower() for ref in ["previous", "before", "earlier", "last", "first"]):
-                    prev_ans_context = [previous_context_summary]
-                
-                # Check if current context is sufficient to answer the question
-                can_answer = self.can_answer_question(modified_sub_q, context + prev_ans_context)
-                
-                # If not, expand context with graph neighbors
-                if not can_answer:
-                    context_length_total += len(prev_ans_context)
-                    extended_context = []
-                    for _, sent in top_sentences[:3]:
-                        neighbors = self.get_n_hop_neighbors(sent, n_hops=1)
-                        extended_context.extend(neighbors)
-                    
-                    if extended_context:
-                        sorted_extended = self.sort_context(modified_sub_q, extended_context)
-                        context.extend(sorted_extended[:5])
-                        context_length_total += 5
-                
-                # Generate answer for this sub-question
-                answer = self.force_answer(modified_sub_q, context + prev_ans_context)
-                
-                # Store results for this sub-question
-                sub_result = {
-                    "sub_question": sub_q,
-                    "modified_sub_question": modified_sub_q,
-                    "context": context + prev_ans_context,
-                    "answer": answer
-                }
+                # Use different processing logic based on mode
+                if self.use_reasoning_steps:
+                    # Use new reasoning-steps mode with retry/replan
+                    print(f"\n  Processing sub-question {i+1}/{len(sub_questions)}: {modified_sub_q}")
+                    result = self.process_sub_question_with_retry(
+                        sub_q,
+                        modified_sub_q,
+                        previous_context=previous_context_summary or ""
+                    )
+
+                    context_length_total += len(result["context"])
+
+                    # Store results for this sub-question
+                    sub_result = {
+                        "sub_question": sub_q,
+                        "modified_sub_question": modified_sub_q,
+                        "context": result["context"],
+                        "answer": result["answer"],
+                        "reasoning_steps": result.get("reasoning_steps", [])
+                    }
+
+                    # Handle replanning if triggered
+                    if result.get("replan_triggered") and result.get("new_sub_queries"):
+                        print(f"  → Replacing remaining sub-questions with replanned queries")
+                        # Replace remaining sub-questions with new ones from replan
+                        sub_questions = sub_questions[:i+1] + result["new_sub_queries"]
+
+                else:
+                    # Original ChainRAG logic
+                    # Retrieve initial context for the sub-question
+                    top_sentences = self.find_top_k_sentences(modified_sub_q, k=7)
+
+                    context = [sent for _, sent in top_sentences]
+                    context_length_total += len(context)
+
+                    # Add previous context if question refers to previous information
+                    prev_ans_context = []
+                    if previous_context_summary and any(ref in sub_q.lower() for ref in ["previous", "before", "earlier", "last", "first"]):
+                        prev_ans_context = [previous_context_summary]
+
+                    # Check if current context is sufficient to answer the question
+                    can_answer = self.can_answer_question(modified_sub_q, context + prev_ans_context)
+
+                    # If not, expand context with graph neighbors
+                    if not can_answer:
+                        context_length_total += len(prev_ans_context)
+                        extended_context = []
+                        for _, sent in top_sentences[:3]:
+                            neighbors = self.get_n_hop_neighbors(sent, n_hops=1)
+                            extended_context.extend(neighbors)
+
+                        if extended_context:
+                            sorted_extended = self.sort_context(modified_sub_q, extended_context)
+                            context.extend(sorted_extended[:5])
+                            context_length_total += 5
+
+                    # Generate answer for this sub-question
+                    answer = self.force_answer(modified_sub_q, context + prev_ans_context)
+
+                    # Store results for this sub-question
+                    sub_result = {
+                        "sub_question": sub_q,
+                        "modified_sub_question": modified_sub_q,
+                        "context": context + prev_ans_context,
+                        "answer": answer
+                    }
                 
                 sub_results.append(sub_result)
-                previous_answers[sub_q] = answer
+                previous_answers[sub_q] = sub_result["answer"]
                 
                 # Update context summary for next sub-question
                 if not previous_context_summary:
-                    previous_context_summary = f"For the question '{sub_q}', the answer is: {answer}"
+                    previous_context_summary = f"For the question '{sub_q}', the answer is: {sub_result['answer']}"
                 else:
-                    previous_context_summary += f" For the question '{sub_q}', the answer is: {answer}"
+                    previous_context_summary += f" For the question '{sub_q}', the answer is: {sub_result['answer']}"
                 
             except Exception as e:
                 print(f"Error processing sub-question: {str(e)}")
@@ -493,24 +823,30 @@ class QuestionPlanner:
             return False
 
 
-def chain_rag(dataset_name: str, use_cache: bool = True):
+def chain_rag(dataset_name: str, use_cache: bool = True,
+               use_reasoning_steps: bool = False, max_retries: int = 3):
     """
     Execute ChainRAG algorithm
-    
+
     Args:
         dataset_name: Dataset name
         use_cache: Whether to use cache
+        use_reasoning_steps: Whether to use step-by-step reasoning with single-doc citations
+        max_retries: Maximum number of retrieval retries before replanning
     """
     global llm_counter, API_KEY, total_questions, context_length_total, processing_time_total
-    
+
     # Setup output directories
-    output_dir = Path("processed_data") / dataset_name
+    mode_suffix = "_reasoning_steps" if use_reasoning_steps else ""
+    output_dir = Path("processed_data") / f"{dataset_name}{mode_suffix}"
     output_dir.mkdir(parents=True, exist_ok=True)
-    
+
     output_file = output_dir / "results.jsonl"
-    
+
     # Initialize planner and load dataset
-    planner = QuestionPlanner(API_KEY, dataset_name, use_cache)
+    planner = QuestionPlanner(API_KEY, dataset_name, use_cache,
+                              use_reasoning_steps=use_reasoning_steps,
+                              max_retries=max_retries)
     data = load_dataset(dataset_name)
     total_questions = len(data)
     
@@ -574,6 +910,17 @@ def chain_rag(dataset_name: str, use_cache: bool = True):
                 "llm_calls": question_llm_counter,
                 "processing_time": question_processing_time
             }
+
+            # Add reasoning steps if using that mode
+            if planner.use_reasoning_steps and "sub_results" in result:
+                output["sub_results_with_reasoning"] = [
+                    {
+                        "sub_question": sub_res.get("sub_question", ""),
+                        "answer": sub_res.get("answer", ""),
+                        "reasoning_steps": sub_res.get("reasoning_steps", [])
+                    }
+                    for sub_res in result["sub_results"]
+                ]
             
             # Save results
             append_result(output, str(output_file))
@@ -611,19 +958,24 @@ def chain_rag(dataset_name: str, use_cache: bool = True):
         print("===============================")
 
 
-def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, strategy: str = 'dfs', max_replans: int = 3):
+def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, max_replans: int = 3,
+                        max_depth: int = 5, strict_single_doc: bool = False,
+                        enable_replan: bool = True, similarity_threshold: float = 0.85):
     """
-    Execute Adaptive RAG with ChainRAG's sentence graph.
+    Execute Adaptive RAG with ChainRAG's sentence graph using DFS traversal.
 
     Combines:
     - ChainRAG's sentence graph structure and entity extraction
-    - Adaptive RAG's tree-based query decomposition
+    - Adaptive RAG's tree-based query decomposition with DFS
 
     Args:
         dataset_name: Dataset name
         use_cache: Whether to use cached embeddings
-        strategy: 'dfs' (depth-first) or 'bfs' (breadth-first) traversal
         max_replans: Maximum replanning attempts per node
+        max_depth: Maximum decomposition depth (default: 5)
+        strict_single_doc: Enforce single-document citation per answer (default: False)
+        enable_replan: Allow re-planning when stuck (default: True)
+        similarity_threshold: Threshold for loop detection (default: 0.85)
     """
     from adaptive_retrieval import create_chain_adaptive_rag
     from LLM import get_model_call_stats, reset_model_call_stats
@@ -640,12 +992,16 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, strategy: str 
     total_questions = len(data)
 
     print(f"\n{'='*80}")
-    print(f"ADAPTIVE RAG with ChainRAG Sentence Graph")
+    print(f"ADAPTIVE RAG with ChainRAG Sentence Graph (DFS)")
     print(f"{'='*80}")
     print(f"Dataset: {dataset_name}")
     print(f"Total questions: {total_questions}")
-    print(f"Strategy: {strategy.upper()}")
+    print(f"Traversal: DFS (Depth-First Search)")
     print(f"Max replans: {max_replans}")
+    print(f"Max depth: {max_depth}")
+    print(f"Strict single-doc: {'enabled' if strict_single_doc else 'disabled'}")
+    print(f"Re-planning: {'enabled' if enable_replan else 'disabled'}")
+    print(f"Loop detection threshold: {similarity_threshold}")
     print(f"Cache: {'enabled' if use_cache else 'disabled'}")
     print(f"Output: {output_file}")
     print(f"{'='*80}\n")
@@ -675,12 +1031,16 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, strategy: str 
                 text_id=text_id,
                 use_cache=use_cache,
                 max_tokens=2000,
-                top_k=3
+                top_k=3,
+                max_depth=max_depth,
+                strict_single_doc=strict_single_doc,
+                enable_replan=enable_replan,
+                similarity_threshold=similarity_threshold
             )
 
-            # Run adaptive RAG
+            # Run adaptive RAG with DFS
             final_answer, graph_structure, final_reasoning, decomposition = \
-                rag.answer_question(question, max_replans=max_replans, strategy=strategy)
+                rag.answer_question(question, max_replans=max_replans)
 
             end_time = time.time()
             question_processing_time = end_time - start_time
@@ -688,11 +1048,18 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, strategy: str 
             # Get model call statistics for this question
             model_stats = get_model_call_stats()
 
+            # Calculate new feature usage statistics from graph nodes
+            total_replans = sum(1 for node in graph_structure['nodes'] if node.get('replan_count', 0) > 0)
+            max_replan_count = max((node.get('replan_count', 0) for node in graph_structure['nodes']), default=0)
+            nodes_with_loop_detection = sum(1 for node in graph_structure['nodes']
+                                            if node.get('previous_answer') is not None)
+
             # Update progress bar
             progress_bar.set_postfix({
                 "Nodes": graph_structure['metrics']['total_nodes'],
                 "Depth": graph_structure['metrics']['max_depth'],
                 "LLM": model_stats['gemini_llm_calls'],
+                "Replans": total_replans,
                 "Time": f"{question_processing_time:.2f}s"
             })
 
@@ -708,11 +1075,23 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, strategy: str 
                 "graph_nodes": graph_structure['nodes'],
                 "graph_edges": graph_structure['edges'],
                 "processing_time": question_processing_time,
-                "strategy": strategy,
+                "strategy": "dfs",  # Always DFS now
                 "model_calls": {
                     "gemini_llm_calls": model_stats['gemini_llm_calls'],
                     "bge_m3_embedding_calls": model_stats['bge_m3_embedding_calls'],
                     "bge_m3_texts_embedded": model_stats['bge_m3_texts_embedded']
+                },
+                "feature_config": {
+                    "strict_single_doc": strict_single_doc,
+                    "enable_replan": enable_replan,
+                    "similarity_threshold": similarity_threshold,
+                    "max_depth": max_depth,
+                    "max_replans": max_replans
+                },
+                "feature_usage": {
+                    "total_replans_triggered": total_replans,
+                    "max_replan_count_per_node": max_replan_count,
+                    "nodes_with_loop_tracking": nodes_with_loop_detection
                 }
             }
 
@@ -780,15 +1159,20 @@ def parse_args():
         type=str,
         default="chain",
         choices=["chain", "adaptive"],
-        help="RAG method to use: 'chain' for original ChainRAG, 'adaptive' for Adaptive RAG with sentence graph (default: chain)"
+        help="RAG method to use: 'chain' for original ChainRAG, 'adaptive' for Adaptive RAG with DFS traversal (default: chain)"
     )
 
     parser.add_argument(
-        "--strategy",
-        type=str,
-        default="dfs",
-        choices=["dfs", "bfs"],
-        help="Traversal strategy for Adaptive RAG: 'dfs' (depth-first) or 'bfs' (breadth-first) (default: dfs)"
+        "--use_reasoning_steps",
+        action="store_true",
+        help="Enable step-by-step reasoning mode where each step cites exactly 1 document (for ChainRAG, default: disabled)"
+    )
+
+    parser.add_argument(
+        "--max_retries",
+        type=int,
+        default=3,
+        help="Maximum number of retrieval retries before replanning (for ChainRAG with reasoning steps, default: 3)"
     )
 
     parser.add_argument(
@@ -798,26 +1182,58 @@ def parse_args():
         help="Maximum number of replanning attempts per node in Adaptive RAG (default: 3)"
     )
 
+    parser.add_argument(
+        "--max_depth",
+        type=int,
+        default=5,
+        help="Maximum decomposition depth for Adaptive RAG (default: 5)"
+    )
+
+    parser.add_argument(
+        "--strict_single_doc",
+        action="store_true",
+        help="Enable strict single-document citation mode (default: disabled)"
+    )
+
+    parser.add_argument(
+        "--disable_replan",
+        action="store_true",
+        help="Disable re-planning mechanism (default: re-planning enabled)"
+    )
+
+    parser.add_argument(
+        "--similarity_threshold",
+        type=float,
+        default=0.85,
+        help="Similarity threshold for loop detection (0-1, default: 0.85)"
+    )
+
     return parser.parse_args()
 
 if __name__ == "__main__":
     args = parse_args()
 
     if args.method == "chain":
-        # Original ChainRAG
-        print("Running original ChainRAG...")
+        # ChainRAG (with optional reasoning steps mode)
+        mode_desc = "with reasoning-steps mode" if args.use_reasoning_steps else "standard mode"
+        print(f"Running ChainRAG ({mode_desc})...")
         chain_rag(
             dataset_name=args.dataset,
-            use_cache=not args.no_cache
+            use_cache=not args.no_cache,
+            use_reasoning_steps=args.use_reasoning_steps,
+            max_retries=args.max_retries
         )
     elif args.method == "adaptive":
-        # Adaptive RAG with sentence graph
-        print("Running Adaptive RAG with ChainRAG sentence graph...")
+        # Adaptive RAG with sentence graph and DFS
+        print("Running Adaptive RAG with ChainRAG sentence graph (DFS)...")
         adaptive_chain_rag(
             dataset_name=args.dataset,
             use_cache=not args.no_cache,
-            strategy=args.strategy,
-            max_replans=args.max_replans
+            max_replans=args.max_replans,
+            max_depth=args.max_depth,
+            strict_single_doc=args.strict_single_doc,
+            enable_replan=not args.disable_replan,
+            similarity_threshold=args.similarity_threshold
         )
     else:
         print(f"Unknown method: {args.method}")

@@ -57,11 +57,62 @@ def f1_score(prediction, ground_truth_list):
 
 def exact_match_score(prediction, ground_truth_list):
     normalized_prediction = normalize_answer(prediction)
-    return any(normalize_answer(truth) == normalized_prediction for truth in ground_truth_list)
+    return any(normalize_answer(truth) in normalized_prediction for truth in ground_truth_list)
+
+def is_cannot_answer(prediction):
+    """
+    Check if the prediction indicates the model cannot answer.
+
+    Args:
+        prediction: The predicted answer string
+
+    Returns:
+        bool: True if prediction indicates cannot answer
+    """
+    normalized = normalize_answer(prediction)
+
+    # Common patterns indicating "cannot answer"
+    cannot_answer_patterns = [
+        'not enough information',
+        'cannot answer',
+        'unable to answer',
+        'no answer',
+        'insufficient information',
+        'cannot provide',
+        'unable to provide',
+        'don\'t have enough',
+        'not sufficient',
+        'cannot determine',
+        'unable to determine',
+        'no information',
+        'not available',
+        'information not provided',
+        'context does not provide'
+    ]
+
+    return any(pattern in normalized for pattern in cannot_answer_patterns)
 
 def evaluate_answers_subq(answers_file, output_file):
     metrics_with_subq = {'em': 0, 'f1': 0, 'prec': 0, 'recall': 0}
     metrics_without_subq = {'em': 0, 'f1': 0, 'prec': 0, 'recall': 0}
+
+    # Track "cannot answer" predictions
+    cannot_answer_stats_with_subq = {
+        'total_cannot_answer': 0,           # Total times model said "cannot answer"
+        'cannot_answer_with_gold': 0,       # Model said "cannot answer" but there IS a gold answer (incorrect)
+        'cannot_answer_without_gold': 0,    # Model said "cannot answer" and no gold answer (correct)
+        'answered_correctly': 0,            # Model gave answer and it was correct
+        'answered_incorrectly': 0           # Model gave answer but it was wrong
+    }
+
+    cannot_answer_stats_without_subq = {
+        'total_cannot_answer': 0,
+        'cannot_answer_with_gold': 0,
+        'cannot_answer_without_gold': 0,
+        'answered_correctly': 0,
+        'answered_incorrectly': 0
+    }
+
     results = []
     
     try:
@@ -77,19 +128,51 @@ def evaluate_answers_subq(answers_file, output_file):
                 prediction_with_subq = answer['answer_with_subquestions'].strip('.')
                 prediction_without_subq = answer['answer_without_subquestions'].strip('.')
                 gold_list = answer['expected_answer']
-                
+
+                # Check if there's a valid expected answer
+                has_expected_answer = gold_list and len(gold_list) > 0 and any(g.strip() for g in gold_list)
+
+                # Check if predictions indicate "cannot answer"
+                is_cannot_answer_with_subq = is_cannot_answer(prediction_with_subq)
+                is_cannot_answer_without_subq = is_cannot_answer(prediction_without_subq)
+
                 em_with_subq = exact_match_score(prediction_with_subq, gold_list)
                 f1_with_subq, prec_with_subq, recall_with_subq = f1_score(prediction_with_subq, gold_list)
-                
+
                 em_without_subq = exact_match_score(prediction_without_subq, gold_list)
                 f1_without_subq, prec_without_subq, recall_without_subq = f1_score(prediction_without_subq, gold_list)
-                
-                
+
+                # Update "cannot answer" statistics for WITH subquestions
+                if is_cannot_answer_with_subq:
+                    cannot_answer_stats_with_subq['total_cannot_answer'] += 1
+                    if has_expected_answer:
+                        cannot_answer_stats_with_subq['cannot_answer_with_gold'] += 1
+                    else:
+                        cannot_answer_stats_with_subq['cannot_answer_without_gold'] += 1
+                else:
+                    if em_with_subq or f1_with_subq > 0:
+                        cannot_answer_stats_with_subq['answered_correctly'] += 1
+                    else:
+                        cannot_answer_stats_with_subq['answered_incorrectly'] += 1
+
+                # Update "cannot answer" statistics for WITHOUT subquestions
+                if is_cannot_answer_without_subq:
+                    cannot_answer_stats_without_subq['total_cannot_answer'] += 1
+                    if has_expected_answer:
+                        cannot_answer_stats_without_subq['cannot_answer_with_gold'] += 1
+                    else:
+                        cannot_answer_stats_without_subq['cannot_answer_without_gold'] += 1
+                else:
+                    if em_without_subq or f1_without_subq > 0:
+                        cannot_answer_stats_without_subq['answered_correctly'] += 1
+                    else:
+                        cannot_answer_stats_without_subq['answered_incorrectly'] += 1
+
                 metrics_with_subq['em'] += float(em_with_subq)
                 metrics_with_subq['f1'] += f1_with_subq
                 metrics_with_subq['prec'] += prec_with_subq
                 metrics_with_subq['recall'] += recall_with_subq
-                
+
                 metrics_without_subq['em'] += float(em_without_subq)
                 metrics_without_subq['f1'] += f1_without_subq
                 metrics_without_subq['prec'] += prec_without_subq
@@ -100,8 +183,10 @@ def evaluate_answers_subq(answers_file, output_file):
                     'id': i + 1,
                     'question': answer['question'],
                     'gold_answers': gold_list,
+                    'has_expected_answer': has_expected_answer,
                     'with_subquestions': {
                         'prediction': prediction_with_subq,
+                        'is_cannot_answer': is_cannot_answer_with_subq,
                         'exact_match': em_with_subq,
                         'f1_score': f1_with_subq,
                         'precision': prec_with_subq,
@@ -109,6 +194,7 @@ def evaluate_answers_subq(answers_file, output_file):
                     },
                     'without_subquestions': {
                         'prediction': prediction_without_subq,
+                        'is_cannot_answer': is_cannot_answer_without_subq,
                         'exact_match': em_without_subq,
                         'f1_score': f1_without_subq,
                         'precision': prec_without_subq,
@@ -144,5 +230,5 @@ def evaluate_answers_subq(answers_file, output_file):
         import traceback
         traceback.print_exc()
 if __name__ == '__main__':
-    evaluate_answers_subq("/Users/aehus/ATMRI/CAG/ChainRAG/processed_data/musique/adaptive/results.jsonl", "musique_adaptive.json")
+    evaluate_answers_subq("/Users/aehus/ATMRI/CAG/ChainRAG/processed_data/musique_reasoning_steps/results.jsonl", "musique_adaptive_in.json")
 

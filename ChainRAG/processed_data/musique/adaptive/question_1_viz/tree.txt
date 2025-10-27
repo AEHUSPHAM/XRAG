@@ -5,17 +5,39 @@ QUERY DECOMPOSITION GRAPH
 
 Root: What was the person who provided evidence to suggest the existence of the neutron a participant of?
 
-├── ✗ Who provided evidence to suggest the existence of the neutron?
-│      → Not enough information
-└── ✗ What was the person who provided evidence for the neutron a participant of?
-       → Not enough information
+├── ✓ Who provided evidence to suggest the existence of the neutron?
+│      → To Chadwick, the existence of the neutron was evidenced by s...
+└── ⊕ What was Chadwick a participant of?
+       → the Master of Gonville and Caius College
+    ├── ✗ What was Chadwick's role in helping Rutherford?
+    │      → Not enough information
+    ├── ✓ What did Chadwick strive to do as Master?
+    │      → As Master, Chadwick strove to improve the academic reputatio...
+    ├── ✓ What did Chadwick continue to probe?
+    │      → Chadwick continued to probe the nucleus.
+    ├── ✓ What did Chadwick demonstrate using Geiger's counter?
+    │      → Using Geiger's recently developed Geiger counter, Chadwick w...
+    ├── ✓ What did Chadwick follow Rutherford to?
+    │      → After the war, Chadwick followed Rutherford to the Cavendish...
+    ├── ✓ What did Chadwick measure after discovering the neutron?
+    │      → Chadwick followed his discovery of the neutron by measuring ...
+    ├── ✓ What did Chadwick accept an offer to become?
+    │      → In 1948, Chadwick accepted an offer to become the Master of ...
+    ├── ✓ What did Chadwick choose to attend?
+    │      → Chadwick chose to attend Victoria University of Manchester.
+    ├── ✗ What was Chadwick awarded in 1913?
+    │      → Not enough information
+    ├── ✓ What was Chadwick tested to the breaking point?
+    │      → Chadwick was tested almost to the breaking point.
+    └── ✓ How did Chadwick respond?
+           → Chadwick responded cautiously.
 
 ================================================================================
 METRICS
 ================================================================================
-total_nodes: 3
-leaf_nodes: 2
+total_nodes: 14
+leaf_nodes: 12
 failed_nodes: 2
 dependent_nodes: 1
-max_depth: 1
-total_edges: 3
+max_depth: 2
+total_edges: 14
