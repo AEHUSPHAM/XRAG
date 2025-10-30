@@ -35,7 +35,8 @@ class ChainAdaptiveRAG(AdaptiveRAG):
     def __init__(self, text: str, api_key: str, dataset_name: str = "musique",
                  max_tokens=2000, top_k=3, decompose_temp=0.7, answer_temp=0.3,
                  use_cache=True, text_id="default", max_depth=5,
-                 strict_single_doc=False, enable_replan=True, similarity_threshold=0.85):
+                 strict_single_doc=False, enable_replan=True, similarity_threshold=0.85,
+                 use_sentence_rewriting=True):
         """
         Initialize with a single text document (ChainRAG style).
 
@@ -53,6 +54,7 @@ class ChainAdaptiveRAG(AdaptiveRAG):
             strict_single_doc: Enforce single-document citation per answer (default: False)
             enable_replan: Allow re-planning when stuck (default: True)
             similarity_threshold: Threshold for loop detection (default: 0.85)
+            use_sentence_rewriting: Whether to rewrite sentences for independence (default: True)
         """
         self.api_key = api_key
         self.dataset_name = dataset_name
@@ -62,7 +64,8 @@ class ChainAdaptiveRAG(AdaptiveRAG):
         print(f"Building sentence graph for text_id: {text_id}...")
 
         # Build sentence graph (ChainRAG's approach)
-        self.sentences = split_into_sentences(text)
+        # Split text into sentences with optional rewriting for independence
+        self.sentences = split_into_sentences(text, api_key=api_key, use_rewriting=use_sentence_rewriting)
         self.sentence_embeddings, self.sentence_graph, self.high_tfidf_entities = \
             construct_entity_graph(
                 self.sentences,
@@ -173,7 +176,8 @@ def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "m
                                text_id: str = "default", use_cache: bool = True,
                                max_tokens: int = 2000, top_k: int = 3,
                                max_depth: int = 5, strict_single_doc: bool = False,
-                               enable_replan: bool = True, similarity_threshold: float = 0.85) -> ChainAdaptiveRAG:
+                               enable_replan: bool = True, similarity_threshold: float = 0.85,
+                               use_sentence_rewriting: bool = True) -> ChainAdaptiveRAG:
     """
     Factory function to create a ChainAdaptiveRAG instance.
 
@@ -189,6 +193,7 @@ def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "m
         strict_single_doc: Enforce single-document citation per answer (default: False)
         enable_replan: Allow re-planning when stuck (default: True)
         similarity_threshold: Threshold for loop detection (default: 0.85)
+        use_sentence_rewriting: Whether to rewrite sentences for independence (default: True)
 
     Returns:
         ChainAdaptiveRAG instance ready to answer questions
@@ -204,5 +209,6 @@ def create_chain_adaptive_rag(context: str, api_key: str, dataset_name: str = "m
         max_depth=max_depth,
         strict_single_doc=strict_single_doc,
         enable_replan=enable_replan,
-        similarity_threshold=similarity_threshold
+        similarity_threshold=similarity_threshold,
+        use_sentence_rewriting=use_sentence_rewriting
     )

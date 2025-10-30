@@ -22,18 +22,94 @@ def timeout_handler(signum, frame):
 model_path = "en_core_web_sm"
 nlp = spacy.load(model_path)
 
-def split_into_sentences(text: str) -> List[str]:
+def rewrite_paragraph_for_independence(paragraph: str, api_key: str) -> str:
+    """
+    Rewrite a paragraph so that each sentence is independently understandable.
+    Resolves pronouns and entity references within sentences.
+
+    Args:
+        paragraph: Input paragraph text
+        api_key: API key for LLM
+
+    Returns:
+        Rewritten paragraph with self-contained sentences
+    """
+    prompt = """Rewrite the following paragraph so that each sentence is independently understandable.
+Replace pronouns (he, she, it, they, this, that, these, those, his, her, its, their, etc.) and references with the actual entities they refer to.
+Each sentence should contain all necessary context to be understood on its own, without needing to read other sentences.
+
+Important guidelines:
+1. Keep the meaning and information exactly the same
+2. Maintain the same sentence structure as much as possible
+3. Only replace pronouns and references with specific entities/phrases
+4. Do not add new information or remove any information
+5. Keep the same number of sentences
+6. Output only the rewritten paragraph, nothing else
+
+Original paragraph:
+{paragraph}
+
+Rewritten paragraph:"""
+
+    try:
+        response = custom_llm(prompt.format(paragraph=paragraph), api_key)
+        return response.strip()
+    except Exception as e:
+        print(f"Error rewriting paragraph: {str(e)}")
+        # Return original paragraph if rewriting fails
+        return paragraph
+
+def split_text_into_paragraphs(text: str) -> List[str]:
+    """
+    Split text into paragraphs.
+
+    Args:
+        text: Input text
+
+    Returns:
+        List of paragraphs
+    """
+    # Split by double newlines or multiple newlines
+    paragraphs = re.split(r'\n\s*\n', text)
+    # Clean and filter empty paragraphs
+    paragraphs = [p.strip() for p in paragraphs if p.strip()]
+    return paragraphs
+
+def split_into_sentences(text: str, api_key: Optional[str] = None, use_rewriting: bool = True) -> List[str]:
     """
     Split input text into individual sentences using spaCy.
-    
+    Optionally rewrites paragraphs to make each sentence independently understandable.
+
     Args:
         text: Input text to be split
-        
+        api_key: API key for LLM (required if use_rewriting=True)
+        use_rewriting: Whether to rewrite paragraphs for sentence independence
+
     Returns:
         List of sentences
     """
-    doc = nlp(text)
-    sentences = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
+    if use_rewriting and api_key:
+        # Split into paragraphs first
+        paragraphs = split_text_into_paragraphs(text)
+
+        # Rewrite each paragraph for sentence independence
+        rewritten_paragraphs = []
+        print(f"Rewriting {len(paragraphs)} paragraphs for sentence independence...")
+        for i, paragraph in enumerate(tqdm(paragraphs, desc="Rewriting paragraphs")):
+            rewritten = rewrite_paragraph_for_independence(paragraph, api_key)
+            rewritten_paragraphs.append(rewritten)
+
+        # Combine rewritten paragraphs
+        rewritten_text = "\n\n".join(rewritten_paragraphs)
+
+        # Now split into sentences
+        doc = nlp(rewritten_text)
+        sentences = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
+    else:
+        # Original behavior - just split without rewriting
+        doc = nlp(text)
+        sentences = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
+
     return sentences
 
 def compute_similarity_matrix(sentence_embeddings):
@@ -207,14 +283,14 @@ def construct_entity_graph(sentences: List[str], API_KEY: str, dataset_name: str
 def decompose_question(question: str, api_key: str) -> List[str]:
     """
     Decompose a complex question into multiple simpler sub-questions.
-    
+
     This function first determines if a question requires multi-hop reasoning,
     then breaks it down into sub-questions if needed.
-    
+
     Args:
         question: Original question
         api_key: API key for LLM
-        
+
     Returns:
         List of sub-questions (or single question if decomposition isn't needed)
     """
@@ -308,14 +384,14 @@ def decompose_question(question: str, api_key: str) -> List[str]:
         Original: "Do both films The Reincarnation Of Golden Lotus and I'll Get By (Film) have directors from the same country?"
         Output: ["Who directed The Reincarnation Of Golden Lotus and which country is he/she from?", "Who directed I'll Get By (Film) and which country is he/she from?"]
 
-        7. Keep the total number of sub-questions minimal (usually 2 at most)
+        7. Keep the total number of sub-questions minimal.
 
         Output format should be a JSON array of sub-questions. For example:
         Original: "Were the wireless earbuds Apple introduced in 2016 revolutionary for the market?"
         Output: ["What wireless earbuds did Apple introduce in 2016?", "How did these earbuds impact the wireless earbud market?"]
 
         Remember: Each sub-question must be necessary and distinct. Do not create redundant questions. For comparison questions, focus on gathering the specific information needed for the comparison in the most efficient way."""
-        
+
         full_prompt = f"{system_prompt}\n\nQuestion: {question}\n\nBreak down this question into minimal necessary sub-questions:"
         
         try:

@@ -2,7 +2,7 @@ from typing import List, Dict, Any, Tuple, Set
 import numpy as np
 import networkx as nx
 from sentence_graph import (
-    construct_entity_graph, 
+    construct_entity_graph,
     split_into_sentences,
     decompose_question,
 )
@@ -12,6 +12,7 @@ import json
 import argparse
 from tqdm import tqdm
 import time
+from datetime import datetime
 from FlagEmbedding import FlagReranker
 import os
 from pathlib import Path
@@ -50,7 +51,8 @@ class QuestionPlanner:
     """
     
     def __init__(self, api_key: str, dataset_name: str, use_cache: bool = True,
-                 use_reasoning_steps: bool = False, max_retries: int = 3):
+                 use_reasoning_steps: bool = False, max_retries: int = 3,
+                 use_sentence_rewriting: bool = True):
         """
         Initialize the QuestionPlanner with API key and dataset configuration.
 
@@ -60,6 +62,7 @@ class QuestionPlanner:
             use_cache: Whether to use cached embeddings
             use_reasoning_steps: Whether to use step-by-step reasoning with single-doc citations
             max_retries: Maximum number of retrieval retries before replanning
+            use_sentence_rewriting: Whether to rewrite sentences for independence (resolves pronouns/references)
         """
         self.api_key = api_key
         self.embeddings = CustomEmbeddings(api_key)
@@ -67,9 +70,10 @@ class QuestionPlanner:
         self.use_cache = use_cache
         self.use_reasoning_steps = use_reasoning_steps
         self.max_retries = max_retries
+        self.use_sentence_rewriting = use_sentence_rewriting
         self.clear_graph()
         mode = "reasoning-steps" if use_reasoning_steps else "standard"
-        print(f"Initializing QuestionPlanner, dataset: {dataset_name}, cache: {'enabled' if use_cache else 'disabled'}, mode: {mode}")
+        print(f"Initializing QuestionPlanner, dataset: {dataset_name}, cache: {'enabled' if use_cache else 'disabled'}, mode: {mode}, sentence_rewriting: {'enabled' if use_sentence_rewriting else 'disabled'}")
     
     def clear_graph(self):
         """Reset all graph-related data structures"""
@@ -82,12 +86,13 @@ class QuestionPlanner:
     def build_graph(self, text: str, text_id: str = "default") -> None:
         """
         Build a sentence graph from the given text.
-        
+
         Args:
             text: Input text document
             text_id: Unique identifier for caching
         """
-        self.sentences = split_into_sentences(text)
+        # Split text into sentences with optional rewriting for independence
+        self.sentences = split_into_sentences(text, api_key=self.api_key, use_rewriting=self.use_sentence_rewriting)
         self.sentence_embeddings, self.sentence_graph, self.high_tfidf_entities = construct_entity_graph(
             self.sentences,
             self.api_key,
@@ -824,7 +829,8 @@ class QuestionPlanner:
 
 
 def chain_rag(dataset_name: str, use_cache: bool = True,
-               use_reasoning_steps: bool = False, max_retries: int = 3):
+               use_reasoning_steps: bool = False, max_retries: int = 3,
+               use_sentence_rewriting: bool = True):
     """
     Execute ChainRAG algorithm
 
@@ -833,20 +839,24 @@ def chain_rag(dataset_name: str, use_cache: bool = True,
         use_cache: Whether to use cache
         use_reasoning_steps: Whether to use step-by-step reasoning with single-doc citations
         max_retries: Maximum number of retrieval retries before replanning
+        use_sentence_rewriting: Whether to rewrite sentences for independence
     """
     global llm_counter, API_KEY, total_questions, context_length_total, processing_time_total
 
-    # Setup output directories
+    # Setup output directories with timestamp
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     mode_suffix = "_reasoning_steps" if use_reasoning_steps else ""
     output_dir = Path("processed_data") / f"{dataset_name}{mode_suffix}"
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    output_file = output_dir / "results.jsonl"
+    output_file = output_dir / f"results_{timestamp}.jsonl"
 
     # Initialize planner and load dataset
     planner = QuestionPlanner(API_KEY, dataset_name, use_cache,
                               use_reasoning_steps=use_reasoning_steps,
-                              max_retries=max_retries)
+                              max_retries=max_retries,
+                              use_sentence_rewriting=use_sentence_rewriting)
+    print(f"Output will be saved to: {output_file}")
     data = load_dataset(dataset_name)
     total_questions = len(data)
     
@@ -960,7 +970,8 @@ def chain_rag(dataset_name: str, use_cache: bool = True,
 
 def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, max_replans: int = 3,
                         max_depth: int = 5, strict_single_doc: bool = False,
-                        enable_replan: bool = True, similarity_threshold: float = 0.85):
+                        enable_replan: bool = True, similarity_threshold: float = 0.85,
+                        use_sentence_rewriting: bool = True):
     """
     Execute Adaptive RAG with ChainRAG's sentence graph using DFS traversal.
 
@@ -976,16 +987,18 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, max_replans: i
         strict_single_doc: Enforce single-document citation per answer (default: False)
         enable_replan: Allow re-planning when stuck (default: True)
         similarity_threshold: Threshold for loop detection (default: 0.85)
+        use_sentence_rewriting: Whether to rewrite sentences for independence
     """
     from adaptive_retrieval import create_chain_adaptive_rag
     from LLM import get_model_call_stats, reset_model_call_stats
 
     global API_KEY
 
-    # Setup output directories
+    # Setup output directories with timestamp
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     output_dir = Path("processed_data") / dataset_name / "adaptive"
     output_dir.mkdir(parents=True, exist_ok=True)
-    output_file = output_dir / "results.jsonl"
+    output_file = output_dir / f"results_{timestamp}.jsonl"
 
     # Load dataset
     data = load_dataset(dataset_name)
@@ -1035,7 +1048,8 @@ def adaptive_chain_rag(dataset_name: str, use_cache: bool = True, max_replans: i
                 max_depth=max_depth,
                 strict_single_doc=strict_single_doc,
                 enable_replan=enable_replan,
-                similarity_threshold=similarity_threshold
+                similarity_threshold=similarity_threshold,
+                use_sentence_rewriting=use_sentence_rewriting
             )
 
             # Run adaptive RAG with DFS
@@ -1208,6 +1222,12 @@ def parse_args():
         help="Similarity threshold for loop detection (0-1, default: 0.85)"
     )
 
+    parser.add_argument(
+        "--no_sentence_rewriting",
+        action="store_true",
+        help="Disable sentence rewriting for independence. When disabled, sentences may contain pronouns and references that require context from other sentences. (default: rewriting enabled)"
+    )
+
     return parser.parse_args()
 
 if __name__ == "__main__":
@@ -1221,7 +1241,8 @@ if __name__ == "__main__":
             dataset_name=args.dataset,
             use_cache=not args.no_cache,
             use_reasoning_steps=args.use_reasoning_steps,
-            max_retries=args.max_retries
+            max_retries=args.max_retries,
+            use_sentence_rewriting=not args.no_sentence_rewriting
         )
     elif args.method == "adaptive":
         # Adaptive RAG with sentence graph and DFS
@@ -1233,7 +1254,8 @@ if __name__ == "__main__":
             max_depth=args.max_depth,
             strict_single_doc=args.strict_single_doc,
             enable_replan=not args.disable_replan,
-            similarity_threshold=args.similarity_threshold
+            similarity_threshold=args.similarity_threshold,
+            use_sentence_rewriting=not args.no_sentence_rewriting
         )
     else:
         print(f"Unknown method: {args.method}")

@@ -161,14 +161,47 @@ def custom_llm(prompt, api_key):
     else:
         formatted_prompt = str(prompt)
 
+    # Validate prompt is not empty
+    if not formatted_prompt or formatted_prompt.strip() == "":
+        error_msg = "Error: Empty prompt provided to custom_llm"
+        print(f"❌ {error_msg}")
+        return error_msg
+
     # Use Gemini's generate method with higher token limit for complex reasoning
     response = provider.generate(
         formatted_prompt,
-        max_tokens=2000,  # Increased from 100 for better responses
+        max_tokens=5000,  # Increased from 100 for better responses
         temperature=0.2
     )
 
-    return response
+    # Validate response is not empty
+    if response is None:
+        error_msg = "Error: Gemini returned None"
+        print(f"❌ {error_msg}")
+        return error_msg
+
+    # Handle dict response (with thought) or string response
+    if isinstance(response, dict):
+        # Response has thought process
+        text = response.get('text', '').strip()
+        if not text or text == "":
+            error_msg = "Error: Gemini returned empty text"
+            print(f"❌ {error_msg}")
+            # Don't return error message, let retry mechanism handle it
+            raise Exception(error_msg)
+        # Return the dict as-is so calling code can access thought
+        return response
+    elif isinstance(response, str):
+        response = response.strip()
+        if not response or response == "":
+            error_msg = "Error: Gemini returned empty string"
+            print(f"❌ {error_msg}")
+            # Don't return error message, let retry mechanism handle it
+            raise Exception(error_msg)
+        return response
+    else:
+        # Unknown response type
+        return response
 
 class CustomEmbeddings:
     """

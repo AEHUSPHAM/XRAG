@@ -2,6 +2,7 @@ import re
 import string
 from collections import Counter
 import json
+import argparse
 
 def normalize_answer(s):
     def remove_articles(text):
@@ -92,7 +93,15 @@ def is_cannot_answer(prediction):
 
     return any(pattern in normalized for pattern in cannot_answer_patterns)
 
-def evaluate_answers_subq(answers_file, output_file):
+def evaluate_answers_subq(answers_file, output_file, num_samples=None):
+    """
+    Evaluate answers from a JSONL file.
+
+    Args:
+        answers_file: Path to input JSONL file with answers
+        output_file: Path to output JSON file with evaluation results
+        num_samples: Number of samples to evaluate (None for all)
+    """
     metrics_with_subq = {'em': 0, 'f1': 0, 'prec': 0, 'recall': 0}
     metrics_without_subq = {'em': 0, 'f1': 0, 'prec': 0, 'recall': 0}
 
@@ -120,7 +129,12 @@ def evaluate_answers_subq(answers_file, output_file):
             content = f.read()
             content = "[" + content.replace("}\n{", "},{") + "]"
             answers = json.loads(content)
-        
+
+        # Limit to num_samples if specified
+        if num_samples is not None:
+            answers = answers[:num_samples]
+            print(f"Evaluating {num_samples} samples from {answers_file}")
+
         total_count = len(answers)
         
         for i, answer in enumerate(answers):
@@ -216,19 +230,65 @@ def evaluate_answers_subq(answers_file, output_file):
         output_data = {
             'total_questions': total_count,
             'processed_questions': processed_count,
+            'num_samples_limit': num_samples,
             'metrics_with_subquestions': metrics_with_subq,
             'metrics_without_subquestions': metrics_without_subq,
+            'cannot_answer_stats_with_subquestions': cannot_answer_stats_with_subq,
+            'cannot_answer_stats_without_subquestions': cannot_answer_stats_without_subq,
             'results': results
         }
         
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(output_data, f, ensure_ascii=False, indent=4)
 
-        
+        # Print evaluation summary
+        print("\n===== EVALUATION SUMMARY =====")
+        print(f"Total questions: {total_count}")
+        print(f"Processed questions: {processed_count}")
+        if num_samples:
+            print(f"Sample limit: {num_samples}")
+        print(f"\nWith Subquestions:")
+        print(f"  EM: {metrics_with_subq['em']:.4f}")
+        print(f"  F1: {metrics_with_subq['f1']:.4f}")
+        print(f"\nWithout Subquestions:")
+        print(f"  EM: {metrics_without_subq['em']:.4f}")
+        print(f"  F1: {metrics_without_subq['f1']:.4f}")
+        print(f"\nResults saved to: {output_file}")
+        print("===============================")
+
     except Exception as e:
         print(f"error in evaluate_answers_subq: {str(e)}")
         import traceback
         traceback.print_exc()
+
+def parse_args():
+    """Parse command line arguments"""
+    parser = argparse.ArgumentParser(description="Evaluate ChainRAG answers")
+
+    parser.add_argument(
+        "--input",
+        type=str,
+        required=True,
+        help="Path to input JSONL file with answers"
+    )
+
+    parser.add_argument(
+        "--output",
+        type=str,
+        required=True,
+        help="Path to output JSON file with evaluation results"
+    )
+
+    parser.add_argument(
+        "--num_samples",
+        type=int,
+        default=None,
+        help="Number of samples to evaluate (default: evaluate all samples)"
+    )
+
+    return parser.parse_args()
+
 if __name__ == '__main__':
-    evaluate_answers_subq("/Users/aehus/ATMRI/CAG/ChainRAG/processed_data/musique_reasoning_steps/results.jsonl", "musique_adaptive_in.json")
+    args = parse_args()
+    evaluate_answers_subq(args.input, args.output, args.num_samples)
 
